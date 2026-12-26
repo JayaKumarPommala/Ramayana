@@ -1,7 +1,8 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.9 • 26 December 2026  
+**Version:** 1.10 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
+**Frozen rule (v1.10):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
 **Version 1.1 update:** Original Sanskrit commentary checks and an explicit same-treatise chronological synthesis in Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta* are recorded in §11. The synthesis is stronger than merely combining unrelated Purāṇas, but is not an explicit assertion in Vālmīki’s epic or in a verified direct commentary on it.
@@ -1395,3 +1396,115 @@ CE 7.9.24 *prababhau na ca khe sūryo maholkāś cāpatan bhuvi*: Sun did not sh
 - Pulastya's former Kṛta and Vaivasvata Manu's genealogical place do not demonstrate the numbered 24th Mahāyuga or named current Śveta-Vārāha Kalpa at Rāma's birth. Do not conflate 24th Kalpa and 24th Mahāyuga.
 - Birth constraints vs event constraints: wedding Maghā/Uttara Phalgunī, Hemanta, Vinda at abduction, Hanumān infancy Rāhu and seasonal Śiśira pregnancy context are separate from natal claims. No year or mathematical epoch search.
 - Remaining: manual semantic adjudication of the 5,599 flagged records and broader non-lexical cues, received-root lacunae and critical apparatus/manuscripts, Śrāvaṇī exact sense, age temporal attachment and residence variant, minor-character genealogies and name variants. This is not a complete manual verse-by-verse reading of every Sanskrit recension; independent Adhyātma and Ānanda chronology would require separate work.
+
+## 20. Ānanda Rāmāyaṇa internal birth reconciliation; three-work chart freeze (v1.10)
+
+**Scope (26 December 2026):** Only Sanskrit mūla text for this pass; no commentary, no translation as evidence, no birth year, no ephemeris, no exaltation scheme, no changed constants. Earlier commentary work remains historical ledger material but is not used here.
+
+### 20.1 Normative independent-chart rule (FROZEN)
+
+- Maintain three independent work-level charts: Vālmīki, Adhyātma and Ānanda. The Vālmīki critical main text and received text remain separate witnesses within Vālmīki.
+- BC03 (Sāra 2.4–7), BC06 (Manohara 9.96–98) and BC04 (Manohara 12.4–5) are three passage-level evidence records within **one** Ānanda Rāmāyaṇa, not three different Rāmāyaṇas. Preserve all original records and their independent provenance; the new Ānanda work-level chart is an explicitly labeled internal reconciliation, not a replacement for individual source records.
+- No transfer of graha, kāla, nakṣatra, maternal genealogy, age, astronomical constraints or other data between works. Missing fields stay unknown. A comparison may display differences but must never fill them. BC05 (former-Kalpa Padma narrative) remains isolated as a separate Purāṇic witness, outside the requested three-work comparison.
+- This rule supersedes any reading of §16–18 that prohibits even a controlled within-work reconciliation: the prohibition on cross-work merging is absolute; same-work complementary evidence may be aggregated only with explicit locus, event identity, variant and confidence information. Do not assume equality across manuscripts or distinct incarnations.
+
+### 20.2 Original print collation — three passages and context
+
+New visual checks of the Sanskrit portions of the same digitized printed edition: Sāra 2, printed p.8 / Archive n23 (SarvaKosh 24); Manohara 9, printed p.667 / Archive n682 (SarvaKosh 683); Manohara 12, printed p.684 / Archive n700 (SarvaKosh 701). The printed pages were visually read in the browser; OCR is not treated as a second independent manuscript. The e-texts are additional readings, not proof of manuscript independence. The scan has limited resolution (603 × 938 px); unclear letters remain flagged.
+
+**A-S — Sārakāṇḍa 2.1–10 (BC03).** [Print p.8](https://archive.org/download/srimad-ananda-ramayana/page/n23.jpg); [printed-page transcription](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/24); [Sāra e-text](https://satsangdhara.net/anand/anand-01-02.htm).
+
+The print appears to read:
+
+> अथ विष्णुश्चैत्रमासि नवम्यां मध्यगे रवौ ।
+> सूतिकागृहमध्येऽथ कौसल्यायाः पुरोऽभवत् ।
+
+The first half of 2.4 identifies Caitra, Navamī and the Sun in the middle. The Satsangdhara e-text reads मधगे रवौ (madhage ravau); the newly checked printed image and corresponding OCR favor मध्यगे रवौ (madhyage ravau). The OCR's विष्णुनक्षत्रमासि is not adopted: print and Satsangdhara context favor Viṣṇu + Caitra-māsi, not a new named nakṣatra. Retain both madhage/madhyage readings in the source register, and favor the printed reading only provisionally (no complete manuscript collation). Madhyage is a qualitative solar-mid-course expression; it does not by itself specify a numerical solar altitude or exact clock instant. Manohara 12 explicitly confirms midday independently (see below).
+
+2.1–3 explains the incarnation in response to the earth oppressed by Daśāsya, and 2.4–5 describes Viṣṇu appearing before Kauśalyā in the delivery chamber, then assuming infant form at her request; the latter transition is expressed by *tato jātas tadā bālaḥ kṣaṇāt*. Thus this account is an avatāra manifestation narrative, not a measured delay between astronomical configurations. 2.6–10 identifies Lakṣmaṇa (Śeṣa before Sumitrā), the twins of Kaikeyī, and Rāma as Kauśalyā's eldest child. This sibling maternity belongs to Ānanda and MUST NOT be normalized to the Vālmīki/Adhyātma accounts. No pakṣa, Punarvasu, Lagna or five-graha assertion is explicit in Sāra 2.4; absence is not contradiction. No Sāra natal Sun sign is explicit.
+
+**A-M9 — Manoharakāṇḍa 9.96b–98a (BC06).** [Print p.667](https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg); [OCR p.683](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/683); [previous page](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/682); [following page](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/684).
+
+> चैत्रे नवम्यां प्राक्पक्षे दिवा पुण्ये पुनर्वसौ ।
+> उदये गुरुगौरांश्वोः स्वोच्चस्थे ग्रहपञ्चके ।
+> मेषे पूषणि संप्राप्ते लग्ने कर्कटकाह्वये ।
+> आविरासीन्महाविष्णुः कौसल्यायां परः पुमान् ।
+
+The scan confirms the chapter header 9, and appears to support उदये rather than OCR उद्गते; the small compound गुरुगौरांश्वोः remains a provisional visual reading. Preserve §18.5's competing OCR readings (SarvaKosh उद्गते गुरुगौरांशोः; Pramāṇa udaye gurugaurāṃgyoḥ recorded previously, not re-retrievable this turn). Candidate dual genitive Guru + gaurāṃśu (white-rayed luminary, plausibly Candra), in a rising construction. No independent proof of the precise glyphs, specific rising geometry, exact conjunction or Moon/Jupiter longitude. Do not silently substitute the Vālmīki word order (vākpati/indu) or an external work's parallel verse.
+
+Explicit: Caitra, Navamī, prākpakṣa, divā, Punarvasu, five in own ucca, Pūṣan in Meṣa, Lagna named Karkaṭaka, Mahāviṣṇu manifesting in Kauśalyā. The rising clause and the own-ucca group are distinct constructions, not an enumeration of the five. *Divā* is daytime, not necessarily exact midday by itself.
+
+9.98b–101 has a grammatical reset to duty: *tasmindine tu kartavyam upavāsavratam* and *caitraśuddhā tu navamī*, Punarvasu and *madhyāhnayogena* in festival instructions. The preceding Aṣṭamī/budha rule and subsequent eclipse merit comparison are excluded from natal fields. These verses clarify ritual usage but are not additional birth events or natal Mercury/weekday/eclipses.
+
+**A-M12 — Manoharakāṇḍa 12.4–5, 9–12 (BC04).** [Print p.684](https://archive.org/download/srimad-ananda-ramayana/page/n700.jpg); [OCR p.701](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/701); [duplicate digital p.700](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/700).
+
+> चैत्रे मासि सिते पक्षे नवम्यां परमे दिने ।
+> पुनर्वस्वृक्षनक्षत्रे प्रोच्चस्थे ग्रहपञ्चके ॥
+> मध्याह्ने प्रकटो जातः श्रीरामो राजसद्मनि ।
+
+Printed Punarvasu compound appears to be पुनर्वस्वृक्षनक्षत्रे (punarvasvṛkṣanakṣatre; low-resolution collation; §18 records Pramāṇa punarvasvarkṣanakṣatre); SarvaKosh OCR variants पुनर्वस्वृक्षसंयुक्त / पुनर्वस्वर्क्षसंयुक्त are not silently normalized. All retain Punarvasu. The decisive *madhyāhne prakaṭo jātaḥ* is clear in print and describes Rāma's actual manifestation, not only festival eligibility. *Site pakṣe* is bright fortnight; *proccasthe grahapañcake* is five in elevated/exaltation position. Unlike 9.97 it does not say sva explicitly; the common minimum is five in ucca, with own-ucca explicitly supplied by A-M9 under the same-event hypothesis. No individual member, Sun sign or Lagna in 12.4–5. 12.9 *kausalyājaṭharodbhavam*, 12.10 *śrīrāmajanmani*, and 12.12 *avatāraḥ kṛto bhuvi* confirm Kauśalyā, Rāma's birth and the incarnation for relief from demonic fear. Named deities attending (including Sūrya) are not listed as the five. 12.17–20 Caitra and eclipse-merit praises refer to ritual, not a natal eclipse.
+
+### 20.3 Internal identity and consistency test
+
+| Test | A-S | A-M9 | A-M12 | Decision |
+|---|---|---|---|---|
+| Subject | Viṣṇu appears before Kauśalyā, becomes Rāma (2.4–10) | Mahāviṣṇu in Kauśalyā | Śrī Rāma, born of Kauśalyā (12.5,9) | Same named manifestation in ordinary intra-work reading |
+| Motive | Daśāsya oppression (2.1) | festival of that manifestation | relief from demons (12.12) | Compatible, not an independent kalpa assertion |
+| Māsa | Caitra | Caitra | Caitra | 3/3 agreement |
+| Tithi | Navamī | Navamī | Navamī | 3/3 agreement |
+| Pakṣa | Not expressed | prākpakṣa; context śuddhā | sita | Compatible first/bright fortnight; preserve prāk term |
+| Nakṣatra | Not expressed | Punarvasu | Punarvasu | 2/2 of explicit statements agree |
+| Time of day | madhyage (favored print), madhage (e-text) | divā | madhyāhna | Consistent: midday is subset of daytime; printed Sāra supports mid-course. Not a clock equation |
+| Lagna | Not expressed | Karkaṭaka | Not expressed | One direct reading only |
+| Sun rāśi | Not expressed | Meṣa | Not expressed | One direct reading only |
+| Ucca count | Not expressed | 5, own-ucca | 5, elevated | 2/2 of explicit count statements agree |
+| Guru/luminary rising | Not expressed | provisional compound | Not expressed | Unresolved, no separate corroboration |
+| Distinct Kalpa/avatāra label | None in locus | None in locus | None in locus | No text-local reason to split births; not proof of historical identity |
+
+**Adjudication:** The three are complementary within the ordinary narrative reading of this Ānanda textual witness, with no direct contradiction in the explicitly readable natal fields. Treat them as one internally reconciled Rāma birth chart, with every field still traceable. This is a textual compatibility result, NOT proof that all astronomical constraints are simultaneously realizable, that all regional editions agree, or that they describe a particular numbered Mahāyuga. The midday/rising relation, Navamī–Punarvasu–Meṣa configuration and exact stellar zodiac geometry are not tested against any astronomical model. No yuga-cycle or obliquity assumption.
+
+### 20.4 Reconciled Ānanda birth chart (work-level, A-W)
+
+| Parameter | Value | Direct source / status |
+|---|---|---|
+| Person/mother | Rāma / Kauśalyā | A-S 2.4–10; A-M9 9.98a; A-M12 12.5,9 |
+| Māsa | Caitra | All three |
+| Pakṣa | Bright (sita); prākpakṣa retained in separate record | A-M12 12.4; A-M9 9.96,99 |
+| Tithi | Navamī | All three |
+| Nakṣatra | Punarvasu | A-M9 9.96; A-M12 12.4 |
+| Nakṣatra pāda / exact yogatārā alignment | Unknown | No explicit claim |
+| Lagna | Karkaṭaka | A-M9 9.97 |
+| Time | Madhyāhna; divā compatible | A-M12 12.5 explicit birth; A-S 2.4 mid-Sun reading supports; A-M9 9.96 daytime |
+| Sun | Meṣa | A-M9 9.97, Pūṣan; no degree |
+| Moon | Punarvasu birth-nakṣatra association; rāśi and degree unknown | A-M9/A-M12; not an individually stated longitude |
+| Guru | Candidate rising clause; rāśi/degree unknown | A-M9 9.97, provisional reading |
+| Candra–Guru rising | Candidate relation only | A-M9 9.97; not a proven exact conjunction, horizon relation or individual ucca |
+| Maṅgala, Budha, Śukra, Śani, Rāhu, Ketu | Unknown natal positions | No express claim in the reconciled birth loci |
+| Ucca | Five grahas; own-ucca in A-M9, procca in A-M12 | Names, degrees and traditional system unknown |
+| Weekday, exact time, obliquity, Kalpa, Manvantara, Mahāyuga | Unknown from these passages | Not inferred; no year sought |
+
+The five remain unnamed even after internal reconciliation. The grammar states a count, then separate Sun and Lagna particulars. Multiple named entities do not entail that they belong to the group. The white-rayed candidate is not a certain Candra identification from these scans alone. No later horā system applied.
+
+### 20.5 Independent work-level comparison (no row transference)
+
+| Field | Vālmīki (received Bāla 1.18.8–10; BC01) | Adhyātma (Bāla 1.3.14–15; BC02) | Ānanda (A-W only) |
+|---|---|---|---|
+| Māsa | Caitra | Madhu (native term) | Caitra |
+| Pakṣa | Not explicit in lemma | Sita | Sita; prākpakṣa corroborative |
+| Tithi | Navamī | Navamī | Navamī |
+| Birth nakṣatra | Aditi-devatā (Punarvasu identification previously established) | Punarvasu | Punarvasu |
+| Lagna | Karkaṭa explicit | Karkaṭa suggested, no word lagna | Karkaṭaka explicit |
+| Time | Unknown | Unknown | Madhyāhna |
+| Sūrya rāśi | Unknown | Meṣa | Meṣa |
+| Guru–Candra relation | Explicit rising together in received lemma, no individual longitude | Unknown | Provisional rising reading, not exact conjunction |
+| Five ucca | Count 5, names unknown | Count 5, names unknown | Count 5, names unknown |
+| All other graha rāśis/degrees | Unknown | Unknown | Unknown |
+
+Vālmīki CE 1.17.6–10 does not contain the received natal chart; no projection. Adhyātma root [Bāla](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html). Vālmīki evidence register remains §16–19. Earlier comparison preserved, but Ānanda now has an additional internally reconciled work-level record. No automatic assumption that the three works' planetary groups are equal or their Rāmas are in the same Kalpa.
+
+### 20.6 Remaining issues
+
+1. Higher-resolution and independent printed/manuscript collation of Sāra 2.4 madhage/madhyage and Manohara 9.97 udaye/gurugaurāṃśvoḥ, 12.4 Punarvasu compound; no unsupported normalization. Current scan provides better reading for Sāra than the prior e-text alone.
+2. Determine whether rise clause denotes literal horizon rising or another sense purely from Ānanda's other Sanskrit usages, not from other Rāmāyaṇas. Do not assign a degree or rāśi to Guru/Candra.
+3. Identify the five grahas only if Ānanda explicitly names the members or provides an unambiguous own-ucca rule; similarly for each other work separately. No solved physical chart and no year calculation.
+4. Prior all-corpus manual review and recension completeness remain open; this is a targeted three-locus original-Sanskrit reconciliation.
