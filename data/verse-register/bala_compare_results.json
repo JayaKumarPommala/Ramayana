@@ -1,0 +1,90 @@
+{
+  "policy": "all external rules are scenarios, no mutation of natal data",
+  "fixed_rates_unchanged": {
+    "tithi_per_civil_day": "62/61",
+    "nakshatra_per_civil_day": "603/610"
+  },
+  "valmiki_received": {
+    "Rama": {
+      "birth_nakshatra": "Punarvasu",
+      "wedding_election": "UttaraPhalguni",
+      "tara": 6,
+      "class": "Sadhaka",
+      "narada_basic_preferred": true,
+      "preferred_event_count": 15
+    },
+    "Bharata": {
+      "birth_nakshatra": "Pusya",
+      "wedding_election": "UttaraPhalguni",
+      "tara": 5,
+      "class": "Pratyari",
+      "narada_basic_preferred": false,
+      "preferred_event_count": 15
+    },
+    "Laksmana": {
+      "birth_nakshatra": "Aslesa",
+      "wedding_election": "UttaraPhalguni",
+      "tara": 4,
+      "class": "Ksema",
+      "narada_basic_preferred": true,
+      "preferred_event_count": 15
+    },
+    "Satrughna": {
+      "birth_nakshatra": "Aslesa",
+      "wedding_election": "UttaraPhalguni",
+      "tara": 4,
+      "class": "Ksema",
+      "narada_basic_preferred": true,
+      "preferred_event_count": 15
+    }
+  },
+  "joint_preferred_slots": [],
+  "known_event_known_class_birth_candidate_count": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "8": 3,
+    "9": 3
+  },
+  "known_event_only_preferred_birth_candidates": 15,
+  "unknown_birth_unknown_event_preferred_pairs": 405,
+  "unknown_birth_unknown_event_total_pairs": 729,
+  "candrabala_bs103_4": {
+    "preferred_relative_signs": [
+      1,
+      3,
+      6,
+      7,
+      10,
+      11
+    ],
+    "known_event_sign_possible_birth_signs": 6,
+    "unknown_event_and_birth_pairs": 72,
+    "total_pairs": 144
+  },
+  "conditional_geometry": {
+    "punarvasu_padas_1_3": "Mithuna",
+    "pada_4": "Karkata",
+    "sun_Mesa_max_elongation_deg_supremum": "280/3",
+    "bright_navami_min_elongation_deg": 96,
+    "gap_degrees": "8/3",
+    "applicable_only_if_equal_sectors_and_tithi_angle_assumptions": true
+  },
+  "ananda": {
+    "wedding_nakshatras_unknown": true,
+    "next_generation_natal_nakshatras_unknown": true,
+    "new_natal_assignments": 0
+  },
+  "adhyatma": {
+    "wedding_nakshatras_unknown": true,
+    "new_natal_assignments": 0
+  },
+  "valmiki_ce": {
+    "natal_nakshatras_unknown": true,
+    "new_natal_assignments": 0
+  }
+}
