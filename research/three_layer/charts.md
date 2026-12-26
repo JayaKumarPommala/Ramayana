@@ -314,3 +314,16 @@ No calibrated angles, coordinates, angular speeds or date assumptions; all 50 bi
 | Ānanda Hanumān A/B | Maghā Hari-day / full moon alternative | Mīna/Meṣa if Ekādaśī / opposition only | None; alternatives separate |
 
 Later Suvela full-Moon event is independently attested in CE and received; no date or sector identity; exact-opposition scenario gives two opposing sectors per known lunar sector, 54 possible ordered pairs with no anchor. 
+
+## v1.23 — celestial-frame chart delta (no natal positions changed)
+
+| Work / witness | Middle layer | Outer stellar layer | Horizon / seasonal frame | Natal change |
+|---|---|---|---|---|
+| Vālmīki CE | Khara exceptional obscuration; Hanumān parvakāla leap; preserve battle Mercury/Mars separately | Dhruva/sages and named relative placements; Rohiṇī ca variant is ethical | East/west qualitative; rain→autumn→Hemanta; no measured angle | None |
+| Vālmīki received | Independent Khara aparvaṇi, Hanumān parvakāla, Mercury/Mars records | Dhruva/sages; Rohiṇī na variant | East defined by solar rising; no exact azimuth or turning point | None |
+| Adhyātma | Natal Meṣa as before; Moon in lament | Punarvasu natal label; Moon–Rohiṇī metaphor | Rain→Śarad, onset of night; no metric datum | None |
+| Ānanda Sāra | Separate eclipse grant, later Sītā emergence; Vindhya solar disruption | Stars/grahas visible in west/south of mythical disruption | South dawn, normal courses later restored; no solstice established | None |
+| Ānanda Manohara 9 | Prior explicit Meṣa; no new graha placements | Prior Punarvasu | Ritual northwest and noon not calibrated | None |
+| Ānanda Manohara 12 | Prior noon only | Prior Punarvasu | Noon local meridian only | None |
+
+All numerical physical longitudes, latitudes, obliquity and pole coordinates remain unknown. The three-layer geometric conditional results in §32 are unchanged. No lunar-node assignment from eclipse stories, no natal transfer from later events.

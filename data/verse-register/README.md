@@ -56,3 +56,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.22 — phase anchors and exact conditional interval propagation
 24 new reviewed source rows G66–G89, now 89 outer-layer evidence rows, 36 graphs, 40 semantic links; 223 event facts overall, natal 50 unchanged. One targeted Sanskrit received Suvela supplement; prior lexical screen preserved as prior scope. `outer_layer_propagation.py` and results: seven source-local equal-sector scenarios, 54 ideal opposition pairs, categorical Mercury/Mars battle separation. No rates/epoch/physical frame fitted.
+
+### v1.23 — celestial-frame source audit
+`outer_layer_celestial_frame.py` creates 60 new reviewed source rows CF01–CF60, exact original Sanskrit/hash TSV, filtered candidate gzip and JSON identifiability audit. 39 collections, 63,704 units screened, 57 deliberately narrow lexical hits; adjacent context reviewed, not exhaustive manual corpus or apparatus examination. 283 event facts, 50 natal records unchanged. No measured numerical frame equations; no year, constants or commentaries. Rerunning replaces only the CF rows.

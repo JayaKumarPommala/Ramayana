@@ -1,0 +1,1085 @@
+{
+  "scope": "targeted scan of existing Sanskrit snapshots; not manuscript collation or exhaustive manual review",
+  "all_units": 63704,
+  "collections": [
+    {
+      "collection": "ce-1",
+      "units": 1941,
+      "hits": {
+        "star_pair": 1,
+        "direction": 2,
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "ce-2",
+      "units": 3160,
+      "hits": {
+        "direction": 1,
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "ce-3",
+      "units": 2060,
+      "hits": {
+        "direction": 2,
+        "obscuration": 5,
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "ce-4",
+      "units": 1987,
+      "hits": {
+        "season_sky": 4,
+        "direction": 2
+      }
+    },
+    {
+      "collection": "ce-5",
+      "units": 2487,
+      "hits": {
+        "obscuration": 1,
+        "star_pair": 2
+      }
+    },
+    {
+      "collection": "ce-6",
+      "units": 4436,
+      "hits": {
+        "star_pair": 2,
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "ce-7",
+      "units": 2690,
+      "hits": {
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "val_rec",
+      "units": 2217,
+      "hits": {
+        "direction": 3
+      }
+    },
+    {
+      "collection": "adh",
+      "units": 391,
+      "hits": {}
+    },
+    {
+      "collection": "an_sat",
+      "units": 2540,
+      "hits": {
+        "obscuration": 1,
+        "direction": 1
+      }
+    },
+    {
+      "collection": "adh-2",
+      "units": 729,
+      "hits": {
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "adh-3",
+      "units": 516,
+      "hits": {}
+    },
+    {
+      "collection": "adh-4",
+      "units": 560,
+      "hits": {}
+    },
+    {
+      "collection": "adh-5",
+      "units": 327,
+      "hits": {}
+    },
+    {
+      "collection": "adh-6",
+      "units": 1115,
+      "hits": {}
+    },
+    {
+      "collection": "adh-7",
+      "units": 611,
+      "hits": {}
+    },
+    {
+      "collection": "an-janma",
+      "units": 804,
+      "hits": {}
+    },
+    {
+      "collection": "an-vivaha",
+      "units": 579,
+      "hits": {}
+    },
+    {
+      "collection": "pr-manohara",
+      "units": 2294,
+      "hits": {}
+    },
+    {
+      "collection": "pr-janma",
+      "units": 812,
+      "hits": {}
+    },
+    {
+      "collection": "pr-vivaha",
+      "units": 580,
+      "hits": {}
+    },
+    {
+      "collection": "val-rec-2",
+      "units": 4266,
+      "hits": {
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "val-rec-3",
+      "units": 2439,
+      "hits": {
+        "obscuration": 3,
+        "direction": 1
+      }
+    },
+    {
+      "collection": "val-rec-4",
+      "units": 2445,
+      "hits": {
+        "season_sky": 5,
+        "direction": 1
+      }
+    },
+    {
+      "collection": "val-rec-5",
+      "units": 2772,
+      "hits": {
+        "star_pair": 3
+      }
+    },
+    {
+      "collection": "val-rec-6",
+      "units": 5694,
+      "hits": {
+        "star_pair": 2,
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "val-rec-7",
+      "units": 3520,
+      "hits": {
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "an-2",
+      "units": 735,
+      "hits": {}
+    },
+    {
+      "collection": "an-3",
+      "units": 622,
+      "hits": {
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "an-4",
+      "units": 668,
+      "hits": {}
+    },
+    {
+      "collection": "pr-1-20",
+      "units": 2115,
+      "hits": {
+        "direction": 1,
+        "obscuration": 1
+      }
+    },
+    {
+      "collection": "pr-21-40",
+      "units": 1317,
+      "hits": {}
+    },
+    {
+      "collection": "pr-41-52",
+      "units": 672,
+      "hits": {}
+    },
+    {
+      "collection": "pr-76-92",
+      "units": 1542,
+      "hits": {}
+    },
+    {
+      "collection": "pr-93-109",
+      "units": 1322,
+      "hits": {
+        "obscuration": 1,
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "pr-132-154",
+      "units": 733,
+      "hits": {}
+    },
+    {
+      "collection": "val-rec-battle-supp",
+      "units": 4,
+      "hits": {
+        "star_pair": 1
+      }
+    },
+    {
+      "collection": "val-rec-twins-supp",
+      "units": 1,
+      "hits": {}
+    },
+    {
+      "collection": "val-rec-suvela-supp",
+      "units": 1,
+      "hits": {}
+    }
+  ],
+  "candidate_units": 57,
+  "category_hits": {
+    "star_pair": 16,
+    "direction": 14,
+    "obscuration": 18,
+    "season_sky": 9
+  },
+  "reviewed": 60,
+  "frames": [
+    {
+      "witness": "Vālmīki CE",
+      "anchors": "Dhruva/sages, paired nakṣatra/graha, west/east qualitative, seasonal southern Sun, parvakāla and exceptional aparvaṇi",
+      "physical_frame": "qualitative compass and polar association only",
+      "unresolved": "physical pole, equinox-to-stellar zero, obliquity, site latitude, all absolute star coordinates"
+    },
+    {
+      "witness": "Vālmīki received",
+      "anchors": "independent Dhruva and graha-star pairs, solar east/west, rainy/autumn clock, parvakāla and exceptional aparvaṇi",
+      "physical_frame": "qualitative compass and polar association only",
+      "unresolved": "same types of measurements missing; Rohiṇī ca/na variant independently preserved"
+    },
+    {
+      "witness": "Adhyātma",
+      "anchors": "own Meṣa/Punarvasu birth labels, rainy → autumn sequence, Moon at dusk in lament, sage names",
+      "physical_frame": "calendar and local night reference only",
+      "unresolved": "no measured pole, equinox, obliquity, site latitude, named stellar direction"
+    },
+    {
+      "witness": "Ānanda (Sāra / SAT, Pr OCR)",
+      "anchors": "Meru circuit, south dawn in Vindhya narrative, east/north heat, west/south starry sky; separate eclipse grant",
+      "physical_frame": "qualitative directional cosmography only",
+      "unresolved": "not an observed solstice, no exact azimuth, pole altitude, star catalogue or obliquity"
+    },
+    {
+      "witness": "Ānanda Manohara 9 and 12 (separate passage charts)",
+      "anchors": "own natal labels, midday, ritual northwest Arundhatī; no measured stellar direction",
+      "physical_frame": "local meridian only under ideal midday, ritual direction not sky coordinate",
+      "unresolved": "no frame calibration; no transfer from Sāra"
+    }
+  ],
+  "records": [
+    {
+      "fact_id": "CF01",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.022.003",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "śyāmaṃ rudhiraparyantaṃ babhūva pariveṣaṇam / alātacakrapratimaṃ pratigṛhya divākaram",
+      "interpretation": "Solar halo obscuration; no measured disk geometry.",
+      "sha256": "5dd3b851c232b65b994b25ba97cf5ec77f2de3f940d7b2487decb94dd6595dac"
+    },
+    {
+      "fact_id": "CF02",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.022.009",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "kṣatajārdrasavarṇābhā saṃdhyākālaṃ vinā babhau / kharasyābhimukhaṃ nedus tadā ghorā mṛgāḥ khagāḥ",
+      "interpretation": "Red twilight-like glow explicitly outside twilight; not a clock reading.",
+      "sha256": "18e1f602a36ef966f62a08631afc0b777478accfbc4e028ac4484eadc05135ef"
+    },
+    {
+      "fact_id": "CF03",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.022.011",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "kabandhaḥ parighābhāso dṛśyate bhāskarāntike / jagrāha sūryaṃ svarbhānur aparvaṇi mahāgrahaḥ",
+      "interpretation": "Svarbhānu seizes Sun aparvaṇi: non-parvan exceptional omen. Do not impose ordinary eclipse.",
+      "sha256": "282500c68eeeaf6b5d89cb92399257443dda4f0382698f11ba77b41354f148ce"
+    },
+    {
+      "fact_id": "CF04",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.022.012",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "pravāti mārutaḥ śīghraṃ niṣprabho 'bhūd divākaraḥ / utpetuś ca vinā rātriṃ tārāḥ khadyotasaprabhāḥ",
+      "interpretation": "Daytime darkness or stars visible; no named stellar identification or duration.",
+      "sha256": "b1e7d610cceb610710b56570af8bd0dbcf1ab003ca067ae2d2e92388d949a304"
+    },
+    {
+      "fact_id": "CF05",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.022.018",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "tān samīkṣya mahotpātān utthitān romaharṣaṇān / abravīd rākṣasān sarvān prahasan sa kharas tadā",
+      "interpretation": "Context labels phenomena mahāutpāta, portent, not observational log.",
+      "sha256": "52b1d317e85fc42bd51893b4459d49aa6be74848c57f3efc535c19111b3a245f"
+    },
+    {
+      "fact_id": "CF06",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.23.3",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "श्यामं रुधिरपर्यन्तं बभूव परिवेषणम्। अलातचक्रप्रतिमं परिगृह्य दिवाकरम्",
+      "interpretation": "Solar halo obscuration; no measured disk geometry.",
+      "sha256": "ee165afa14d6c9472253e732cd5babb51a09243d1bc9dcdf237ed01f07675379"
+    },
+    {
+      "fact_id": "CF07",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.23.9",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "क्षतजार्द्रसवर्णाभा सन्ध्याकालं विना बभौ। खरस्याभिमुखा नेदुस्तदा घोरमृगाः खगाः",
+      "interpretation": "Red twilight-like glow explicitly outside twilight; not a clock reading.",
+      "sha256": "3dd0ad656d84485ad0b2b5068d73c96ca434b68abba7b8beb8cacf23fc840dca"
+    },
+    {
+      "fact_id": "CF08",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.23.12",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "जग्राह सूर्यं स्वर्भानुरपर्वणि महाग्रहः। प्रवाति मारुतश्शीघ्रं निष्प्रभोऽभूद्दिवाकरः",
+      "interpretation": "Svarbhānu seizes Sun aparvaṇi: non-parvan exceptional omen. Do not impose ordinary eclipse.",
+      "sha256": "d8acc5f2ae284ac559636405994482d94e934fa48e0091f5067f9ef4a1d5439b"
+    },
+    {
+      "fact_id": "CF09",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.23.13",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "उत्पेतुश्च विना रात्रिं ताराः खद्योतसप्रभाः। संलीनमीनविहगा नलिन्यश्शुष्कपङ्कजाः",
+      "interpretation": "Daytime darkness or stars visible; no named stellar identification or duration.",
+      "sha256": "8ae03ef0752feaa90c0036252b963bdf39761f5b22fb4d716bf431e71626e6e6"
+    },
+    {
+      "fact_id": "CF10",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.23.18",
+      "event": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "status": "omen",
+      "original_sanskrit": "तान्समीक्षय महोत्पातानुत्थितान्रोमहर्षणान्",
+      "interpretation": "Context labels phenomena mahāutpāta, portent, not observational log.",
+      "sha256": "287cee6a4d6bd332504c1f255b0b3b2499f17e97158d152f7f629c09c0db8511"
+    },
+    {
+      "fact_id": "CF11",
+      "witness": "VAL_CE",
+      "collection": "ce-7",
+      "native_ref": "R_7.035.021",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "śāliśūkasamābhāsaṃ prāsūtemaṃ tadāñjanā / phalāny āhartukāmā vai niṣkrāntā gahane carā",
+      "interpretation": "Birth narrated before mother leaves; no exact age or tithi supplied.",
+      "sha256": "d57c4cc6f607884b8d8ae8e34dd7a407580d810ddbab9d7aa3e941b34437b0e4"
+    },
+    {
+      "fact_id": "CF12",
+      "witness": "VAL_CE",
+      "collection": "ce-7",
+      "native_ref": "R_7.035.023",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "tatodyantaṃ vivasvantaṃ japāpuṣpotkaropamam / dadṛśe phalalobhāc ca utpapāta raviṃ prati",
+      "interpretation": "Infant sees rising Sun; no azimuth or named star.",
+      "sha256": "e8039b6989c35213026683bf42e3316d3fd617d724a215b414079662575ad4b2"
+    },
+    {
+      "fact_id": "CF13",
+      "witness": "VAL_CE",
+      "collection": "ce-7",
+      "native_ref": "R_7.035.031",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "yam eva divasaṃ hy eṣa grahītuṃ bhāskaraṃ plutaḥ / tam eva divasaṃ rāhur jighṛkṣati divākaram",
+      "interpretation": "Rāhu seeks Sun on same day as leap, not necessarily day of birth.",
+      "sha256": "963a5b722c332c59b73d02a2a417f7746436838904320967f63a1fca580bffa0"
+    },
+    {
+      "fact_id": "CF14",
+      "witness": "VAL_CE",
+      "collection": "ce-7",
+      "native_ref": "R_7.035.035",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "adyāhaṃ parvakāle tu jighṛkṣuḥ sūryam āgataḥ / athānyo rāhur āsādya jagrāha sahasā ravim",
+      "interpretation": "Parvakāla explicitly reported by Rāhu; intended solar seizure, no observed contact times.",
+      "sha256": "823b20f0c49dce465096be0704b7739e4c3f75d609b11d27f8f4940837cb1b0d"
+    },
+    {
+      "fact_id": "CF15",
+      "witness": "VAL_REC",
+      "collection": "val-rec-7",
+      "native_ref": "7.35.21",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "शालिशूकनिभाभासं प्रासूतामुं तदा ऽञ्जना । फलान्याहर्तुकामा वै निष्क्रान्ता गहनेचरा",
+      "interpretation": "Birth narrated before mother leaves; no exact age or tithi supplied.",
+      "sha256": "c01038548ecafa1b662e98902f4278aaeba9fdf9063b0efe6e9bf9ae30c0842e"
+    },
+    {
+      "fact_id": "CF16",
+      "witness": "VAL_REC",
+      "collection": "val-rec-7",
+      "native_ref": "7.35.23",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "तदोद्यन्तं विवस्वन्तं जपापुष्पोत्करोपमम् । ददर्श फललोभाच्च ह्युत्पपात रविं प्रति",
+      "interpretation": "Infant sees rising Sun; no azimuth or named star.",
+      "sha256": "cd45db6cb929cc2da51573c33e8694a3064e4facf75ea95b8592d60af8a31867"
+    },
+    {
+      "fact_id": "CF17",
+      "witness": "VAL_REC",
+      "collection": "val-rec-7",
+      "native_ref": "7.35.31",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "यमेव दिवसं ह्येष ग्रहीतुं भास्करं प्लुतः । तमेव दिवसं राहुर्जिघृक्षति दिवाकरम्",
+      "interpretation": "Rāhu seeks Sun on same day as leap, not necessarily day of birth.",
+      "sha256": "df9450ac7d7dbcbc1ec21b1c22432cb90ef64a24dbec41e417d1754dcfb02b57"
+    },
+    {
+      "fact_id": "CF18",
+      "witness": "VAL_REC",
+      "collection": "val-rec-7",
+      "native_ref": "7.35.35",
+      "event": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "status": "narrative",
+      "original_sanskrit": "अद्याहं पर्वकाले तु जिघृक्षुः सूर्यमागतः । अथान्यो राहुरासाद्य जग्राह सहसा रविम्",
+      "interpretation": "Parvakāla explicitly reported by Rāhu; intended solar seizure, no observed contact times.",
+      "sha256": "25c653d1a3f6fa184ee244805bb8bc1ac32e60e337455fbcd7d0b1f5e75f65e5"
+    },
+    {
+      "fact_id": "CF19",
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "native_ref": "R_2.110.011",
+      "event": "anasuya_rohini",
+      "characters": "anasuya;sita",
+      "category": "star_pair",
+      "status": "variant_non_observation",
+      "original_sanskrit": "variṣṭhā sarvanārīṇām eṣā ca divi devatā / rohiṇī ca vinā candraṃ muhūrtam api dṛśyate",
+      "interpretation": "CE ca vs received na changes polarity of Moon-without-Rohiṇī statement. Ethical illustration, no timed observation or continuous conjunction.",
+      "sha256": "beba6d5ce2f9c7d12abe03a8bd894079a3441d94881c3e16521da788a84978ea"
+    },
+    {
+      "fact_id": "CF20",
+      "witness": "VAL_REC",
+      "collection": "val-rec-2",
+      "native_ref": "2.118.11",
+      "event": "anasuya_rohini",
+      "characters": "anasuya;sita",
+      "category": "star_pair",
+      "status": "variant_non_observation",
+      "original_sanskrit": "वरिष्ठा सर्वनारीणामेषा च दिवि देवता। रोहिणी न विनाचन्द्रं मुहूर्तमपि दृश्यते",
+      "interpretation": "CE ca vs received na changes polarity of Moon-without-Rohiṇī statement. Ethical illustration, no timed observation or continuous conjunction.",
+      "sha256": "6d24e18de771be7f6a9d97b38623d88a4f06fb3f41cdbd0e7bec7a92a48d825e"
+    },
+    {
+      "fact_id": "CF21",
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "native_ref": "R_2.043.008",
+      "event": "exile_route",
+      "characters": "rama_dasharathi;sita;laksmana;agastya",
+      "category": "direction",
+      "status": "geographic",
+      "original_sanskrit": "tato vedaśrutiṃ nāma śivavārivahāṃ nadīm / uttīryābhimukhaḥ prāyād agastyādhyuṣitāṃ diśam",
+      "interpretation": "Agastya-inhabited direction describes travel, not the azimuth or altitude of a star.",
+      "sha256": "778e9c2bc5f330f5c0e66b5439c3af1fa42fab030cfb00a5038b4a83b0d252ed"
+    },
+    {
+      "fact_id": "CF22",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.027.034",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "māsi prauṣṭhapade brahma brāhmaṇānāṃ vivakṣatām / ayam adhyāyasamayaḥ sāmagānām upasthitaḥ",
+      "interpretation": "Prauṣṭhapada named during rainy-season speech; no exact lunar longitude.",
+      "sha256": "0487737c36ec8046ed4ca5d7cacb0ca7acbfec762e2bd3700f9e549cb4620420"
+    },
+    {
+      "fact_id": "CF23",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.027.035",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "nivṛttakarmāyatano nūnaṃ saṃcitasaṃcayaḥ / āṣāḍhīm abhyupagato bharataḥ koṣakādhipaḥ",
+      "interpretation": "Bharata has reached Āṣāḍhī; report not a simultaneous measured lunar phase; calendrical interval unresolved.",
+      "sha256": "275c78f8f200afed7e8a82524e323fbbace13f9b4f6c4b8a17391467ddf69a8f"
+    },
+    {
+      "fact_id": "CF24",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.029.002",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "pāṇḍuraṃ gaganaṃ dṛṣṭvā vimalaṃ candramaṇḍalam / śāradīṃ rajanīṃ caiva dṛṣṭvā jyotsnānulepanām",
+      "interpretation": "Clear Moon in autumn night; no full Moon word, named star or azimuth.",
+      "sha256": "b0ae82ff9693550f9e574607431dccb6f33413f921650daa3827485dfd65cb55"
+    },
+    {
+      "fact_id": "CF25",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.28.54",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "मासि प्रोष्ठपदे ब्रह्म ब्राह्मणानां विवक्षताम्। अयमध्यायसमयस्सामगानामुपस्थितः",
+      "interpretation": "Prauṣṭhapada named during rainy-season speech; no exact lunar longitude.",
+      "sha256": "9cc7cb6d8ad1e9e1eb925183d50e9c5c06ea5d284238451baf9d28b88efb3032"
+    },
+    {
+      "fact_id": "CF26",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.28.55",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "निवृत्तकर्मायतनो नूनं सञ्चितसञ्चयः। आषाढीमभ्युपगतो भरतः कोसलाधिपः",
+      "interpretation": "Bharata has reached Āṣāḍhī; report not a simultaneous measured lunar phase; calendrical interval unresolved.",
+      "sha256": "c063ee2df94cce342c15db505ec92b11a49bb50cc5484c846de5d9df3b61f458"
+    },
+    {
+      "fact_id": "CF27",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.30.2",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;bharata;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "पाण्डुरं गगनं दृष्ट्वा विमलं चन्द्रमण्डलम्। शारदीं रजनीं चैव दृष्ट्वा ज्योत्स्नानुलेपनाम्",
+      "interpretation": "Clear Moon in autumn night; no full Moon word, named star or azimuth.",
+      "sha256": "1ecbd767978ebf79027952291a2393029bdbe3b75f318f501e240227a826bc05"
+    },
+    {
+      "fact_id": "CF28",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.039.048",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "pūrvasyāṃ diśi nirmāṇaṃ kṛtaṃ tat tridaśeśvaraiḥ / tataḥ paraṃ hemamayaḥ śrīmān udayaparvataḥ",
+      "interpretation": "East contains Udaya mountain; directional cosmography.",
+      "sha256": "dea21a204f4c58938b1b8e72303e54cffc8c19f646eba9d7f63379bd7be2530a"
+    },
+    {
+      "fact_id": "CF29",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.039.057",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "kāñcanasya ca śailasya sūryasya ca mahātmanaḥ / āviṣṭā tejasā saṃdhyā pūrvā raktā prakāśate",
+      "interpretation": "Red eastern twilight; no measured solar azimuth.",
+      "sha256": "02f0dc70070096e65dd65e46150a96c9b0179033ff5928079be0d6f3b4287b23"
+    },
+    {
+      "fact_id": "CF30",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.041.035",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "ādityā vasavo rudrā marutaś ca divaukasaḥ / āgamya paścimāṃ saṃdhyāṃ merum uttamaparvatam",
+      "interpretation": "Western twilight at Meru in cosmographic narrative.",
+      "sha256": "72dd1669997316275dda88737d4eba08c9dcc1b9de0a69862da58ab0866517bd"
+    },
+    {
+      "fact_id": "CF31",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.041.036",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "ādityam upatiṣṭhanti taiś ca sūryo 'bhipūjitaḥ / adṛśyaḥ sarvabhūtānām astaṃ gacchati parvatam",
+      "interpretation": "Sun becomes invisible, goes to Asta mountain; no measured altitude.",
+      "sha256": "36941f2f1202fba9627c2381f510bc982581e95bb8b6b8d94a5c7129ced5c92b"
+    },
+    {
+      "fact_id": "CF32",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.041.037",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "yojanānāṃ sahasrāṇi daśatāni divākaraḥ / muhūrtārdhena taṃ śīghram abhiyāti śiloccayam",
+      "interpretation": "Distance and half-muhūrta in cosmography, not observed angular motion.",
+      "sha256": "c333a962b8c210fe4a656827c99164feb7cb4d532094fc1eb23715318dac06f8"
+    },
+    {
+      "fact_id": "CF33",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.40.62",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "काञ्चनस्य च शैलस्य सूर्यस्य च महात्मनः",
+      "interpretation": "Truncated eastern mountain/Sun pāda; no direction imported from CE.",
+      "sha256": "7025076b647a408467465e3c436dd3ce122e74c412a81be0e5e0aa48fbc3d80b"
+    },
+    {
+      "fact_id": "CF34",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.40.63",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "पूर्वमेतत्कृतं द्वारं पृथिव्या भुवनस्य च",
+      "interpretation": "Truncated eastern gateway pāda; full received root elsewhere, see ledger.",
+      "sha256": "df49d9f90f9e267e56bda811548ed393977e46eba05f0cdc6a9e3996fce975a4"
+    },
+    {
+      "fact_id": "CF35",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.42.41",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "विश्वे देवाश्च मरूतो वसवश्च दिवौकसः। आगम्य पश्चिमां सन्ध्यां मेरुमुत्तमपर्वतम्",
+      "interpretation": "Western twilight at Meru in received passage.",
+      "sha256": "67cf06b3938e10c0d8ad2b075be2698a1444c382d2ea2e71ddeb0feb88271427"
+    },
+    {
+      "fact_id": "CF36",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.42.42",
+      "event": "sugriva_directions",
+      "characters": "sugriva",
+      "category": "horizon",
+      "status": "cosmography",
+      "original_sanskrit": "आदित्यमुपतिष्ठन्ति तैश्च सूर्योऽभिपूजितः। अदृश्यस्सर्वभूतानामस्तं गच्छतिपर्वतम्",
+      "interpretation": "Sun goes to Asta mountain; no measured altitude.",
+      "sha256": "f3085ba670fd414b90e5ef21dd7b32a5b99eec7a759dd158ae10f07fa931f533"
+    },
+    {
+      "fact_id": "CF37",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.3.49",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sita;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "वत्स्यामि वर्षदिवसांस्ततस्त्वं यत्नवान् भव किञ्चित् कालं पुरे स्थित्वा सीतायाः परिमार्गणे",
+      "interpretation": "Rainy days explicitly planned; duration not quantified here.",
+      "sha256": "ce31c28a156fd8774d520e029d1d8e701ae250f634fdf0531aade90287348679"
+    },
+    {
+      "fact_id": "CF38",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.5.1",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sita;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "रामस्तु पर्वतस्याग्रे मणिसानौ निशामुखे सीताविरहजं शोकमसहन्निदमब्रवीत्",
+      "interpretation": "Niśāmukha, onset of night; no precise time.",
+      "sha256": "b0a9cadd22a7281d32af8f1df04f65f24c175408657d82107eb94e958608a2c8"
+    },
+    {
+      "fact_id": "CF39",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.5.6",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sita;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "दुःखार्ता मामपश्यन्ती कथं प्राणान् धरिष्यसि चन्द्रोऽपि भानुवद्भाति मम चन्द्राननां विना",
+      "interpretation": "Moon shines like Sun in Rama’s lament; metaphor, no phase or position.",
+      "sha256": "bf583195986d2d51321d3022bd81ed8d9c4278fc6ef8ad406588bc590b1d8222"
+    },
+    {
+      "fact_id": "CF40",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.5.7",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sita;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "चन्द्र त्वं जानकीं स्पृष्ट्वा करैर्मां स्पृश शीतलैः सुग्रीवोऽपि दयाहीनो दुःखितं मां न पश्यति",
+      "interpretation": "Moon addressed as shining on Sita and Rama; no angle.",
+      "sha256": "c545d721ff31d9eb510036167fdc919bf8a2a86ad1425cd7f53d11f210ebdfb5"
+    },
+    {
+      "fact_id": "CF41",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.5.9",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sita;sugriva",
+      "category": "season",
+      "status": "qualitative",
+      "original_sanskrit": "नाऽऽयाति शरदं पश्यन्नपि मार्गयितुं प्रियाम् पूर्वोपकारिणं दुष्टः कृतघ्नो विस्मृतो हि माम्",
+      "interpretation": "Śarad explicitly arrived; no solar extremum or lunar mansion.",
+      "sha256": "e038ae3b79ec12ecaa8172769d671baf0a28184d3d9cea6307f5d77df02bac8d"
+    },
+    {
+      "fact_id": "CF42",
+      "witness": "ADH",
+      "collection": "adh-6",
+      "native_ref": "6.1.37",
+      "event": "journey_simile",
+      "characters": "rama_dasharathi;laksmana",
+      "category": "stars",
+      "status": "simile",
+      "original_sanskrit": "हरिभ्यामुह्यमानौ तौ शुशुभाते रघूत्तमौ नक्षत्रैः सेवितौ यद्वच्चन्द्रसूर्याविवाम्बरे",
+      "interpretation": "Sun and Moon attended by stars are a simile, not a conjunction.",
+      "sha256": "c00905648a575c999398178f21b58c0eaca334a4271f6559f80dcbb66e4d38a7"
+    },
+    {
+      "fact_id": "CF43",
+      "witness": "ADH",
+      "collection": "adh-7",
+      "native_ref": "7.1.7",
+      "event": "sage_assembly",
+      "characters": "rama_dasharathi",
+      "category": "stars",
+      "status": "human_sages",
+      "original_sanskrit": "विश्वामित्रोऽसितः कण्वो दुर्वासा भृगुरङ्गिराः कश्यपो वामदेवोऽत्रिस्तथा सप्तर्षयोऽमलाः",
+      "interpretation": "Named visiting sages called saptarṣayaḥ; not a stellar observation.",
+      "sha256": "8c094938336a27b701e6b14bb926a14a43965c72a285865ec5242b20f0f263a5"
+    },
+    {
+      "fact_id": "CF44",
+      "witness": "ADH",
+      "collection": "adh-2",
+      "native_ref": "2.1.14",
+      "event": "divine_pair",
+      "characters": "rama_dasharathi;sita",
+      "category": "star_pair",
+      "status": "metaphor",
+      "original_sanskrit": "भवान् शशाङ्कः सीता तु रोहिणी शुभलक्षणा शक्रस्त्वमेव पौलोमी सीता स्वाहाऽनलो भवान्",
+      "interpretation": "Rama identified with Moon and Sita with Rohiṇī; theology, no actual conjunction.",
+      "sha256": "fd43d6799108798a5e2478b78b45d09a3f8e7b2e42c949fabd70e800dfc49d65"
+    },
+    {
+      "fact_id": "CF45",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.2@1:101",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "इति निश्चित्य विंध्याद्रिः ववृधे स मृधेक्षणः । निरुध्य व्राध्नमध्वानं स्वस्थोऽभूद्‌गगनांगणे",
+      "interpretation": "Vindhya obstructs Sun path in narrative.",
+      "sha256": "e530309ee2f80956cd7ada997de63dc92580cc98b9155e515b0f38662cb26bcc"
+    },
+    {
+      "fact_id": "CF46",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.3@1:102",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "ततः प्रभाते सूर्योऽसौ दिशि याम्यां समुद्यतः । गंतुं रुद्धं स्वपंथानं दृष्ट्वाऽस्वस्थोऽभवच्चिरम्",
+      "interpretation": "Sun rises in direction of Yama at dawn (south); mythic blockage, not measured seasonal sunrise.",
+      "sha256": "7b5928ab471f5f88784f963871d56baa4e7b06e6f4a4f683b242d7cedc97a375"
+    },
+    {
+      "fact_id": "CF47",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.5@1:104",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "गते बहुतिथे काले प्राच्योदीच्या भृशार्दिताः । चण्डरश्मेः करव्रात-पातसंतापतापिताः",
+      "interpretation": "East and north suffer prolonged solar heat; abnormal day/night narrative.",
+      "sha256": "f7fd54ea690f1af165fd73e831576c717c63d99a7edde4b93eb308993ad897c8"
+    },
+    {
+      "fact_id": "CF48",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.6@1:105",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "पाश्चात्या दाक्षिणात्याश्च निद्रामुद्रितलोचनाः । श्रमिता एव दृश्यंते सतारग्रहमंबरम्",
+      "interpretation": "West and south see sky with stars/grahas; no identities or time interval.",
+      "sha256": "8c7a7d2ecd0d0413a7b3444b4bb2e4f5a1a6834906e20ff62e765411e2a4f355"
+    },
+    {
+      "fact_id": "CF49",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.9@1:108",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "तदाऽगस्तिर्मयोक्तः स गच्छ त्वं दक्षिणांदिशम् । वाक्पाशेन गिरिं बद्ध्वा मा खिद त्वं भजस्व माम्",
+      "interpretation": "Agastya directed south; human sage, not measured stellar rise.",
+      "sha256": "6f5ca1fb331e559309085581e09d14031a4fb91bd25ecfeda87db21e36e6c035"
+    },
+    {
+      "fact_id": "CF50",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.102",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "iti niścitya viṃdhyādrirvavṛdhe sa mudhekṣaṇaḥ | nirudhya bhrājanmadhvānaṃ svastho'bhūdgaganāṃgaṇe",
+      "interpretation": "Vindhya obstructs Sun path in narrative.",
+      "sha256": "8ed86f4f72566202dc0f5ec93139569f7f40fe0f01ce27f50157de2b459ca670"
+    },
+    {
+      "fact_id": "CF51",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.103",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "tataḥ prabhāte sūryo'sau diśi yāmyāṃ samudyataḥ| gaṃtuṃ ruddhaṃ svapaṃthānaṃ dṛṣṭvā'svastho'bhavacciram",
+      "interpretation": "Sun rises in direction of Yama at dawn (south); mythic blockage, not measured seasonal sunrise.",
+      "sha256": "3621bd5dc86f14c83242eb44fd1ccb7f0d226fc8bd1b4e9912d94529cee7412c"
+    },
+    {
+      "fact_id": "CF52",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.105",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "gate bahutithe kāle prācyodīcyā bhṛśārditāḥ | caṇḍaraśmeḥ karavrātapātasaṃtāpatāpitāḥ",
+      "interpretation": "East and north suffer prolonged solar heat; abnormal day/night narrative.",
+      "sha256": "7abae0b5932cb72b73c0be046a858fceab2b6d744382dbebfde220f90c2e72e1"
+    },
+    {
+      "fact_id": "CF53",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.106",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "pāścātyā dākṣiṇātyāśca nidrāmudritalocanāḥ | bhramitā eva dṛśyaṃte satāragrahmaṃbaram",
+      "interpretation": "West and south see sky with stars/grahas; no identities or time interval.",
+      "sha256": "c600f8b6f39b72db7a4886e56bb62c65151a506e7bb775104cc193484beea48c"
+    },
+    {
+      "fact_id": "CF54",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.110",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "tadā'gastirmayoktaḥsa gaccha tvaṃ dakṣiṇāṃdiśam|vākpāśena giriṃbaddhvā mā khida tvaṃ bhajasva mām 109 ahamapyacireṇaiva tava khedāpanuttaye | setau śrīrāmapūjārthaṃ yāsyāmi dakṣiṇāṃ diśam",
+      "interpretation": "Agastya directed south; human sage, not measured stellar rise.",
+      "sha256": "c4b52e9738c53c4303a4f878c327b1ab9655f8b9c570fb3dbad59a9cb0503e71"
+    },
+    {
+      "fact_id": "CF55",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.3.55@1:251",
+      "event": "videha_land_grant",
+      "characters": "janaka;sita",
+      "category": "obscuration",
+      "status": "narrative",
+      "original_sanskrit": "सा भूमिः सूर्यग्रहणे विदेहेन समर्पिता । ब्राह्मणाय द्विजश्चापि तां कर्षयित्य्मुद्यतः",
+      "interpretation": "Land granted at solar eclipse before furrow discovery; no date, phase or star; not Sita birth eclipse.",
+      "sha256": "86226f16a73fe8774d20370f5c65391c755ad27a55a9b3bdda2d501c13634dde"
+    },
+    {
+      "fact_id": "CF56",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.3.56@1:252",
+      "event": "videha_land_grant",
+      "characters": "janaka;sita",
+      "category": "interval",
+      "status": "qualitative",
+      "original_sanskrit": "पश्यन् मुहूर्तं प्रियः स प्रत्यब्दं वै पुनः पुनः । चिरकालेन दृष्ट्वाऽथ मुहूर्तं परमोदयम्",
+      "interpretation": "Repeated annual search for muhūrta over long time; eclipse grant cannot be equated with later emergence.",
+      "sha256": "cf5a433d721734e5ea9823b4ef5117bb226cc0361df9bf41b3fd71e92e28c2f2"
+    },
+    {
+      "fact_id": "CF57",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.3.57@1:253",
+      "event": "sita_emergence",
+      "characters": "sita;janaka",
+      "category": "birth_context",
+      "status": "narrative",
+      "original_sanskrit": "शूद्रेण कर्षयामास भूमिं कृष्यर्थमादरात् । तदा हलसिताग्रेण निर्गता सा करंडिका",
+      "interpretation": "Plough produces casket after later chosen muhūrta; no measured interval or natal stellar placement.",
+      "sha256": "08497c888286b49d1a741d5cf40a7d5fa830faf6f9c04c8aa394498f52061eaa"
+    },
+    {
+      "fact_id": "CF58",
+      "witness": "AN_SAT",
+      "collection": "an-3",
+      "native_ref": "3.9.24@1:24",
+      "event": "pilgrimage_merit",
+      "characters": "rama_dasharathi",
+      "category": "obscuration",
+      "status": "ritual",
+      "original_sanskrit": "सूर्यग्रहे कुरुक्षेत्रे यच्छ्रेयः स्नानदानतः । तच्छ्रेयः स्यान्मघौ स्नानादयोध्यायां सुरेश्वर",
+      "interpretation": "Solar eclipse at Kurukṣetra is ritual merit comparison; not observed event.",
+      "sha256": "0a07e4113578f24870f41a072898941c9b2b44d1c9f11c022dbf82bc28b0b518"
+    },
+    {
+      "fact_id": "CF59",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.19@1:118",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "जगस्त्वास्थ्यमवापोच्चैः पूर्ववद् भानुसंचरैः । स मुनिर्दण्डकं गत्वा मद्वाक्यं संस्मरन् हृदि",
+      "interpretation": "Solar courses return to normal; explicitly marks prior directional conditions as a disruption, not recurring solstice.",
+      "sha256": "9a7402c002f9f75b54f3ecfd36c54e49923ab8e164329cb2adb7b42dbc578a58"
+    },
+    {
+      "fact_id": "CF60",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.119",
+      "event": "vindhya_solar_block",
+      "characters": "vindhya;agastya",
+      "category": "solar_direction",
+      "status": "cosmography",
+      "original_sanskrit": "jagatsvāsthyamavāpoccaiḥ pūrvavadbhānusaṃcaraiḥ | sa munirdaṇḍakaṃ gatvā madvākyaṃ saṃsmaranhṛdi",
+      "interpretation": "Independent OCR parallel: normal solar courses restored, no seasonal turning point.",
+      "sha256": "094e10c29d657476df5cd88169e2356868c29ac88b81916ce07774a3285866ec"
+    }
+  ],
+  "identifiability": {
+    "absolute_reference_equations": 0,
+    "numeric_obliquity_constraints": 0,
+    "measured_azimuths": 0,
+    "measured_occultation_contacts": 0,
+    "numeric_frame_solution": null,
+    "proof": "Relative longitudes are invariant under a common rotation. Qualitative southward declination is compatible with every positive epsilon below 90 degrees by choosing an appropriate seasonal phase; no observation supplies magnitude. Even an exact direction E/W at h=0 gives delta=0, not epsilon. A named Dhruva without physical catalogue identity or altitude does not determine equatorial pole orientation."
+  }
+}
