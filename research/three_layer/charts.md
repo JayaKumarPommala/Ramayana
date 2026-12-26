@@ -354,3 +354,16 @@ All birth charts remain unchanged. For Vālmīki only, under the earlier equal-s
 | Ānanda Manohara 12 | Natal 121.4–5 | Unknown; no metric clue | None |
 
 The conditional exact southern-solstice phase offset within the prior hypothetical stellar grid is 3°20′–16°40′ (exact opposition) or 3°20′–28°40′ (Pūrṇimā tithi), computed separately for Vālmīki CE and received. This is NOT measured obliquity, physical equinox, or ayanāṃśa. No such phase calculation is warranted for other works. All 50 birth records unchanged. See §36 and Astronomical research → Obliquity.
+
+## v1.27 — stellar sequence / motion delta
+
+| Work/witness | Stellar order or anchor | Birth chart delta |
+|---|---|---|
+| Vālmīki CE | Punarvasu → Puṣya; Maghā → Uttara Phalgunī → Hasta (separate events, temporal edges) | None |
+| Vālmīki received | Independently attested same two chains; pair similes separate | None |
+| Adhyātma | Natal Punarvasu; no authenticated multi-star order in selected evidence | None |
+| Ānanda SAT | Śravaṇa with bright Daśamī at Laṅkā departure; Maghā Hanumān alternative and Puṣya election independent | None |
+| Ānanda print/OCR | 13.15 Śravaṇa + Daśamī independently; no chain to royal day or natal passages | None |
+| Ānanda Manohara 9 / 12 | Separate Punarvasu natal passages; no new position | None |
+
+Two conditional Ānanda departure scenarios (SAT and print) reuse the existing sector/tithi comparator: lunar Śravaṇa [280°,293°20′), Sun limiting envelope 160°00′–185°20′; not a physical observed position or natal constraint. Metric celestial frame, tilt and absolute longitudes remain unknown. See §37 and Stellar sequence & motion.

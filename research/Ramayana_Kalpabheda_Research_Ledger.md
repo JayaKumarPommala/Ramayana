@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.26 • 26 December 2026  
+**Version:** 1.27 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2479,3 +2479,75 @@ Endpoints are limiting bounds, not measured exact longitudes (the southern-decli
 All independent natal charts (including Rāma's three brothers, Sītā, Hanumān alternatives, Rāvaṇa and all existing individuals) retain their previous values verbatim; zero new graha, nakṣatra, latitude or longitude placements. Vālmīki qualitative positive tilt is conditional on the winter interpretation, not a birth-event measurement; Adhyātma and Ānanda remain wholly unconstrained on tilt by these clues. Obliquity remains UNKNOWN in every witness. A measured solar extremum relative to the equator, or paired quantified solstitial day-length/latitude or signed zenith-distance observations, would add the missing metric relation; a named pole with no calibrated altitude and a named season cannot. Obtain original mūla data for such measurements before attempting a numerical inverse.
 
 Artifacts: `data/verse-register/obliquity_identifiability.py` (99 source-hash checks, exact rational phase envelopes, five constructive sanity tests) and `obliquity_identifiability_results.json` (seven source-local charts and actual Sanskrit adjudications). Astronomical research → Obliquity now shows the inverse chart, conditional phase envelopes, Sanskrit evidence and original §30 background. Four-clue audit links to it. Sidebar opens with all main groups collapsed; opening one closes the others, and clicking Overview/Complete research ledger closes groups. Frozen navigation rule recorded in AGENTS.md; existing deep links preserved.
+
+## 37. Stellar sequence and motion reconstruction (v1.27)
+
+### 37.1 Coverage and classification
+
+Screened all 63,704 indexed Sanskrit display units in 39 independent source collections using 43 lexical label families (all conventional mansion name families including split Phalgunī/Āṣāḍhā/Proṣṭhapadā, Abhijit, Dhruva, Saptarṣi, Arundhatī, Vasiṣṭha, Agastya, Triśaṅku, Airāvata, Brahmarāśi, Meru, deity-title and generic stellar words). This dictionary is a **search vocabulary**, not a claim of the Rāmāyaṇas' canonical nakṣatra order. It deliberately catches homonyms and compounds: hasta hand, mūla root, śravaṇa hearing, maghā/makha sacrifice, citrā colourful, patiṣyati falling, etc. All hits retain original verse, source location and SHA-256. 55 specifically adjudicated root records include existing anchors and new contexts; 12 newly entered source-local event register rows, not 12 new measured astronomical observations. No claim of complete semantic adjudication of all lexical hits or complete manuscript coverage.
+
+| Witness group | Sanskrit units | Lexical candidates | Motion/time co-occurrence candidates |
+|---|---:|---:|---:|
+| Vālmīki CE | 18,761 | 1,049 | 124 |
+| Vālmīki received | 23,359 | 1,282 | 195 |
+| Adhyātma | 4,249 | 250 | 45 |
+| Ānanda SAT | 5,948 | 358 | 53 |
+| Ānanda print/OCR | 11,387 | 664 | 80 |
+| Total | 63,704 | 3,603 | 497 |
+
+Inventory file records each label separately by witness, including zero hits. Zero hits mean no lexical match to this dictionary in the indexed corpus, not proven absence from all recensions. No current star catalogue, obliquity, year, angular speed, fixed stellar zero, or commentary imported.
+
+### 37.2 Vālmīki — partial stellar sequence independent of ephemerides
+
+CE 2.4.21: **adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ**; received 2.4.21 independently carries the corresponding text. Moon today Punarvasu before Puṣya, predicted Puṣya tomorrow. This is the strongest named temporal motion anchor. The time labels are civil-day words, not elapsed sidereal hours or angle. CE 2.23.8 / received 2.26.9 Sītā's next report has CE **puṣyo na** vs received **puṣyo'nu**; retain readings, not a measured lunar or Jupiter coordinate.
+
+CE 1.70.24 **maghā hy adya ... tṛtīye divase ... phalgunyām uttare**; received 1.71.24 **मखा ह्यद्य ... तृतीये दिवसे ... फल्गुन्यामुत्तरे**: wedding election on third day in Uttara Phalgunī after Maghā. Neither the intermediate name nor fixed two-day elapsed time is stated. CE 1.71.12 and received 1.72.13 additionally use Phalgunī dual and Bhaga association; don't infer an enumerated complete sequence.
+
+CE 6.4.4 / received 6.4.5 **uttarā phalgunī hy adya śvas tu hastena yokṣyate**: Uttara Phalgunī today, Hasta tomorrow, election/departure; Moon identification conditional. Different event from wedding and coronation. In each Vālmīki witness these supply two disconnected chains:
+
+- Punarvasu → Puṣya (today/tomorrow, lunar prediction).
+- Maghā → Uttara Phalgunī → Hasta (third-day election then independent today/tomorrow election).
+
+Three explicit directed edges, five labels, four ordered pairs in transitive closure. If and only if all these local relations can be represented by a shared non-wrapping linear ordering, 10 of 120 permutations of those five labels satisfy them (two internally ordered chains of lengths 2 and 3). No global cyclic starting point, full 27/28 sequence, metric angular adjacency, or intervening mansion proven. Do not join the actual dates across events. [Root 2.4.21](https://www.wisdomlib.org/hinduism/book/the-ramayana-sanskrit/d/doc707302.html), [root 6.4.4](https://www.wisdomlib.org/hinduism/book/the-ramayana-sanskrit/d/doc717259.html).
+
+### 37.3 New pair morphology, direction and movement distinctions
+
+| Source-local Sanskrit locator | Relation | Grade |
+|---|---|---|
+| CE 6.59.23 / received 6.71.24: punarvasvantaragataṃ pūrṇabimbam ivaindavam | Rākṣasa face between earrings compared with full lunar disk inside Punarvasu | Pair/interior morphology analogy, not observed lunar event |
+| CE 6.4.45 / received 6.4.51: vimale ... viśākhe | Dual Viśākhās shining without obstruction | Paired-star description, no angular separation |
+| received 6.76.14: विशाखयोर्मध्यगतःपूर्णचन्द्रइवाभवत् | Aṅgada between Śoṇitākṣa and Prajaṅgha compared with full Moon between Viśākhās | Pair morphology analogy; no CE inference or observed Moon |
+| CE 6.15.22 / received 6.22.72: svātīpatha ivāmbare | Nala's bridge like Svātīpatha in sky | A named path analogy; cannot identify ecliptic or equator |
+| CE 4.62.15 / received 4.63.15: abhijidabhimukhāṃ diśaṃ yayur | Direction oriented toward Abhijit, or auspicious/victory ambiguity | Candidate direction constraint; not a measured azimuth, north or fixed star identification |
+| CE 5.55.1–2 / received 5.57.1–2 | Tiṣya, Śravaṇa, Punarvasu, Airāvata, Svātī as sky-ocean catalogue | Poetic enumeration, not a celestial traversal order |
+| CE 1.36.28 / received 1.37.28 | Kṛttikās nurture Skanda; CE six explicitly, received snapshot partial | Group morphology in mythic context, no angular data |
+| CE 1.17.10 | Four princes like Proṣṭhapadās | Simile, not four stellar coordinates |
+| received 7.15.16 | Kubera with Śukra–Prauṣṭhapadā pair and treasures | Ambiguous attendant names/cosmography, not observed Venus conjunction |
+| CE 6.4.43 / received 6.4.49 | paramarṣayaḥ and dhruvaṃ ... pradakṣiṇam | Possible pole-circling relation, no pole altitude, angular rate or explicit seven |
+| CE 6.90.27,30 and received supplement 6.103.29–33 | Mercury/Rohiṇī, Mars/Viśākhā | Named graha-star associations; no calibrated angles |
+| CE 6.4.46 / received 6.4.52 | Mūla/Dhūmaketu | Affliction/contact language, not confirmed geometric occultation |
+
+The interior-Moon similes suggest the possibility of a paired reference within which a lunar disk can be represented, but do not specify measured separation, observer viewpoint, actual stellar motion or orientation. Source [CE 4.62.15](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.4.62.15). Keep ritual invocations, deity titles, myths, months and actual observations separate. Abhijit sacrifice names elsewhere are not stellar.
+
+### 37.4 Adhyātma and Ānanda independent results
+
+Adhyātma 1.3.14 directly names Punarvasu natal; 7.1.7 names human Saptarṣi and other sages, not moving stars. No directed multi-mansion sequence authenticated in selected Adhyātma rows. No Vālmīki sequence imported into it.
+
+**New Ānanda departure anchor:** Sāra SAT 1.10.14–15@1:14–15: इदानीमेव विजयोप् मुहूर्तस्त्वद्य वर्तते / अश्विनी शुक्लदशमी श्रवण्र्क्षसमन्विता; independently flattened print 13.14–15: **idānīmeva vijayo muhūrttastvadya vartate / āśvinī śukladaśamī śravaṇarkṣasamanvitā**. Root [13.15](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.13) followed by southward march 13.21 and divārātra travel 13.23, but no measured travel elapsed days or successive lunar-star observation. The long initial ā in print helps distinguish Āśvinī (likely Āśvina-related date adjective) from the SAT Aśvinī variant; do not assert two nakṣatras at one instant nor silently correct the SAT. Both explicitly give bright Daśamī associated with Śravaṇa. This is Ānanda's independent Laṅkā departure, not identical celestial fields to Vālmīki Uttara Phalgunī→Hasta. No cross-work reconciliation by replacing the text.
+
+Conditional comparator only (unchanged prior equal 27-sector and 30-tithi scheme, not a newly assigned constant): Śravaṇa sector [280°,293°20′), bright Daśamī elongation [108°,120°). If Śravaṇa is the lunar sector, λ_S=λ_M−Δ; limiting solar envelope **160°00′–185°20′**, spanning Kanyā/Tulā under this comparator. Calculated independently for SAT and print. No natal solar longitude, physical stellar zero or equinox relation follows. Distinct from print 98.32 royal daily Puṣya–Daśamī, Sāra Hanumān Maghā birth alternative, Yātrā Puṣya travel election, and Manohara 9/12 Punarvasu birth passages. No temporal arrow between them without exact interval. Arundhatī NW ritual invocation 113.49 is not an observed azimuth.
+
+### 37.5 Six-stage reconstruction and remaining degeneracy
+
+Represent each actual sky constraint as a source/event-local node/edge, not a list of coordinates. Temporal edges constrain order only. Even if every angular separation were known, applying a common rotation to all vectors preserves pairwise dot products. With no measured cross-frame link to a celestial pole/equator and solar extrema, the rotation remains free; the actual tilt magnitude is likewise unconstrained by these ordinal and qualitative data. The six stages must not be marked solved merely because a computational model can draw a ring.
+
+| Stage | Current result | Unlock requirement |
+|---|---|---|
+| 1 Celestial equator | Not reconstructed; possible polar relation | Repeated named-star altitudes or calibrated diurnal circle |
+| 2 Solar path | Qualitative southern winter direction; Svātīpatha analogy | Solar angular positions with authenticated frame |
+| 3 Stellar/equinoctial frames | Two disjoint temporal chains per Vālmīki witness; conditional Ānanda phase band | Cross-frame metric anchor, verified turning or equinox |
+| 4 Obliquity | Unknown | Measured extremal declination, or equivalent independent metrics |
+| 5 Graha and nakṣatra coordinates | Categorical relative relations, conditional phase bands | Calibrated star coordinates and contemporaneous measured relation |
+| 6 Independent birth charts | 50 rows unchanged | Source-local natal constraints only |
+
+Artifacts: `stellar_sequence.py`, `stellar_sequence_candidates.tsv.gz`, `stellar_sequence_reviewed.tsv`, `stellar_sequence_results.json`; dedicated website **Astronomical research → Stellar sequence & motion**. 55 selected reviews, 12 new event records (now 394), zero new metric angles, no birth row changed. This run is a source-local lexical sweep and selected semantic audit, not a complete adjudication of every remaining candidate. Next prioritize rare star name context and interval pairs rather than imposing a received 27-sector sequence.
