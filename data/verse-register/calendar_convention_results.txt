@@ -1,0 +1,4 @@
+Fixed Lagadha mean rate T=62/61 tithis/civil day; zero assumed birth-year; no intercalation between named endpoints in this comparison.
+Purnimanta: 75 tithi steps = 2.5 lunations; 80 tithi steps = 81 inclusive labels; equal phase duration 2440/31 days.
+Amanta: 105 tithi steps = 3.5 lunations; 50 tithi steps = 51 inclusive labels; equal phase duration 1525/31 days.
+81 inclusive tithi labels are not necessarily 81 civil days. No exact civil sunrise count inferred.
