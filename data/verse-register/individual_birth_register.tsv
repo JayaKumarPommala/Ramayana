@@ -1,0 +1,36 @@
+witness	person	mother_or_origin	month	paksha	tithi	nakshatra	lagna	sun_or_time	other	refs	status
+VAL_CE	rama_dasharathi	kausalya	unknown	unknown	unknown	unknown	unknown	unknown	eldest	C05	direct
+VAL_CE	bharata	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown	none	C05	direct
+VAL_CE	laksmana	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	twin grouping	C05	direct
+VAL_CE	satrughna	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	twin grouping	C05	direct
+VAL_CE	sita	furrow;janaka	unknown	unknown	unknown	unknown	unknown	unknown	ayonija	C11	direct
+VAL_CE	vali	indra progenitor	unknown	unknown	unknown	unknown	unknown	unknown	not planetary position	C18	direct
+VAL_CE	sugriva	surya progenitor	unknown	unknown	unknown	unknown	unknown	unknown	not planetary position	C18	direct
+VAL_REC	rama_dasharathi	kausalya	Caitra	unknown	Navami	Punarvasu	Karkata	unknown	five in own ucca; Moon/Guru relation	R03	direct
+VAL_REC	bharata	kaikeyi	unknown	unknown	unknown	Pushya	Mina	unknown	none	R04	direct
+VAL_REC	laksmana	sumitra	unknown	unknown	unknown	Sarpa (Ashlesha)	Kulira unclear grammatical role	risen Sun	shared twin clause	R05	direct
+VAL_REC	satrughna	sumitra	unknown	unknown	unknown	Sarpa (Ashlesha)	Kulira unclear grammatical role	risen Sun	shared twin clause	R05	direct
+ADH	rama_dasharathi	kausalya	Madhu	bright	Navami	Punarvasu	Karkata candidate	Mesha Sun	five procca	D01;D02	direct
+ADH	bharata	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown	none	D03	direct
+ADH	laksmana	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	twin	D03	direct
+ADH	satrughna	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	twin	D03	direct
+ADH	sita	janaka	unknown	unknown	unknown	unknown	unknown	unknown	yogamaya	D05	direct
+AN_SAT	rama_dasharathi	kausalya	Caitra	unknown	Navami	unknown	unknown	madhage ravi (unclear)	none	A01	direct
+AN_SAT	bharata	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown	twin of Satrughna	A02	direct
+AN_SAT	laksmana	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	not paired with Satrughna	A02	direct
+AN_SAT	satrughna	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown	twin of Bharata	A02	direct
+AN_MANOHARA_9	rama_dasharathi	kausalya	Caitra	prakpaksha	Navami	Punarvasu	Karkataka	Mesha Sun; daytime	five own-ucca; rising pair unresolved	M01	direct
+AN_MANOHARA_12	rama_dasharathi	kausalya	Caitra	bright	Navami	Punarvasu	unknown	midday	five procca	M02	direct
+AN_SAT	hanuman_A	anjana	Caitra	bright	Haridini (Ekadashi conditional)	Magha	unknown	unknown	alternative A; 1947 confirms haridine reading	A15;A22	alternate
+AN_SAT	hanuman_B	anjana	Mahacaitri	bright	Purnima	unknown	unknown	unknown	alternative B kalpabheda	A16;A23	alternate
+AN_SAT	sita	janaka;land recovery	unknown	unknown	unknown	unknown	unknown	unknown	land donation eclipse not birth	A04	direct
+AN_SAT	gharghara	marjarasya;nirrti	unknown	unknown	unknown	unknown	unknown	unknown	separate offspring	A14;A25	direct
+AN_SAT	ravana	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	twilight conception context only	A12	direct
+AN_SAT	kumbhakarna	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	none	A12	direct
+AN_SAT	vibhisana	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	youngest son	A12	direct
+AN_SAT	surpanakha	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	none	A12	direct
+AN_SAT	kraunci	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	none	A12	direct
+AN_SAT	kumbhinasi	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unknown	none	A12	direct
+AN_SAT	kubera	visravas	unknown	unknown	unknown	unknown	unknown	unknown	elder half brother	A12	direct
+AN_SAT	vali	indra progenitor	unknown	unknown	unknown	unknown	unknown	unknown	same narrative episode as Sugriva	A13	direct
+AN_SAT	sugriva	surya progenitor	unknown	unknown	unknown	unknown	unknown	unknown	same narrative episode as Vali	A13	direct
