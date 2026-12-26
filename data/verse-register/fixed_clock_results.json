@@ -1,0 +1,154 @@
+{
+  "status": "conditional model comparison only; no named-month phase assignment",
+  "assumptions": [
+    "user frozen Lagadha mean rates",
+    "uniform 27 sectors with Sravishtha origin and equal tithi intervals",
+    "at cycle start both lights at Sravishtha and elongation zero",
+    "no epoch, year or adhimasa placement inferred"
+  ],
+  "rates": {
+    "nakshatra_per_civil_day": "603/610",
+    "tithi_per_civil_day": "62/61"
+  },
+  "wedding_hypothetical_exact_two_days": {
+    "nakshatra_change": "603/305",
+    "tithi_change": "124/61",
+    "fractional_Magha_lower_bound": "7/305",
+    "status": "compatible, not identified: third ordinal day is not exact elapsed 48 hours"
+  },
+  "cases": [
+    {
+      "witness": "VAL_REC",
+      "event": "rama_birth_bright_if",
+      "tithi_ordinal": 9,
+      "naksatra_offset": 11,
+      "overlap_count": 4,
+      "anonymous_lunations": [
+        {
+          "lunation_slot": 14,
+          "overlap_duration_days": "4636/6231"
+        },
+        {
+          "lunation_slot": 26,
+          "overlap_duration_days": "13847/37386"
+        },
+        {
+          "lunation_slot": 39,
+          "overlap_duration_days": "61/201"
+        },
+        {
+          "lunation_slot": 51,
+          "overlap_duration_days": "30317/37386"
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "event": "rama_birth_dark_if",
+      "tithi_ordinal": 24,
+      "naksatra_offset": 11,
+      "overlap_count": 5,
+      "anonymous_lunations": [
+        {
+          "lunation_slot": 7,
+          "overlap_duration_days": "11041/18693"
+        },
+        {
+          "lunation_slot": 20,
+          "overlap_duration_days": "1037/12462"
+        },
+        {
+          "lunation_slot": 32,
+          "overlap_duration_days": "12017/12462"
+        },
+        {
+          "lunation_slot": 44,
+          "overlap_duration_days": "2806/18693"
+        },
+        {
+          "lunation_slot": 57,
+          "overlap_duration_days": "6527/12462"
+        }
+      ]
+    },
+    {
+      "witness": "ADH",
+      "event": "rama_birth",
+      "tithi_ordinal": 9,
+      "naksatra_offset": 11,
+      "overlap_count": 4,
+      "anonymous_lunations": [
+        {
+          "lunation_slot": 14,
+          "overlap_duration_days": "4636/6231"
+        },
+        {
+          "lunation_slot": 26,
+          "overlap_duration_days": "13847/37386"
+        },
+        {
+          "lunation_slot": 39,
+          "overlap_duration_days": "61/201"
+        },
+        {
+          "lunation_slot": 51,
+          "overlap_duration_days": "30317/37386"
+        }
+      ]
+    },
+    {
+      "witness": "ANANDA_MANOHARA",
+      "event": "rama_birth",
+      "tithi_ordinal": 9,
+      "naksatra_offset": 11,
+      "overlap_count": 4,
+      "anonymous_lunations": [
+        {
+          "lunation_slot": 14,
+          "overlap_duration_days": "4636/6231"
+        },
+        {
+          "lunation_slot": 26,
+          "overlap_duration_days": "13847/37386"
+        },
+        {
+          "lunation_slot": 39,
+          "overlap_duration_days": "61/201"
+        },
+        {
+          "lunation_slot": 51,
+          "overlap_duration_days": "30317/37386"
+        }
+      ]
+    },
+    {
+      "witness": "AN_SAT",
+      "event": "hanuman_birth_haridini_if_ekadasi",
+      "tithi_ordinal": 11,
+      "naksatra_offset": 14,
+      "overlap_count": 5,
+      "anonymous_lunations": [
+        {
+          "lunation_slot": 2,
+          "overlap_duration_days": "5795/6231"
+        },
+        {
+          "lunation_slot": 14,
+          "overlap_duration_days": "6893/37386"
+        },
+        {
+          "lunation_slot": 27,
+          "overlap_duration_days": "3050/6231"
+        },
+        {
+          "lunation_slot": 39,
+          "overlap_duration_days": "23363/37386"
+        },
+        {
+          "lunation_slot": 52,
+          "overlap_duration_days": "305/6231"
+        }
+      ]
+    }
+  ]
+}
