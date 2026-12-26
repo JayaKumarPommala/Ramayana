@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "scope": "birth chart only; root verses only in current audit; no date or ephemeris",
   "valmiki": {
     "source": "Bala 1.18.8-10 transmitted text",
@@ -36,7 +36,8 @@
       "Yavanajataka 1.58-60",
       "Brihajjataka 1.13",
       "Saravali 3.35-36",
-      "BPHS 3.49-50"
+      "BPHS 3.49-50",
+      "Horasara 2.3-4"
     ],
     "received_hora_table": [
       {
@@ -74,11 +75,101 @@
         "rashi": "Tula",
         "paramocca_degree": 20
       }
+    ],
+    "degree_classification": {
+      "source": "Horasara 2.5-6",
+      "moon": "first three degrees of Vrishabha ucca, rest mulatrikona",
+      "mercury": "after ucca degree, mulatrikona; beyond twentieth degree, own field",
+      "apply_to_natal_chart": false
+    },
+    "node_alternatives": [
+      {
+        "source": "BPHS 47.35",
+        "rahu": "Vrishabha",
+        "ketu": "Vrischika"
+      },
+      {
+        "source": "Jatakaparijata 1.28",
+        "rahu": "Mithuna",
+        "ketu": null
+      }
+    ],
+    "uncollated_readings": [
+      {
+        "source": "Vriddhayavanajataka 1.44-47",
+        "status": "unresolved digital readings",
+        "moon_degree_candidate": 27,
+        "authenticated_degree_variant": false,
+        "apply_to_natal_chart": false
+      },
+      {
+        "source": "Narada Purana 1.2.55.8-10",
+        "status": "unresolved digital sign and number compounds",
+        "authenticated_degree_variant": false,
+        "apply_to_natal_chart": false
+      }
     ]
   },
   "illustrative_inventory_only": {
     "assume_seven": false,
     "if_exactly_five_candidates": 21,
     "if_at_least_five_candidates": 29
-  }
+  },
+  "ananda_sara": {
+    "source": "Sara 2.4-7",
+    "exalted_graha_group_count": null,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "month": "Caitra",
+    "tithi": "Navami",
+    "sun_rashi": null,
+    "solar_expression": "madhage ravau; reading to collate",
+    "maternal_assignment": "Kaikeyi twins; distinct narrative"
+  },
+  "ananda_manohara": {
+    "source": "Manohara, searchable edition sarga 12.4-5 (numbering provisional)",
+    "exalted_graha_group_count": 5,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "month": "Caitra",
+    "paksha": "Shukla",
+    "tithi": "Navami",
+    "nakshatra": "Punarvasu",
+    "time_of_day": "madhyahna",
+    "sun_rashi": null,
+    "lagna": null
+  },
+  "agastya_samhita": {
+    "source": "Ramopasana 26.2-4",
+    "exalted_graha_group_count": 5,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "sun_rashi": "Mesha",
+    "lagna": "Karkata",
+    "tithi": "Navami",
+    "nakshatra": "Punarvasu",
+    "moon_jupiter_relation": "with Moon; no numerical separation"
+  },
+  "purana_birth_passages": [
+    {
+      "source": "Agni 5.2-7",
+      "named_five_found": false,
+      "scope": "inspected birth passage only"
+    },
+    {
+      "source": "Bhagavata 9.10.1-3",
+      "named_five_found": false,
+      "scope": "inspected birth passage only"
+    },
+    {
+      "source": "Vishnu 4.4.49",
+      "named_five_found": false,
+      "scope": "inspected birth passage only"
+    },
+    {
+      "source": "Padma 5.116.36-45",
+      "named_five_found": false,
+      "scope": "inspected birth passage only"
+    }
+  ]
 }
