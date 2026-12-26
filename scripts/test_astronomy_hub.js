@@ -1,0 +1,20 @@
+// Smoke test the atlas JS handlers against the current generated bundle, using a minimal DOM mock.
+// This is a logic test, not a visual browser test. Run from repository root.
+const fs=require('fs'),vm=require('vm'),zlib=require('zlib'),assert=require('assert');
+const html=fs.readFileSync('docs/index.html','utf8'),js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const D=JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/research.json.gz'))),S=JSON.parse(fs.readFileSync('docs/data/sources.json'));
+const el={};const get=id=>el[id]??(el[id]={value:'',textContent:'',_html:'',querySelectorAll:()=>[],classList:{toggle(){},remove(){}}});
+function parse(v){for(const m of v.matchAll(/<select\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)){const x=get(m[1]),o=m[2].match(/<option(?: value="([^"]*)")?[^>]*>([^<]*)<\/option>/);x.value=o?(o[1]??o[2]):''}for(const m of v.matchAll(/<input\b[^>]*\bid="([^"]+)"[^>]*>/g))get(m[1]).value=''}
+function elem(id){const x=get(id);if(!Object.getOwnPropertyDescriptor(x,'innerHTML'))Object.defineProperty(x,'innerHTML',{get(){return this._html},set(v){this._html=v;parse(v);if(id==='astroArtifactSelect'){const o=v.match(/<option value="([^"]*)"/);this.value=o?o[1]:''} else if(id==='chapter')this.value='';}});return x}
+let ctx={document:{getElementById:elem,querySelectorAll:()=>[]},location:{hash:''},window:{scrollTo(){}},console,Dseed:D,Sseed:S,loadGz:file=>JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/'+file)))};
+vm.createContext(ctx);vm.runInContext(js.slice(0,js.indexOf("$('menu').onclick"))+'\nD=Dseed;S=Sseed;gz=async file=>loadGz(file);',ctx);
+const call=x=>vm.runInContext(x,ctx),content=()=>elem('content').innerHTML;
+call('makeNav()');assert(elem('nav').innerHTML.includes('Astronomical research'));assert((elem('nav').innerHTML.match(/href="#astronomy\//g)||[]).length>=13);
+call('astroOverview()');assert(content().includes(D.astronomy.counts.units.toLocaleString())&&content().includes(String(D.facts.length))&&content().includes('Research chapter index'));
+call("astroFindings('34')");assert.equal(elem('astroSection').value,'34');assert(elem('astroFindingBody').innerHTML.includes('Four-clue stellar-frame audit'));
+elem('astroSection').value='';elem('astroQuery').value='Hemanta';elem('astroQuery').oninput();assert(!elem('astroFindCount').textContent.startsWith('0 /'));
+call('astroBirths()');assert.equal(elem('astroBirthCount').textContent,D.births.length+' / '+D.births.length+' birth records');elem('astroWork').value='adh';elem('astroWork').onchange();assert(elem('astroBirthRows').innerHTML.includes('Adhyātma'));assert(!elem('astroBirthRows').innerHTML.includes('Vālmīki'));
+call('astroVerses()');assert(elem('astroEvPager').innerHTML.includes(D.facts.length+' / '+D.facts.length));elem('astroEvSearch').value='SF01';elem('astroEvSearch').oninput();assert(elem('astroEvPager').innerHTML.includes('1 / '+D.facts.length));assert(elem('astroEvRows').innerHTML.includes('SF01'));
+call('astroAudits()');assert.equal(elem('astroArtifactCount').textContent,D.astronomy.inventory.length+' / '+D.astronomy.inventory.length+' artifacts');elem('astroArtifactQuery').value='outer_layer_four_clues_candidates';elem('astroArtifactQuery').oninput();assert.equal(elem('astroArtifactCount').textContent,'1 / '+D.astronomy.inventory.length+' artifacts');assert(elem('astroArtifactBody').innerHTML.includes('download'));
+for(const k of ['charts','outer','propagation','obliquity','frame','four-clues','coverage']){try{call('research('+JSON.stringify(k)+')');assert(content().includes('<h1>'));}catch(e){throw new Error(k+': '+e.message)}}
+console.log('VM checks: 13 nav routes, overview, findings, independent birth filters, verse search, artifact search, seven retained specialist handlers passed.');

@@ -1,8 +1,9 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.24 • 26 December 2026  
+**Version:** 1.25 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
+**Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
 **Version 1.1 update:** Original Sanskrit commentary checks and an explicit same-treatise chronological synthesis in Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta* are recorded in §11. The synthesis is stronger than merely combining unrelated Purāṇas, but is not an explicit assertion in Vālmīki’s epic or in a verified direct commentary on it.
@@ -2417,3 +2418,19 @@ Root [CE Mūla](https://www.sanskritsahitya.org/ramayanam/6.4.46) vs [received M
 
 ### 34.5 Output and next constraint
 99 reviewed adjudications (some reclassifications of old anchors), 382 overall event fact records, 50 unchanged natal rows. No new physical graha or stellar coordinates; no numeric reference-frame equation inputs. Two explicit independent winter scenario charts (exact opposition vs full-moon tithi) are conditional rather than inferred natal values. Next: obtain authenticated complete manuscript root for ambiguous Vaiśvānara path, Dhruva syntax and Puṣyanītā; then seek named-star horizon/meridian transit and angular measurements in independent sources only as comparative evidence, not compulsory constraints.
+
+
+## 35. Frozen Astronomical research publishing rule (v1.25)
+
+User-approved permanent menu **Astronomical research** is the consolidated astronomy work area of the Rāmāyaṇa research atlas. Every subsequent run must update the HTML-published data under this menu, even when a hypothesis is rejected, a field remains unknown, or no new birth position can be determined.
+
+- [Astronomical research overview](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview): automatic count of current reviewed event records, birth charts, source collections, original Sanskrit display units, ledger chapters and calculation artifacts. No numbers hard-coded in the menu.
+- [All findings](https://jayakumarpommala.github.io/Ramayana/#astronomy/findings): searchable complete ledger, all numbered sections and their original research context; earlier commentary-based chronology remains explicitly historical, not current astronomical evidence.
+- [Independent birth charts](https://jayakumarpommala.github.io/Ramayana/#astronomy/births): all individual natal records, with work/witness and person filters. Do not combine the three Rāmāyaṇas.
+- [Reviewed Sanskrit evidence](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses): every reviewed event record including character, native reference, Sanskrit key/excerpt, assessment and status; independently indexed roots available in the corpus reader. An excerpt is not silently expanded into a full verse.
+- [Original Sanskrit corpus](https://jayakumarpommala.github.io/Ramayana/#astronomy/sources): collection/chapter/word search across all currently indexed main-text witnesses, no translation or commentary in the reader.
+- Existing specialist charts for three-layer geometry, event-local graha/star graphs, angular propagation, obliquity, celestial-frame evidence and §34 four-clue winter projection remain intact and directly accessible under the new menu. [Calculations and audits](https://jayakumarpommala.github.io/Ramayana/#astronomy/audits) include canonical scripts, tables, exact rational results, candidate registers and source coverage.
+- `scripts/build_site.py` discovers textual artifacts recursively and copies canonical compressed candidate registers; it regenerates the hub from the same canonical ledger, chart/register files and source catalogue on every deployment. No manual second research ledger. Repository `AGENTS.md` records the frozen workflow, including build and verification before push. Legacy `#research/...` routes are retained.
+- v1.25 is a publication/organization update, not a new astronomical inference. Existing 382 adjudicated event records and 50 natal records unchanged. 63,704 source display units, 39 collections; these counts do not mean unique verses or complete manual adjudication. Birth year, obliquity, and the physical stellar reference frame remain undetermined. Existing charts, comparisons, failed tests and uncertainties retained.
+
+Future updates must preserve the user's original-Sanskrit-only current research, independent charts, no birth-year searches, no changed constants, and explicit distinction of conditional models versus attested observations.

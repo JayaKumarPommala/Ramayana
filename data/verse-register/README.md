@@ -62,3 +62,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.24 — four-clue audit
 `outer_layer_four_clues.py`, TSV, candidate gzip and JSON results: 519 lexical hits across 63,704 display units, 99 source-specific adjudications SF01–SF99 (includes re-review); 382 event facts, 50 natal unchanged. Two independently labelled conditional Puṣya/full-Moon interval calculations. Source role distinctions and unresolved lexical ambiguity included; no rates, year, constants or physical stellar identity fitted. Script reruns idempotently for SF rows.
+
+### v1.25 — frozen Astronomical research publishing hub
+The HTML hub is rebuilt from the canonical registers and complete ledger automatically on every deployment. All text artifacts and compressed candidate registers in the research/register directories are discoverable, including older Ānanda lexical registers that were not in the previous narrow filename filter. The user-approved repeat-run workflow is in root AGENTS.md and ledger §35. No chart positions or observations changed in this organization update.
