@@ -1,0 +1,16 @@
+witness	person	relationship_or_spouse	native_ref	status
+AN_VIV_SAT;AN_VIV_PR	kusa	campika; kumudvati (future)	6.2.89–94;6.4.49–57;6.6.5–7;67.89–94;69.49–57;71.5–7	direct
+AN_VIV_SAT;AN_VIV_PR	lava	sumati; kanjanana (allocation); kanjanayana (ceremony reading)	6.3.32–38;6.7.2,17;68.32–38;72.2,17	direct_variant
+AN_VIV_SAT;AN_VIV_PR	angada_laksmana_son	kanjaksi/kanjanetra; candrika	6.6.15–17;6.7.2–4;71.15–17;72.2–4	direct_variant
+AN_VIV_SAT;AN_VIV_PR	citraketu_laksmana_son	kanjanghri; candravada/candrasya	6.6.15–17;6.7.2–4;71.15–17;72.2–4	direct_variant
+AN_VIV_SAT;AN_VIV_PR	puskar_bharata_son	kalavati; cancala	6.7.3–5;72.3–5	direct
+AN_VIV_SAT;AN_VIV_PR	taksa_bharata_son	kalika; capala	6.7.3–5;72.3–5	direct
+AN_VIV_SAT;AN_VIV_PR	subahu_satrughna_son	kamala; cala/acala	6.6.15;6.7.3–5;71.15;72.3–5	direct_variant
+AN_VIV_SAT;AN_VIV_PR	yupaketu_satrughna_son	malati; madanasundari	6.7.3;6.8.56;6.9.7–9;72.3;74.56;75.7–9	direct
+AN_VIV_SAT;AN_VIV_PR	atithi_kusa_son	kusa and kumudvati; future eldest son	6.9.14–15;75.14–15	direct_future
+AN_VIV_SAT;AN_VIV_PR	campakamalini	kusa and kumudvati; future daughter	6.9.14–15;75.14–15	direct_future
+AN_VIV_SAT;AN_VIV_PR	bhurikirti	grandfather of campika and sumati, sisters	6.1.10;6.3.34;66.10;68.34	direct
+AN_VIV_SAT;AN_VIV_PR	kambukantha	father of madanasundari	6.8.1–25,94–97;74.1–25,94–97	direct
+AN_VIV_SAT;AN_VIV_PR	agastya	lopamudra spouse	6.5.8;70.8	direct
+AN_VIV_SAT;AN_VIV_PR	nanda;sunanda	attendants of campika;sumati respectively	6.2.28–32;67.28–32	direct
+AN_VIV_SAT;AN_VIV_PR	vijaya_king;kambukantha;anganatha_king;parantapa_king;ugrabahu_king;pratipa_king;susena_king;yajnakirti;hemangada_king;pandya_king	Karnata; Dravida; Vidarbha; Magadha; Avanti; Haihaya; Surasena; Haridvara; Kalinga; Nagapattana	6.2.7–16;67.7–16	direct
