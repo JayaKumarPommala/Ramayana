@@ -1,0 +1,125 @@
+witness	character	event	reference	original_anchor	result	qualification
+CE	Daśaratha	childlessness and sacrifice	1.8.1;1.12.1;1.15.17–28	prajākaraṃ; lapsyase putrān	pāyasa distributed to three wives	conception mechanism narrative; no exact conception instant
+CE	Kauśalyā	maternity	1.15.24–28;1.17.6	kausalyājanayad rāmaṃ	Rāma's mother; half share of pāyasa	not gestational duration
+CE	Kaikeyī	maternity	1.15.25;1.17.8	bharato nāma kaikeyyāṃ jajñe	Bharata's mother	no age
+CE	Sumitrā	maternity	1.15.25–26;1.17.9	atha lakṣmaṇaśatrughnau sumitrājanayat sutau	mother of Lakṣmaṇa and Śatrughna	two shares; no exact gestation
+CE	Rāma	birth and naming	1.17.6–13	atītyaikādaśāhaṃ; jyeṣṭhaṃ rāmaṃ	eldest; naming after eleven days	no natal tithi or graha positions; Proṣṭhapadā simile is not natal nakṣatra
+REC	Rāma	birth	1.18.8–10	चैत्रे नावमिके तिथौ; स्वोच्चसंस्थेषु पञ्चसु	Caitra Navamī; Aditi's nakṣatra; five in own ucca; Karkaṭa lagna; Guru rising with Moon	individual five unnamed; source-local
+CE	Bharata	birth	1.17.8	bharato nāma kaikeyyāṃ jajñe	mother Kaikeyī	no individual sky coordinates
+REC	Bharata	birth	1.18.12–14	पुष्ये जातस्तु भरतो मीनलग्ने	Puṣya and Mīna lagna	no exact tithi
+CE	Lakṣmaṇa	birth	1.17.9,12	atha lakṣmaṇaśatrughnau	Sumitrā's son	no individual sky coordinates
+REC	Lakṣmaṇa	birth	1.18.13–15	sārpe jātau tu saumitrī kuḷīre abhyudite ravau	Serpent-associated nakṣatra (Āśleṣā), Karkaṭa, rising/risen Sun (full received root in §18)	shared clue; no exact tithi
+CE	Śatrughna	birth	1.17.9,12	śatrughnam aparaṃ	Sumitrā's son	no individual sky coordinates
+REC	Śatrughna	birth	1.18.13–15	sārpe jātau tu saumitrī kuḷīre abhyudite ravau	Serpent-associated nakṣatra (Āśleṣā), Karkaṭa, rising/risen Sun (full received root in §18)	shared clue; no exact tithi
+CE	Daśaratha	age claim	1.19.10	ṣaṣṭir varṣasahasrāṇi jātasya mama	60,000 years since birth	speaker report; not physical calibration
+REC	Daśaratha	age claim	1.20.10	षष्टिर्वर्षसहस्राणि जातस्य मम	60,000 years since birth	speaker report
+CE	Rāma	age before marriage	1.19.2	ūnaṣoḍaśavarṣo me rāmaḥ	under 16 at Viśvāmitra's request	inequality, not exact marriage age
+REC	Rāma	age before marriage	1.20.2	ऊनषोडशवर्षो मे रामः	under 16	speaker report
+CE	Sītā	emergence	1.65.14–15	lāṅgalād utthitā; ayonijā	found in ploughed field; Janaka's daughter	non-womb emergence; no biological mother identified
+REC	Sītā	emergence	1.66.13–14	भूतलादुत्थिता; अयोनिजा	found rising from ground	no natal sky
+CE	Janaka	genealogy	1.70.3–15	hrasvaromā; jyeṣṭho 'ham	eldest son of Hrasvaromā; younger brother Kuśadhvaja	no birth age
+CE	Kuśadhvaja	genealogy	1.70.13;1.71.5–10	anujo bhrātā; sutādvayaṃ	Janaka's younger brother; father of two princesses	no birth age
+CE	Urmilā	marriage	1.71.3;1.72.18	sītā cormilayā saha	Lakṣmaṇa's wife	no natal data
+CE	Māṇḍavī	marriage	1.71.5–10;1.72.19	māṇḍavyāḥ pāṇinā	Bharata's wife; Kuśadhvaja's daughter	no natal data
+CE	Śrutakīrti	marriage	1.71.5–10;1.72.20	śrutakīrtyā ... pāṇinā	Śatrughna's wife; Kuśadhvaja's daughter	no natal data
+CE	Rāma; Sītā; Lakṣmaṇa; Urmilā; Bharata; Māṇḍavī; Śatrughna; Śrutakīrti	wedding schedule	1.70.24;1.71.11;1.72	maghā hy adya; phalgunyām uttare	Maghā at instruction; Uttara Phalgunī scheduled third day; same-day four marriages	event chart not natal
+REC	four bridal couples	wedding schedule	1.71.24;1.72.13	मखा ह्यद्य; फल्गुन्यामुत्तरे	Maghā and Uttara Phalgunī	event chart only
+REC	Jāmbavān	origin	1.17.6	मम वक्त्रादजायत	Brahmā's mouth	mythic creation; no sky
+REC	Vāli	divine parent	1.17.9	इन्द्रो वालिनम्	Indra	no natal sky; separate from Ṛkṣarajā
+REC	Sugrīva	divine parent	1.17.9	सुग्रीवं जनयामास तपनः	Sun	Sun as progenitor, not solar position
+REC	Tāra	divine parent	1.17.10	बृहस्पतिस्त्वजनयत्तारम्	Bṛhaspati	male vānara Tāra; not queen Tārā
+REC	Gandhamādana	divine parent	1.17.11	धनदस्य सुतः	Kubera	no natal sky
+REC	Nala	divine parent	1.17.11	विश्वकर्मा त्वजनयन्नलम्	Viśvakarman	no natal sky
+REC	Nīla	divine parent	1.17.12	पावकस्य सुतः	Agni	no natal sky
+REC	Mainda	divine parent	1.17.13	मैन्दं च द्विविदं चैव	Aśvins jointly	no assignment of individual twin
+REC	Dvivida	divine parent	1.17.13	मैन्दं च द्विविदं चैव	Aśvins jointly	no assignment of individual twin
+REC	Suṣeṇa	divine parent	1.17.14	वरुणो जनयामास सुषेणम्	Varuṇa	no natal sky
+REC	Śarabha	divine parent	1.17.14	शरभं जनयामास पर्जन्यः	Parjanya	no natal sky
+REC	Hanumān	divine parent	1.17.15	मारुतस्यात्मजः ... हनुमान्	Vāyu	no natal sky
+CE	Vāli	divine parent	1.16.19	śakraputraṃ ca vālinam	Indra	no natal sky
+CE	Sugrīva	divine parent	1.16.19	sūryaputraṃ ca sugrīvam	Sun	no natal sky
+CE	Ṛkṣarajā	parentage role	7.36.35	vālisugrīvayoḥ pitā	father of Vāli and Sugrīva	do not silently merge parentage roles
+CE	Tāṭakā	parent and marriage	1.24.5–8	sundāya dadau bhāryām	Suketu's daughter; Sunda's wife; mother of Mārīca	no natal sky
+CE	Mārīca	birth	1.24.7–9	mārīcaṃ nāma	Tāṭakā and Sunda's son	no natal sky
+CE	Kuśa (ancestor)	genealogy	1.31.1	vaidarbhyāṃ janayām āsa	father of Kuśāmba, Kuśanābha, Ādhūrtarajasa, Vasu	not Rāma's son Kuśa
+CE	Kuśanābha	genealogy	1.31.9	kanyāśatam ... ghṛtācyām	100 daughters by Ghṛtācī	no natal data
+CE	Gaṅgā	birth	1.34.13–14	gaṅgeyam abhavaj jyeṣṭhā	Himavat and Menā; elder daughter	divine genealogy
+CE	Umā	birth	1.34.13–14	umā nāma dvitīyā	younger daughter of Himavat and Menā	divine genealogy
+CE	Skanda	conception and nurture	1.36.7–27	garbhaṃ dhāraya; kārtikeya	Agni transmits seed to Gaṅgā; Kṛttikās nurture	Kṛttikās divine nurses, not natal Moon placement
+CE	Sagara	family	1.37.3–17	keśinī; sumati	two wives; Asamañja and sixty thousand sons assigned	mythic count
+CE	Asamañja	birth	1.37.16	asamañja iti khyātaṃ	Keśinī and Sagara	no natal sky
+CE	Aṃśumān	parentage	1.37.22;1.69.25	asamañjasya	Asamañja's son	no natal sky
+CE	Dilīpa	parentage	1.69.26	dilīpo 'ṃśumataḥ putro	Aṃśumān's son	no natal sky
+CE	Bhagīratha	parentage	1.69.26	dilīpasya bhagīrathaḥ	Dilīpa's son	no natal sky
+CE	Diti	gestation vow	1.45.1–14	pūrṇe varṣasahasre	1000-year ritual condition; ten years remaining	mythic gestation condition not human rule
+CE	Rāma; Sītā; Lakṣmaṇa	forest duration	3.10.23–25	yayuḥ saṃvatsarā daśa	ten years in hermitages	not entirety of exile
+CE	Rāma	residence and age	3.45.4–10	saṃvatsaraṃ; pañcaviṃśakaḥ	one year residence; 25 reported	age's temporal attachment unresolved
+REC	Rāma	residence and age	3.47.4–10	उषित्वा द्वादश समा; पञ्चविंशकः	twelve years residence; 25 reported	compare CE without combining
+CE	Sītā	residence	3.45.4–5	saṃvatsaraṃ	one year	no 18-year clause
+REC	Sītā	residence and age	3.47.4–10	अष्टादश हि वर्षाणि मम जन्मनि गण्यते	twelve years residence; 18 reported	root corroborated independently; secondary corpus lacks second half
+CE	Rāma; Sītā; Lakṣmaṇa	exile interval	3.45.13	nava varṣāṇi pañca ca	fourteen years	relative duration
+CE	Jaṭāyu	parentage	3.13.32–33	tasmāj jāto 'ham aruṇāt; śyenīputram	Aruṇa and Śyenī; Sampāti elder brother	no natal sky
+REC	Jaṭāyu	parentage	3.14.31–32	अरुणात्सम्पातिस्तु ममाग्रजः	same named parentage and elder brother	no natal sky
+CE	Sampāti	parentage	3.13.33	saṃpātiś ca mamāgrajaḥ	elder brother of Jaṭāyu	no natal data here
+CE	Garuḍa	parentage	3.13.32	vinatāyās tu garuḍo	Vinatā's son; brother Aruṇa	no natal sky
+CE	Aruṇa	parentage	3.13.32–33	garuḍo 'ruṇa eva ca	Vinatā's son; father Jaṭāyu	no natal sky
+CE	Jaṭāyu	age report	3.48.19	ṣaṣṭivarṣasahasrāṇi mama jātasya	60,000 years since birth	epic speaker report
+REC	Jaṭāyu	age report	3.50.19	षष्टिर्वर्षसहस्राणि मम जातस्य	60,000 years since birth	epic speaker report
+CE	Khara	battle omen	3.22.11–12	svarbhānur aparvaṇi	off-parvan Sun seizure and darkness	not natal; not ordinary solar eclipse identification
+REC	Khara	battle omen	3.23.12	स्वर्भानुरपर्वणि	off-parvan solar seizure	not natal
+CE	Rāma; Lakṣmaṇa; Sītā	season	3.15.1,8,12,14	hemanta ṛtuḥ; puṣyanītā; paurṇamāsyām	winter; southern Sun; long Puṣya-associated nights; full Moon seasonal description	not exact natal timing
+CE	Sītā; Rāvaṇa	abduction muhūrta	3.64.12–13	vindo nāma muhūrto	 Vinda named by Jaṭāyu	event, not natal
+CE	Pulastya	ancestral yuga	7.2.4	purā kṛtayuge	Pulastya narrative in former Kṛta	no numbered Mahāyuga, no Kalpa name
+REC	Pulastya	ancestral yuga	7.2.4	पुरा कृतयुगे	Kṛta setting	no numerical cycle
+CE	Viśravas	conception and birth	7.2.10–28	sūtā viśravasaṃ sutam	Pulastya and Tṛṇabindu's daughter	no duration beyond acireṇa; mythic conception
+CE	Vaiśravaṇa	birth	7.3.3–7	devavarṇinīm	Viśravas and Devavarṇinī (Bhāradvāja's daughter)	Rāvaṇa's elder half-brother
+REC	Vaiśravaṇa	mother	7.3.3	देववर्णिनीम्	wife of Viśravas	no natal sky
+CE	Kaikasī	conception context	7.9.8–21	dāruṇāyāṃ tu velāyām	Sumāli's daughter; approaches Viśravas at terrible time	qualitative; not clock or exact tithi
+REC	Kaikasī	conception context	7.9.21	दारुणायां तु वेलायाम्	terrible time	no numeric time
+CE	Rāvaṇa	birth portent	7.9.21–25	prababhau na ca khe sūryo maholkāś cāpatan	Sun did not shine; meteors fell	no explicit eclipse, rāśi, month or tithi
+REC	Rāvaṇa	birth portent	7.9.30	प्रबभौ न च सूर्यो वै महोल्काश्चापतन्	sunless sky and meteors	no explicit eclipse
+CE	Kumbhakarṇa	birth order	7.9.26	tasya tv anantaraṃ jātaḥ	next after Rāvaṇa	no interval stated
+CE	Śūrpaṇakhā	birth order	7.9.27	tataḥ śūrpaṇakhā	next after Kumbhakarṇa	no interval stated
+CE	Vibhīṣaṇa	birth order	7.9.27	kaikasyāḥ paścimaḥ sutaḥ	youngest child of Kaikasī	no interval stated
+CE	Kumbhakarṇa	ascetic interval	7.10.1–5	varṣasahasrāṇi daśa	10,000 years of tapas	not birth age
+CE	Vibhīṣaṇa	ascetic interval	7.10.6–9	pañcavarṣasahasrāṇi; sūryaṃ ... anvavartata	5,000 + 5,000 years; followed Sun	second interval not solar longitude
+CE	Rāvaṇa	ascetic interval	7.10.10–12;3.30.17	daśavarṣasahasraṃ	10,000 years of tapas	not birth age
+CE	Mandodarī	birth and marriage	7.12.8–16	hemayāpsarasā dhṛtā	Maya and Hemā's daughter; Rāvaṇa's wife	no natal sky
+REC	Mandodarī	parentage	7.12.18	हेमया ऽप्सरसा धृता	Maya and Hemā's daughter	no natal sky
+CE	Māyāvī	birth order	7.12.12	māyāvī prathamaḥ	Maya and Hemā's elder son	no natal sky
+CE	Dundubhi	birth order	7.12.12	dundubhis tadanantaram	younger son	no natal sky
+CE	Meghanāda	birth	7.12.26–28	meghanādam asūyata	Rāvaṇa and Mandodarī; cloud-like cry leads to name	no explicit weather-based chart
+REC	Meghanāda	birth	7.12.28–30	मेघनादमजीजनत्	same birth and naming	no natal sky
+CE	Hanumān	birth and infancy	7.35.19–35	añjanā; vāyur ātmajam; adyāhaṃ parvakāle	Keśarī father designation; Añjanā bears Vāyu's son; rising Sun and Rāhu at parvan	same day as leap, not explicit exact birth day
+REC	Hanumān	infancy	7.35.19–35	अद्याहं पर्वकाले तु	Rāhu approaches Sun at parvan	same day as leap, not birth instant
+CE	Sītā	pregnancy context	7.41.17–26	śiśiraḥ; apatyalābho ... samupasthitaḥ	Śiśira elapsed; approaching offspring; desire visit hermitages	no conception date or exact gestational month
+CE	Kuśa	birth	7.58.1–11;7.87.16	pūrvajo jātaḥ; vyatītā vārṣikī rātriḥ śrāvaṇī	first twin of Sītā and Rāma; Śrāvaṇī rainy night; news at midnight	not exact minute/tithi/nakṣatra
+REC	Kuśa	birth	7.66.1–13;7.96.18	पूर्वजो जातः; श्रावणी	first twin; same night as Śatrughna's arrival	not exact clock instant
+CE	Lava	birth	7.58.1–11;7.87.16	yaś cāparo; śrāvaṇī	second twin; Sītā and Rāma; same Śrāvaṇī night	not exact interval from Kuśa
+REC	Lava	birth	7.66.1–13;7.96.18	यमजातकौ; श्रावणी	second twin, Śrāvaṇī night	not exact tithi
+CE	Śatrughna	elapsed absence	7.63.1,7	dvādaśame varṣe	in twelfth year returns toward Ayodhyā	not proof twins precisely 12
+REC	Śatrughna	elapsed absence	7.71.1	द्वादशमे वर्षे	twelfth year	not twins' explicit age
+CE	Ilā	conception and childbirth	7.80.4–24	navame māsi	alternating month female/male; bears Purūravas in ninth month	mythic narrative; no physical model
+CE	Budha	parentage	7.80.4;7.80.23	somasya ... sutaḥ; somasutātmajam	Moon's son; father of Purūravas	planetary deity not longitude
+CE	Purūravas	birth	7.80.23–24	janayām āsa ... purūravasam	Ilā and Budha; ninth month	no exact birth calendar
+REC	Purūravas	birth	7.89.23	नवमे मासि ... पुरूरवसम्	ninth month	no exact calendar
+CE	Takṣa	parentage	7.90–91;7.91.9	takṣaṃ takṣaśilāyām	Bharata's son	no natal data
+CE	Puṣkara	parentage	7.91.9	puṣkaraṃ puṣkarāvatau	Bharata's son; received Puṣkala	name difference preserve
+REC	Puṣkala	parentage	7.101.11	पुष्कलं पुष्कलावते	Bharata's son	no natal data
+CE	Aṅgada (son of Lakṣmaṇa)	parentage	7.92.2	aṅgadaś candraketuś ca	Lakṣmaṇa's son	distinct from Vāli's son
+CE	Candraketu	parentage	7.92.2	aṅgadaś candraketuś ca	Lakṣmaṇa's son	no natal data
+REC	Aṅgada; Candraketu	parentage	7.102.2	अङ्गदश्चन्द्रकेतुश्च	Lakṣmaṇa's sons	no natal data
+CE	Subāhu (son of Śatrughna)	parentage	7.98.9	subāhur madhurāṃ lebhe	Śatrughna's son	distinct from demon Subāhu
+CE	Śatrughātin	parentage	7.98.9	śatrughātī ca vaidiśam	Śatrughna's son	no natal data
+REC	Subāhu; Śatrughātin	parentage	7.108.9	सुबाहुः ... शत्रुघाती	Śatrughna's sons	no natal data
+CE	Sukeśa	birth and maturation	7.4.23–31	sadyopalabdhir garbhasya; sadya eva vayaḥprāptiḥ	Vidyutkeśa and Sālakaṭaṃkaṭā; divine rapid maturation boon to rākṣasīs	narrative exception, not general gestational duration
+REC	Sukeśa	maturation context	7.4.31	सद्योपलब्धिर्गर्भस्य प्रसूतिः सद्य एव च	immediate pregnancy, delivery and maternal-equivalent age as boon	not ordinary human development
+CE	Vālmīki	parentage self-report	7.87.17	pracetaso 'haṃ daśamaḥ putraḥ	tenth son of Pracetas	no age or natal sky
+CE	Kuśa; Lava	parentage corroboration	7.87.16	imau ca jānakī putrāv ubhau ca yamajātakau	Vālmīki identifies both as Rāma's sons	no birth chart beyond birth scene
+CE	Bharata	expedition timing	7.90.20	nakṣatreṇa ca saumyena	departs under an auspicious nakṣatra	unnamed; not natal
+CE	Rāma	regnal duration	1.1.76	daśavarṣasahasrāṇi daśavarṣaśatāni ca	11,000-year reign prediction	not lifespan or age at coronation
+CE	Māṇḍakarṇi	ascetic duration	3.10.12	daśavarṣasahasrāṇi	10,000-year tapas	not age
+CE	Unnamed Brahmin boy	age at death	7.64.5	pañcavarṣasamanvitam	five years; not yet reached youth	not natal calendar
+CE	Brahmadatta	origin	1.32.16–18	mānasaṃ cūlinaḥ sutam	Cūlin's mind-born son through Somadā's request	no natal sky
+CE	Gādhi	birth	1.33.1–4	gādhiṃ prāpsyasi	Kuśanābha's son through son-seeking sacrifice	no calendar
+CE	Rāvaṇa; Sītā	captivity ultimatum	3.54.22	māsān dvādaśa	twelve-month deadline	not elapsed captivity or natal duration
