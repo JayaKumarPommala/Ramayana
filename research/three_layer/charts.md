@@ -278,3 +278,13 @@ Kuśa–Campikā and Lava–Sumati earlier joint election (6.3.43–48,76 / 68.4
 ## v1.19 — external bala comparators (not natal fields)
 
 Vālmīki received only: under Nārada Saṃhitā ninefold Tārā scheme with Bṛhatsaṃhitā 101.1–6 sequence, Uttara Phalgunī wedding election gives Rāma/Punarvasu 6 Sādhaka, Bharata/Puṣya 5 Pratyari, Lakṣmaṇa and Śatrughna/Āśleṣā 4 Kṣema each. Strict all-good filter (2,4,6,8,9) has zero shared star across 27, so cannot be imposed as universally mandatory on the received narrative. Phase, exception, bride stars and rule adoption unresolved. CE main, Adhyātma and Ānanda retain separate charts; no copying brothers' stars. Ānanda's next-generation weddings lack both natal and event nakṣatra; no inferred natal position. External Bṛhatsaṃhitā 101.2 supports categorical Punarvasu/Mithuna–Karkaṭa mapping but its transfer is unproven; equal-sector Navamī/Meṣa comparison remains incompatible by at least 8/3 degrees (infimum). All natal charts frozen. See bala_compare_results.json.
+
+## v1.20 — Obliquity and orientation overlays (no natal changes)
+
+| Work | Outer stellar reference | Middle Sun/Moon reference | Earth observer constraint | Obliquity |
+|---|---|---|---|---|
+| Vālmīki | Dhruva and circling sages, qualitative CE 6.4.43 / received 6.4.49 | Hemanta southern Sun, CE 3.15.8 / received 3.16.8; longer nights 3.15.12 | Noon warmth; Hanumān shadow 10×30 yojana on water not calibrated | Unknown; nonzero compatible conditionally |
+| Adhyātma | Natal Punarvasu, no pole vector | Own Meṣa Sun, Navamī (1.3.14–15) | Noon arrival 3.3.1; no latitude | Unknown |
+| Ānanda | Dhruvatva and Meru circuit as cosmographic references (Sāra 1.5.22, flattened 13.101) | Makara festival 6.4.45; no solstice identity | Manohara 110.39 and 121.5 natal midday; local meridian only | Unknown |
+
+No numerical direction rays, new exalted planets or cross-work coordinates assigned. All 50 individual natal rows are unchanged. Refer to ledger §30 for the five-clue matrix and geometric inverse proof.

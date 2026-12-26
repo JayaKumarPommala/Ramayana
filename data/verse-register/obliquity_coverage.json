@@ -1,0 +1,515 @@
+{
+  "scope": "lexical screen; rows can be duplicate source witnesses; not all terms are astronomical; orientation/season supplementary",
+  "collections": [
+    {
+      "collection": "ce-1",
+      "n": 1941,
+      "candidate_units": 105,
+      "categories": {
+        "orientation_season": 72,
+        "pole_stars": 9,
+        "duration_cooccurrence": 11,
+        "day_night": 5,
+        "shadow_gnomon": 8,
+        "ayana_equinox": 1
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-2",
+      "n": 3160,
+      "candidate_units": 179,
+      "categories": {
+        "orientation_season": 125,
+        "shadow_gnomon": 8,
+        "duration_cooccurrence": 22,
+        "pole_stars": 17,
+        "day_night": 3,
+        "declination": 3,
+        "ayana_equinox": 3
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-3",
+      "n": 2060,
+      "candidate_units": 91,
+      "categories": {
+        "pole_stars": 21,
+        "orientation_season": 49,
+        "shadow_gnomon": 5,
+        "solar_direction_cooccurrence": 3,
+        "duration_cooccurrence": 10,
+        "day_night": 3,
+        "ayana_equinox": 2,
+        "declination": 1
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-4",
+      "n": 1987,
+      "candidate_units": 74,
+      "categories": {
+        "orientation_season": 48,
+        "pole_stars": 8,
+        "ayana_equinox": 3,
+        "solar_direction_cooccurrence": 5,
+        "duration_cooccurrence": 5,
+        "day_night": 2,
+        "shadow_gnomon": 4
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-5",
+      "n": 2487,
+      "candidate_units": 82,
+      "categories": {
+        "orientation_season": 46,
+        "shadow_gnomon": 9,
+        "declination": 2,
+        "duration_cooccurrence": 5,
+        "day_night": 5,
+        "ayana_equinox": 4,
+        "pole_stars": 10,
+        "solar_direction_cooccurrence": 1
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-6",
+      "n": 4436,
+      "candidate_units": 117,
+      "categories": {
+        "orientation_season": 76,
+        "ayana_equinox": 8,
+        "duration_cooccurrence": 18,
+        "pole_stars": 9,
+        "shadow_gnomon": 1,
+        "day_night": 3,
+        "solar_direction_cooccurrence": 3
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "ce-7",
+      "n": 2690,
+      "candidate_units": 59,
+      "categories": {
+        "orientation_season": 19,
+        "pole_stars": 11,
+        "duration_cooccurrence": 19,
+        "declination": 4,
+        "solar_direction_cooccurrence": 5,
+        "day_night": 1,
+        "shadow_gnomon": 1,
+        "ayana_equinox": 1
+      },
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "collection": "val_rec",
+      "n": 2217,
+      "candidate_units": 39,
+      "categories": {
+        "pole_stars": 10,
+        "orientation_season": 11,
+        "duration_cooccurrence": 9,
+        "day_night": 3,
+        "shadow_gnomon": 6
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "adh",
+      "n": 391,
+      "candidate_units": 3,
+      "categories": {
+        "day_night": 1,
+        "orientation_season": 1,
+        "duration_cooccurrence": 1
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex"
+    },
+    {
+      "collection": "an_sat",
+      "n": 2540,
+      "candidate_units": 38,
+      "categories": {
+        "shadow_gnomon": 8,
+        "orientation_season": 5,
+        "duration_cooccurrence": 8,
+        "solar_direction_cooccurrence": 2,
+        "pole_stars": 6,
+        "day_night": 5,
+        "ayana_equinox": 4
+      },
+      "source": "https://satsangdhara.net/anand/anand-01-01.htm"
+    },
+    {
+      "collection": "adh-2",
+      "n": 729,
+      "candidate_units": 3,
+      "categories": {
+        "duration_cooccurrence": 2,
+        "pole_stars": 1
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AyodhyaKanda.tex"
+    },
+    {
+      "collection": "adh-3",
+      "n": 516,
+      "candidate_units": 13,
+      "categories": {
+        "shadow_gnomon": 2,
+        "pole_stars": 7,
+        "day_night": 1,
+        "duration_cooccurrence": 2,
+        "declination": 1,
+        "orientation_season": 1
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AranyaKanda.tex"
+    },
+    {
+      "collection": "adh-4",
+      "n": 560,
+      "candidate_units": 11,
+      "categories": {
+        "shadow_gnomon": 1,
+        "duration_cooccurrence": 4,
+        "orientation_season": 4,
+        "pole_stars": 2
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/KishkindhaKanda.tex"
+    },
+    {
+      "collection": "adh-5",
+      "n": 327,
+      "candidate_units": 8,
+      "categories": {
+        "duration_cooccurrence": 4,
+        "orientation_season": 2,
+        "shadow_gnomon": 2
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex"
+    },
+    {
+      "collection": "adh-6",
+      "n": 1115,
+      "candidate_units": 12,
+      "categories": {
+        "day_night": 3,
+        "orientation_season": 3,
+        "duration_cooccurrence": 3,
+        "pole_stars": 2,
+        "declination": 1
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex"
+    },
+    {
+      "collection": "adh-7",
+      "n": 611,
+      "candidate_units": 11,
+      "categories": {
+        "pole_stars": 5,
+        "duration_cooccurrence": 2,
+        "day_night": 3,
+        "shadow_gnomon": 1
+      },
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex"
+    },
+    {
+      "collection": "an-janma",
+      "n": 804,
+      "candidate_units": 8,
+      "categories": {
+        "shadow_gnomon": 2,
+        "duration_cooccurrence": 5,
+        "day_night": 1
+      },
+      "source": "https://satsangdhara.net/anand/anand-05-01.htm"
+    },
+    {
+      "collection": "an-vivaha",
+      "n": 579,
+      "candidate_units": 12,
+      "categories": {
+        "duration_cooccurrence": 7,
+        "orientation_season": 1,
+        "declination": 1,
+        "ayana_equinox": 1,
+        "day_night": 2,
+        "pole_stars": 1
+      },
+      "source": "https://satsangdhara.net/anand/anand-06-01.htm"
+    },
+    {
+      "collection": "pr-manohara",
+      "n": 2294,
+      "candidate_units": 69,
+      "categories": {
+        "day_night": 9,
+        "pole_stars": 13,
+        "ayana_equinox": 5,
+        "duration_cooccurrence": 5,
+        "orientation_season": 33,
+        "declination": 2,
+        "shadow_gnomon": 2
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110"
+    },
+    {
+      "collection": "pr-janma",
+      "n": 812,
+      "candidate_units": 20,
+      "categories": {
+        "shadow_gnomon": 2,
+        "ayana_equinox": 5,
+        "duration_cooccurrence": 7,
+        "orientation_season": 5,
+        "day_night": 1,
+        "solar_direction_cooccurrence": 1
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.53"
+    },
+    {
+      "collection": "pr-vivaha",
+      "n": 580,
+      "candidate_units": 15,
+      "categories": {
+        "orientation_season": 3,
+        "duration_cooccurrence": 8,
+        "declination": 1,
+        "ayana_equinox": 1,
+        "pole_stars": 2,
+        "day_night": 1
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.66"
+    },
+    {
+      "collection": "val-rec-2",
+      "n": 4266,
+      "candidate_units": 105,
+      "categories": {
+        "orientation_season": 33,
+        "shadow_gnomon": 9,
+        "duration_cooccurrence": 25,
+        "pole_stars": 28,
+        "ayana_equinox": 1,
+        "day_night": 6,
+        "declination": 4,
+        "solar_direction_cooccurrence": 1
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "val-rec-3",
+      "n": 2439,
+      "candidate_units": 49,
+      "categories": {
+        "pole_stars": 12,
+        "shadow_gnomon": 3,
+        "ayana_equinox": 2,
+        "orientation_season": 18,
+        "solar_direction_cooccurrence": 1,
+        "duration_cooccurrence": 9,
+        "day_night": 3,
+        "declination": 2
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "val-rec-4",
+      "n": 2445,
+      "candidate_units": 59,
+      "categories": {
+        "orientation_season": 38,
+        "duration_cooccurrence": 7,
+        "pole_stars": 9,
+        "solar_direction_cooccurrence": 1,
+        "day_night": 2,
+        "shadow_gnomon": 3
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "val-rec-5",
+      "n": 2772,
+      "candidate_units": 49,
+      "categories": {
+        "orientation_season": 24,
+        "shadow_gnomon": 8,
+        "duration_cooccurrence": 2,
+        "day_night": 4,
+        "pole_stars": 9,
+        "ayana_equinox": 1,
+        "solar_direction_cooccurrence": 1,
+        "declination": 1
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "val-rec-6",
+      "n": 5694,
+      "candidate_units": 82,
+      "categories": {
+        "duration_cooccurrence": 23,
+        "orientation_season": 30,
+        "pole_stars": 11,
+        "shadow_gnomon": 7,
+        "day_night": 6,
+        "ayana_equinox": 1,
+        "declination": 3,
+        "solar_direction_cooccurrence": 2
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "val-rec-7",
+      "n": 3520,
+      "candidate_units": 65,
+      "categories": {
+        "orientation_season": 15,
+        "pole_stars": 21,
+        "duration_cooccurrence": 18,
+        "solar_direction_cooccurrence": 4,
+        "ayana_equinox": 2,
+        "day_night": 2,
+        "declination": 3,
+        "shadow_gnomon": 2
+      },
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "collection": "an-2",
+      "n": 735,
+      "candidate_units": 9,
+      "categories": {
+        "duration_cooccurrence": 2,
+        "solar_direction_cooccurrence": 1,
+        "orientation_season": 4,
+        "shadow_gnomon": 1,
+        "pole_stars": 1
+      },
+      "source": "https://satsangdhara.net/anand/anand-02-01.htm"
+    },
+    {
+      "collection": "an-3",
+      "n": 622,
+      "candidate_units": 9,
+      "categories": {
+        "duration_cooccurrence": 6,
+        "orientation_season": 2,
+        "day_night": 1
+      },
+      "source": "https://satsangdhara.net/anand/anand-03-01.htm"
+    },
+    {
+      "collection": "an-4",
+      "n": 668,
+      "candidate_units": 7,
+      "categories": {
+        "day_night": 2,
+        "pole_stars": 1,
+        "duration_cooccurrence": 3,
+        "orientation_season": 1
+      },
+      "source": "https://satsangdhara.net/anand/anand-04-01.htm"
+    },
+    {
+      "collection": "pr-1-20",
+      "n": 2115,
+      "candidate_units": 110,
+      "categories": {
+        "shadow_gnomon": 8,
+        "orientation_season": 63,
+        "day_night": 5,
+        "duration_cooccurrence": 10,
+        "ayana_equinox": 15,
+        "solar_direction_cooccurrence": 2,
+        "pole_stars": 7
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1"
+    },
+    {
+      "collection": "pr-21-40",
+      "n": 1317,
+      "candidate_units": 33,
+      "categories": {
+        "ayana_equinox": 8,
+        "duration_cooccurrence": 9,
+        "pole_stars": 4,
+        "solar_direction_cooccurrence": 1,
+        "orientation_season": 10,
+        "shadow_gnomon": 1,
+        "day_night": 2
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.21"
+    },
+    {
+      "collection": "pr-41-52",
+      "n": 672,
+      "candidate_units": 15,
+      "categories": {
+        "day_night": 2,
+        "orientation_season": 7,
+        "pole_stars": 1,
+        "duration_cooccurrence": 3,
+        "ayana_equinox": 2
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.41"
+    },
+    {
+      "collection": "pr-76-92",
+      "n": 1542,
+      "candidate_units": 46,
+      "categories": {
+        "orientation_season": 7,
+        "pole_stars": 4,
+        "duration_cooccurrence": 6,
+        "shadow_gnomon": 19,
+        "ayana_equinox": 3,
+        "solar_direction_cooccurrence": 2,
+        "day_night": 5
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.76"
+    },
+    {
+      "collection": "pr-93-109",
+      "n": 1322,
+      "candidate_units": 29,
+      "categories": {
+        "orientation_season": 12,
+        "ayana_equinox": 4,
+        "duration_cooccurrence": 9,
+        "day_night": 2,
+        "pole_stars": 2,
+        "shadow_gnomon": 1
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.93"
+    },
+    {
+      "collection": "pr-132-154",
+      "n": 733,
+      "candidate_units": 13,
+      "categories": {
+        "day_night": 3,
+        "duration_cooccurrence": 4,
+        "orientation_season": 5,
+        "pole_stars": 1
+      },
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.132"
+    }
+  ],
+  "all_units": 63698,
+  "candidate_units": 1649,
+  "category_definitions": {
+    "declination": "अपक्रम|अपक्रान्त|क्रान्ति|क्रांति|अयनांश|अयनांशु|अक्षांश|अक्षां|अक्षोन्नत|अक्षज्या|विक्षेप|apakrama|apakrānt|krānti|krāṃti|ayanāṃś|akṣāṃś|akṣonnat|akṣajyā|vikṣepa",
+    "ayana_equinox": "उत्तरायण|उत्तरायन|दक्षिणायन|दक्षिणायन|उदगयन|उदयन|उदगयन|उदङ्गयन|दक्षिणायन|आयन|विषुव|विषुवत्|विषुवद्|सक्रान्त|संक्रान्त|सङ्क्रान्त|संक्रम|मकरस्थ|कर्कटस्थ|कर्किस्थ|uttarāyaṇa|uttarāyana|dakṣiṇāyan|udayana|udagayan|udaṅgayan|dakṣiṇāyana|dakṣiṇāyaṇa|āyana|viṣuva|viṣuvad|saṃkrānt|saṅkrānt|saṃkram|makarasth|karkaṭasth|karkisth",
+    "shadow_gnomon": "शङ्कु|शंकु|छाया|च्छाया|छायां|छायाग्र|प्रतिछाय|प्रतिच्छाय|शङ्कुच्छाय|śaṅku|śaṃku|chāyā|cchāyā|praticchāy|pratichāy",
+    "day_night": "दिनमान|दिनप्रमाण|दिनार्ध|दिवसार्ध|दिवार्ध|रात्रिमान|रात्रिप्रमाण|निशार्ध|रात्र्यर्ध|वृद्धतरयाम|त्रियामा|दीर्घयाम|दीर्घा निशा|रात्रिशेष|रात्रेः शेष|दीर्घरात्र|दीर्घदिन|दीर्घदिवस|ह्रस्वरात्र|समरात्र|समदिन|अहोरात्र|मध्याह्न|मध्यंदिन|मध्यन्दिन|मध्यदिवस|मध्यगे|मध्यगते|मध्यगत|मध्याह्ण|dinamāna|dinapramāṇa|dinārdha|divasārdha|divārdha|rātrimāna|rātripramāṇa|niśārdha|rātryardha|vṛddhatarayām|triyāmā|dīrghayām|rātriśeṣ|rātreḥ śeṣ|dīrgharātr|dīrghadin|dīrghadivas|hrasvarātr|samarātr|samadin|ahorātr|madhyāhn|madhyaṃdin|madhyandin|madhyadivas|madhyage|madhyagate|madhyagat|madhyāhṇ",
+    "pole_stars": "ध्रुव|ध्रौव्य|सप्तर्षि|सप्तर्षी|सप्त ऋषि|सप्तऋषि|सप्तर्षी|सप्तरिषि|अरुन्धती|अरुंधती|वसिष्ठतारा|नक्षत्रचक्र|भचक्र|शिशुमार|शिंशुमार|अभिजित्|अभिजित|अगस्त्य|दक्षिणतार|उत्तरतार|dhruva|dhrauvya|saptarṣi|saptarṣī|sapta ṛṣi|saptaṛṣi|saptaṛṣi|saptarīṣi|arundhatī|aruṃdhatī|vasiṣṭhatār|nakṣatracakra|bhacakra|śiśumāra|śiṃśumāra|abhijit|agastya|dakṣiṇatār|uttaratār",
+    "orientation_season": "उत्तरां दिश|उत्तरेण|दक्षिणां दिश|दक्षिणेन|उदग्दिश|दक्षिणतो|दक्षिणाभिमुख|उत्तराभिमुख|हेमन्त|हेमंत|शिशिर|शरद्|शरत्|ग्रीष्म|वसन्त|वसंत|वर्षासु|प्रावृष|प्रावृड्|uttarāṃ diś|uttareṇa|dakṣiṇāṃ diś|dakṣiṇena|udagdiś|dakṣiṇato|dakṣiṇābhimukh|uttarābhimukh|hemant|hemaṃt|śiśir|śarad|śarat|grīṣm|vasant|vasaṃt|varṣāsu|prāvṛṣ|prāvṛḍ"
+  }
+}

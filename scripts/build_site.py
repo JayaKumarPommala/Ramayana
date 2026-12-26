@@ -12,7 +12,7 @@ ledger=research/'Ramayana_Kalpabheda_Research_Ledger.md'
 charts=research/'three_layer/charts.md'
 files={}
 for p in sorted(reg.iterdir()):
- if p.suffix in ('.json','.py','.txt','.tsv','.md') and ('clock' in p.stem or 'coverage' in p.stem or 'calendar' in p.stem or 'bala_' in p.stem or p.name=='README.md' or p.name=='manifest.json'):
+ if p.suffix in ('.json','.py','.txt','.tsv','.md') and ('clock' in p.stem or 'coverage' in p.stem or 'calendar' in p.stem or 'bala_' in p.stem or 'obliquity' in p.stem or p.name=='README.md' or p.name=='manifest.json'):
   files[p.name]=p.read_text(encoding='utf-8')
 for name in ('constraints.json','results.json','engine.py','README.md'):
  p=research/'three_layer'/name

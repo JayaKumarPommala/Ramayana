@@ -47,3 +47,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.19 — comparative bala rules
 `bala_rule_register.tsv`: 11 independently sourced rules/observations, no external rule promoted to natal fact. `bala_source_candidates.tsv` and `bala_source_coverage.json`: all 27 flattened Muhūrtacintāmaṇi paths (559 displayed root units, 29 lexical candidates; not full manual adjudication). `bala_compare.py`, `bala_compare_results.json`: Nārada ninefold Tārā inverse and Bṛhatsaṃhitā lunar relative sign scenario; Vālmīki received four-brother comparison; no year/constants/physical star calibration. No birth or event register changes; all existing source-local natal fields frozen.
+
+### v1.20 — obliquity and celestial reference frame
+36 available Sanskrit collections, 63,698 displayed units and 1,649 broad lexical candidates (not unique or manually adjudicated verses). `obliquity_candidates.tsv.gz` retains source locators/hashes, `obliquity_coverage.json` counts per collection, `obliquity_evidence.tsv` holds 33 source-specific reviewed rows O01–O33, and `build_obliquity_evidence.py` merges them idempotently into event_facts.tsv (134 reviewed events overall). Candidate scan is reproducible with `obliquity_scan.py`. Ānanda OCR gaps remain. No numerical obliquity, birth year, new natal fields or adjustments.

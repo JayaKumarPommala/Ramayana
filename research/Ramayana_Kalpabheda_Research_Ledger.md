@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.19 • 26 December 2026  
+**Version:** 1.20 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -2154,3 +2154,86 @@ The separate Bṛhatsaṃhitā 101.2 pāda mapping provides an additional origin
  
 ### 29.7 Deliverables and unresolved findings
 11 comparative rules/observations (bala_rule_register.tsv); 559 scanned MC Sanskrit display units with 29 lexical candidate hashes; source coverage manifest and reproducible discrete comparator script/results. 101 event facts, 50 birth entries unchanged. Dependent chart delta explicitly marked conditional; independent work-level natal charts unchanged, no five-ucca list authenticated. Next: test Ānanda actual younger-brother natal/ritual clues in missing Manohara sections and original manuscript, seek absolute event nakṣatra plus expressed Tārā class or named graha dignity to enable inverse propagation. No birth year or constants changed.
+
+## 30. Obliquity and celestial reference frame — independent mūla-only audit (v1.20)
+
+### 30.1 Scope and five independent clue families
+
+Frozen: no birth year, modern ephemeris, assumed obliquity, ayanāṃśa, revolutions, imported stellar coordinates or recalibration. No commentary used. The five tests are (1) solar declination/directional excursion, (2) solstice/ayana/equinox, (3) noon shadow/gnomon, (4) day/night duration, (5) Dhruva/polar stars and stellar axes. Seasonal, directional and time-unit co-occurrences are supplementary discovery signals, not automatic astronomical facts.
+
+| Sanskrit witness | Collections | Display units screened | Broad lexical candidates |
+|---|---:|---:|---:|
+| Vālmīki CE (GRETIL) | 7 | 18,761 | 707 |
+| Vālmīki received dataset | 7 | 23,353 | 448 |
+| Adhyātma (seven TeX book files) | 7 | 4,249 | 61 |
+| Ānanda Satsangdhara (six available kāṇḍa groups) | 6 | 5,948 | 83 |
+| Ānanda Pramāṇa (flattened sections 1–154) | 9 | 11,387 | 350 |
+| Total | 36 | 63,698 | 1,649 |
+
+These are displayed numbered units, not unique verses or complete manuscript collation. The received dataset can contain grouped/fallback verses; OCR may merge labels. Pramāṇa parent paths still truncate portions, including the 459 previously documented Manohara units; this audit does not claim those inaccessible verses. Original Sanskrit only in source menu. The broad stem match deliberately includes homonyms (e.g. rāma-like words, dhruva meaning fixed, Agastya as sage, chāyā as shadow or semblance, saṃkrama as ordinary movement). 1,649 retained candidates, with source ordinal, native label and SHA-256; 33 specifically adjudicated context-bearing rows O01–O33, not a claim of manual adjudication of every candidate. Counts by candidate class (overlapping): declination 29; ayana/equinox 77; shadow/gnomon 124; day/night 97; pole/star 245; season/orientation 773; Sun-direction 36; duration 293. Candidate results are reproducible with the published script, and the original source chunks remain searchable by work.
+
+### 30.2 Vālmīki — independently attested qualitative sky geometry
+
+Source: [GRETIL Sanskrit CE](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml); received parallel labels independently checked in the source snapshot and [IITK 3.16.8](https://heritage.iitk.ac.in/VRAM/3.16.8), [3.16.12](https://heritage.iitk.ac.in/VRAM/3.16.12). CE labels differ from received numbering.
+
+- CE 3.15.1: śaradvyapāye hemanta ṛtur iṣṭaḥ pravartate — identifies the seasonal setting.
+- CE 3.15.8 / received 3.16.8: sevamāne dṛḍhaṃ sūrye diśam antakasevitām / vihīnatilakeva strī nottarā dik prakāśate. Lakṣmaṇa describes the Sun serving Antaka's direction and the northern quarter not shining. This supports a qualitative southern solar excursion, not a value of krānti or an explicit solstitial turning observation.
+- CE 3.15.12 / received 3.16.12: nivṛttākāśaśayanāḥ puṣyanītā himāruṇāḥ / śītā vṛddhatarāyāmās triyāmā yānti sāmpratam. Cold nights with increased watch lengths associated with Puṣya; actual elapsed units absent. Puṣya's role is not an exact Sun/Moon longitude or precise opposition measurement. CE 3.15.10,19: midday pleasant solar heat, shadow/water unpleasant, no measured shadow ratio.
+- CE 6.4.43 / received 6.4.49 (variant numbering): brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ / arciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam. In Lakṣmaṇa's sky report the luminous sages go around Dhruva (plausible polar reference). No star modern identity, angular separation, altitude or duration established. Dhruva can also be adverbial elsewhere; this clause's pradakṣiṇam and stellar context are crucial.
+- CE 1.59.20–21,30–31 / received 1.60.21: Viśvāmitra creates another seven ṛṣis on the southern course and further star series; the CE places new stars outside vaiśvānarapatha. Do not equate that path to the ecliptic without a primary definition. Triśaṅku narrative is not a measured southern pole or catalogue.
+- CE 4.39.53: uttareṇa parikramya jambūdvīpaṃ divākaraḥ. Directional cosmography, not an angular solstice. CE 4.42.35,55 describe a sunless region or region lit by mountain brightness; neither establishes polar-day latitude.
+- CE 5.1.69 / received 5.1.76 (Hanumān): daśayojanavistīrṇā triṃśadyojanam āyatā / chāyā vānarasiṃhasya jale cārutarābhavat. Width 10, length 30 yojanas; horizontal extent ratio 3:1. No known vertical body height, shape, height above sea, shadow orientation or time. This is not a 30:10 gnomon ratio. Do not compute solar altitude via arctangent of 3 or 1/3.
+
+Result: source supports qualitative seasonal Sun-direction and night-length trends plus an independently named stellar polar reference. Under the hypothesis of an approximately fixed equator and a solar great circle, these are compatible with nonzero obliquity and a northern observer; no numerical epsilon, pole star identity, equinox zero, ecliptic longitude zero, or fixed sign-sector calibration follows. Different observers and seasons are not silently identified.
+
+### 30.3 Adhyātma — no borrowing from Vālmīki
+
+Source: [original Sanskrit TeX books](https://github.com/stotrasamhita/AdhyatmaRamayanam/tree/master/TeX). Bāla 1.3.14–15: मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके / मेषं पूषणि सम्प्राप्ते ... — own natal Madhu, bright Navamī, Karkaṭa, Punarvasu, five ucca, Sun in Meṣa. These are named angular/calendar constraints with no authenticated tropical origin, solar latitude or measured declination. Araṇya 3.3.1: अगस्त्यस्यानुजस्थानं मध्याह्ने समपद्यत — noon arrival at Agastya's brother's hermitage, not observation of Agastya the star. Sundara 5.1.34: छायां छायाग्रहोऽग्रहीत् — Hanumān's shadow seized, not a shadow length. No authenticated solar turning, polar-star altitude, measured day/night durations or gnomon pair identified by this screen and adjudication. No specific pole or numerical obliquity established independently; the natal chart does not acquire Vālmīki's winter or Dhruva clues.
+
+### 30.4 Ānanda — internal provenance retained
+
+Sources: [Satsangdhara Sanskrit Sāra](https://satsangdhara.net/anand/anand-01-01.htm), [Vivāha](https://satsangdhara.net/anand/anand-06-01.htm), and Pramāṇa Sanskrit OCR [5](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.5), [13](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.13), [69](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.69), [110](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110), [113](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.113), [121](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.121). Labels are source-local, never renumbered to match a print witness.
+
+- Sāra 1.5.22 / flattened 5.22: औत्तानपादिर्येनैव ध्रुवत्वे स्थापितः पुरा — Uttānapāda's son established in dhruvatva. This supplies named fixed status, not a measured pole star.
+- Sāra 1.10 display @1:100 / Pramāṇa 13.101: meruṃ pradakṣiṇaṃ kuryānnityameṣa divākaraḥ / sagraharkṣagaṇo nūnaṃ manyamāno balādhikam. Vindhya's deliberation (13.99–102) about Meru's superiority presents a Sun/graha/star circuit; optative kuryāt, no measured angular geometry. Do not identify Meru with terrestrial axis numerically.
+- Vivāha 6.4.45@1:44 / Pramāṇa 69.45 names Makara saṅkrānti among festivals (OCR markarākhyā). This is an ingress/calendar label, not textually equated to Dakṣiṇāyana/Uttarāyaṇa turning point; no declination value.
+- Manohara flattened 110.39: caitraśuklanavamyāṃ tu madhyāhne rāghavastvabhūt; 121.5: madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani. Direct noon natal claims; in an ideal solar-time model local meridian transit, not altitude. Retain earlier print vs flattened chapter-label distinction. 118.100 noon Navamī observance is ritual, not another natal observation.
+- Manohara 113.49: vāyavyāṃ arundhatyai namaḥ aruṃdhatīmāvāhāyāmi — northwest ritual placement/invocation, not observed stellar azimuth. 113.10 Dhruva is one of eight Vasus in invocation, not independent pole calibration.
+
+Result: named stellar/cosmographic and civil-calendar references in this work, and natal midday constraint in specific Manohara passages. No observed equator/ecliptic angle, declination extrema, calibrated shadow pair, actual day/night length or measured pole altitude. Do not transfer Vālmīki direction constraints or invent relation between named Makara and physical solstice.
+
+### 30.5 Five-clue disposition and independent frame charts
+
+| Five clue families | Vālmīki CE/received (specific parallel noted) | Adhyātma | Ānanda |
+|---|---|---|---|
+| Solar declination | Southern excursion, qualitative | Meṣa named; declination unknown | Meru circuit cosmographic; declination unknown |
+| Solstice/equinox | Hemanta setting, no turning instant | Not authenticated | Makara ingress festival, not equated with solstice |
+| Shadow/gnomon | Hanumān 10×30 yojana horizontal shadow; no vertical reference | Shadow capture, not quantified | No calibrated measure authenticated |
+| Day/night | Longer night watches; no duration | Midday narrative, no duration | Natal noon in Manohara; no duration |
+| Pole/star | Dhruva/sages circling; no altitude/catalogue | No independent polar-axis observation authenticated | Dhruvatva, Meru and ritual directions; no measured axis |
+
+| Frame field | Vālmīki | Adhyātma | Ānanda |
+|---|---|---|---|
+| Earth-centered direction | Source compatible, analytical model only | Model only | Model only |
+| Celestial pole P | Qualitative named reference, not vector | Unknown | Cosmographic reference, not vector |
+| Ecliptic normal E | Unknown | Unknown | Unknown |
+| Equinox / longitude origin | Unknown | Unknown | Unknown |
+| Local meridian | Noon description, no coordinates | Noon event, no coordinates | Manohara natal noon, conditional transit |
+| Obliquity ε | Nonzero compatible; qualitative under model | Unconstrained | Unconstrained |
+| Numerical obliquity | UNKNOWN | UNKNOWN | UNKNOWN |
+
+All 50 natal register rows and existing graha/nakṣatra charts remain unchanged; new event evidence O01–O33 is source-local and non-natal unless expressly natal. No unnamed ucca identity, latitude, longitude, star alignment or natal sign added. No projection across works.
+
+### 30.6 Geometry and proof of non-identifiability
+
+This is geometry of a possible celestial frame, not a Sanskrit numerical constant. Let P be unit direction of the celestial north pole (daily rotation axis), E unit normal of apparent annual solar great circle, S direction of Sun from Earth. ε = arccos(P·E), δ = arcsin(P·S). Given equinox origin and ecliptic solar longitude L, sin δ = sin ε sin L. The named nirayaṇa rāśis or nakṣatras do not determine L until frame relation is authenticated. The text does not provide P and E as numerical vectors.
+
+Construct P=(0,0,1), E=(sin ε,0,cos ε), S=(cos ε,0,−sin ε). For every 0<ε<π/2, E·S=0 and P·S=−sin ε; southern solar direction and an ecliptic path remain compatible for a continuum of ε. This is an identifiability demonstration only, not a range measured in the text or a choice of tilt. Away from a turning point, sign alone is even weaker. Night lengthening supplies an ordering relation, not an angle. Under ideal level horizon, at latitude φ, H₀=acos(−tanφ tanδ), daylight fraction H₀/π where rise and set exist. A relative lengthening of nights is not a numeric fraction nor necessarily proof of night longer than day.
+
+A vertical measured gnomon g and horizontal noon shadow s give |φ−δ|=arctan(s/g) on level ground (sign resolved by shadow direction). At two confirmed solstices with signed noon zenith distances q_N=φ−ε and q_S=φ+ε, solve ε=(q_S−q_N)/2 and φ=(q_S+q_N)/2. A pole altitude can give φ independently under ideal horizon assumptions; a solstice sunrise azimuth measured from east A satisfies sin A=sinδ/cosφ. None of the three works has yet supplied the required paired calibrated measurements or directly defined angle. Midday alone fixes hour angle H=0 in ideal apparent solar time, not δ.
+
+**Unlock condition:** authenticated source-local measured day length plus latitude, signed solstitial shadow pair, observed pole altitude plus turning-point shadow, or angular solar extrema relative to equator. An explicit original definition linking named ingress and observed turning would constrain calendar phase but still would not itself give obliquity. Until such evidence, adopt no numeric obliquity and no epoch.
+
+### 30.7 Audit artifacts and next checkpoint
+
+Expanded Sanskrit-only catalogue with received Vālmīki books 2–7, Ānanda Satsangdhara 2–4 and remaining visible Pramāṇa groups. Candidate register `data/verse-register/obliquity_candidates.tsv.gz` (full 1,649 candidates), `obliquity_coverage.json` (36 collections), `obliquity_evidence.tsv` (33 verified source rows with hashes); reproducible `obliquity_scan.py` and `build_obliquity_evidence.py`. Character register now has 134 reviewed event facts overall; new source-specific associations use canonical character IDs and distinct Dhruva person/deity IDs. The atlas includes a Research → Obliquity & celestial frame view and source menu expansion. Next: manually adjudicate residual candidates, inspect unexposed Ānanda print/manuscript passages, and search for measured solar extrema or shadow/latitude pairs. Do not conflate lexical coverage with complete manuscript verification.
