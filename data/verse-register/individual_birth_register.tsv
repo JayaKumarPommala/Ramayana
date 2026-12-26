@@ -39,3 +39,11 @@ AN_MAN_PR_KAVACA	bharata	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown
 AN_MAN_PR_KAVACA	satrughna	kaikeyi;dasharatha	unknown	unknown	unknown	unknown	unknown	unknown	Bharata younger; Shrutakirti spouse; Sudarshana identification	M05	direct
 AN_MAN_PR_KAVACA	rama_dasharathi	kausalya	unknown	unknown	unknown	unknown	unknown	unknown	mantra only; no new natal chart fields	M11	direct
 AN_MAN_PR_CAITRA_STORY	ramadasa	antecedent needs complete context	unknown	unknown	unknown	unknown	unknown	unknown	birth attributed to Caitra bathing; not natal month proof	M12	direct_limited
+AN_JAN_SAT_PR	kusa	sita;rama_dasharathi	unknown	unknown	unknown	unknown	unknown	night	after two months in hermitage; naming day 11 ordinal; elder; fifth year at election	J03;J04;J05;J11	direct
+AN_JAN_SAT_PR	lava	valmiki creation;sita accepted	Asvina	unknown	unknown	unknown	unknown	Sunday; bathing episode daytime context	not natural twin; slightly younger; five-year descriptor	J03;J06;J07;J11	direct_context
+AN_JAN_SAT_PR	angada_laksmana_son	urmila;laksmana	unknown	unknown	unknown	unknown	unknown	unknown	elder son; distinguish Vali son	J10	direct
+AN_JAN_SAT_PR	citraketu_laksmana_son	urmila;laksmana	unknown	unknown	unknown	unknown	unknown	unknown	younger son later birth	J10	direct
+AN_JAN_SAT_PR	puskar_bharata_son	mandavi;bharata	unknown	unknown	unknown	unknown	unknown	unknown	elder; Sanskrit Pushkara reading not silently Pushkala	J10	direct
+AN_JAN_SAT_PR	taksa_bharata_son	mandavi;bharata	unknown	unknown	unknown	unknown	unknown	unknown	younger later birth	J10	direct
+AN_JAN_SAT_PR	subahu_satrughna_son	srutakirti;satrughna	unknown	unknown	unknown	unknown	unknown	unknown	twin; listed first; no exact delivery order	J10	direct
+AN_JAN_SAT_PR	yupaketu_satrughna_son	srutakirti;satrughna	unknown	unknown	unknown	unknown	unknown	unknown	twin; listed second, para; no exact delivery interval	J10	direct
