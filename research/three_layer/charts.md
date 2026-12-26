@@ -227,3 +227,18 @@ Rāma work-level charts unchanged; no new authenticated individual exaltation me
 Conditional model only (not natal fields): Ānanda Rāma and Hanumān A share anonymous lunation slots 14 and 39, if same lunation; elapsed 2.023217–2.951613 days (open bounds). Each slot predicts Hasta/Citrā during Pūrṇimā and Citrā at phase endpoint. Alternative B tested independently: all four Rāma-compatible slots allow Pūrṇimā; possible nakṣatras Uttaraphalgunī/Hasta or Hasta/Citrā; no actual natal star inferred. Vālmīki received adjacent lunar passage: bright-half hypothesis gives Bharata tithis 9–11 and twins 10–12; dark-half hypothesis gives Bharata 24–26 and twins 25–27 (continuous 1–30 ordinal). Not textual tithi assignments.
 
 Exile: Māgha bright Pañcamī departure → Caturthī completed year 14 → Pañcamī dawn year 15. Fixed 5124-day hypothesis fails repeat of tithi (18-tithi residual); 173 or 174 lunations compatible with matching phase, not uniquely resolved. No year, no physical latitude/longitude, no changes to rates.
+
+## v1.16 — Manohara family corroboration and calendar convention
+
+No natal graha field changed in any work (including either Hanumān branch). The new information is genealogical and calendar-level.
+
+| Ānanda character | Sāra record | Manohara Kavaca record (Pramāṇa native ID) | New birth constraint |
+|---|---|---|---|
+| Rāma | Kauśalyā | 127.117 kauśalyāsuta | No new sky field |
+| Lakṣmaṇa | Sumitrā | 127.1–2,6,8: Saumitri, Sumitrānandana, Rāmānuja | Younger than Rāma, no elapsed time |
+| Bharata | Kaikeyī, twin | 127.26–28: Kaikeyītanaya, Rāmānuja | Younger than Rāma, no elapsed time |
+| Śatrughna | Kaikeyī, Bharata's twin | 127.56,64–67: Kaikeyīnandana, Bharatānuja | Younger than Bharata; no exact interval/tithi |
+
+Kavaca directional protections are ritual directions, not graha longitudes. Manohara 118.3–6 explicitly uses Pūrṇimānta month names, supported by two independent interval comparisons within that locus. Ritual annual beginning at Caitra bright Pratipad remains a distinct rule. 118.93–100 and 114.1–3 distinguish preferred ritual timing and Sunday/Wednesday associations from birth weekday. Pramāṇa 121 native heading/colophon say sarga 11; earlier print-based 12.4–5 locator kept witness-locally, not silently changed. No independent sibling birth festival/tithi/nakṣatra located in the examined sections; incomplete source coverage is recorded.
+
+Three work-level Rāma charts: Vālmīki received/Critical Edition separate as above; Adhyātma unchanged; Ānanda Caitra bright Navamī, Punarvasu, Meṣa Sun, Karkaṭaka Lagna, midday and five unnamed grahas in ucca, under same-work reconciliation only. Birth weekday remains unknown. Hanumān A and B continue separate. No numerically calibrated star or planet direction.
