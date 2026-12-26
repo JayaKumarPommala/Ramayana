@@ -327,3 +327,16 @@ Later Suvela full-Moon event is independently attested in CE and received; no da
 | Ānanda Manohara 12 | Prior noon only | Prior Punarvasu | Noon local meridian only | None |
 
 All numerical physical longitudes, latitudes, obliquity and pole coordinates remain unknown. The three-layer geometric conditional results in §32 are unchanged. No lunar-node assignment from eclipse stories, no natal transfer from later events.
+
+## v1.24 — four-clue chart delta
+
+| Work/witness | Dhruva–Saptarṣi–Triśaṅku | Agastya | Hemanta–Puṣya | Graha contacts |
+|---|---|---|---|---|
+| Vālmīki CE | Other southern seven; Triśaṅku outside vaiśvānarapatha; march dhruvaṃ ambiguous | Human sage south; solar-path obstruction story | CE 3.15.12–14, conditional Sun Makara, 273°20′–298°40′ if lunar Puṣya + Pūrṇimā | Mercury/Rohiṇī, Mars/Viśākhā, Mūla/Dhūmaketu separate events, no metric disk overlap |
+| Vālmīki received | Independently southern seven; fuller received root supplements truncated phrase | Human southern journey and Vindhya | 3.16.12–14 same conditional envelope independently | Same named associations independently, no contacts measured |
+| Adhyātma | Human sages | Hermitage visit | Śarad, no verified coupled winter Puṣya | Rāhu/Moon simile |
+| Ānanda Sāra | Dhruvatva and king Triśaṅku genealogy | Vindhya story | Separate Puṣya election and winter pastime | Uparāga explanation, no geometric contacts |
+| Ānanda Manohara 9 | Ritual Vasu context, not stellar | Ritual sage | No new coupling | No new placement |
+| Ānanda Manohara 12 | Ritual Vasu context, not stellar | Ritual sage | No new coupling | No new placement |
+
+All birth charts remain unchanged. For Vālmīki only, under the earlier equal-sector hypothesis at an independently unproven common lunar Puṣya and full-Moon event, exact opposition projects Sun onto Uttara Āṣāḍhā/Śravaṇa (273°20′–286°40′); full-moon tithi envelope adds Dhaniṣṭhā (273°20′–298°40′). Neither scenario is a measured placement or proof of a solstice. No physical obliquity assumed.

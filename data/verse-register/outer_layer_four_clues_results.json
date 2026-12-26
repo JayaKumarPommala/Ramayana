@@ -1,0 +1,1727 @@
+{
+  "scope": "four candidate lexical families, manually selected source rows plus context; not exhaustive semantic or manuscript collation",
+  "all_units": 63704,
+  "candidate_units": 519,
+  "category_hits": {
+    "agastya": 119,
+    "contact": 127,
+    "pole": 199,
+    "winter": 80
+  },
+  "collections": [
+    {
+      "collection": "ce-1",
+      "units": 1941,
+      "categories": {
+        "agastya": 5,
+        "contact": 3,
+        "pole": 18
+      }
+    },
+    {
+      "collection": "ce-2",
+      "units": 3160,
+      "categories": {
+        "winter": 5,
+        "contact": 4,
+        "pole": 22,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "ce-3",
+      "units": 2060,
+      "categories": {
+        "pole": 6,
+        "contact": 10,
+        "agastya": 16,
+        "winter": 4
+      }
+    },
+    {
+      "collection": "ce-4",
+      "units": 1987,
+      "categories": {
+        "pole": 5,
+        "agastya": 4
+      }
+    },
+    {
+      "collection": "ce-5",
+      "units": 2487,
+      "categories": {
+        "contact": 8,
+        "pole": 10,
+        "winter": 2
+      }
+    },
+    {
+      "collection": "ce-6",
+      "units": 4436,
+      "categories": {
+        "pole": 9,
+        "contact": 12,
+        "winter": 3,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "ce-7",
+      "units": 2690,
+      "categories": {
+        "agastya": 10,
+        "contact": 9,
+        "pole": 5
+      }
+    },
+    {
+      "collection": "val_rec",
+      "units": 2217,
+      "categories": {
+        "agastya": 4,
+        "contact": 2,
+        "pole": 16,
+        "winter": 1
+      }
+    },
+    {
+      "collection": "adh",
+      "units": 391,
+      "categories": {}
+    },
+    {
+      "collection": "an_sat",
+      "units": 2540,
+      "categories": {
+        "pole": 5,
+        "contact": 11,
+        "agastya": 12,
+        "winter": 1
+      }
+    },
+    {
+      "collection": "adh-2",
+      "units": 729,
+      "categories": {
+        "pole": 1
+      }
+    },
+    {
+      "collection": "adh-3",
+      "units": 516,
+      "categories": {
+        "agastya": 4,
+        "contact": 2,
+        "pole": 3,
+        "winter": 1
+      }
+    },
+    {
+      "collection": "adh-4",
+      "units": 560,
+      "categories": {
+        "contact": 1,
+        "agastya": 1,
+        "pole": 1
+      }
+    },
+    {
+      "collection": "adh-5",
+      "units": 327,
+      "categories": {
+        "contact": 1
+      }
+    },
+    {
+      "collection": "adh-6",
+      "units": 1115,
+      "categories": {
+        "contact": 3,
+        "winter": 2,
+        "agastya": 2
+      }
+    },
+    {
+      "collection": "adh-7",
+      "units": 611,
+      "categories": {
+        "pole": 4,
+        "agastya": 3
+      }
+    },
+    {
+      "collection": "an-janma",
+      "units": 804,
+      "categories": {}
+    },
+    {
+      "collection": "an-vivaha",
+      "units": 579,
+      "categories": {
+        "winter": 2,
+        "pole": 1
+      }
+    },
+    {
+      "collection": "pr-manohara",
+      "units": 2294,
+      "categories": {
+        "winter": 2,
+        "agastya": 12,
+        "pole": 6,
+        "contact": 2
+      }
+    },
+    {
+      "collection": "pr-janma",
+      "units": 812,
+      "categories": {
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "pr-vivaha",
+      "units": 580,
+      "categories": {
+        "winter": 1,
+        "agastya": 3,
+        "pole": 1
+      }
+    },
+    {
+      "collection": "val-rec-2",
+      "units": 4266,
+      "categories": {
+        "winter": 18,
+        "contact": 4,
+        "pole": 30,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "val-rec-3",
+      "units": 2439,
+      "categories": {
+        "pole": 5,
+        "contact": 7,
+        "agastya": 7,
+        "winter": 6
+      }
+    },
+    {
+      "collection": "val-rec-4",
+      "units": 2445,
+      "categories": {
+        "pole": 7,
+        "winter": 8,
+        "contact": 1,
+        "agastya": 2
+      }
+    },
+    {
+      "collection": "val-rec-5",
+      "units": 2772,
+      "categories": {
+        "winter": 7,
+        "contact": 7,
+        "pole": 7
+      }
+    },
+    {
+      "collection": "val-rec-6",
+      "units": 5694,
+      "categories": {
+        "pole": 11,
+        "contact": 8,
+        "winter": 8,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "val-rec-7",
+      "units": 3520,
+      "categories": {
+        "pole": 10,
+        "agastya": 14,
+        "contact": 9,
+        "winter": 2
+      }
+    },
+    {
+      "collection": "an-2",
+      "units": 735,
+      "categories": {
+        "contact": 2,
+        "winter": 2,
+        "pole": 1
+      }
+    },
+    {
+      "collection": "an-3",
+      "units": 622,
+      "categories": {}
+    },
+    {
+      "collection": "an-4",
+      "units": 668,
+      "categories": {
+        "pole": 1,
+        "contact": 1,
+        "winter": 1
+      }
+    },
+    {
+      "collection": "pr-1-20",
+      "units": 2115,
+      "categories": {
+        "pole": 5,
+        "contact": 12,
+        "agastya": 9
+      }
+    },
+    {
+      "collection": "pr-21-40",
+      "units": 1317,
+      "categories": {
+        "pole": 2,
+        "winter": 3,
+        "contact": 1
+      }
+    },
+    {
+      "collection": "pr-41-52",
+      "units": 672,
+      "categories": {
+        "pole": 1,
+        "contact": 1,
+        "winter": 1,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "pr-76-92",
+      "units": 1542,
+      "categories": {
+        "pole": 4,
+        "agastya": 1
+      }
+    },
+    {
+      "collection": "pr-93-109",
+      "units": 1322,
+      "categories": {
+        "contact": 2,
+        "agastya": 4,
+        "pole": 1
+      }
+    },
+    {
+      "collection": "pr-132-154",
+      "units": 733,
+      "categories": {
+        "pole": 1
+      }
+    },
+    {
+      "collection": "val-rec-battle-supp",
+      "units": 4,
+      "categories": {
+        "contact": 4
+      }
+    },
+    {
+      "collection": "val-rec-twins-supp",
+      "units": 1,
+      "categories": {}
+    },
+    {
+      "collection": "val-rec-suvela-supp",
+      "units": 1,
+      "categories": {}
+    }
+  ],
+  "records": [
+    {
+      "fact_id": "SF01",
+      "witness": "VAL_CE",
+      "collection": "ce-1",
+      "native_ref": "R_1.059.020",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "ṛṣimadhye sa tejasvī prajāpatir ivāparaḥ / sṛjan dakṣiṇamārgasthān saptarṣīn aparān punaḥ",
+      "interpretation": "Explicit other seven sages (aparān saptarṣīn), dwelling in southern course; not the march paramarṣis by necessity.",
+      "sha256": "add1afaca76729c36ebdc5c5c39e4c457ae374ab4f6165006d11a9d3cfce5bca"
+    },
+    {
+      "fact_id": "SF02",
+      "witness": "VAL_CE",
+      "collection": "ce-1",
+      "native_ref": "R_1.059.021",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "nakṣatramālām aparām asṛjat krodhamūrchitaḥ / dakṣiṇāṃ diśam āsthāya munimadhye mahāyaśāḥ",
+      "interpretation": "Another nakṣatra series in southern direction; no stellar longitude/latitude.",
+      "sha256": "d685281c6d2f13b4607ed7ab71d2536f7be2170e212333c8d5adfd4b590aa68e"
+    },
+    {
+      "fact_id": "SF03",
+      "witness": "VAL_CE",
+      "collection": "ce-1",
+      "native_ref": "R_1.059.027",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "lexical",
+      "original_sanskrit": "sargo 'stu saśarīrasya triśaṅkor asya śāśvataḥ / nakṣatrāṇi ca sarvāṇi māmakāni dhruvāṇy atha",
+      "interpretation": "dhruvāṇi is neuter plural adjective of nakṣatrāṇi; permanence, not name of pole star.",
+      "sha256": "44680e60c02e5a8b5bc4a33a3de869bc68d3fb3e679cbcb4694fd7f37f3a4997"
+    },
+    {
+      "fact_id": "SF04",
+      "witness": "VAL_CE",
+      "collection": "ce-1",
+      "native_ref": "R_1.059.030",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "evaṃ bhavatu bhadraṃ te tiṣṭhantv etāni sarvaśaḥ / gagane tāny anekāni vaiśvānarapathād bahiḥ",
+      "interpretation": "Stars beyond vaiśvānarapatha; path is named but no independent definition equating it to ecliptic.",
+      "sha256": "0ddaaed6c5a41c6863230aa6641c9de3411e368ff01ed37d2f84f1d87da7caba"
+    },
+    {
+      "fact_id": "SF05",
+      "witness": "VAL_CE",
+      "collection": "ce-1",
+      "native_ref": "R_1.059.031",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "nakṣatrāṇi muniśreṣṭha teṣu jyotiḥṣu jājvalan / avākśirās triśaṅkuś ca tiṣṭhatv amarasaṃnibhaḥ",
+      "interpretation": "Triśaṅku shines head downward amidst those stars; orientation is literary, not measured star pattern.",
+      "sha256": "b08cd17c19fc646eac2354f4c74c28d6d902e8898e5ea28427f34df1814fce24"
+    },
+    {
+      "fact_id": "SF06",
+      "witness": "VAL_REC",
+      "collection": "val_rec",
+      "native_ref": "1.60.21",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "सृजन् दक्षिणमार्गस्थान् सप्तर्षीनपरान् पुन:। नक्षत्रमालामपरामसृजत्क्रोधमूर्च्छित:",
+      "interpretation": "Other southern seven sages and another series of nakṣatras, independently attested.",
+      "sha256": "f5a0c4a9a3c63c5ef6b81a56dd59d3e904eb29230ac403c0675ea5916495e807"
+    },
+    {
+      "fact_id": "SF07",
+      "witness": "VAL_REC",
+      "collection": "val_rec",
+      "native_ref": "1.60.28",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "lexical",
+      "original_sanskrit": "स्वर्गोऽस्तु सशरीरस्य त्रिशङ्कोरस्य शाश्वत:। नक्षत्राणि च सर्वाणि मामकानि ध्रुवाण्यथ",
+      "interpretation": "dhruvāṇi describes nakṣatrāṇi, not an identified pole star.",
+      "sha256": "7edeb02cdecc85c29e86e56071fe4503cfe7288909d70f9d8acaaaa1d2275b45"
+    },
+    {
+      "fact_id": "SF08",
+      "witness": "VAL_REC",
+      "collection": "val_rec",
+      "native_ref": "1.60.31",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "cosmography",
+      "original_sanskrit": "गगने तान्यनेकानि वैश्वानरपथाद्बहि:। नक्षत्राणि मुनिश्रेष्ठ तेषु ज्योतिष्षु जाज्वलन्",
+      "interpretation": "Outside vaiśvānarapatha; snapshot lacks explicit inverted Triśaṅku pāda.",
+      "sha256": "4f19aa47b5d577cecf7a5be145c613daa5b51f814e92257fad68dcb378d8eece"
+    },
+    {
+      "fact_id": "SF09",
+      "witness": "VAL_REC",
+      "collection": "val_rec",
+      "native_ref": "1.60.32",
+      "clue": "pole",
+      "event": "trishanku_creation",
+      "characters": "visvamitra;trishanku",
+      "status": "incomplete",
+      "original_sanskrit": "अनुयास्यन्ति चैतानि ज्योतींषि नृपसत्तमम्",
+      "interpretation": "Only following-stars pāda present locally; fuller received root has inverted Triśaṅku; preserve gap.",
+      "sha256": "811f3be721f94555245442439ec3978ead68f82a1bb3052f081279b4107d5e40"
+    },
+    {
+      "fact_id": "SF10",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.004.043",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "ambiguous",
+      "original_sanskrit": "brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ / arciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam",
+      "interpretation": "brahmarāśi plus paramarṣayaḥ (not explicitly seven), dhruvaṃ may name object of pradakṣiṇam or act adverbially; no measured pole, rotation rate, or viewpoint.",
+      "sha256": "a608a93c372cff5496bb54351b78a52ac7a2896b237837ec99eb9cc077b809f6"
+    },
+    {
+      "fact_id": "SF11",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.004.044",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "qualitative",
+      "original_sanskrit": "triśaṅkur vimalo bhāti rājarṣiḥ sapurohitaḥ / pitāmahavaro 'smākam iṣkvākūṇāṃ mahātmanām",
+      "interpretation": "Triśaṅku shines sapurohitaḥ; companion/priest motif no named second physical star or angular link to Dhruva.",
+      "sha256": "64f68ef1ce56a62ec2990665b9e9a91dc1d63a94848afa9b0fd72115777daa35"
+    },
+    {
+      "fact_id": "SF12",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.004.045",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "qualitative",
+      "original_sanskrit": "vimale ca prakāśete viśākhe nirupadrave / nakṣatraṃ param asmākam ikṣvākūṇāṃ mahātmanām",
+      "interpretation": "Viśākhā pair shines clear, Ikṣvāku star label, no measured link to Triśaṅku or Dhruva.",
+      "sha256": "f5dcbe644e32fcc1c1f9c9cb98835d0ddf921f4f5ebf4eb58310b47e5becada9"
+    },
+    {
+      "fact_id": "SF13",
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "native_ref": "6.4.49",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "ambiguous",
+      "original_sanskrit": "ब्रह्मराशिर्विशुद्धश्च शुद्दाश्च परमर्षयः । अर्चिष्मन्तः प्रकाशन्ते ध्रुवं सर्वे प्रदक्षिणम्",
+      "interpretation": "brahmarāśi plus paramarṣayaḥ (not explicitly seven), dhruvaṃ may name object of pradakṣiṇam or act adverbially; no measured pole, rotation rate, or viewpoint.",
+      "sha256": "cef3aabe584756a64f2caa9de34b3fd8c00a0d640965b28f5a0f3b5be8bb9389"
+    },
+    {
+      "fact_id": "SF14",
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "native_ref": "6.4.50",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "qualitative",
+      "original_sanskrit": "त्रिशङ्कुर्विमलो भाति राजर्षिस्सपुरोहितः । पितामहाः पुरोऽस्माकमिक्ष्वाकूणां महात्मनाम्",
+      "interpretation": "Triśaṅku shines sapurohitaḥ; companion/priest motif no named second physical star or angular link to Dhruva.",
+      "sha256": "eebbc2ec20dfdcf48f907917aa542b6abb1a590a380373597673455ab978b372"
+    },
+    {
+      "fact_id": "SF15",
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "native_ref": "6.4.51",
+      "clue": "pole",
+      "event": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "status": "qualitative",
+      "original_sanskrit": "विमले च प्रकाशेते विशाखे निरुपप्लुवे । नक्षत्र वरमस्माकमिक्ष्वाकूणां महात्मनाम्",
+      "interpretation": "Viśākhā pair shines clear, Ikṣvāku star label, no measured link to Triśaṅku or Dhruva.",
+      "sha256": "9b4487d8c15b4e45ef7126b94f4ea96549d5a302585f425a285da7de5f82c4ae"
+    },
+    {
+      "fact_id": "SF16",
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "native_ref": "R_2.036.010",
+      "clue": "pole",
+      "event": "exile_omen",
+      "characters": "rama_dasharathi;trishanku",
+      "status": "omen",
+      "original_sanskrit": "triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ",
+      "interpretation": "Triśaṅku, Mars, Jupiter, Mercury named with approaching Soma; no angular tolerance; collective graha wording does not establish physical stellar class.",
+      "sha256": "db5f7372d1e375e79962859f6eabf55b6d1936df50492367e11094d2b4b371bd"
+    },
+    {
+      "fact_id": "SF17",
+      "witness": "VAL_REC",
+      "collection": "val-rec-2",
+      "native_ref": "2.41.11",
+      "clue": "pole",
+      "event": "exile_omen",
+      "characters": "rama_dasharathi;trishanku",
+      "status": "omen",
+      "original_sanskrit": "त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि। दारुणा स्सोममभ्येत्य ग्रहास्सर्वे व्यवस्थिताः",
+      "interpretation": "Triśaṅku, Mars, Jupiter, Mercury named with approaching Soma; no angular tolerance; collective graha wording does not establish physical stellar class.",
+      "sha256": "889697918fb33d7d8dc0bae63f6cba15f39f40de1f68fc334d8c1200b3e90563"
+    },
+    {
+      "fact_id": "SF18",
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "native_ref": "R_2.022.005",
+      "clue": "pole",
+      "event": "exile_blessing",
+      "characters": "kausalya;rama_dasharathi",
+      "status": "ritual",
+      "original_sanskrit": "saptarṣayo nāradaś ca te tvāṃ rakṣantu sarvataḥ / nakṣatrāṇi ca sarvāṇi grahāś ca sahadevatāḥ / mahāvanāni carato muniveṣasya dhīmataḥ",
+      "interpretation": "Named seven sages, Nāradā and all stars/grahas invoked for protection; no observed relative positions.",
+      "sha256": "baacd56a2ef5e503e8607efe414bfe7fafd282259a63899acbd3405ee49b0f1d"
+    },
+    {
+      "fact_id": "SF19",
+      "witness": "VAL_REC",
+      "collection": "val-rec-2",
+      "native_ref": "2.25.11",
+      "clue": "pole",
+      "event": "exile_blessing",
+      "characters": "kausalya;rama_dasharathi",
+      "status": "ritual",
+      "original_sanskrit": "स्कन्दश्च भगवान्देव स्सोमश्च स बृहस्पतिः। सप्तर्षयो नारदश्च ते त्वां रक्षन्तु सर्वतः",
+      "interpretation": "Seven sages with Skanda, Soma, Bṛhaspati and Nārada in blessing; not observed alignment.",
+      "sha256": "94c078ee25f4d838345633ddebf9b84e0b0667f503b8e0ac89b740d71b0137cd"
+    },
+    {
+      "fact_id": "SF20",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.010.077",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "human_sage",
+      "original_sanskrit": "agastya iti vikhyāto loke svenaiva karmaṇā / āśramo dṛśyate tasya pariśrānta śramāpahaḥ",
+      "interpretation": "Named hermitage visible; human sage.",
+      "sha256": "8e0ea0dce2c04f04ea392b83439c3c88864c38492f855f3f31c511c70c84be3c"
+    },
+    {
+      "fact_id": "SF21",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.010.079",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "geography",
+      "original_sanskrit": "nigṛhya tarasā mṛtyuṃ lokānāṃ hitakāmyayā / dakṣiṇā dik kṛtā yena śaraṇyā puṇyakarmaṇā",
+      "interpretation": "South made safe by sage; not stellar rise.",
+      "sha256": "e281615c97aa39ae429a724e3328cba5ad9c47c855f9b025720e98786a8341df"
+    },
+    {
+      "fact_id": "SF22",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.010.082",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "geography",
+      "original_sanskrit": "nāmnā ceyaṃ bhagavato dakṣiṇā dik pradakṣiṇā / prathitā triṣu lokeṣu durdharṣā krūrakarmabhiḥ",
+      "interpretation": "South called by his name/associated with him; no exact azimuth.",
+      "sha256": "d6c12c557132e11a793f3640c69d8c9c03a9d4104088ef810594d6632095c60c"
+    },
+    {
+      "fact_id": "SF23",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.010.083",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "cosmography",
+      "original_sanskrit": "mārgaṃ niroddhuṃ satataṃ bhāskarasyācalottamaḥ / saṃdeśaṃ pālayaṃs tasya vindhyaśaulo na vardhate",
+      "interpretation": "Vindhya ceases growth on sage instruction, having sought to obstruct Sun path; no measured angular change.",
+      "sha256": "d7bfc511f3f9874485d353a9bb9bcec6c579f6732666f1b9909c74b21db1869b"
+    },
+    {
+      "fact_id": "SF24",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.010.084",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "human_sage",
+      "original_sanskrit": "ayaṃ dīrghāyuṣas tasya loke viśrutakarmaṇaḥ / agastyasyāśramaḥ śrīmān vinītamṛgasevitaḥ",
+      "interpretation": "Hermitage follows directional cosmography explicitly.",
+      "sha256": "287dfd8a7354aa29381afb9eb359bbfd10f9d306d50553e4043a246072fe4159"
+    },
+    {
+      "fact_id": "SF25",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.11.80",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "human_sage",
+      "original_sanskrit": "अगस्त्य इति विख्यातो लोके स्वेनैव कर्मणा। आश्रमो दृश्यते तस्य परिश्रान्तश्रमापहः",
+      "interpretation": "Named hermitage.",
+      "sha256": "06e3bfb0408499d95ecc9e1a70920b4f77a4aca7a519c644c4d3c52b62308108"
+    },
+    {
+      "fact_id": "SF26",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.11.82",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "geography",
+      "original_sanskrit": "तस्येदमाश्रमपदं प्रभावाद्यस्य राक्षसैः। दिगियं दक्षिणा त्रासाद्दृश्यते नोपभुज्यते",
+      "interpretation": "Southern district in which rākṣasas fear sage.",
+      "sha256": "58870530a3e60744e1eda26ec717c243ff6128ef8dbab3b978eeb285d703caa9"
+    },
+    {
+      "fact_id": "SF27",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.11.84",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "geography",
+      "original_sanskrit": "नाम्ना चेयं भगवतो दक्षिणा दिक्प्रदक्षिणा। प्रथिता त्रिषु लोकेषु दुर्धर्षा क्रूरकर्मभिः",
+      "interpretation": "Southern direction associated with name of sage.",
+      "sha256": "3e5722774e672eeb5478a3a35c79dc60eb79fbee14b4a227f6cf3217f48bac05"
+    },
+    {
+      "fact_id": "SF28",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.11.85",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "cosmography",
+      "original_sanskrit": "मार्गं निरोद्धुं निरतो भास्करस्याचलोत्तमः। निदेशं पालयन्यस्य विन्ध्यशैला न वर्धते",
+      "interpretation": "Vindhya ceases growing after aspiring to block solar path.",
+      "sha256": "c04fba430a800594d3d4c0092d3193f441bb58118f116da8713db415b4d4ae2f"
+    },
+    {
+      "fact_id": "SF29",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.11.86",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;agastya;vindhya",
+      "status": "human_sage",
+      "original_sanskrit": "अयं दीर्घायुषस्तस्य लोके विश्रुतकर्मणः। अगस्त्यस्याश्रम श्रीमान्विनीतजनसेवितः",
+      "interpretation": "Agastya hermitage; no star.",
+      "sha256": "75fd291cc8f67b0e2da430b5baeb6a21843b972197113b94cccb37dd8209a557"
+    },
+    {
+      "fact_id": "SF30",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.040.016",
+      "clue": "agastya",
+      "event": "southern_search",
+      "characters": "sugriva;hanuman;agastya",
+      "status": "simile",
+      "original_sanskrit": "tasyāsīnaṃ nagasyāgre malayasya mahaujasaṃ / drakṣyathādityasaṃkāśam agastyam ṛṣisattamam",
+      "interpretation": "Agastya seated on Malaya, ādityasaṃkāśa (Sun-like); named sage not measured stellar altitude.",
+      "sha256": "46f5165e9f67f9482aab1a75ab83a0daa4f0729e06773b6c040096c3dda5dfdf"
+    },
+    {
+      "fact_id": "SF31",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.41.16",
+      "clue": "agastya",
+      "event": "southern_search",
+      "characters": "sugriva;hanuman;agastya",
+      "status": "simile",
+      "original_sanskrit": "तस्यासीनं नगस्याग्रे मलयस्य महौजसम्। द्रक्ष्यथाऽदित्यसङ्काशमगस्त्यमृषिसत्तमम्",
+      "interpretation": "Agastya seated on Malaya, ādityasaṃkāśa (Sun-like); named sage not measured stellar altitude.",
+      "sha256": "855b196d2b9e6d4d91c83eba5fdc285b4bc6c39bb0951e16d6aacf974962eee5"
+    },
+    {
+      "fact_id": "SF32",
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "native_ref": "R_4.044.005",
+      "clue": "agastya",
+      "event": "southern_search",
+      "characters": "hanuman;angada;agastya",
+      "status": "geography",
+      "original_sanskrit": "tārāṅgadādi sahitaḥ plavagaḥ pavanātmajaḥ / agastyacaritām āśāṃ dakṣiṇāṃ hariyūthapaḥ",
+      "interpretation": "Hanumān goes in south traversed by Agastya; not a heliacal rise.",
+      "sha256": "af29287eb82a60ac5e717a027ea9f3d53e49994c35338debfdf40b334f1384a2"
+    },
+    {
+      "fact_id": "SF33",
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "native_ref": "4.52.7",
+      "clue": "agastya",
+      "event": "southern_search",
+      "characters": "hanuman;angada;agastya",
+      "status": "geography",
+      "original_sanskrit": "अगस्त्यचरितामाशां दक्षिणां यमरक्षिताम्। सहैभिर्वानरैर्घोरैरङ्गदप्रमुखैर्वयम्",
+      "interpretation": "South guarded by Yama, traversed by sage; no angular direction for physical star.",
+      "sha256": "c18c050da2eff8e8fbae04530ae56a3a1994902cf640735a835bba687b55fc77"
+    },
+    {
+      "fact_id": "SF34",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.008",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "qualitative",
+      "original_sanskrit": "sevamāne dṛḍhaṃ sūrye diśam antakasevitām / vihīnatilakeva strī nottarā dik prakāśate",
+      "interpretation": "Sun serves Antaka direction, north does not shine; winter solar direction qualitative.",
+      "sha256": "c5b2d414a41bd409b88b2650420ce6ef30bf57e261a4d0e0cf2ffca87c850bb5"
+    },
+    {
+      "fact_id": "SF35",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.012",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "ambiguous",
+      "original_sanskrit": "nivṛttākāśaśayanāḥ puṣyanītā himāruṇāḥ / śītā vṛddhatarāyāmās triyāmā yānti sāmpratam",
+      "interpretation": "Puṣyanītā and extended watches of cold nights; month/season association possible, no explicit Moon-in-Puṣya or duration number.",
+      "sha256": "665642c21e807bd13fd99bc2e5985ea7f06464f8a2bce30bcd2175676eccd1c5"
+    },
+    {
+      "fact_id": "SF36",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.013",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "qualitative",
+      "original_sanskrit": "ravisaṃkrāntasaubhāgyas tuṣārāruṇamaṇḍalaḥ / niḥśvāsāndha ivādarśaś candramā na prakāśate",
+      "interpretation": "ravisaṃkrāntasaubhāgya is compound modifying Moon; transferred splendour and frost; not explicit zodiacal ingress.",
+      "sha256": "a30a76e9f73a3a714bcd54b0449edf870563580bf20f3c0a004c7f01d719ab25"
+    },
+    {
+      "fact_id": "SF37",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.014",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "conditional",
+      "original_sanskrit": "jyotsnā tuṣāramalinā paurṇamāsyāṃ na rājate / sīteva cātapaśyāmā lakṣyate na tu śobhate",
+      "interpretation": "paurṇamāsyām full-moon context in same seasonal speech; generic seasonal description, no assertion of same-day Puṣya lunar placement.",
+      "sha256": "e7a07b967534e98707624e543d126dae5fcab133906a9f1d9612aa77acf955a0"
+    },
+    {
+      "fact_id": "SF38",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.018",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "simile",
+      "original_sanskrit": "mayūkhair upasarpadbhir himanīhārasaṃvṛtaiḥ / dūram abhyuditaḥ sūryaḥ śaśāṅka iva lakṣyate",
+      "interpretation": "Sun risen far, frost/mist, Moon-like appearance; no measured solar altitude.",
+      "sha256": "79d5d2b61bbd32abd1c116d5fd917426f51f1eb07f9036bf6506e03908e79899"
+    },
+    {
+      "fact_id": "SF39",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.025",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "narrative",
+      "original_sanskrit": "asmiṃs tu puruṣavyāghra kāle duḥkhasamanvitaḥ / tapaś carati dharmātmā tvadbhaktyā bharataḥ pure",
+      "interpretation": "Bharata austerity same season, no directly observed sky at his site.",
+      "sha256": "8ac3c9e89cba8fb703957d7077b35d9e1536ca43ad2299690358824f5c46adc0"
+    },
+    {
+      "fact_id": "SF40",
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "native_ref": "R_3.015.027",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "conjecture",
+      "original_sanskrit": "so 'pi velām imāṃ nūnam abhiṣekārtham udyataḥ / vṛtaḥ prakṛtibhir nityaṃ prayāti sarayūṃ nadīm",
+      "interpretation": "nūnam marks inference about Bharata at Sarayū, not simultaneous independent observation.",
+      "sha256": "b39a1fb673c2c7a35022e45dac6da44c44c9764bbd937504c8a97cafc6de228c"
+    },
+    {
+      "fact_id": "SF41",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.8",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "qualitative",
+      "original_sanskrit": "सेवमाने दृढं सूर्ये दिशमन्तक सेविताम्। विहीनतिलकेव स्त्री नोत्तरा दिक्प्रकाशते",
+      "interpretation": "Sun serves Antaka direction, north does not shine; winter solar direction qualitative.",
+      "sha256": "d353052c43a2cc8b0c4b3fef8241193a130233156ae1817bd497292a6eee1c7e"
+    },
+    {
+      "fact_id": "SF42",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.12",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "ambiguous",
+      "original_sanskrit": "निवृत्ताकाशशयनाः पुष्यनीता हिमारुणाः। शीता वृद्धतरायामास्त्रियामा यान्ति साम्प्रतम्",
+      "interpretation": "Puṣyanītā and extended watches of cold nights; month/season association possible, no explicit Moon-in-Puṣya or duration number.",
+      "sha256": "39d676909d7af75688b2be42ad1e8d09bb05396305029d21a1aca55acd8bddc2"
+    },
+    {
+      "fact_id": "SF43",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.13",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "qualitative",
+      "original_sanskrit": "रविसङ्क्रान्तसौभाग्य स्तुषारारुणमण्डलः। निश्श्वासान्ध इवादर्शन्छन्द्रमा न प्रकाशते",
+      "interpretation": "ravisaṃkrāntasaubhāgya is compound modifying Moon; transferred splendour and frost; not explicit zodiacal ingress.",
+      "sha256": "3ee7beeaebc79ed28602b0c41ab103ca01dc3275e674fa9925672180073eeb68"
+    },
+    {
+      "fact_id": "SF44",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.14",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "conditional",
+      "original_sanskrit": "ज्योत्स्न तुषारमलिना पौर्णमास्यां न राजते। सीतेव चातपश्यामा लक्ष्यते न तु शोभते",
+      "interpretation": "paurṇamāsyām full-moon context in same seasonal speech; generic seasonal description, no assertion of same-day Puṣya lunar placement.",
+      "sha256": "6f08b70e8517b05f031b2a875ce2f8ae0a9d124c6803a74cf0a676ee4dcdc2d9"
+    },
+    {
+      "fact_id": "SF45",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.18",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "simile",
+      "original_sanskrit": "मयूखैरुपसर्पद्भिर्हिमनीहारसंवृतैः। दूरमभ्युदितस्सूर्यश्शशाङ्क इव लक्ष्यते",
+      "interpretation": "Sun risen far, frost/mist, Moon-like appearance; no measured solar altitude.",
+      "sha256": "57e48c50f8fbc27b598bd5f5c63a2863244f2586b36f05caee02c3fed7fd9b66"
+    },
+    {
+      "fact_id": "SF46",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.25",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "narrative",
+      "original_sanskrit": "तुषारपतनाच्चैव मृदुत्वाद्भास्करस्य च। शैत्यादगाग्रस्थमपि प्रायेण रसवज्जलम्",
+      "interpretation": "Bharata austerity same season, no directly observed sky at his site.",
+      "sha256": "e839ea521f658f0604f4e9b8e8655d2a6f20692d47ab8998c7bd00884bc86ea5"
+    },
+    {
+      "fact_id": "SF47",
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "native_ref": "3.16.27",
+      "clue": "winter",
+      "event": "hemanta_godavari",
+      "characters": "rama_dasharathi;laksmana;sita;bharata",
+      "status": "conjecture",
+      "original_sanskrit": "अस्मिंस्तु पुरुषव्याघ्रः काले दुःखसमन्वितः। तपश्चरति धर्मात्मा त्वद्भक्त्या भरतः पुरे",
+      "interpretation": "nūnam marks inference about Bharata at Sarayū, not simultaneous independent observation.",
+      "sha256": "a20635da093c50c3f07f9c3fc2dacea5f0a35efc0a4a6d0cd1d79252476fa3d3"
+    },
+    {
+      "fact_id": "SF48",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.004.046",
+      "clue": "contact",
+      "event": "march_contacts",
+      "characters": "rama_dasharathi;laksmana",
+      "status": "omen",
+      "original_sanskrit": "nairṛtaṃ nairṛtānāṃ ca nakṣatram abhipīḍyate / mūlaṃ mūlavatā spṛṣṭaṃ dhūpyate dhūmaketunā",
+      "interpretation": "Mūla touched/smoked by Dhūmaketu (mūlavatā); Sanskrit names contact but not disk overlap, angular gap or Ketu identity.",
+      "sha256": "9de1008c76efd9e937240165d50b5d37b38dd535ce48c6aff7fed324a010672e"
+    },
+    {
+      "fact_id": "SF49",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.004.047",
+      "clue": "contact",
+      "event": "march_contacts",
+      "characters": "rama_dasharathi;laksmana",
+      "status": "omen",
+      "original_sanskrit": "saraṃ caitad vināśāya rākṣasānām upasthitam / kāle kālagṛhītānāṃ nakatraṃ grahapīḍitam",
+      "interpretation": "Star grahapīḍita in omen context; no measured occultation.",
+      "sha256": "3a795446b0e205c4fedb73344384b06346cdb346a05bf50f99ecc66a42a1f905"
+    },
+    {
+      "fact_id": "SF50",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.090.026",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "simile",
+      "original_sanskrit": "vyathitā vānarendrāś ca babhūvuḥ savibhīṣaṇāḥ / rāmacandramasaṃ dṛṣṭvā grastaṃ rāvaṇarāhuṇā",
+      "interpretation": "Rāma–Moon seized by Rāvaṇa–Rāhu metaphor; not observed lunar eclipse.",
+      "sha256": "b222f5f8180fe8b73cd08cabbf8e985f719adb00be21987c16911c24f497c6be"
+    },
+    {
+      "fact_id": "SF51",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.090.027",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "direct_association",
+      "original_sanskrit": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "interpretation": "Mercury samākramya Rohiṇī and stood; named sector association, no separation/contact times.",
+      "sha256": "9684ae48882487a277277bb0ebcb226dfbd6ecbae9eaf573557d5ef9a8ee52ba"
+    },
+    {
+      "fact_id": "SF52",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.090.029",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "omen",
+      "original_sanskrit": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+      "interpretation": "Sun associated with Dhūmaketu; not same body/event as Mūla without proof.",
+      "sha256": "474e713fb91bd7f6c10a7a39c3e9011d10904e5731e59337ad595561b1a1e2c4"
+    },
+    {
+      "fact_id": "SF53",
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "native_ref": "R_6.090.030",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "direct_association",
+      "original_sanskrit": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "interpretation": "Mars ākramya Viśākhā and stood; no measured disk overlap or retrograde.",
+      "sha256": "33d9ccf66510255bd413be802f9defa15a32c35783e94eddc346b22abf3bf342"
+    },
+    {
+      "fact_id": "SF54",
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "native_ref": "6.4.52",
+      "clue": "contact",
+      "event": "march_contacts",
+      "characters": "rama_dasharathi;laksmana",
+      "status": "omen",
+      "original_sanskrit": "नैरृतं नैरृतानां च नक्षत्रमभिपीड्यते । मूलो मूलवता स्पृष्टो धूप्यते धूमकेतुना",
+      "interpretation": "Mūla touched/smoked by Dhūmaketu (mūlavatā); Sanskrit names contact but not disk overlap, angular gap or Ketu identity.",
+      "sha256": "45b72e417d538aeca287aaaef5892aff4fb83893e425807d9be96b3b1cf14d8e"
+    },
+    {
+      "fact_id": "SF55",
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "native_ref": "6.4.53",
+      "clue": "contact",
+      "event": "march_contacts",
+      "characters": "rama_dasharathi;laksmana",
+      "status": "omen",
+      "original_sanskrit": "सर्वं चैतद्विनाशाय राक्षसानामुप स्थितम् । काले कालगृहीतानां नक्षत्र ग्रहपीडितम्",
+      "interpretation": "Star grahapīḍita in omen context; no measured occultation.",
+      "sha256": "d1efdebc389b16d07d525c50154a6979d72442b3e4eb133f1cc536998050c217"
+    },
+    {
+      "fact_id": "SF56",
+      "witness": "VAL_REC",
+      "collection": "val-rec-battle-supp",
+      "native_ref": "6.103.29",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "simile",
+      "original_sanskrit": "रामचन्द्रमसं दृष्ट्वा ग्रस्तं रावणराहुणा । प्राजापत्यं च नक्षत्रं रोहिणीं शशिनः प्रियाम्",
+      "interpretation": "Rāma–Moon seized by Rāvaṇa–Rāhu; adjacent Rohiṇī pada is next planetary statement.",
+      "sha256": "58c8c4e76776fdeca8c4ce90d2b11afae163feb31ae954fe6e3ef8aed0a8312c"
+    },
+    {
+      "fact_id": "SF57",
+      "witness": "VAL_REC",
+      "collection": "val-rec-battle-supp",
+      "native_ref": "6.103.30",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "direct_association",
+      "original_sanskrit": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "interpretation": "Budha stands after approaching Rohiṇī, joined by prior pāda; not timed occultation.",
+      "sha256": "4f4c09d1743ca89b966a70d5f6a586e12c1b7342111edc56bf60a6f3ded8c35c"
+    },
+    {
+      "fact_id": "SF58",
+      "witness": "VAL_REC",
+      "collection": "val-rec-battle-supp",
+      "native_ref": "6.103.32",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "omen",
+      "original_sanskrit": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+      "interpretation": "Sun associated with Dhūmaketu, no proven continuity from march.",
+      "sha256": "0cd43365ab0adca35b419b19302fd331b5348761b7199281db93a07c7ae2bfd3"
+    },
+    {
+      "fact_id": "SF59",
+      "witness": "VAL_REC",
+      "collection": "val-rec-battle-supp",
+      "native_ref": "6.103.33",
+      "clue": "contact",
+      "event": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "status": "direct_association",
+      "original_sanskrit": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "interpretation": "Aṅgāraka stands after approaching Viśākhā; no disk overlap.",
+      "sha256": "62794f9e97fbac557cc2658755f9eb22a7263f3e13403d93573e345e66d23da8"
+    },
+    {
+      "fact_id": "SF60",
+      "witness": "VAL_CE",
+      "collection": "ce-5",
+      "native_ref": "R_5.013.021",
+      "clue": "contact",
+      "event": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "status": "simile",
+      "original_sanskrit": "vrīḍitāṃ duḥkhasaṃtaptāṃ parimlānāṃ tapasvinīm / graheṇāṅgārakeṇaiva pīḍitām iva rohiṇīm",
+      "interpretation": "Sītā compared with Rohiṇī afflicted by Aṅgāraka; no actual Mars position.",
+      "sha256": "bf2a4e1d741e284ba26ab427d492f6a86fe4c5de6757c145d1bfa665c8886c6c"
+    },
+    {
+      "fact_id": "SF61",
+      "witness": "VAL_CE",
+      "collection": "ce-5",
+      "native_ref": "R_5.035.026",
+      "clue": "contact",
+      "event": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "status": "simile",
+      "original_sanskrit": "pṛṣṭham āroha me devi mā vikāṅkṣasva śobhane / yogam anviccha rāmeṇa śaśāṅkeneva rohiṇī",
+      "interpretation": "Rohiṇī–Moon yoga models Sītā–Rāma reunion, not observed conjunction.",
+      "sha256": "87689bc14139b3e6956bf730114bc396e879066dc821fa753d23c233eafc391b"
+    },
+    {
+      "fact_id": "SF62",
+      "witness": "VAL_CE",
+      "collection": "ce-5",
+      "native_ref": "R_5.055.004",
+      "clue": "contact",
+      "event": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "status": "simile",
+      "original_sanskrit": "grasamāna ivākāśaṃ tārādhipam ivālikhan / harann iva sanakṣatraṃ gaganaṃ sārkamaṇḍalam",
+      "interpretation": "Hanumān as if swallowing sky and scratching Moon; explicit iva, not occultation.",
+      "sha256": "2b8d3635d2f985ac3692627b09a0df6de05240408e1af77a44e992699e2b9557"
+    },
+    {
+      "fact_id": "SF63",
+      "witness": "VAL_REC",
+      "collection": "val-rec-5",
+      "native_ref": "5.15.22",
+      "clue": "contact",
+      "event": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "status": "simile",
+      "original_sanskrit": "व्रीडितां दुःखसन्तप्तां परिम्लानां तपस्विनीम्। ग्रहेणाङ्गारकेणेव पीडितामिव रोहिणीम्",
+      "interpretation": "Sītā compared with Rohiṇī afflicted by Aṅgāraka; no actual Mars position.",
+      "sha256": "e2eafb74911feeca211bb559ebf3814d7ef49750ede0c14c672d65486f9b79a5"
+    },
+    {
+      "fact_id": "SF64",
+      "witness": "VAL_REC",
+      "collection": "val-rec-5",
+      "native_ref": "5.57.5",
+      "clue": "contact",
+      "event": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "status": "simile",
+      "original_sanskrit": "ग्रसमान इवाकाशं ताराधिपमिवोल्लिखन्। हरन्निव सनक्षत्रं गगनं सार्कमण्डलम्",
+      "interpretation": "Hanumān as if swallowing sky and scratching Moon; explicit iva, not occultation.",
+      "sha256": "ce7751d7fb1e2bdfd927644bb4a3d3d9c51e5a0603c6c7f39c682d9b9193ba08"
+    },
+    {
+      "fact_id": "SF65",
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "native_ref": "R_2.004.018",
+      "clue": "contact",
+      "event": "dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "status": "reported_omen",
+      "original_sanskrit": "avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ",
+      "interpretation": "Sun, Mars, Rāhu afflict unnamed Daśaratha star per astrologers. No exact common longitude or natal placement.",
+      "sha256": "f6a4ada5630326f2d1a40ebb56ee0768cab30f9c6035828c965ebc49127d29ed"
+    },
+    {
+      "fact_id": "SF66",
+      "witness": "VAL_REC",
+      "collection": "val-rec-2",
+      "native_ref": "2.4.18",
+      "clue": "contact",
+      "event": "dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "status": "reported_omen",
+      "original_sanskrit": "अवष्टब्धं च मे राम नक्षत्रं दारुणैर्ग्रहैः। आवेदयन्ति दैवज्ञाः सूर्याङ्गारकराहुभिः",
+      "interpretation": "Sun, Mars, Rāhu afflict unnamed Daśaratha star per astrologers. No exact common longitude or natal placement.",
+      "sha256": "4b0ef47189e7aaac13b6e623b16594878f6a45fcc9bc4666c14d155aff5cb791"
+    },
+    {
+      "fact_id": "SF67",
+      "witness": "ADH",
+      "collection": "adh-7",
+      "native_ref": "7.1.6",
+      "clue": "pole",
+      "event": "sage_assembly",
+      "characters": "rama_dasharathi;agastya",
+      "status": "human_sages",
+      "original_sanskrit": "राक्षसानां वधं कृत्वा राज्ये राम उपस्थिते आययुर्मुनयः सर्वे श्रीराममभिवन्दितुम्",
+      "interpretation": "Visiting sages bow to Rāma after coronation.",
+      "sha256": "db57325ede0d466f0bf867d394506ecae06f41a80d062483c766676c77e5e1c7"
+    },
+    {
+      "fact_id": "SF68",
+      "witness": "ADH",
+      "collection": "adh-7",
+      "native_ref": "7.1.7",
+      "clue": "pole",
+      "event": "sage_assembly",
+      "characters": "rama_dasharathi;agastya",
+      "status": "human_sages",
+      "original_sanskrit": "विश्वामित्रोऽसितः कण्वो दुर्वासा भृगुरङ्गिराः कश्यपो वामदेवोऽत्रिस्तथा सप्तर्षयोऽमलाः",
+      "interpretation": "Human named sages and seven sages, no stellar group position.",
+      "sha256": "8c094938336a27b701e6b14bb926a14a43965c72a285865ec5242b20f0f263a5"
+    },
+    {
+      "fact_id": "SF69",
+      "witness": "ADH",
+      "collection": "adh-7",
+      "native_ref": "7.1.8",
+      "clue": "pole",
+      "event": "sage_assembly",
+      "characters": "rama_dasharathi;agastya",
+      "status": "human_sage",
+      "original_sanskrit": "अगस्त्यः सह शिष्यैश्च मुनिभिः सहितोऽभ्यगात् द्वारमासाद्य रामस्य द्वारपालमथाब्रवीत्",
+      "interpretation": "Agastya with disciples at doorway; human narrative, not polar/stellar relation.",
+      "sha256": "0960940a0883deaf77ecf8d1f8565c69ce9a4cc1a4635358689935d2334144ca"
+    },
+    {
+      "fact_id": "SF70",
+      "witness": "ADH",
+      "collection": "adh-3",
+      "native_ref": "3.3.1",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;sutiksna;agastya",
+      "status": "narrative",
+      "original_sanskrit": "अथ रामः सुतीक्ष्णेन जानक्या लक्ष्मणेन च अगस्त्यस्यानुजस्थानं मध्याह्ने समपद्यत",
+      "interpretation": "Arrive at Agastya brother at midday, no gnomon/altitude.",
+      "sha256": "90fd1aa29db4b566c92020c4a5ebcbfc72d7b93d9e1165368f30f4e1a9900a1d"
+    },
+    {
+      "fact_id": "SF71",
+      "witness": "ADH",
+      "collection": "adh-3",
+      "native_ref": "3.3.2",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;sutiksna;agastya",
+      "status": "narrative",
+      "original_sanskrit": "तेन सम्पूजितः सम्यग् भुक्त्वा मूलफलादिकम् परेद्युः प्रातरुत्थाय जग्मुस्तेऽगस्त्यमण्डलम्",
+      "interpretation": "Depart next morning for Agastya maṇḍala; earthly hermitage.",
+      "sha256": "01dc3eb6ccd76233cf3bcf26b1fa71881a71d9be6f077b279e436967cac60df6"
+    },
+    {
+      "fact_id": "SF72",
+      "witness": "ADH",
+      "collection": "adh-3",
+      "native_ref": "3.3.3",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;sutiksna;agastya",
+      "status": "geography",
+      "original_sanskrit": "सर्वर्तुफलपुष्पाढ्यं नानामृगगणैर्युतम् पक्षिसङ्घैश्च विविधैर्नादितं नन्दनोपमम्",
+      "interpretation": "All-season fruits and flowers, not specific Hemanta timestamp.",
+      "sha256": "06810ce38f83512d87ada74c5ca76bfe8823bda7d00054663f5158940ccc348d"
+    },
+    {
+      "fact_id": "SF73",
+      "witness": "ADH",
+      "collection": "adh-3",
+      "native_ref": "3.3.8",
+      "clue": "agastya",
+      "event": "agastya_visit",
+      "characters": "rama_dasharathi;laksmana;sita;sutiksna;agastya",
+      "status": "human_sage",
+      "original_sanskrit": "व्याख्यातराममन्त्रार्थं शिष्येभ्यश्चातिभक्तितः दृष्ट्वाऽगस्त्यं मुनिश्रेष्ठं सुतीक्ष्णः प्रययौ मुनेः",
+      "interpretation": "Agastya teaching disciples mantra; no star.",
+      "sha256": "387b835222247b1331033e31642d472ecb124dcc41f0157e913d7ccab375b67a"
+    },
+    {
+      "fact_id": "SF74",
+      "witness": "ADH",
+      "collection": "adh-6",
+      "native_ref": "6.8.25",
+      "clue": "contact",
+      "event": "battle_simile",
+      "characters": "rama_dasharathi",
+      "status": "simile",
+      "original_sanskrit": "अभिदुद्राव निनदन् राहुश्चन्द्रमसं यथा अपूरयच्छिताग्रैश्च सायकैस्तद् रघूत्तमः",
+      "interpretation": "Rāhu rushing upon Moon is simile (yathā), not measured eclipse.",
+      "sha256": "80e8ec5f97ee2366f881986d4e76a75eaec960e9160059af6d3a72a3b87f343c"
+    },
+    {
+      "fact_id": "SF75",
+      "witness": "ADH",
+      "collection": "adh-4",
+      "native_ref": "4.5.9",
+      "clue": "winter",
+      "event": "rain_autumn_clock",
+      "characters": "rama_dasharathi;laksmana;sugriva",
+      "status": "qualitative",
+      "original_sanskrit": "नाऽऽयाति शरदं पश्यन्नपि मार्गयितुं प्रियाम् पूर्वोपकारिणं दुष्टः कृतघ्नो विस्मृतो हि माम्",
+      "interpretation": "Autumn named but no Puṣya/Hemanta coupling in this passage.",
+      "sha256": "e038ae3b79ec12ecaa8172769d671baf0a28184d3d9cea6307f5d77df02bac8d"
+    },
+    {
+      "fact_id": "SF76",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.5.22@1:22",
+      "clue": "pole",
+      "event": "dhruva_grant",
+      "characters": "dhruva_uttanapada",
+      "status": "theological",
+      "original_sanskrit": "सम्यक् आराधितो विष्णुः किं न यच्छति देहिनाम् । औत्तानपादिर्येनैव ध्रुवत्वे स्थापितः पुरा",
+      "interpretation": "Uttānapāda son established in dhruvatva; status, not star coordinates or pole identity.",
+      "sha256": "13cfe5cc22ebf91a8c3b833531c20f664d91f54bc2bfe3717cc103759b4df514"
+    },
+    {
+      "fact_id": "SF77",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "5.22",
+      "clue": "pole",
+      "event": "dhruva_grant",
+      "characters": "dhruva_uttanapada",
+      "status": "theological",
+      "original_sanskrit": "samyagārādhito viṣṇuḥ kiṃ na yacchati dehinām | auttānapādiye naiva dhruvatve sthāpitaḥ purā",
+      "interpretation": "Uttānapāda son established in dhruvatva; status, not star coordinates or pole identity.",
+      "sha256": "d20e155010b2c3e407ffd28f0ad66636b5e153479cd3a76392420cb54216838c"
+    },
+    {
+      "fact_id": "SF78",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.1.17@1:17",
+      "clue": "pole",
+      "event": "solar_genealogy",
+      "characters": "trishanku",
+      "status": "genealogy",
+      "original_sanskrit": "त्रिबन्धनोऽरुणात् जातः त्रिबन्धनसुतो महान् । सत्यव्रतः स एवात्र त्रिशङ्कुारिति वै स्मृतः",
+      "interpretation": "Satyavrata identified with Triśaṅku, king genealogy; no stellar positions.",
+      "sha256": "d399b3463872fad2691cc08ffe9de659d2bf7ee3d3495a9603004f79316ce3c7"
+    },
+    {
+      "fact_id": "SF79",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "1.17",
+      "clue": "pole",
+      "event": "solar_genealogy",
+      "characters": "trishanku",
+      "status": "genealogy",
+      "original_sanskrit": "trivandhano'ruṇājjātastribandhanasuto mahān | satyavrataḥ sa evātra triśaṅkuriti vai smṛtaḥ",
+      "interpretation": "Satyavrata identified with Triśaṅku, king genealogy; no stellar positions.",
+      "sha256": "9c336c6ab174989573fc452fa1faead5f3ae87d681fd79935d96404ce4787517"
+    },
+    {
+      "fact_id": "SF80",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.10.9@1:108",
+      "clue": "agastya",
+      "event": "vindhya_solar_block",
+      "characters": "agastya;vindhya",
+      "status": "cosmography",
+      "original_sanskrit": "तदाऽगस्तिर्मयोक्तः स गच्छ त्वं दक्षिणांदिशम् । वाक्पाशेन गिरिं बद्ध्वा मा खिद त्वं भजस्व माम्",
+      "interpretation": "Agastya sent south to bind Vindhya; direction of person, not star rise.",
+      "sha256": "6f5ca1fb331e559309085581e09d14031a4fb91bd25ecfeda87db21e36e6c035"
+    },
+    {
+      "fact_id": "SF81",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.110",
+      "clue": "agastya",
+      "event": "vindhya_solar_block",
+      "characters": "agastya;vindhya",
+      "status": "cosmography",
+      "original_sanskrit": "tadā'gastirmayoktaḥsa gaccha tvaṃ dakṣiṇāṃdiśam|vākpāśena giriṃbaddhvā mā khida tvaṃ bhajasva mām 109 ahamapyacireṇaiva tava khedāpanuttaye | setau śrīrāmapūjārthaṃ yāsyāmi dakṣiṇāṃ diśam",
+      "interpretation": "Agastya sent south to bind Vindhya; direction of person, not star rise.",
+      "sha256": "c4b52e9738c53c4303a4f878c327b1ab9655f8b9c570fb3dbad59a9cb0503e71"
+    },
+    {
+      "fact_id": "SF82",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "13.194",
+      "clue": "agastya",
+      "event": "setu_temple_layout",
+      "characters": "agastya",
+      "status": "ritual",
+      "original_sanskrit": "setau rāmeśvarasyaiva devi devālaye śubhe | diśyāgneyyāmagastī śamīśānyāṃ gaṃdhamādanam",
+      "interpretation": "Āgneyī (southeast) Agastya/Agastī in Rāmeśvara temple layout; not measured celestial azimuth; OCR compound uncertain.",
+      "sha256": "8ac8533dd48b4f88eec4475f2bbc0d65791fc95124b05d8b876d4f076ccad061"
+    },
+    {
+      "fact_id": "SF83",
+      "witness": "AN_VIV_SAT",
+      "collection": "an-vivaha",
+      "native_ref": "6.3.13@1:12",
+      "clue": "winter",
+      "event": "marriage_winter",
+      "characters": "",
+      "status": "season_ritual",
+      "original_sanskrit": "राज्यं करोत्ययं श्रीमान्नाम्ना ख्यातः परंतपः । वरयेनं नृपं माऽग्रे गच्छान्यं पार्थिवोत्तमम् । १२ ॥ अस्य त्वं महिषी भूत्वा तप्त नीर प्रपूरिते । ब्रह्मतीर्थे सदा क्रीडां हेमन्ते भज भामिनि",
+      "interpretation": "Hemanta bathing/play in heated water at Brahmatīrtha; no Puṣya coupling or solar measurement.",
+      "sha256": "8bb8558020048b653d3d982306d164910385b59699be43195f63ea6aa4771c92"
+    },
+    {
+      "fact_id": "SF84",
+      "witness": "AN_VIV_PR",
+      "collection": "pr-vivaha",
+      "native_ref": "68.13",
+      "clue": "winter",
+      "event": "marriage_winter",
+      "characters": "",
+      "status": "season_ritual",
+      "original_sanskrit": "asya tva mahiṣī bhūtvā taptanīraṇapūrite | brahmatīrthe sadā krīḍāṃ hemante bhaja bhāmini",
+      "interpretation": "Hemanta bathing/play in heated water at Brahmatīrtha; no Puṣya coupling or solar measurement.",
+      "sha256": "0184e1c9d8f34b888c5a8033554732738ceaf90ba3b48c7bb6ff850c730ddbe2"
+    },
+    {
+      "fact_id": "SF85",
+      "witness": "AN_SAT",
+      "collection": "an-2",
+      "native_ref": "2.4.6@1:6",
+      "clue": "winter",
+      "event": "pilgrimage",
+      "characters": "rama_dasharathi",
+      "status": "election",
+      "original_sanskrit": "राम राजीवपत्राक्ष मुहूर्तस्त्वद्य वर्तते । पूर्वयामे महाञ्छ्रेष्ठः पुष्यनक्षत्रमंडितः",
+      "interpretation": "Puṣya election in first watch; not winter timestamp.",
+      "sha256": "8e9e6bb7ea98394164f84496d08b750f296a4c1fec26b0b81e3f1dfeb5a6e474"
+    },
+    {
+      "fact_id": "SF86",
+      "witness": "AN_SAT",
+      "collection": "an-2",
+      "native_ref": "2.4.8@1:8",
+      "clue": "winter",
+      "event": "pilgrimage",
+      "characters": "rama_dasharathi",
+      "status": "ritual",
+      "original_sanskrit": "न योगयोगं न च लग्नलग्नं न तारकाचंद्रबलं गुरोश्च । योगिन्य राहुर्न तदैव काले सर्वाणि कार्याणि करोति पुष्यः",
+      "interpretation": "Puṣya praise against yoga/lagna/tārā/candra/guru/Rāhu factors; difficult OCR, no simultaneous planet positions.",
+      "sha256": "70bf8bdd23752f14b23707b500a03220fe944bf825cacb2cc4f322e476ed7a3f"
+    },
+    {
+      "fact_id": "SF87",
+      "witness": "AN_PR",
+      "collection": "pr-21-40",
+      "native_ref": "23.6",
+      "clue": "winter",
+      "event": "pilgrimage",
+      "characters": "rama_dasharathi",
+      "status": "election",
+      "original_sanskrit": "rāma rājīvapatrākṣa muhūrtastvadya vartate | pūrvayāme mahānchreṣṭhaḥ puṣyanakṣatramaṃḍitaḥ",
+      "interpretation": "Puṣya election in first watch; not winter timestamp.",
+      "sha256": "77aab91262de176e1ba01b93d90cb4a1e5dd52e2bb1800b64b379495de945ccb"
+    },
+    {
+      "fact_id": "SF88",
+      "witness": "AN_PR",
+      "collection": "pr-21-40",
+      "native_ref": "23.8",
+      "clue": "winter",
+      "event": "pilgrimage",
+      "characters": "rama_dasharathi",
+      "status": "ritual",
+      "original_sanskrit": "na yogayogaṃ na ca lagnalagnaṃ na tārakācaṃdrabalaṃ gurośca yoginya rāhurna tadaiva kāle sarvāṇi kāryāṇi karoti puṣyaḥ",
+      "interpretation": "Puṣya praise against yoga/lagna/tārā/candra/guru/Rāhu factors; difficult OCR, no simultaneous planet positions.",
+      "sha256": "29d927497477913dccac1e6006627b420c0ea93efcf63cce5418250422d67ffa"
+    },
+    {
+      "fact_id": "SF89",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.13.180@1:179",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "अगस्ति रुवाच सुधापानादयं राहुः दैत्योऽभूत् अमरः स्वयम् । ग्रहो‍ऽष्टमोऽभवत्सोऽपि यदाऽवांछदघं सुरान्‍",
+      "interpretation": "Agastya explicitly speaks of Rāhu as eighth graha, not physical node geometry.",
+      "sha256": "017b85219ede6e68a5eeb084715581a9806a8919cb6ab44b2e19656d7f1c2133"
+    },
+    {
+      "fact_id": "SF90",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.13.181@1:180",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "पीडां कर्तुं तदा देवाः सूर्यं सोमं ददुस्तु वै । ज्ञात्वा धर्मैर्जनाः सर्वे निजकर्मादिहेतवे",
+      "interpretation": "Sun and Soma assigned to Rāhu by gods; doctrine.",
+      "sha256": "111bff83cb43fc8afb0524ff8e14f2f23d45b1b26f57c122ac9a6d172c471c8e"
+    },
+    {
+      "fact_id": "SF91",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.13.182@1:181",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "ritual",
+      "original_sanskrit": "मोचयिष्यन्ति राहोश्च शशिनं भास्करं प्रति । यदा यदा भवत्यत्रोपरागो जगतीतले",
+      "interpretation": "Uparāga and release from Rāhu; no measured times/angles.",
+      "sha256": "ad5b7f01bcc8d0f999f24a16f7d472b9a18a2660194d5da3628fdf10954e0c4f"
+    },
+    {
+      "fact_id": "SF92",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.13.183@1:182",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "ritual",
+      "original_sanskrit": "तदा तदा जना धर्मैः निर्निजमत्यर्थमादरात् । तोषयित्वा सदा राहुं तौ तस्मान्मोचयंति हि",
+      "interpretation": "Release through ritual propitiation; not observed contact durations.",
+      "sha256": "6c29b3945f501e09a31cbf9aa96a90c637518defed2f1e50e81d612997d6cd33"
+    },
+    {
+      "fact_id": "SF93",
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "native_ref": "1.13.184@1:183",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "एतत्सर्वं मया प्रोक्तं अपरागस्य कारणम् । जन्म कर्म वरादानं मारुतेश्चापि विस्तरात्",
+      "interpretation": "Etiological explanation of uparāga alongside Hanumān birth/deeds; OCR aparāga/uparāga variant; no numeric geometry.",
+      "sha256": "39b55c411d2b3f30f968e3bbadf5fc8d9d3c9ec2d4adf52a1ed7b3ee235fdab3"
+    },
+    {
+      "fact_id": "SF94",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "18.180",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "agastiruvāca sudhāpānādayaṃ rāhurdaityo'bhūdamaraḥ svayam | graho'ṣṭamo'bhavatso'pi yadā'trāṃchadaghaṃ surān",
+      "interpretation": "Agastya explicitly speaks of Rāhu as eighth graha, not physical node geometry.",
+      "sha256": "b1f8ad86044479dfeb395edd6ac6e6643157ced23a4945e6e780956adfe3a160"
+    },
+    {
+      "fact_id": "SF95",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "18.181",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "pīḍāṃ kartuṃ tadā devāḥ sūryaṃ somaṃ dadustu vai | jñātvā dharmairjanāḥ sarve nijakarmādihetave",
+      "interpretation": "Sun and Soma assigned to Rāhu by gods; doctrine.",
+      "sha256": "d4f6ee93a60c51b74dcb5c7fbb06ab1dab4a9fc3287dc25a8c933fffaddc8efc"
+    },
+    {
+      "fact_id": "SF96",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "18.182",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "ritual",
+      "original_sanskrit": "mocayiṣyanti rāhośca śaśinaṃ bhāskaraṃ prati | yadā yadā bhavatyatroparāgo jagatītale",
+      "interpretation": "Uparāga and release from Rāhu; no measured times/angles.",
+      "sha256": "f7beefa2bd7d32ffcb5d0497d02bdfe8b15e7de93b9c293819c9e34011bbd0d1"
+    },
+    {
+      "fact_id": "SF97",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "18.183",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "ritual",
+      "original_sanskrit": "tadā tadā janā dharmairnijamatyarthamādarāt toṣayitvā sadā rāhuṃ tau tasmānmocayanti hi",
+      "interpretation": "Release through ritual propitiation; not observed contact durations.",
+      "sha256": "fa547cd8c595faed151d4a64bcc05bc6aec26e1bbbd40bd3e4630196b3a67db4"
+    },
+    {
+      "fact_id": "SF98",
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "native_ref": "18.184",
+      "clue": "contact",
+      "event": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "status": "narrative",
+      "original_sanskrit": "etatsarvaṃ mayā proktamuparāgasya kāraṇam | janma karma varadānaṃ māruteścāpi vistarāt",
+      "interpretation": "Etiological explanation of uparāga alongside Hanumān birth/deeds; OCR aparāga/uparāga variant; no numeric geometry.",
+      "sha256": "059c5558a5b3e0d3cef044615e31972b7c447ad7ff653915c4c4d3cb4d928932"
+    },
+    {
+      "fact_id": "SF99",
+      "witness": "AN_MAN_PR",
+      "collection": "pr-manohara",
+      "native_ref": "113.10",
+      "clue": "pole",
+      "event": "vasu_invocation",
+      "characters": "dhruva_vasu",
+      "status": "ritual",
+      "original_sanskrit": "vāyusomamadhye bhadre 'niveśanīsaṃgamanīvasūnāṃ0' dhruvaṃ adhvaraṃ soma apaḥ anilaṃ analaṃ pratyūṣaṃ prabhāsamityaṣṭavasūnāvāhayāmi",
+      "interpretation": "Dhruva invoked among eight Vasus; not polar star or epoch.",
+      "sha256": "e7b4d6157f322f423b7ab7d05b49b47e081bfa2c78c4edb0e3de0311b10abdcf"
+    }
+  ],
+  "reviewed": 99,
+  "facts": 382,
+  "scenarios": [
+    {
+      "witness": "VAL_CE",
+      "ref": "3.15.12–14",
+      "moon_interval": [
+        "280/3",
+        "320/3"
+      ],
+      "exact_opposition": [
+        "820/3",
+        "860/3"
+      ],
+      "exact_stars": [
+        "Uttara Āṣāḍhā",
+        "Śravaṇa"
+      ],
+      "purnima_interval": [
+        "820/3",
+        "896/3"
+      ],
+      "purnima_stars": [
+        "Uttara Āṣāḍhā",
+        "Śravaṇa",
+        "Dhaniṣṭhā"
+      ],
+      "sun_sign": "Makara (conditional)",
+      "caveat": "Only if Moon really occupies Puṣya and the phase reference is the same event. Root does not establish either equivalence. Neither exact opposition nor adopted tithi grid is an observation. No physical zero or obliquity."
+    },
+    {
+      "witness": "VAL_REC",
+      "ref": "3.16.12–14",
+      "moon_interval": [
+        "280/3",
+        "320/3"
+      ],
+      "exact_opposition": [
+        "820/3",
+        "860/3"
+      ],
+      "exact_stars": [
+        "Uttara Āṣāḍhā",
+        "Śravaṇa"
+      ],
+      "purnima_interval": [
+        "820/3",
+        "896/3"
+      ],
+      "purnima_stars": [
+        "Uttara Āṣāḍhā",
+        "Śravaṇa",
+        "Dhaniṣṭhā"
+      ],
+      "sun_sign": "Makara (conditional)",
+      "caveat": "Only if Moon really occupies Puṣya and the phase reference is the same event. Root does not establish either equivalence. Neither exact opposition nor adopted tithi grid is an observation. No physical zero or obliquity."
+    }
+  ],
+  "charts": [
+    {
+      "witness": "Vālmīki CE",
+      "pole": "Other southern Saptarṣi and Triśaṅku outside vaiśvānarapatha; march dhruvaṃ ambiguous",
+      "agastya": "Human sage marks south; Vindhya narrative",
+      "winter": "Hemanta + Puṣyanītā + winter full-Moon description; conditional solar envelope only",
+      "contact": "Mercury/Rohiṇī and Mars/Viśākhā; Dhūmaketu/Mūla association; no measured occultation"
+    },
+    {
+      "witness": "Vālmīki received",
+      "pole": "Same textual categories independently; truncated inverted-Triśaṅku pāda; no exact position",
+      "agastya": "South traversed by sage; Vindhya does not grow",
+      "winter": "Independent 3.16.12–14 conditional envelope only",
+      "contact": "Received full battle supplement supports independent associations; no measured disk overlap"
+    },
+    {
+      "witness": "Adhyātma",
+      "pole": "Named human sages and Saptarṣi assembly only in reviewed passage",
+      "agastya": "Hermitage and visiting teacher; noon/next morning not elevation",
+      "winter": "Rain→autumn; no authenticated Hemanta–Puṣya pair",
+      "contact": "Rāhu–Moon simile; no measured occultation"
+    },
+    {
+      "witness": "Ānanda Sāra (SAT / OCR)",
+      "pole": "Dhruvatva theological; Triśaṅku genealogy",
+      "agastya": "Vindhya blocked Sun restored; southward human journey",
+      "winter": "Separate Puṣya election and Hemanta bathing, not co-event",
+      "contact": "Agastya explains uparāga, Rāhu eighth graha; no angular contacts"
+    },
+    {
+      "witness": "Ānanda Manohara (9, 12 retained separately)",
+      "pole": "Dhruva as Vasu in ritual; no star altitude",
+      "agastya": "Ritual ṛṣi, not astronomical observation",
+      "winter": "No winter Puṣya co-event validated",
+      "contact": "No timed occultation established"
+    }
+  ]
+}

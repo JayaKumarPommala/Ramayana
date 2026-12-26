@@ -59,3 +59,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.23 — celestial-frame source audit
 `outer_layer_celestial_frame.py` creates 60 new reviewed source rows CF01–CF60, exact original Sanskrit/hash TSV, filtered candidate gzip and JSON identifiability audit. 39 collections, 63,704 units screened, 57 deliberately narrow lexical hits; adjacent context reviewed, not exhaustive manual corpus or apparatus examination. 283 event facts, 50 natal records unchanged. No measured numerical frame equations; no year, constants or commentaries. Rerunning replaces only the CF rows.
+
+### v1.24 — four-clue audit
+`outer_layer_four_clues.py`, TSV, candidate gzip and JSON results: 519 lexical hits across 63,704 display units, 99 source-specific adjudications SF01–SF99 (includes re-review); 382 event facts, 50 natal unchanged. Two independently labelled conditional Puṣya/full-Moon interval calculations. Source role distinctions and unresolved lexical ambiguity included; no rates, year, constants or physical stellar identity fitted. Script reruns idempotently for SF rows.
