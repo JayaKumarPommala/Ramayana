@@ -1,8 +1,8 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.10 • 26 December 2026  
+**Version:** 1.11 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
-**Frozen rule (v1.10):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance.  
+**Frozen rule (v1.11):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1).  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
 **Version 1.1 update:** Original Sanskrit commentary checks and an explicit same-treatise chronological synthesis in Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta* are recorded in §11. The synthesis is stronger than merely combining unrelated Purāṇas, but is not an explicit assertion in Vālmīki’s epic or in a verified direct commentary on it.
@@ -1508,3 +1508,106 @@ Vālmīki CE 1.17.6–10 does not contain the received natal chart; no projectio
 2. Determine whether rise clause denotes literal horizon rising or another sense purely from Ānanda's other Sanskrit usages, not from other Rāmāyaṇas. Do not assign a degree or rāśi to Guru/Candra.
 3. Identify the five grahas only if Ānanda explicitly names the members or provides an unambiguous own-ucca rule; similarly for each other work separately. No solved physical chart and no year calculation.
 4. Prior all-corpus manual review and recension completeness remain open; this is a targeted three-locus original-Sanskrit reconciliation.
+
+
+## 21. Gurugaurāṃśvoḥ manuscript triage, source-local exaltation retest, and chart-output freeze (v1.11)
+
+**Scope (26 December 2026):** Sanskrit mūla only; no commentary, imported exaltation table, astronomical constants, ephemeris or birth-year search. Existing independent work-level rule (§20.1) remains normative. This pass is a targeted witness and index audit, not a complete manual collation of all surviving manuscripts.
+
+### 21.1 FROZEN — chart delivery after every new finding
+
+Whenever new natal evidence is found, present the updated independent birth charts for Vālmīki, Adhyātma and Ānanda in the response and append/update the corresponding chart records in this ledger. Even where a finding changes only the confidence, calendar convention or wording, show the relevant change and the other two charts unchanged. Each chart must retain its source locus, witness, explicit sign, nakṣatra, lagna, time, five-ucca count, named membership status and unknown fields. Distinguish direct statements, grammatical hypotheses and missing values. Never move a graha or calendar clue from one work to another. Vālmīki received and CE main text remain separate within the Vālmīki record; Ānanda's three internal loci retain separate provenance. No year selection or astronomical extrapolation. A sign diagram may show only the signs explicitly stated; do not infer Moon or Guru in Cancer from a rising clause, or a particular nakṣatra pāda. Unknown is not empty sky.
+
+### 21.2 Manuscript inspection: what is and is not authenticated
+
+| Witness | Actual new inspection | Result |
+|---|---|---|
+| British Library EAP729/1/2/137, Chinmaya International Foundation PM0104 | Opened digitized viewer; inspected images 1 and 141, magnified last image. Image 141 colophon visibly includes “श्रीमदानंदरामायणे”, “सारकांड”, “कांड प्रथमः”. Image 1 opens mid-text with numbered verses, not a title leaf. | Physical witness is localized to Sārakāṇḍa at its ending; cannot establish Manohara 9.97. Sāra 2.4 folio not located in this inspection. |
+| British Library EAP729/1/2/138, PM0105, śaka 1786 (1864 CE manuscript date) | Opened viewer; inspected images 19–20, magnified final short colophon. | Closing note apparently indicates another kāṇḍa ending (reading of kāṇḍa name not securely established here). No Manohara 9.97 located. Date is a copy date, not a natal date. |
+| Nepal NAK 4/995, NGMPP reel A 357/5 (related A 357/4) | Descriptive catalogue identifies Manoharakāṇḍa in part D among the contents, 289 folios, damaged/incomplete manuscript. | **Highest-value targeted manuscript lead.** Catalogue is not a reading of the verse; relevant image/folio not accessed. |
+| Cīladakere Sūryanārāyaṇaśāstrī 1947 printed edition | Pramāṇa lists 620 passages, partly digitised, with OCR-based nonstandard numbered items. | Independent print lead, not a manuscript. Target 9.97 not localized in available indexed portions. |
+
+Sources: [EAP729/1/2/137](https://eap.bl.uk/archive-file/EAP729-1-2-137), [image 141 viewer](https://eap.bl.uk/archive-file/EAP729-1-2-137#?open=true&cv=140), [EAP729/1/2/138](https://eap.bl.uk/archive-file/EAP729-1-2-138), [image 20 viewer](https://eap.bl.uk/archive-file/EAP729-1-2-138#?open=true&cv=19), [NGMCP A 357/5 catalogue](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html), [1947 edition catalogue](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda*suryanarayanasastri1947). These archival witnesses are not asserted to agree on Manohara 9.97. No manuscript authentication of that compound has been completed.
+
+### 21.3 Gurugaurāṃśvoḥ: collation and grammatical resolution (provisional)
+
+Re-opened the parent chapter of Pramāṇa (flattened chapter 118), so its precise OCR reading is now independently retrievable in the current audit, rather than merely inherited from §20. [Pramāṇa 118.96–98](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118); [SarvaKosh p.683](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/683); [physical printed page 667](https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg).
+
+| Witness | First pāda of Manohara 9.97 | Status |
+|---|---|---|
+| Archive scan, visual reading carried from §20 | उदये गुरुगौरांश्वोः (udaye gurugaurāṃśvoḥ) | Favored provisional printed reading; not verified from handwritten manuscript |
+| SarvaKosh OCR, re-read | उद्गते गुरुगौरांशोः (udgate gurugaurāṃśoḥ) | OCR divergence, not independent manuscript |
+| Pramāṇa OCR 118.97, re-read | udaye gurugaurāṃgyoḥ | OCR divergence; no silent correction |
+
+On the favored reading, *udaye* is locative singular of *udaya* (rising/appearance), and *guru-gaurāṃśvoḥ* is parsable as genitive dual of a coordinative compound Guru + gaurāṃśu (white/bright-rayed one; u-stem genitive dual -voḥ). It means provisionally “at the rising of Guru and the white-rayed one.” The locative noun and dual genitive construction are regular; *udaye* is independently present in the second OCR witness. The SarvaKosh form lacks the expected -v- in that grammatical reading. Genitive dual of a u-stem makes **-āṃśvoḥ** a plausible correction, not a proof of glyph identity. Both udaye/gurugaurāṃśvoḥ and udgate/gurugaurāṃśoḥ can scan as eight syllables, so syllable count alone cannot choose between them. The putative dual does not by etymology alone prove that the white-rayed figure is Moon; context makes that plausible, not certain. In the available Ānanda Pramāṇa/Satsangdhara derived concordances the only recorded gaurāṃ- stem is 118.97 itself; this is not a comprehensive synonym or manuscript search and does not prove uniqueness in the work. No source-local independent identification of gaurāṃśu was established in this pass.
+
+The next clauses are independent locative constructions: *svoccasthe grahapañcake* (five grahas in own ucca), *meṣe pūṣaṇi saṃprāpte* (Pūṣan in Meṣa), *lagne karkaṭakāhvaye* (lagna called Karkaṭaka). Neither the candidate rising pair nor Pūṣan is syntactically enumerated as part of the five. No exact horizon, same degree, conjunction, sign or ucca status of Guru/gaurāṃśu follows. No parallel borrowed from Vālmīki or external texts. **Grammatical candidate advanced; actual manuscript reading and white-rayed identity OPEN.**
+
+### 21.4 New Ānanda-only calendar lead: pūrṇimānta
+
+In the same Pramāṇa chapter 118, immediately preceding the worship calendar, 118.6 includes *paurṇimāṃtāḥ smṛtāścātra māsāḥ sarvatra bho dvija* (OCR). It explicitly describes months as full-moon-ending (*paurṇimānta*) in this local discourse; the same chapter's 118.3–5 discusses worship from Māgha and through Madhu/Caitra. [Chapter 118, vv.3–6](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118). This is a new **source-local calendar clue**, provisional at e-text/OCR level. It concerns the chapter's ritual calendar, not a direct natal assertion of a month-naming system throughout all kalpas or all Ānanda editions. Printed and manuscript verification remains pending. No transfer to Vālmīki or Adhyātma; no angular or epoch calculation. Within Ānanda retain the natal Caitra bright Navamī as directly stated independently of this contextual calendar lead.
+
+### 21.5 Exaltation membership audit by independent witness
+
+Re-read branch's derived source-local TSVs and filtered all exact category matches `ucca=` (including ordinary height, nīca, tuṅga and substring errors) with `graha=`, `lagna=`, `rasi=` or individual planet-name categories. Counts below are index hits, not claims that all are astronomical. Source manifest and corpus coverage §18 apply. The index is not a manuscript and cannot establish completeness or absence outside the supplied text. No external horā system used.
+
+| Source index | ucca-category rows | ucca + graha rows | Natal candidates |
+|---|---:|---:|---|
+| Vālmīki CE | 72 | 0 | None in main text |
+| Vālmīki received including supplements | 61 | 1 | Bāla 1.18.9 |
+| Adhyātma | 4 | 1 | Bāla 1.3.14 |
+| Ānanda Satsangdhara incl. supplement | 14 | 0 | No five-ucca locus in supplied portions |
+| Ānanda Pramāṇa incl. supplements | 42 | 2 | Flattened 118.97 and 121.4 = Manohara 9.97, 12.4 |
+| Total (technical sum only, never pooled evidence) | 193 | 4 | Four already-known clauses |
+
+**Vālmīki:** Re-opened CE GRETIL: R_4,041.037 uses *śiloccaya* (mountain) with Sun motion; R_5,004.005 compares Moon to a mountain with high peaks; R_5,033.044 *śiloccaya* is mountain in a simile, and the index's ravi hit is substring in *pravicālyate*. These cannot provide planetary exaltation membership. Remaining received index candidate references: 5.56.10, 6.18.5, 6.18.21, 6.52.12, 6.59.145, 6.71.23, 6.79.5, 6.98.8, 6.98.20 and 7.42.2 (non-natal lexical leads, not all individually re-collated in this pass). Only 1.18.9 has the five-graha count and explicit rising pair in the received index. In that clause *svocca-saṃstheṣu pañcasu graheṣu* lacks names. Karkaṭa lagna and Guru/Indu clauses are separate. No individual planet is identified as one of the five. [GRETIL CE](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm); [received 1.18.9](https://heritage.iitk.ac.in/VRAM/1.18.9).
+
+**Adhyātma:** Re-opened Bāla 1.3.14–15 Sanskrit; *uccasthe grahapañcake* does not enumerate; *meṣaṃ pūṣaṇi samprāpte* separately gives Sun in Meṣa. The lexical Venus category in 1.3.14 is *sita* describing the bright pakṣa, not Śukra. Re-opened 6.3.2: *uccair uvāca* means Vibhīṣaṇa speaks aloud; the jīva category in the alternate data is not an exaltation predicate. No second natal membership statement. [Bāla 1.3](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html); [Yuddha 6.3](https://sanskritdocuments.org/doc_raama/adhyaatmaRamyuddha.html).
+
+**Ānanda:** Re-opened Pramāṇa 13.119 (ordinary Sun travel restored after Vindhya narrative, not natal ucca), 85.48 (river names Tuṅgabhadrā, Candrabhāgā etc.), 91.31 and 91.34 (loud laughter/throne), and 118.97. These apparent planet/ucca co-occurrences are non-natal or lexical false positives. [13](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.13), [85](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.85), [91](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.91), [118](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118), [Manohara 12.4–5 print](https://archive.org/download/srimad-ananda-ramayana/page/n700.jpg). Sāra 2.4 provides no ucca count, only internal reconciliation under §20. Manohara 9.97 and 12.4 state count but no enumerated identities. No proof Pūṣan, Guru or gaurāṃśu belongs to the five; no assumption that the five are the same across works. **Result: exact membership 0/5 individually authenticated per work**, not that zero planets were exalted.
+
+### 21.6 Independent chart snapshots — after this finding
+
+**Vālmīki received (BC01), Bāla 1.18.8–10; Ayodhyā 2.15.3 corroborates lagna.**
+
+| Natal field | Value |
+|---|---|
+| Māsa, pakṣa, tithi | Caitra; not specified; Navamī |
+| Nakṣatra | Aditi-devatā (Punarvasu); pāda unknown |
+| Lagna/time | Karkaṭa; time not specified |
+| Sun | Rāśi unknown |
+| Moon | Rising with Guru/Indu clause; actual rāśi unknown |
+| Jupiter | Rising with Moon; actual rāśi unknown |
+| Mars, Mercury, Venus, Saturn, Rāhu, Ketu | Unknown individually |
+| Ucca | Five own-ucca; 0/5 named |
+
+Vālmīki CE main text 1.17.6–10: chart absent, no carryover. No changed field in this pass.
+
+**Adhyātma (BC02), Bāla 1.3.14–15.**
+
+| Natal field | Value |
+|---|---|
+| Māsa, pakṣa, tithi | Madhu; sita; Navamī |
+| Nakṣatra | Punarvasu; pāda unknown |
+| Lagna/time | Karkaṭa suggested (no explicit lagna noun); unknown time |
+| Sun | Meṣa; individual ucca membership unknown |
+| Moon, Jupiter, Mars, Mercury, Venus, Saturn, Rāhu, Ketu | Unknown individually; no rising pair stated |
+| Ucca | Five elevated; 0/5 named |
+
+No changed field in this pass.
+
+**Ānanda (A-W, internal reconciliation only), Sāra 2.4, Manohara 9.96–98, 12.4–5.**
+
+| Natal field | Value |
+|---|---|
+| Māsa, pakṣa, tithi | Caitra; sita/prākpakṣa; Navamī |
+| Month convention | NEW contextual lead: pūrṇimānta at flattened 118.6, OCR, ritual-calendar context, not a natal assertion |
+| Nakṣatra | Punarvasu; pāda unknown |
+| Lagna/time | Karkaṭaka; madhyāhna |
+| Sun | Meṣa, no membership attached |
+| Moon | Punarvasu birth-star association; possible gaurāṃśu (unverified); rāśi unknown |
+| Jupiter | Candidate rising clause, grammatical support for dual, manuscript not yet checked; rāśi unknown |
+| Mars, Mercury, Venus, Saturn, Rāhu, Ketu | Unknown individually |
+| Ucca | Five own-ucca (9.97), procca (12.4); 0/5 named |
+
+**Changes:** Pramāṇa OCR 118.97 successfully re-retrieved; grammatical dual analysis; two archival witnesses visually triaged; new Ānanda-local contextual calendar clue. No new sign or exaltation member established. Exact degrees remain unknown for all three works. Next priority: obtain NAK 4/995 A 357/5 Manoharakāṇḍa folio containing 9.96–98, collate glyphs in high resolution against print witnesses, independently authenticate 118.6 in the print, and continue remaining semantic candidates without a birth-year search.
