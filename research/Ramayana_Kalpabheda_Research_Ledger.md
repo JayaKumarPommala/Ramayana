@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.4 • 26 December 2026  
+**Version:** 1.5 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
@@ -11,6 +11,8 @@
 **Version 1.3 update:** §13 supersedes any unconditional application of the received Sūrya Siddhānta ephemeris or stellar grid to the 24th Tretā. Mūla-only audit of lunar month naming, Navamī, Punarvasu Yogatārā and kālabheda; exact natal positions and obliquity remain unknown. No commentary used as evidence in this pass and no constants changed.
 
 **Version 1.4 update:** §14 audits five exalted Grahas from Sanskrit mūla only, distinguishes the explicit solar Meṣa claim in Adhyātma Rāmāyaṇa from Vālmīki’s unenumerated five, and registers received horā tables as comparative witnesses rather than ancient natal constraints. No birth date selected.
+
+**Version 1.5 update:** §15 adds two Ānanda Rāmāyaṇa natal passages, individual Purāṇic witnesses, Horāsāra, Vṛddhayavanajātaka and a demonstrable difference in the received Rāhu exaltation scheme. Damaged numerical readings remain unresolved, and no comparative system is assigned to Rāma. No birth-year calculation.
 
 ## 1. Findings and evidence rules
 
@@ -829,3 +831,116 @@ Represent five exalted Grahas as an unassigned constraint, rather than hard-codi
 - The four inspected horā tables agree, but cannot establish their applicability to the 24th Tretā. They are registered as comparative text data, not solver input.
 - Texts not presently authenticated for this specific question include Vṛddhayavana, Horāsāra, remaining Purāṇic/Ānanda Rāmāyaṇa birth passages, manuscript variants of Yavanajātaka and the CE apparatus. No exhaustive negative finding asserted.
 - Maintain unknown ancient coordinate mapping, Earth obliquity and planetary periods. No date/epoch fitting, no ephemerides, no changes to constants, no invented graha values.
+
+## 15. Ānanda Rāmāyaṇa, Purāṇas, Vṛddhayavana and Horāsāra — mūla-only follow-up (v1.5)
+
+### 15.1 Fixed boundaries
+
+Only Sanskrit root text is evidence in this pass. Sanskrit quotations are ancient textual material; glosses are our own analysis, not commentary or modern translations. Digital transcriptions and typeset readings are not manuscript-certified. Do not merge Rāma accounts merely because they share names. No birth year, ephemeris, SS extrapolation, planetary revolution adjustment, obliquity or assumed sidereal zero. Grade A is a located Sanskrit reading, not proof that the account is an independent observation. Textual uncertainties are stored separately from astronomical unknowns.
+
+### 15.2 Ānanda Rāmāyaṇa: two distinct loci
+
+**EX10 — Sārakāṇḍa 2.4–7.** The primary birth narrative contains the clause *atha viṣṇuḥ caitramāsi navamyāṃ madhage ravau* (digital spelling). [Sanskrit full sarga, Satsangdhara](https://satsangdhara.net/anand/anand-01-02.htm). Verse 4 places the manifestation in Kauśalyā's maternity chamber; vv. 5–7 describe the child form and the three brothers. The solar expression points to the Sun at mid-course (compare the explicit midday in EX11); the spelling *madhage* requires print collation before emending. No named zodiacal solar longitude or five-Graha count in these birth verses. Here Sumitrā has Lakṣmaṇa and Kaikeyī has the twins Bharata and Śatrughna (vv. 6–10); that differs from Vālmīki's received maternal assignment (Sumitrā has two). Keep this narrative separately, not as a proof that all constraints describe the same manifestation.
+
+**EX11 — Manoharakāṇḍa, Uttara-ardha, sarga 12.4–5 (heading/printed numbering in the searchable Rāmteja Pāṇḍeya edition; exact collation required).**
+
+> चैत्रे मासि सिते पक्षे नवम्यां परमे दिने ।
+> पुनर्वस्वर्क्षसंयुक्त प्रोच्चस्थे ग्रहपंचके ॥ ४ ॥
+> मध्याह्ने प्रकटो जातः श्रीरामो राजसद्मनि ।
+
+[Root Sanskrit extract, BharatKosha](https://bharatkosha.org/hi/granth/ananda-ramayana-hindi/adhyay/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83-%E0%A5%AF-2). The same searchable edition gives alternative OCR *पुनर्वस्वृक्षसंयुक्त*; preserve as a transcription variant, not a new nakṣatra. Page labels and OCR are irregular; the printed heading on the quoted passage is sarga 12, but the surrounding site navigation is not a reliable locator. Only the numbered mūla lines are used, not its Hindi commentary. The context is a description of the observance and significance of Rāma's birth, not a second independent astronomical measurement.
+
+Explicit: Caitra, bright fortnight, Navamī, Punarvasu, five elevated Grahas, **madhyāhna** (midday), royal residence. No individual five names, Sun-in-Meṣa statement, Cancer Lagna, or Jupiter–Moon relationship in vv. 4–5. The expression *proccasthe grahapañcake* retains a count, not a degree table. Midday is a new source-specific temporal clue; it does not yield a clock time/ascendant or establish identical skies between Kalpas.
+
+| Feature | Vālmīki transmitted EX01 | Adhyātma EX03 | Ānanda Sāra EX10 | Ānanda Manohara EX11 |
+|---|---|---|---|---|
+| Month | Caitra | Madhu | Caitra | Caitra |
+| Bright fortnight explicit | No | Yes | No | Yes |
+| Navamī | Yes | Yes | Yes | Yes |
+| Punarvasu | By deity | Named | Not stated | Named |
+| Five elevated grahas | Yes | Yes | Not stated | Yes |
+| Five identities | Unknown | Unknown | Unknown | Unknown |
+| Solar Meṣa | Not stated | Stated | Not stated | Not stated |
+| Karkaṭa Lagna | Stated | Karkaṭa (no *lagna* word in EX03) | Not stated | Not stated |
+| Jupiter–Moon | Together, rising | Not stated | Not stated | Not stated |
+| Midday | Not stated directly | Not stated in EX03 | Mid-course Sun, spelling uncertain | Explicit |
+
+### 15.3 Purāṇic narrative check — individual loci
+
+| ID | Original Sanskrit locus | Result within inspected birth passage | Evidence |
+|---|---|---|---|
+| EX12 | Agni Purāṇa 5.2–7 | Vaivasvata lineage; Rāma from Daśaratha/Kauśalyā. No list of five, no natal exaltation or named natal Nakṣatra in the inspected birth summary. *rājño daśarathādrāmaḥ kauśalyāyāṃ babhūva ha* (5.4). Corrected locus: chapter 5, not 10 (Yuddhakāṇḍa). | [Sanskrit](https://indike.org/pramana/in.purana.agni.5); [parallel](https://www.wisdomlib.org/hinduism/book/agni-purana-sanskrit/d/doc1226834.html) |
+| EX13 | Bhāgavata Purāṇa 9.10.1–3 | Daśaratha's four sons by manifestation of Hari: *aṃśāṃśena caturdhāgāt putratvam*. No five-Graha list or zodiacal natal placement in these verses. | [Sanskrit](https://indike.org/pramana/in.purana.bhagavata.9.10) |
+| EX14 | Viṣṇu Purāṇa 4.4, digital locus 4.4.49 | Solar lineage, Daśaratha and four manifestations; no five-Graha list or birth zodiac in the inspected prose. | [Sanskrit](https://nithinpalal.com/granthalaya/purana/vishnu/4-4); [GRETIL text](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/visnup_u.htm) |
+| EX15 | Padma Purāṇa 5.116.36–45 | Rechecked birth prose in former-Kalpa account: no natal positions or five count; 43 assigns sons to four distinct mothers. Electional solar-nakṣatra discussion at 78–79 is for wedding, not birth. | [Sanskrit](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html) |
+| EX16 | Vāyu, Brahmāṇḍa, Skanda, Matsya and Harivaṃśa | Previously authenticated ordinal/avatāra passages (§2) are chronology evidence, not a named five-Graha chart. Do not infer exaltation from them. Additional natal/māhātmya loci outside those passages remain pending. | See C01–C06 and K registers |
+
+These are bounded negative findings, not a claim about the whole Purāṇic corpus. Direct Sanskrit of remaining Skanda/Padma festival and pilgrimage chapters and other Purāṇic recensions needs locating. Digest citations to an unidentified Purāṇa are not counted as that Purāṇa's text.
+
+**EX17 — Supplementary non-Purāṇic root witness: Agastya Saṃhitā (Rāmopāsanā/Pāñcarātra), ch. 26, vv. 2–4, printed p. 189 (scan page 250).** The Sanskrit verse 4 begins *uccasthe grahapañcake suragurau sendau navamyāṃ tithau / lagne karkaṭake punarvasuyute meṣaṃ gate pūṣaṇi*. [Printed mūla passage](https://sarvakosh.com/hi/granth/agastya-samhita-ramopasana-hindi/250); [root-text transcription within chapter 26](https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/agastya-saMhitA/hi_bhavanAtha-jhA/). Read only numbered Sanskrit, not commentary. Verse 4 repeats five elevated, Jupiter with Moon, Navamī, Karkaṭa Lagna, Punarvasu and Sun in Meṣa. Verse 2–3 also gives Caitra; numbering/readings need collation. Five not enumerated. Do not classify this as a Mahāpurāṇa or treat parallel wording (including comparable Campū Rāmāyaṇa) as proof of separate observations. No application of these coordinates to Vālmīki beyond its own stated facts.
+
+### 15.4 Horāsāra — explicit seven-Graha table and meaningful degree distinction
+
+**EX18 — Pṛthuyaśas, Horāsāra 2.3–6, Grahalakṣaṇa (Pṛthuyaśas).** [Sanskrit root, Central Sanskrit University Lucknow](https://www.csu-lucknow.edu.in/e-books/horasar/p3.html); [parallel Sanskrit transcription](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/eb_horAsAraH/).
+
+> अर्कादीनामुच्चाः क्रियवृषमृगयुवतिकर्किमीनतुलाः ।
+> दशशिख्यष्टाविंशतितिथिशरनक्षत्रविंशतिभिरंशैः ॥ ३ ॥
+
+Verse 4 expressly labels these *atyuccarāśibhāgāḥ*, with fall in the seventh sign at the corresponding degree. Decode the number words individually (Sun-first order): daśa 10, śikhi 3, aṣṭāviṃśati 28, tithi 15, śara 5, nakṣatra 27, viṃśati 20. The signs independently decode to Meṣa, Vṛṣabha, Makara, Kanyā, Karkaṭa, Mīna, Tulā. All seven agree with EX04–08; this is a fifth comparative horā table, not proof of its ancient applicability.
+
+**Distinct degree classificatory scheme in the same mūla (2.5–6)**: *kanyāyām uccāṃśād budhasya paratas trikoṇasaṃjñaṃ ca*; *uccaṃ bhāgatr itayaṃ vṛṣa indos tu trikoṇam apare 'ṃśāḥ* (word segmentation: bhāgatr itayaṃ = bhāgatritayaṃ). Verse 5 places Mercury's mūlatrikoṇa beyond its exaltation degree, own field beyond twenty; 2.6 specifies first three degrees of Taurus as Moon's ucca, remainder as mūlatrikoṇa. This distinguishes peak degree and a narrower dignity allocation from a simplistic whole-sign Boolean. It does not change the sign assignments of the seven; the precise endpoints and attained strength must be treated separately.
+
+The nine Grahas are acknowledged in other classifications (2.17 names Rāhu and Ketu); no nodal ucca is specified in 2.3–6, so do not extend the seven-table by analogy.
+
+### 15.5 Vṛddhayavanajātaka — text-critical divergence register, not a repaired chart
+
+**EX19 — Mīnarāja, Vṛddhayavanajātaka, Pūrvakhaṇḍa ch. 1, vv. 44–47.** [Devanāgarī mūla, SanskritDocuments](https://sanskritdocuments.org/doc_z_misc_sociology_astrology/vriddhayavanajataka1.html); [parallel IAST (derived from that e-text)](https://indike.org/pramana/in.astro.hora.yavana.vrddhayavanajataka.1); [Pingree edition bibliographic record, GOS vol. 1, 1976](https://identity.wellcomecollection.org/works/vcvjbwzg). The two digital presentations share a textual source, not independent manuscript evidence. The direct Sanskrit transcribed readings are visibly irregular; automated translations and harmonization against later tables are rejected.
+
+- 1.44: *ucchaṃ raverādyatamādaśāṃśaś candrasya saptāśvisamo vṛṣāś ca*. Sun tenth degree is suggested, Moon's sign Taurus explicit; number word *saptāśvi* is not the normal word for three and could encode 27 (7, 2 in the reverse-place convention). This is an apparent variant **not an authenticated Moon 27° rule**.
+- 1.45: *mṛgodgamo bhūmisutasya* (Mars, Makara); the subsequent degree wording *stṝyabhāgaḥ* is unclear. *gajāścisaṃkhyendusutasya ṣaṣṭhāj* links the uncertain numerical compound to Mercury and the sixth sign; do not silently fix it to 15 or shift it to Mars. Jupiter's *karkānti-* reading is damaged.
+- 1.46: the cross-verse sequence *syāt paṃcamo bhārgavanandanasya / mīnāt svarāścistu śanestulasya / viṃśanmitaḥ* suggests Jupiter fifth (continuing from preceding verse), Venus Pisces with a possible 27 encoded by seven/two, and Saturn Libra 20. Syntactic segmentation is tentative; Saturn's 20 is explicit. Do not output a completed Vṛddhayavana degree table from a corrupt witness.
+- 1.47: *yaḥ saptamastuṅgagṛhasya rāśiḥ* — seventh sign is nīca; confirms relationship of the two signs.
+
+| Graha | Horāsāra 2.3–4 (authenticated) | Vṛddhayavana 1.44–46 (diplomatic reading) |
+|---|---|---|
+| Sun | Meṣa 10° | First sign / 10 suggested |
+| Moon | Vṛṣabha 3° | Vṛṣabha; *saptāśvi*, 27 candidate only |
+| Mars | Makara 28° | Makara; degree unresolved |
+| Mercury | Kanyā 15° | Sixth sign; degree compound unresolved |
+| Jupiter | Karkaṭa 5° | Karkā-; fifth possibly across verse boundary |
+| Venus | Mīna 27° | Mīna; *svarāści*, uncertain |
+| Saturn | Tulā 20° | Tulā, 20 |
+
+**Conclusion:** possible older degree variants cannot yet be dismissed, but none from this damaged passage is promoted to a verified alternative. Obtain Pingree vol. I page and critical apparatus or independent manuscript image. Digital typeset PDF from the same transcription is not independent; original printed scan not located or verified during this pass.
+
+### 15.6 Purāṇic horā system — Nārada Purāṇa
+
+**EX20 — Nārada Purāṇa, Pūrvabhāga, Dvitīyapāda 1.2.55.8–10.** [Sanskrit ch. 55](https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit/d/doc1862912.html); [individual 55.8](https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit/d/doc1862920.html). This is the Purāṇa's own horoscopic material, not a Rāma natal narrative. The digital witness actually reads:
+
+> ajokṣeṇāṃganākīṭajhaṣajūkā ināditaḥ |
+> uccāni dvitrimanuyuktithīṣubhanakhāṃśakaiḥ || 8 ||
+
+Verse 9 places nīca seven signs opposite. In the Sun-first reading, *aja, ukṣa, eṇa, aṅganā, kīṭa, jhaṣa, jūka* indicate ram, bull, antelope, woman, insect/Scorpio, fish, balance. The fifth term *kīṭa* and the degree compound (*dvi-tri-manu...*) appear divergent from the received table. They could represent a variant, ambiguity in sign terminology, or damaged reading. Without an independent print or manuscript, do not resolve into a new numerical table or substitute standard figures. This passage warrants high-priority collation. It does not assign any ucca to the birth of a particular Rāma.
+
+### 15.7 Authenticated alternative: nodal ucca disagreement in original horā texts
+
+**EX21 — Bṛhat Pārāśara Horāśāstra, received 47.35.** *rāhos tu vṛṣabhaṃ ketor vṛścikaṃ tuṅgasaṃjñakam*. The second half gives Mithuna and Dhanu as the two mūlatrikoṇas in order. [Sanskrit 47.35](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-47/verse-35/). The root explicitly names Rāhu's exaltation as Taurus, Ketu's Scorpio.
+
+**EX22 — Vaidyanātha, Jātakapārijāta 1.27–29.** *kumbhas trikoṇaṃ phaṇināyakasya tuṅgaṃ nṛyugmaṃ* (1.28). [Sanskrit at Wikisource](https://sa.wikisource.org/wiki/जातकपारिजातः/राशिशिलाध्यायः); [parallel 1.28](https://vedicpupil.in/library/jataka-parijata-book-by-vaidyanatha/rashishil-ch01/28). Phaṇināyaka (Rāhu) has Aquarius as trikoṇa and the human pair, Gemini, as ucca. 1.27 similarly assigns the Moon's first three Taurus degrees to ucca, rest to mūlatrikoṇa. Verse 29 gives the usual seven signs. Ketu's exaltation is not explicitly supplied by 1.28; do not manufacture it from opposition or commentary.
+
+| Received scheme | Rāhu exaltation | Ketu exaltation | Relation to Rāma |
+|---|---|---|---|
+| BPHS 47.35 | Vṛṣabha | Vṛścika | Not assigned |
+| Jātakapārijāta 1.28 | Mithuna | Unknown in this passage | Not assigned |
+
+The Rāhu difference is a positive text-level alternative, not simply a transcription of modern astrological advice. It proves that one universal received nine-Graha table cannot be presumed. It does not demonstrate changing physical planetary orbital parameters, or authenticate which system applied to the Rāmāyaṇa. No natal Rāhu/Ketu position inferred.
+
+### 15.8 Frozen solver state and unresolved findings
+
+1. Five named grahas: **not established** in any inspected Rāmāyaṇa or Purāṇic birth passage in this pass. Group count = 5 wherever explicitly stated (EX01, EX03, EX11, EX17), individual identities = unknown.
+2. Ānanda Manohara independently supplies a *textual* midday clause, not an independent sky measurement; retain distinct Sāra account and the different maternity assignment. No transfer of EX11 to Vālmīki absent evidence of event identity.
+3. Horāsāra is a fifth received horā witness giving the seven signs and atyucca points; its restricted degree zones are a real classification detail. Do not confuse these with modern degree conventions, orbit apsides, or fixed ancient coordinates.
+4. Vṛddhayavana and Nārada contain possible textual variants; both remain excluded from numerical constraint solving until independent edition or manuscript authentication. A possible alternative is not an established scheme.
+5. Rāhu alternate exaltation (Taurus versus Gemini) is explicitly attested in two Sanskrit root texts; Ketu unknown in the Jātakapārijāta locus. No node assignment to Rāma.
+6. Remaining: independent Vṛddhayavana edition image; Nārada Purāṇa print/collation of 55.8; Ānanda sarga and orthography checks; other Purāṇic birth and festival passages; CE apparatus and older witnesses. No birth year search. No constants altered.
+
