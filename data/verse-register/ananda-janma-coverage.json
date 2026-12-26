@@ -1,0 +1,168 @@
+{
+  "scope": "Nine Satsangdhara chapter pages and Pramana flattened paths 53–65 (incl. colophons and summary); not unique verses or full manual adjudication",
+  "counts": {
+    "AN_JAN_SAT": 811,
+    "AN_JAN_PR": 833
+  },
+  "review_totals": {
+    "lexical_candidate": 1385,
+    "no_lexical_match": 219,
+    "auxiliary_review": 40
+  },
+  "coverage": [
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 1,
+      "indexed": 74,
+      "source_url": "https://satsangdhara.net/anand/anand-05-01.htm",
+      "html_sha256": "a0c021bf66282b61ca4348d160279644d384ae1bd53857b52a373d8c2102e967"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 2,
+      "indexed": 55,
+      "source_url": "https://satsangdhara.net/anand/anand-05-02.htm",
+      "html_sha256": "dba569bf2434d6d107a8c046f44387607c3c570081563f446cea1441e4e3bc53"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 3,
+      "indexed": 89,
+      "source_url": "https://satsangdhara.net/anand/anand-05-03.htm",
+      "html_sha256": "9b27fe701d94af93b671bc7b4451730bd4ae86fb1bf29e49e7dabb782d7bea47"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 4,
+      "indexed": 85,
+      "source_url": "https://satsangdhara.net/anand/anand-05-04.htm",
+      "html_sha256": "5039e50cb9b38238f3c68daf994c7fbf2f096dbe5d2be9892d1effd2b80fb21a"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 5,
+      "indexed": 49,
+      "source_url": "https://satsangdhara.net/anand/anand-05-05.htm",
+      "html_sha256": "5c672cebbba4cf5a39827f56a37dfcd4f75c32f19e8eccdea5df5523ba195cbc"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 6,
+      "indexed": 68,
+      "source_url": "https://satsangdhara.net/anand/anand-05-06.htm",
+      "html_sha256": "44a9ba2ce6d32f913cbae02ae5368c679460e4702c9f96c9e0916b214766faab"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 7,
+      "indexed": 139,
+      "source_url": "https://satsangdhara.net/anand/anand-05-07.htm",
+      "html_sha256": "1c15fa09adfe83e5960f4980027cb40a05c2a503fa27704c83b0ee8bf884b45e"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 8,
+      "indexed": 98,
+      "source_url": "https://satsangdhara.net/anand/anand-05-08.htm",
+      "html_sha256": "bc449c08d1e33837cc8efc4d1a7e8576da01e429f5ceea5a15a364760efa9f57"
+    },
+    {
+      "witness": "AN_JAN_SAT",
+      "chapter": 9,
+      "indexed": 154,
+      "source_url": "https://satsangdhara.net/anand/anand-05-09.htm",
+      "html_sha256": "d72169934aa12892da9d024d8d0dae0c717e3123cf868e01503c880f799a32fd"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 53,
+      "indexed": 77,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.53",
+      "html_sha256": "8942b3413899e42e6264b2389bf911785d2bea3b23ca80be50c11f27a1a5ef44"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 54,
+      "indexed": 55,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.54",
+      "html_sha256": "6f24d24eaa2921ba78980f0ddd29cda91012dfe1fa183618fe20fa21b0632510"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 55,
+      "indexed": 90,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.55",
+      "html_sha256": "176259fa76db8b7a53c0bb175fba852a94dbad212aaa88a90c608b793c8a8c57"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 56,
+      "indexed": 89,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.56",
+      "html_sha256": "6a9bbfd950611429263f6aedfb500f9def7bd20e906c37d59945a725791bd263"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 57,
+      "indexed": 53,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.57",
+      "html_sha256": "2534e415fb1295055bd940972d123a4fc5970250106ffecde55483a06f064830"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 58,
+      "indexed": 1,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.58",
+      "html_sha256": "99e22972e6e50b839fe9af750a5a7a9c6f9f4156fbae430ce9705ed9ffdf917d"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 59,
+      "indexed": 69,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.59",
+      "html_sha256": "ec84cd068df4a1a327cd3bd9f476218addc3d39d0c2956f05a02b07d84ac13c2"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 60,
+      "indexed": 140,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.60",
+      "html_sha256": "a4b9ac2e1aa6b1ca69d5c8762ab6cff676e008130fc7a79e2d95da45bce6609a"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 61,
+      "indexed": 3,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.61",
+      "html_sha256": "97352e8d9342e942e1dab8fc047c32810f71f364fd612a7dfa2a1b9952b39d5d"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 62,
+      "indexed": 100,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.62",
+      "html_sha256": "1653b723833d37685c20c791927c87b6416ef1a194df99198a6c41f73fedc9a6"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 63,
+      "indexed": 145,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.63",
+      "html_sha256": "1f22d8fb1500da88438b9aa4ff838ad31b99fab79f56573d10002448e271fe9d"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 64,
+      "indexed": 1,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.64",
+      "html_sha256": "581ce50f82617078880cfa809073dfc5f0dca7ba2abb4013fd9f5a163ac27498"
+    },
+    {
+      "witness": "AN_JAN_PR",
+      "chapter_path": 65,
+      "indexed": 10,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.65",
+      "html_sha256": "4aff3605d67bddf70b07bca94699190c4b439b89aed08d81b2f1f09e555f0c5d"
+    }
+  ]
+}
