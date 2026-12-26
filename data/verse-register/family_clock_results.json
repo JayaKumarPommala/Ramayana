@@ -1,0 +1,273 @@
+{
+  "model": "Lagadha uniform mean comparator only; same-work hypothesis; Sravishtha offset zero; phase intervals half-open; no named month or epoch indexing",
+  "rates": {
+    "nakshatra_per_day": "603/610",
+    "tithi_per_day": "62/61"
+  },
+  "ananda_hanuman_conditional_same_lunation": [
+    {
+      "slot": 14,
+      "branch_A_compatible": true,
+      "branch_A_elapsed_days_open_bounds": [
+        {
+          "fraction": "1220/603",
+          "decimal": 2.02321725
+        },
+        {
+          "fraction": "183/62",
+          "decimal": 2.9516129
+        }
+      ],
+      "branch_B_elapsed_days_open_bounds": [
+        {
+          "fraction": "1037/201",
+          "decimal": 5.15920398
+        },
+        {
+          "fraction": "427/62",
+          "decimal": 6.88709677
+        }
+      ],
+      "branch_B_possible_nakshatra_offsets": [
+        17,
+        18
+      ],
+      "end_full_moon_sector": 18
+    },
+    {
+      "slot": 26,
+      "branch_A_compatible": false,
+      "branch_A_elapsed_days_open_bounds": null,
+      "branch_B_elapsed_days_open_bounds": [
+        {
+          "fraction": "305/62",
+          "decimal": 4.91935484
+        },
+        {
+          "fraction": "234545/37386",
+          "decimal": 6.27360509
+        }
+      ],
+      "branch_B_possible_nakshatra_offsets": [
+        16,
+        17
+      ],
+      "end_full_moon_sector": 17
+    },
+    {
+      "slot": 39,
+      "branch_A_compatible": true,
+      "branch_A_elapsed_days_open_bounds": [
+        {
+          "fraction": "1220/603",
+          "decimal": 2.02321725
+        },
+        {
+          "fraction": "183/62",
+          "decimal": 2.9516129
+        }
+      ],
+      "branch_B_elapsed_days_open_bounds": [
+        {
+          "fraction": "34892/6231",
+          "decimal": 5.59974322
+        },
+        {
+          "fraction": "427/62",
+          "decimal": 6.88709677
+        }
+      ],
+      "branch_B_possible_nakshatra_offsets": [
+        17,
+        18
+      ],
+      "end_full_moon_sector": 18
+    },
+    {
+      "slot": 51,
+      "branch_A_compatible": false,
+      "branch_A_elapsed_days_open_bounds": null,
+      "branch_B_elapsed_days_open_bounds": [
+        {
+          "fraction": "305/62",
+          "decimal": 4.91935484
+        },
+        {
+          "fraction": "251015/37386",
+          "decimal": 6.71414433
+        }
+      ],
+      "branch_B_possible_nakshatra_offsets": [
+        16,
+        17
+      ],
+      "end_full_moon_sector": 17
+    }
+  ],
+  "valmiki_received_conditional_same_lunar_passage": {
+    "rama_bright_navami": [
+      {
+        "slot": 14,
+        "bharata": [
+          9,
+          10
+        ],
+        "laksmana_and_satrughna": [
+          10,
+          11
+        ]
+      },
+      {
+        "slot": 26,
+        "bharata": [
+          10,
+          11
+        ],
+        "laksmana_and_satrughna": [
+          11,
+          12
+        ]
+      },
+      {
+        "slot": 39,
+        "bharata": [
+          9,
+          10
+        ],
+        "laksmana_and_satrughna": [
+          10,
+          11
+        ]
+      },
+      {
+        "slot": 51,
+        "bharata": [
+          10,
+          11
+        ],
+        "laksmana_and_satrughna": [
+          11,
+          12
+        ]
+      }
+    ],
+    "rama_dark_navami": [
+      {
+        "slot": 7,
+        "bharata": [
+          25,
+          26
+        ],
+        "laksmana_and_satrughna": [
+          26,
+          27
+        ]
+      },
+      {
+        "slot": 20,
+        "bharata": [
+          24,
+          25
+        ],
+        "laksmana_and_satrughna": [
+          25,
+          26
+        ]
+      },
+      {
+        "slot": 32,
+        "bharata": [
+          24,
+          25,
+          26
+        ],
+        "laksmana_and_satrughna": [
+          26,
+          27
+        ]
+      },
+      {
+        "slot": 44,
+        "bharata": [
+          25,
+          26
+        ],
+        "laksmana_and_satrughna": [
+          26,
+          27
+        ]
+      },
+      {
+        "slot": 57,
+        "bharata": [
+          24,
+          25
+        ],
+        "laksmana_and_satrughna": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  "ananda_exile": {
+    "fixed_366_day_years": {
+      "days": 5124,
+      "tithi_advance": "5208",
+      "tithi_residue": "18",
+      "same_tithi_possible": false
+    },
+    "lunar_calendar_alternative": [
+      {
+        "lunations": 173,
+        "matching_phase_days": {
+          "fraction": "158295/31",
+          "decimal": 5106.29032258
+        },
+        "relative_to_5124_days": {
+          "fraction": "-549/31",
+          "decimal": -17.70967742
+        },
+        "same_named_tithi_duration_open_bounds_days": [
+          {
+            "fraction": "316529/62",
+            "decimal": 5105.30645161
+          },
+          {
+            "fraction": "316651/62",
+            "decimal": 5107.27419355
+          }
+        ],
+        "nakshatra_displacement_mod27": {
+          "fraction": "1593/62",
+          "decimal": 25.69354839
+        }
+      },
+      {
+        "lunations": 174,
+        "matching_phase_days": {
+          "fraction": "159210/31",
+          "decimal": 5135.80645161
+        },
+        "relative_to_5124_days": {
+          "fraction": "366/31",
+          "decimal": 11.80645161
+        },
+        "same_named_tithi_duration_open_bounds_days": [
+          {
+            "fraction": "318359/62",
+            "decimal": 5134.82258065
+          },
+          {
+            "fraction": "318481/62",
+            "decimal": 5136.79032258
+          }
+        ],
+        "nakshatra_displacement_mod27": {
+          "fraction": "27/31",
+          "decimal": 0.87096774
+        }
+      }
+    ]
+  }
+}
