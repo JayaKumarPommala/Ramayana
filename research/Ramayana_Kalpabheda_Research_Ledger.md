@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.5 • 26 December 2026  
+**Version:** 1.6 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
@@ -13,6 +13,8 @@
 **Version 1.4 update:** §14 audits five exalted Grahas from Sanskrit mūla only, distinguishes the explicit solar Meṣa claim in Adhyātma Rāmāyaṇa from Vālmīki’s unenumerated five, and registers received horā tables as comparative witnesses rather than ancient natal constraints. No birth date selected.
 
 **Version 1.5 update:** §15 adds two Ānanda Rāmāyaṇa natal passages, individual Purāṇic witnesses, Horāsāra, Vṛddhayavanajātaka and a demonstrable difference in the received Rāhu exaltation scheme. Damaged numerical readings remain unresolved, and no comparative system is assigned to Rāma. No birth-year calculation.
+
+**Version 1.6 update:** §16 presents independent natal chart records by Rāmāyaṇa and textual locus. No cross-text union of constraints is permitted; unknown fields remain unknown. Earlier comparative tables are evidence comparisons only, not composite charts.
 
 ## 1. Findings and evidence rules
 
@@ -944,3 +946,128 @@ The Rāhu difference is a positive text-level alternative, not simply a transcri
 5. Rāhu alternate exaltation (Taurus versus Gemini) is explicitly attested in two Sanskrit root texts; Ketu unknown in the Jātakapārijāta locus. No node assignment to Rāma.
 6. Remaining: independent Vṛddhayavana edition image; Nārada Purāṇa print/collation of 55.8; Ānanda sarga and orthography checks; other Purāṇic birth and festival passages; CE apparatus and older witnesses. No birth year search. No constants altered.
 
+
+## 16. Independent Rāma birth charts, by source (v1.6)
+
+User directive: do not club different Rāmāyaṇas. Each record below describes its own Sanskrit root-text passage, not a reconstructed common chart. An account's relationship to other manifestations or Kalpas remains unresolved; differences in wording do not by themselves prove separate historical incarnations. Unknown = not stated in the inspected passage. A named rāśi is distinct from an exact longitude, an ucca assignment, or an ascendant. No birth year, planetary constants, ancient obliquity, calendar model or modern exaltation table employed. Prior chronology and comparative evidence are retained, not inputs to these charts.
+
+### BC01 — Vālmīki Rāmāyaṇa (received Bāla 1.18.8–10; EX01)
+
+> नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु ।
+> ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह ॥
+
+[Root Sanskrit](https://heritage.iitk.ac.in/VRAM/1.18.9); [context 1.18.8–10](https://vedapath.app/en/ramayana/bala-kanda/18/9).
+
+| Natal parameter | BC01 only |
+|---|---|
+| Māsa | Caitra |
+| Pakṣa | Unknown; bright fortnight not expressly named in the birth lemma |
+| Tithi | Navamī |
+| Nakṣatra | Aditi-devatā; Punarvasu identification from independent Vedic nomenclature (TS 4.4.10.1, EX02) |
+| Nakṣatra pāda | Unknown |
+| Lagna | Karkaṭa |
+| Time | Unknown |
+| Exalted group | Five, identities and degrees unknown |
+| Relation | Guru rising with Candra; no explicit individual rāśis, exact conjunction or angular separation |
+
+| Graha | Rāśi | Other evidence |
+|---|---|---|
+| Sūrya | Unknown | — |
+| Candra | Unknown | Rising with Guru |
+| Maṅgala | Unknown | — |
+| Budha | Unknown | — |
+| Guru | Unknown | Rising with Candra |
+| Śukra | Unknown | — |
+| Śani | Unknown | — |
+| Rāhu | Unknown | — |
+| Ketu | Unknown | — |
+
+Karkaṭa is Lagna, not a directly stated individual graha longitude. Do not add Meṣa Sun or midday from another Rāmāyaṇa. The received natal verses are absent in Baroda CE main text 1.17.6–10; CE apparatus remains pending (EX01). The record is recension-specific.
+
+### BC02 — Adhyātma Rāmāyaṇa (Bāla 1.3.14–15; EX03)
+
+> मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे ।
+> पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके ॥
+> मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले ।
+
+[Root Sanskrit](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html).
+
+| Natal parameter | BC02 only |
+|---|---|
+| Māsa | Madhu (retain native name; do not replace with Caitra in data) |
+| Pakṣa | Śukla (site pakṣe) |
+| Tithi | Navamī |
+| Nakṣatra | Punarvasu |
+| Nakṣatra pāda | Unknown |
+| Lagna | Karkaṭa suggested by karkate śubhe; word lagna not present |
+| Time | Unknown |
+| Exalted group | Five, identities and degrees unknown |
+| Relation | Guru–Candra relationship unstated |
+
+| Graha | Rāśi | Other evidence |
+|---|---|---|
+| Sūrya | Meṣa | Explicit, degree unknown; membership of five unstated |
+| Candra | Unknown | Punarvasu natal nakṣatra; no individual degree |
+| Maṅgala | Unknown | — |
+| Budha | Unknown | — |
+| Guru | Unknown | — |
+| Śukra | Unknown | — |
+| Śani | Unknown | — |
+| Rāhu | Unknown | — |
+| Ketu | Unknown | — |
+
+No Jupiter–Moon conjunction or midday may be supplied from Vālmīki or Ānanda. Do not infer Sūrya's ucca membership from later horā rules.
+
+### BC03 — Ānanda Rāmāyaṇa, Sārakāṇḍa 2.4–7 (EX10)
+
+> अथ विष्णुः चैत्रमासि नवम्यां मधगे रवौ ।
+
+[Root Sanskrit](https://satsangdhara.net/anand/anand-01-02.htm).
+
+| Natal parameter | BC03 only |
+|---|---|
+| Māsa | Caitra |
+| Pakṣa | Unknown |
+| Tithi | Navamī |
+| Nakṣatra / pāda | Unknown |
+| Lagna | Unknown |
+| Time / solar expression | madhage ravau (possibly solar mid-course; exact reading needs collation) |
+| Exalted group | Not stated |
+| Graha rāśis | All nine unknown |
+| Relation | No planetary conjunction stated |
+
+### BC04 — Ānanda Rāmāyaṇa, Manoharakāṇḍa, sarga provisionally 12.4–5 (EX11)
+
+> चैत्रे मासि सिते पक्षे नवम्यां परमे दिने ।
+> पुनर्वस्वर्क्षसंयुक्त प्रोच्चस्थे ग्रहपंचके ॥
+> मध्याह्ने प्रकटो जातः श्रीरामो राजसद्मनि ।
+
+[Root verse extract](https://bharatkosha.org/hi/granth/ananda-ramayana-hindi/adhyay/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83-%E0%A5%AE-%E0%A4%AE%E0%A4%A8%E0%A5%8B%E0%A4%B9%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A4%AE%E0%A5%8D-%E0%A5%AC%E0%A5%AB%E0%A5%AF?from=695).
+
+| Natal parameter | BC04 only |
+|---|---|
+| Māsa | Caitra |
+| Pakṣa | Śukla |
+| Tithi | Navamī |
+| Nakṣatra | Punarvasu |
+| Nakṣatra pāda | Unknown |
+| Lagna | Unknown |
+| Time | Madhyāhna (midday; no clock time) |
+| Exalted group | Five, identities and degrees unknown |
+| Graha rāśis | All nine unknown |
+| Relation | No planetary conjunction stated |
+
+The two Ānanda records are held separately even within that work because they are different textual loci (birth narrative versus festival context); this is not a claim there are two distinct births.
+
+### BC05 — Former-Kalpa Rāmāyaṇa embedded in Padma Purāṇa 5.116.36–45 (EX15, R02)
+
+Birth passage: no stated month, pakṣa, tithi, Nakṣatra, Lagna, birth time, ucca group, or named graha rāśi; all remain unknown. Do not transfer the Vālmīki birth chart. The same chapter's wedding timing is not birth timing. [Root Sanskrit](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html).
+
+### Register rules going forward
+
+- Unique source ID and passage for each chart. No merged natal vector and no default fill from any other work.
+- Keep the birth graha group count, identities, system, signs, longitudes, time and natal nakṣatra independently nullable. An absent field is not a negative assertion.
+- For BC02, keep explicit solar Meṣa, suggested Cancer Lagna distinguished from BC01's explicit Lagna; only BC01 contains its Moon–Jupiter rising clause.
+- For BC04, midday stands on its own, and must not back-fill BC01 or BC02.
+- All comparative Horā and Purāṇic material remains linked but isolated. Further verses can enrich only the corresponding record after source authentication.
+- No composite chart can be called Vālmīki's chart, no year selected, no attempted ephemeris or new constants.
