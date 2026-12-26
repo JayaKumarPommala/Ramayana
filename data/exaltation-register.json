@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.8",
   "scope": "birth chart only; root verses only in current audit; no date or ephemeris",
   "valmiki": {
     "source": "Bala 1.18.8-10 transmitted text",
@@ -10,7 +10,8 @@
     "lagna": "Karkata",
     "tithi": "Navami",
     "nakshatra": "Punarvasu via TS 4.4.10.1",
-    "moon_jupiter_relation": "rising together; no numerical separation"
+    "moon_jupiter_relation": "rising together; no numerical separation",
+    "lagna_corroboration": "Received Ayodhya 2.15.3; Cancer lagna recalled at coronation; natal clause absent in GRETIL CE 2.13.3"
   },
   "adhyatma": {
     "source": "Bala 1.3.14-15",
@@ -20,7 +21,8 @@
     "paksha": "Shukla",
     "nakshatra": "Punarvasu",
     "tithi": "Navami",
-    "exaltation_system": null
+    "exaltation_system": null,
+    "lagna_suggested": "Karkata; lagna word absent"
   },
   "ancient_parameters": {
     "obliquity": null,
@@ -127,7 +129,7 @@
     "maternal_assignment": "Kaikeyi twins; distinct narrative"
   },
   "ananda_manohara": {
-    "source": "Manohara, searchable edition sarga 12.4-5 (numbering provisional)",
+    "source": "Manohara 12.4-5, scan-localized; separate from sarga 9 natal passage",
     "exalted_graha_group_count": 5,
     "exalted_graha_identities": null,
     "exaltation_system": null,
@@ -169,7 +171,44 @@
     {
       "source": "Padma 5.116.36-45",
       "named_five_found": false,
-      "scope": "inspected birth passage only"
+      "scope": "full chapter 5.116.1–305 lexical screen; birth passage 36–45"
     }
-  ]
+  ],
+  "ananda_manohara_9": {
+    "record_id": "BC06",
+    "source": "Manohara 9.96–98; printed p.667, Archive n682; Pramana 118.96–98",
+    "exalted_graha_group_count": 5,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "month": "Caitra",
+    "paksha": "prākpakṣa",
+    "tithi": "Navami",
+    "nakshatra": "Punarvasu",
+    "time_of_day": "divā",
+    "sun_rashi": "Mesha",
+    "lagna": "Karkata",
+    "moon_jupiter_relation": "candidate rising pair from gurugaurāṃśvoḥ; scan/OCR compound collation pending",
+    "midday_birth": null,
+    "midday_vrata_separate": true,
+    "graha_membership_inferred": false
+  },
+  "padma_former_kalpa": {
+    "record_id": "BC05",
+    "source": "Padma 5.116.36–45; full chapter 1–305 screened",
+    "exalted_graha_group_count": null,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "lagna": null,
+    "sun_rashi": null
+  },
+  "concordance": {
+    "version": "1.8",
+    "manifest": "data/concordance/manifest.json",
+    "primary_source_units": 63844,
+    "supplemental_units": 463,
+    "matching_rows": 19452,
+    "ananda_complete_original_sanskrit_transcription": false,
+    "combine_natal_charts": false,
+    "explicit_memberships_added": 0
+  }
 }
