@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.7 • 26 December 2026  
+**Version:** 1.8 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
@@ -17,6 +17,8 @@
 **Version 1.6 update:** §16 presents independent natal chart records by Rāmāyaṇa and textual locus. No cross-text union of constraints is permitted; unknown fields remain unknown. Earlier comparative tables are evidence comparisons only, not composite charts.
 
 **Version 1.7 update:** §17 backtracks and forward-traces each independent Sanskrit witness through conception, sibling births, marriage, coronation and selected later observations. It records additional relative constraints but establishes no new natal exaltation membership. Manohara sarga 12 is localized to printed pages 700–701 of the digitized witness. No commentary, birth-year search or ephemeris used in this pass.
+
+**Version 1.8 update:** §18 records a source-separated lexical concordance over 63,844 primary numbered units and 463 supplemental records, including a newly located Ānanda Manoharakāṇḍa 9.96–98 birth statement (printed page 667, digital page 683) and received Vālmīki Ayodhyā 2.15.3 natal-lagna reminiscence. 19,452 matching records are indexed. No five-graha identities are asserted without a textual membership statement. Ānanda OCR/corpus coverage limitations are explicit.
 
 ## 1. Findings and evidence rules
 
@@ -1170,3 +1172,131 @@ For event propagation, a later position of g would constrain its birth position 
 4. Seek independent mūla statements connecting a **named graha** to **its exaltation at Rāma's birth** inside that same source, or source-assigned exaltation definitions. Do not use external systems as defaults.
 5. No birth-year work until explicitly requested; do not use SS or modern ephemerides to back-propagate through changed Yuga/Kalpa constants.
 
+
+## 18. Source-separated verse concordance and exaltation identity audit (v1.8)
+
+### 18.1 Scope, measured coverage, and repeatability
+
+User directive: investigate each Rāmāyaṇa independently, no commentaries, no assumed birth year, no contemporary/received exaltation scheme or ephemeris. The prior targeted audit is expanded to a computational **verse/record-by-record lexical screening** on every available root-text unit in the following witnesses, preserving separate source domains. The corpus is not identical to all historical manuscripts; a machine concordance is not a full philological or manuscript collation. A positive hit is a lead, never a planetary assertion. Texts with commentary metadata or mixed OCR are used only to identify original Sanskrit verse blocks; no commentary is treated as evidence. No translation, explanation, or comment fields from the received dataset were processed.
+
+| Witness | Primary units scanned | Supplementary units (not extra verses) | Primary lexical-hit units | Coverage / limitations |
+|---|---:|---:|---:|---|
+| VAL_CE — Vālmīki GRETIL Tokunaga/Smith root TEI | 18,761 | 0 | 4,694 | 7 kāṇḍas; all TEI verse groups; duplicate line XML ID present but no duplicate verse-group ID |
+| VAL_REC — Vālmīki received-text secondary dataset | 23,291 | 62 | 7,241 | 7 kāṇḍas, all supplied records; 23,205 split single-verse groups, 37 variant groups, 49 fallback records; supplementary raw group checks |
+| ADH — Adhyātma Sanskrit TeX source | 4,249 | 0 | 1,426 | all 7 kāṇḍas; 4,247 distinct numbered labels, 2 repeated labels retained |
+| AN_SAT — Ānanda Satsangdhara | 5,851 | 2 | 2,142 | 57 of 120 indexed chapter pages accessible (kāṇḍas 1–6); 63 dead links; displayed verse numbers sometimes omit hundreds or repeat; index adds @div:ordinal |
+| AN_PRAM — Ānanda Pramāṇa Sanskrit-transliterated OCR | 11,387 | 399 | 3,709 | all 158 indexed linked pages retrieved, including 154 flattened chapters + 4 kavaca pages; 399 unnumbered sections are unclassified OCR leads only; catalogue states 12,565 passages, not all reproduced as numbered Sanskrit sections |
+| PADMA_5_116 — former-Kalpa narrative root chapter | 305 | 0 | 109 | all numbered 1–305, contiguous; web-rendered transliterated Sanskrit |
+| **Total (witness units, not unique historical verses)** | **63,844** | **463** | **19,321** | independently screened; witnesses overlap and must not be summed as unique verses |
+
+The 19,321 primary hits and 131 supplementary hits give **19,452 reference-index rows** (excluding headers). Unique primary verse count across different recensions is deliberately not asserted. Primary counts include source record fallbacks and numbered OCR passages; not every textual unit equals a metrically verified śloka. Catalogue mismatch, OCR errors, missing pages and CE apparatus are outstanding, so Ānanda's original printed edition cannot be certified as wholly transcribed verse-by-verse. Additional raw OCR cross-check scanned all 39,777 text lines from the 811-page scan's DjVuTXT, including verse and non-verse material; ONLY the visually confirmed Sanskrit lines are used as substantive evidence. The mixed OCR text is not a pure Sanskrit concordance, and no commentary or translation was used to infer a chart.
+
+**Per-kāṇḍa record counts (preserve separate witnesses):**
+
+| Kāṇḍa | Vālmīki GRETIL CE | Vālmīki received dataset | Adhyātma | Ānanda Satsangdhara |
+|---|---:|---:|---:|---:|
+| 1 | 1941 | 2217 | 391 | 2540 |
+| 2 | 3160 | 4262 | 729 | 653 |
+| 3 | 2060 | 2439 | 516 | 622 |
+| 4 | 1987 | 2445 | 560 | 668 |
+| 5 | 2487 | 2772 | 327 | 802 |
+| 6 | 4436 | 5693 | 1115 | 566 |
+| 7 | 2690 | 3463 | 611 | — |
+| 8 | — | — | — | — |
+| 9 | — | — | — | — |
+
+### 18.2 Concordance construction and source references
+
+Candidate stems include ucca/svocca/procca/tuṅga/nīca, graha, lagna, rāśi and twelve rāśi names, nakṣatra and the traditional nakṣatra names, calendar/season/tithi/muhūrta/time, Sun/Moon/Mars/Mercury/Jupiter/Venus/Saturn/Rāhu/Ketu synonyms, eclipses, birth, age, wedding and consecration. Devanāgarī and IAST regexs used separately; normalization preserves source text, not false standardized planetary identities. Compound/sandhi and synonym forms can be missed; substring false positives are deliberately retained (e.g., hasta = hand, guru = teacher, sita = white, kuja as string, ucca = tall, grahaṇa = grasping). The high-specificity ucca+graha/panca and lagna/rāśi candidate contexts were adjudicated separately. A direct graha name and an exaltation marker in proximity do not imply a membership predicate. The companion TSVs are derived reference/term indexes, not redistributed source corpora.
+
+Repository: [data/concordance](../data/concordance) — separate TSVs for Vālmīki CE, Vālmīki received, Adhyātma, Ānanda Satsangdhara, Ānanda Pramāṇa and Padma chapter. [manifest](../data/concordance/manifest.json) gives counts by source part, source URL/byte size/SHA-256, and limitations. [build script](../checks/build_concordance.py) takes an input directory and output directory; it produces a combined *technical intermediate* with witness keys and local audit text for inspection, not a merged birth chart. Split published TSVs by witness (supplements stay with corresponding witness). The source URLs in the manifest are the lookup keys. Source references:
+
+- [GRETIL Ramayana TEI](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml), [index](https://gretil.sub.uni-goettingen.de/gretil.html#Ram), Tokunaga/Smith root. GRETIL CE not the received natal passage.
+- [Received-text dataset](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas), Sanskrit shloka_text only; received-text locators spot-confirmed at IITK/other identified original Sanskrit witnesses. This compilation is not an independent scholarly critical edition.
+- [Adhyātma seven-kāṇḍa Sanskrit TeX](https://github.com/stotrasamhita/AdhyatmaRamayanam/tree/master/TeX), archive Git tree a952e7c7ee0289599912208ed7a104194f6227f5; Devanāgarī verse brace blocks, numeric source labels. [Independent online mūla Bāla](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html).
+- [Ānanda Satsangdhara chapter menu](https://satsangdhara.net/anand/prak-kathan.htm), 120 links, accessible subset scanned; root Sanskrit div only.
+- [Ānanda Pramāṇa](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda), chapters flattened by digitizer; [original printed scan and OCR](https://archive.org/details/srimad-ananda-ramayana). The latter is a separate digitization; whether both digitizations represent the same printed edition requires collation. A reading can be checked against the image rather than treated as independent manuscript evidence.
+- [Padma 5.116 root, all 305 numbered verses](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html).
+
+### 18.3 Vālmīki — new natal-lagna corroboration and CE comparison
+
+Received-text **Ayodhyākāṇḍa 2.15.3–4a**:
+
+> उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि ।
+> लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते ॥
+> अभिषेकाय रामस्य द्विजेन्द्रैरुपकल्पितम् ।
+
+[Received Sanskrit at IITK 2.15.3](https://heritage.iitk.ac.in/VRAM/2.15.3); [Gītā Press mūla, full sarga](https://indike.org/pramana/in.lit.ramayana.valmiki%2Agitapress.2.15).
+
+The coronation preparations occur when the pure Sun has risen, Puṣya has arrived on that day, and Cancer Lagna has returned; the natal association of Rāma with Cancer is recalled. This is strong **within-witness corroboration** of BC01's Cancer lagna, not a claim Rāma's natal star was Puṣya or that Rāma was born at sunrise. The current sky belongs to the attempted coronation. No natal planetary membership or exact elapsed interval is specified.
+
+CE comparator, GRETIL R_2.013.003:
+
+> udite vimale sūrye puṣye cābhyāgate 'hani
+> abhiṣekāya rāmasya dvijendrair upakalpitam
+
+The received Cancer/natal clause is **absent in this CE main-text verse**. Similarly the received Bāla 1.18.9 five-ucca birth verse is not in the CE main text. This is not a statement about the critical apparatus or all manuscripts. The CE's full 18,761 verse groups were checked with the same lexical categories and no explicit natal five-ucca enumeration was found.
+
+Received 1.18.9 remains the only high-specificity ucca+graha birth clause flagged in the Vālmīki received dataset. The Sun/Mars/Rāhu affliction at 2.4.18 remains Daśaratha's, not Rāma's natal star. Later Venus descriptions remain distinct. The received 1.18.14–15 split differs from other witnesses (see BT03). No five-member list found.
+
+### 18.4 Adhyātma — independent complete supplied seven-kāṇḍa scan
+
+Bāla 1.3.14 is the only high-specificity ucca+graha natal clause in this supplied Sanskrit TeX text. Bāla 1.3.15 still states the Sun in Meṣa. It does not state that Sun, or any individual graha, is one of the five. The full supplied seven-kāṇḍa screening did not locate an enumeration or source-local exaltation map. The broad ucca stem also appears in ordinary non-astronomical usage. Do not import BC01's Guru–Moon rising clause. Retain Madhu, bright fortnight, Navamī, Punarvasu, Karkaṭa suggested, and explicit solar Meṣa. Five identities unknown.
+
+### 18.5 Ānanda — substantially new third birth locus (BC06)
+
+**Manoharakāṇḍa sarga 9, vv. 96–98** (distinct from Sāra 2.4 and Manohara 12.4–5). The digital page 683 = Archive page n682, printed page 667, visibly headed sarga 9. The running verse 96 begins with the previous ritual statement; the decisive birth clause continues over 96b–98a. The Sanskrit scan, not the Hindi interpretation below, was visually inspected.
+
+Diplomatic reading of the printed verse, with compound retained (the small print of the first half of v.97 needs higher-resolution collation):
+
+> चैत्रे नवम्यां प्राक्पक्षे दिवा पुण्ये पुनर्वसौ ॥ ९६ ॥
+> उदये गुरुगौरांश्वोः स्वोच्चस्थे ग्रहपंचके ।
+> मेषे पूषणि संप्राप्ते लग्ने कर्कटकाह्वये ॥ ९७ ॥
+> आविरासीन्महाविष्णुः कौसल्यायां परः पुमान् ।
+
+Sources: [original scanned page n682](https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg); [digital transcription page 683](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/683); [preceding page 682, sarga 9](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/682), [following page 684, sarga 9](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/684); [Pramāṇa flattened 118.96](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118.96), [118.97](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118.97), [118.98](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118.98).
+
+Textual variant warning: the SarvaKosh OCR reads udgate gurugaurāṃśoḥ, Pramāṇa reads udaye gurugaurāṃgyoḥ, and the visible scan appears udaye gurugaurāṃśvoḥ. Keep these distinct, not an invented consensus. The header mis-OCR as sarga 1 in the digital transcription is corrected by the actual scan and adjoining pages. The compound plausibly denotes rising Guru and a white-rayed luminary (Candra); this dual reading is provisional pending high-resolution collation. The solar Meṣa, explicit Cancer Lagna, daytime, Punarvasu and five own-ucca are clear in the scan independent of this reading.
+
+| Natal parameter | BC06 only — Manohara 9.96–98 |
+|---|---|
+| Māsa | Caitra |
+| Pakṣa | Prākpakṣa (retain native word; 9.99 explicitly discusses Caitra śuddhā Navamī for vrata) |
+| Tithi | Navamī |
+| Nakṣatra | Punarvasu |
+| Lagna | Karkaṭaka, explicit lagne |
+| Time | Divā (daytime); 9.100–101 gives ritual midday association, NOT independently exact birth time in 9.96–98 |
+| Sun | Meṣa, explicit Pūṣan |
+| Guru + Moon | Candidate rising pair from gurugaurāṃśvoḥ; orthography flagged |
+| Exaltation | Five at own ucca, identities unknown |
+
+Grammatical distinction: svoccasthe grahapañcake is a separate locative construction, as are udaye and meṣe pūṣaṇi saṃprāpte. Even if the rising pair's reading is confirmed, the clause does not grammatically say that the pair or the Sun are members of the five. No internal exaltation mapping was found. The five are not identifiable from this additional birth account alone.
+
+**Additional contextual exclusion (9.95–101):** the preceding Aṣṭamī/Punarvasu/budha clause in Pramāṇa 118.95 is a separate ritual instruction; it does not give Rāma's natal Mercury, nor establish natal weekday. Subsequent Navamī midday vrata and solar-eclipse merit comparison are likewise ritual timing, not individual natal graha positions. Do not supply these into BC06 as chart fields.
+
+Manohara 12.4–5 remains BC04 (Pramāṇa 121.4–5). The primary OCR reading there gives punarvasvarkṣanakṣatre; the earlier SarvaKosh transcription differs, so preserve source variants. It names five and midday but not the Sun in Meṣa or Cancer Lagna in that particular locus. BC03 Sāra 2.4 retains madhage ravau and no count. These are three separate textual loci within Ānanda, not three claimed historical incarnations. This v1.8 adds BC06 without silently changing BC03/BC04.
+
+### 18.6 Padma former-Kalpa narrative — complete single chapter lexical scan
+
+All 305 numbered Sanskrit verses in 5.116 have been screened, including birth 36–45, later election 63, 78–96, wedding and subsequent narrative. One ucca lexical hit (5.116.65) describes high/low palatial structures, not planetary exaltation. Four graha-stem hits include wedding Sun as grahapati (92), and other non-natal senses. No explicit natal five-ucca statement or individual exaltation claim in this chapter. BC05 remains independent.
+
+### 18.7 Identity status: no invented five
+
+| Birth locus | Explicit Sun sign | Explicit natal lagna | Ucca count | Individually named exalted grahas |
+|---|---|---|---|---|
+| BC01 Vālmīki received | Unknown | Karkaṭa; new 2.15.3 corroboration | 5 | 0 |
+| BC02 Adhyātma | Meṣa | Karkaṭa suggested | 5 | 0 |
+| BC03 Ānanda Sāra | Unknown | Unknown | Not stated | N/A |
+| BC04 Ānanda Manohara 12 | Unknown | Unknown | 5 | 0 |
+| BC05 former-Kalpa Padma | Unknown | Unknown | Not stated | N/A |
+| BC06 Ānanda Manohara 9 | Meṣa | Karkaṭa explicit | 5 | 0 |
+
+**Four explicit five-graha loci identified in the available witnesses; no individual member explicitly designated as exalted.** In BC06 two expressly named planetary entities (Sun and Guru), plus the Moon as provisional reading of the rising pair have locational/rising evidence, not membership evidence. The statement does not prove the same set across Rāmāyaṇas or at different incarnations. This is a genuine increase in source-local constraints, not a successful enumeration. As a matter of logic, a cardinality-five predicate without explicit name-to-ucca linkage cannot select a unique five-member set. No birth year, no modern/model-dependent exclusion, no current exaltation table and no commentary have been added.
+
+### 18.8 Remaining issues and audit boundary
+
+- Whole available Vālmīki CE and secondary received data, Adhyātma seven-kāṇḍa text, and Padma chapter 5.116 were screened; not a proof of exhaustive language/semantic coverage or all manuscript variants.
+- Ānanda: 57/120 Satsangdhara linked pages, all 158 Pramāṇa linked pages (11387 numbered OCR passages, 399 unnumbered sections), whole raw print OCR targeted search. Partial textual digitization and OCR corruption mean a verified complete nine-kāṇḍa Sanskrit-only transcription is still outstanding. Fully authenticate the scan reading of Manohara 9.97 and compare other independent editions.
+- The received Vālmīki dataset contains fallback/group records and label variants. GRETIL CE apparatus and all regional manuscript variants not screened. Adhyātma duplicate labels need alternate-edition collation.
+- Original Sanskrit-only semantic review of every lexical hit is not claimed. High-specificity ucca/graha and natal/lagna candidates were checked; broad reference index facilitates subsequent per-verse adjudication of context.
+- Seek an express source-local rule mapping individual planets to ucca or an unequivocal named membership list, but avoid borrowing a separate work's chart even where it resembles another. No absolute birth chronology.
