@@ -1,0 +1,1009 @@
+{
+  "schema": "ramayana-constraints-v1",
+  "scope": "Verified ledger v1.11 source-local constraints; no ephemeris or birth year",
+  "models": [
+    {
+      "id": "VAL_REC",
+      "title": "Vālmīki — received text",
+      "birth": "birth",
+      "events": [
+        "birth",
+        "birth_locus",
+        "bharata_birth",
+        "twins_birth",
+        "wedding_selection",
+        "wedding",
+        "coronation_eve",
+        "coronation",
+        "dasaratha_omen",
+        "march",
+        "march_tomorrow"
+      ],
+      "birth_fields": [
+        "month",
+        "paksha",
+        "tithi",
+        "birth_star",
+        "lagna",
+        "time",
+        "daylight",
+        "ucca_count",
+        "own_ucca",
+        "Sun.rasi",
+        "Moon.rasi",
+        "Mars.rasi",
+        "Mercury.rasi",
+        "Jupiter.rasi",
+        "Venus.rasi",
+        "Saturn.rasi",
+        "Rahu.rasi",
+        "Ketu.rasi",
+        "Sun.nakshatra",
+        "Moon.nakshatra",
+        "Mars.nakshatra",
+        "Mercury.nakshatra",
+        "Jupiter.nakshatra",
+        "Venus.nakshatra",
+        "Saturn.nakshatra",
+        "Rahu.nakshatra",
+        "Ketu.nakshatra"
+      ],
+      "facts": [
+        {
+          "id": "VAL_REC.F01",
+          "event": "birth_locus",
+          "field": "month",
+          "value": "Caitra",
+          "source": "Bāla 1.18.8–10; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F02",
+          "event": "birth_locus",
+          "field": "tithi",
+          "value": "Navamī",
+          "source": "Bāla 1.18.8–10; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F03",
+          "event": "birth_locus",
+          "field": "ucca_count",
+          "value": 5,
+          "source": "Bāla 1.18.8–10; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F04",
+          "event": "birth_locus",
+          "field": "own_ucca",
+          "value": true,
+          "source": "Bāla 1.18.8–10; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F05",
+          "event": "birth_locus",
+          "field": "birth_star",
+          "value": "Punarvasu",
+          "source": "Bāla 1.18.9 Aditi-devatā; §17.2, §20.5",
+          "grade": "identified",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F06",
+          "event": "birth_locus",
+          "field": "lagna",
+          "value": "Karkaṭa",
+          "source": "Bāla 1.18.9",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F07",
+          "event": "coronation",
+          "field": "lagna",
+          "value": "Karkaṭa",
+          "source": "Ayodhyā 2.15.3; §18.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F08",
+          "event": "coronation",
+          "field": "event_star",
+          "value": "Puṣya",
+          "source": "Ayodhyā 2.15.3; §18.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F09",
+          "event": "coronation",
+          "field": "time",
+          "value": "Sun risen",
+          "source": "Ayodhyā 2.15.3; §18.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F10",
+          "event": "bharata_birth",
+          "field": "birth_star",
+          "value": "Puṣya",
+          "source": "Bāla 1.18.15",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F11",
+          "event": "bharata_birth",
+          "field": "lagna",
+          "value": "Mīna",
+          "source": "Bāla 1.18.15",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F12",
+          "event": "twins_birth",
+          "field": "birth_star",
+          "value": "Āśleṣā",
+          "source": "Bāla 1.18.15 sārpa; §17.2",
+          "grade": "identified",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F13",
+          "event": "twins_birth",
+          "field": "lagna",
+          "value": "Karkaṭa",
+          "source": "Bāla 1.18.15",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F14",
+          "event": "twins_birth",
+          "field": "time",
+          "value": "Sun rising/risen",
+          "source": "Bāla 1.18.15",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F15",
+          "event": "wedding_selection",
+          "field": "event_star",
+          "value": "Maghā",
+          "source": "Bāla 1.71.24; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F16",
+          "event": "wedding",
+          "field": "event_star",
+          "value": "Uttara Phalgunī",
+          "source": "Bāla 1.71.24; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F17",
+          "event": "coronation_eve",
+          "field": "month",
+          "value": "Caitra",
+          "source": "Ayodhyā 2.3.4, 2.4.17; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F18",
+          "event": "coronation_eve",
+          "field": "Moon.nakshatra",
+          "value": "Punarvasu",
+          "source": "Ayodhyā 2.4.17; §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F19",
+          "event": "dasaratha_omen",
+          "field": "event_star",
+          "value": "Daśaratha's unnamed star",
+          "source": "Ayodhyā 2.4.18",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F20",
+          "event": "march",
+          "field": "time",
+          "value": "Madhyāhna",
+          "source": "Yuddha 6.4.3–4; alternate numbering §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F21",
+          "event": "march",
+          "field": "event_star",
+          "value": "Uttara Phalgunī",
+          "source": "Yuddha 6.4.3–4; alternate numbering §17.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_REC.F22",
+          "event": "march_tomorrow",
+          "field": "event_star",
+          "value": "Hasta",
+          "source": "Yuddha 6.4.3–4; §17.2",
+          "grade": "explicit",
+          "natal": false
+        }
+      ],
+      "equalities": [
+        {
+          "id": "VAL_REC.E01",
+          "a": "birth_locus",
+          "b": "birth",
+          "fields": [
+            "month",
+            "paksha",
+            "tithi",
+            "birth_star",
+            "lagna",
+            "time",
+            "daylight",
+            "ucca_count",
+            "own_ucca",
+            "Sun.rasi",
+            "Moon.rasi",
+            "Mars.rasi",
+            "Mercury.rasi",
+            "Jupiter.rasi",
+            "Venus.rasi",
+            "Saturn.rasi",
+            "Rahu.rasi",
+            "Ketu.rasi",
+            "Sun.nakshatra",
+            "Moon.nakshatra",
+            "Mars.nakshatra",
+            "Mercury.nakshatra",
+            "Jupiter.nakshatra",
+            "Venus.nakshatra",
+            "Saturn.nakshatra",
+            "Rahu.nakshatra",
+            "Ketu.nakshatra"
+          ],
+          "source": "same natal episode, Bāla 1.18.8–10"
+        },
+        {
+          "id": "VAL_REC.E02",
+          "a": "coronation",
+          "b": "birth",
+          "fields": [
+            "lagna"
+          ],
+          "source": "Ayodhyā 2.15.3 explicitly recalls birth lagna; not same event"
+        }
+      ],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "bharata_birth",
+          "source": "narrative ordering Bāla 1.18; no measured interval"
+        },
+        {
+          "before": "bharata_birth",
+          "after": "twins_birth",
+          "source": "narrative ordering Bāla 1.18; no measured interval"
+        },
+        {
+          "before": "twins_birth",
+          "after": "wedding_selection",
+          "source": "narrative order"
+        },
+        {
+          "before": "wedding_selection",
+          "after": "wedding",
+          "source": "Bāla 1.71.24 election sequence"
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_eve",
+          "source": "narrative order"
+        },
+        {
+          "before": "coronation_eve",
+          "after": "coronation",
+          "source": "Ayodhyā 2.4.17, 2.15.3"
+        },
+        {
+          "before": "coronation",
+          "after": "march",
+          "source": "narrative order"
+        },
+        {
+          "before": "march",
+          "after": "march_tomorrow",
+          "source": "Yuddha 6.4.3–4 prediction"
+        }
+      ],
+      "relations": [
+        {
+          "description": "Guru rising with Indu; no sign, angular distance or mathematical co-direction asserted.",
+          "source": "Bāla 1.18.9–10",
+          "natal": true,
+          "grade": "explicit"
+        },
+        {
+          "description": "Sun, Mars, Rāhu afflict Daśaratha's star; not Rāma's natal placement.",
+          "source": "Ayodhyā 2.4.18",
+          "natal": false,
+          "grade": "explicit"
+        },
+        {
+          "description": "Venus described following Rāma at march; no specific angle or rāśi.",
+          "source": "Yuddha 6.4.48–49",
+          "natal": false,
+          "grade": "explicit"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE",
+      "title": "Vālmīki — Critical Edition main text",
+      "birth": "birth",
+      "events": [
+        "birth",
+        "coronation"
+      ],
+      "birth_fields": [
+        "month",
+        "paksha",
+        "tithi",
+        "birth_star",
+        "lagna",
+        "time",
+        "daylight",
+        "ucca_count",
+        "own_ucca",
+        "Sun.rasi",
+        "Moon.rasi",
+        "Mars.rasi",
+        "Mercury.rasi",
+        "Jupiter.rasi",
+        "Venus.rasi",
+        "Saturn.rasi",
+        "Rahu.rasi",
+        "Ketu.rasi",
+        "Sun.nakshatra",
+        "Moon.nakshatra",
+        "Mars.nakshatra",
+        "Mercury.nakshatra",
+        "Jupiter.nakshatra",
+        "Venus.nakshatra",
+        "Saturn.nakshatra",
+        "Rahu.nakshatra",
+        "Ketu.nakshatra"
+      ],
+      "facts": [
+        {
+          "id": "VAL_CE.F01",
+          "event": "coronation",
+          "field": "event_star",
+          "value": "Puṣya",
+          "source": "CE 2.13.3; §18.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "VAL_CE.F02",
+          "event": "coronation",
+          "field": "time",
+          "value": "Sun risen",
+          "source": "CE 2.13.3; §18.3",
+          "grade": "explicit",
+          "natal": false
+        }
+      ],
+      "equalities": [],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "coronation",
+          "source": "narrative order; no natal lagna clause in CE"
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "ADH",
+      "title": "Adhyātma Rāmāyaṇa",
+      "birth": "birth",
+      "events": [
+        "birth",
+        "birth_locus",
+        "siblings",
+        "wedding",
+        "coronation_preparation"
+      ],
+      "birth_fields": [
+        "month",
+        "paksha",
+        "tithi",
+        "birth_star",
+        "lagna",
+        "time",
+        "daylight",
+        "ucca_count",
+        "own_ucca",
+        "Sun.rasi",
+        "Moon.rasi",
+        "Mars.rasi",
+        "Mercury.rasi",
+        "Jupiter.rasi",
+        "Venus.rasi",
+        "Saturn.rasi",
+        "Rahu.rasi",
+        "Ketu.rasi",
+        "Sun.nakshatra",
+        "Moon.nakshatra",
+        "Mars.nakshatra",
+        "Mercury.nakshatra",
+        "Jupiter.nakshatra",
+        "Venus.nakshatra",
+        "Saturn.nakshatra",
+        "Rahu.nakshatra",
+        "Ketu.nakshatra"
+      ],
+      "facts": [
+        {
+          "id": "ADH.F01",
+          "event": "birth_locus",
+          "field": "month",
+          "value": "Madhu",
+          "source": "Bāla 1.3.14–15; §17.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F02",
+          "event": "birth_locus",
+          "field": "paksha",
+          "value": "Sita",
+          "source": "Bāla 1.3.14–15; §17.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F03",
+          "event": "birth_locus",
+          "field": "tithi",
+          "value": "Navamī",
+          "source": "Bāla 1.3.14–15; §17.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F04",
+          "event": "birth_locus",
+          "field": "birth_star",
+          "value": "Punarvasu",
+          "source": "Bāla 1.3.14–15; §17.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F05",
+          "event": "birth_locus",
+          "field": "ucca_count",
+          "value": 5,
+          "source": "Bāla 1.3.14–15; §17.3",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F06",
+          "event": "birth_locus",
+          "field": "Sun.rasi",
+          "value": "Meṣa",
+          "source": "Bāla 1.3.15",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "ADH.F07",
+          "event": "birth",
+          "field": "lagna",
+          "value": "Karkaṭa suggested; lagna noun absent",
+          "source": "Bāla 1.3.14",
+          "grade": "provisional",
+          "natal": true,
+          "display_rasi": "Karkaṭa"
+        },
+        {
+          "id": "ADH.F08",
+          "event": "siblings",
+          "field": "event_note",
+          "value": "No named natal star or lagna; full-Moon face simile",
+          "source": "Bāla 1.3.38",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "ADH.F09",
+          "event": "wedding",
+          "field": "event_note",
+          "value": "Auspicious lagna/muhūrta, unnamed",
+          "source": "Bāla 1.6.45",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "ADH.F10",
+          "event": "coronation_preparation",
+          "field": "time",
+          "value": "Dawn planned next day",
+          "source": "Ayodhyā 2.2.3–9",
+          "grade": "explicit",
+          "natal": false
+        }
+      ],
+      "equalities": [
+        {
+          "id": "ADH.E01",
+          "a": "birth_locus",
+          "b": "birth",
+          "fields": [
+            "month",
+            "paksha",
+            "tithi",
+            "birth_star",
+            "lagna",
+            "time",
+            "daylight",
+            "ucca_count",
+            "own_ucca",
+            "Sun.rasi",
+            "Moon.rasi",
+            "Mars.rasi",
+            "Mercury.rasi",
+            "Jupiter.rasi",
+            "Venus.rasi",
+            "Saturn.rasi",
+            "Rahu.rasi",
+            "Ketu.rasi",
+            "Sun.nakshatra",
+            "Moon.nakshatra",
+            "Mars.nakshatra",
+            "Mercury.nakshatra",
+            "Jupiter.nakshatra",
+            "Venus.nakshatra",
+            "Saturn.nakshatra",
+            "Rahu.nakshatra",
+            "Ketu.nakshatra"
+          ],
+          "source": "same natal episode Bāla 1.3.14–15"
+        }
+      ],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "source": "narrative ordering; no measured angular interval"
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "source": "narrative ordering; no measured angular interval"
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_preparation",
+          "source": "narrative ordering; no measured angular interval"
+        }
+      ],
+      "relations": [
+        {
+          "description": "No Guru–Candra rising statement in natal lemma.",
+          "source": "Bāla 1.3.14–15",
+          "natal": true,
+          "grade": "explicit"
+        }
+      ]
+    },
+    {
+      "id": "AN",
+      "title": "Ānanda Rāmāyaṇa",
+      "birth": "birth",
+      "events": [
+        "birth",
+        "sara_2",
+        "manohara_9",
+        "manohara_12",
+        "ritual_calendar",
+        "siblings",
+        "sita_land_eclipse",
+        "wedding"
+      ],
+      "birth_fields": [
+        "month",
+        "paksha",
+        "tithi",
+        "birth_star",
+        "lagna",
+        "time",
+        "daylight",
+        "ucca_count",
+        "own_ucca",
+        "Sun.rasi",
+        "Moon.rasi",
+        "Mars.rasi",
+        "Mercury.rasi",
+        "Jupiter.rasi",
+        "Venus.rasi",
+        "Saturn.rasi",
+        "Rahu.rasi",
+        "Ketu.rasi",
+        "Sun.nakshatra",
+        "Moon.nakshatra",
+        "Mars.nakshatra",
+        "Mercury.nakshatra",
+        "Jupiter.nakshatra",
+        "Venus.nakshatra",
+        "Saturn.nakshatra",
+        "Rahu.nakshatra",
+        "Ketu.nakshatra"
+      ],
+      "facts": [
+        {
+          "id": "AN.F01",
+          "event": "sara_2",
+          "field": "month",
+          "value": "Caitra",
+          "source": "Sāra 2.4; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F02",
+          "event": "sara_2",
+          "field": "tithi",
+          "value": "Navamī",
+          "source": "Sāra 2.4; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F03",
+          "event": "sara_2",
+          "field": "solar_course",
+          "value": "madhyage/madhage; qualitative",
+          "source": "Sāra 2.4; §20.2",
+          "grade": "provisional",
+          "natal": true
+        },
+        {
+          "id": "AN.F04",
+          "event": "manohara_9",
+          "field": "month",
+          "value": "Caitra",
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F05",
+          "event": "manohara_9",
+          "field": "tithi",
+          "value": "Navamī",
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F06",
+          "event": "manohara_9",
+          "field": "birth_star",
+          "value": "Punarvasu",
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F07",
+          "event": "manohara_9",
+          "field": "lagna",
+          "value": "Karkaṭa",
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F08",
+          "event": "manohara_9",
+          "field": "daylight",
+          "value": true,
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F09",
+          "event": "manohara_9",
+          "field": "ucca_count",
+          "value": 5,
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F10",
+          "event": "manohara_9",
+          "field": "own_ucca",
+          "value": true,
+          "source": "Manohara 9.96–98; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F11",
+          "event": "manohara_9",
+          "field": "Sun.rasi",
+          "value": "Meṣa",
+          "source": "Manohara 9.97; Pūṣan",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F12",
+          "event": "manohara_9",
+          "field": "native_paksha",
+          "value": "prākpakṣa",
+          "source": "Manohara 9.96",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F13",
+          "event": "manohara_12",
+          "field": "month",
+          "value": "Caitra",
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F14",
+          "event": "manohara_12",
+          "field": "paksha",
+          "value": "Sita",
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F15",
+          "event": "manohara_12",
+          "field": "tithi",
+          "value": "Navamī",
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F16",
+          "event": "manohara_12",
+          "field": "birth_star",
+          "value": "Punarvasu",
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F17",
+          "event": "manohara_12",
+          "field": "ucca_count",
+          "value": 5,
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F18",
+          "event": "manohara_12",
+          "field": "time",
+          "value": "Madhyāhna",
+          "source": "Manohara 12.4–5; §20.2",
+          "grade": "explicit",
+          "natal": false
+        },
+        {
+          "id": "AN.F19",
+          "event": "manohara_9",
+          "field": "rising_pair",
+          "value": "Guru + gaurāṃśu (possibly Moon)",
+          "source": "Manohara 9.97; §21.3",
+          "grade": "provisional",
+          "natal": true
+        },
+        {
+          "id": "AN.F20",
+          "event": "ritual_calendar",
+          "field": "month_convention",
+          "value": "Pūrṇimānta (contextual OCR lead)",
+          "source": "Pramāṇa flattened 118.6; §21.4",
+          "grade": "provisional",
+          "natal": false
+        },
+        {
+          "id": "AN.F21",
+          "event": "siblings",
+          "field": "event_note",
+          "value": "Separate maternity; no exact separation or positions",
+          "source": "Sāra 2.5–10",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "AN.F22",
+          "event": "sita_land_eclipse",
+          "field": "event_note",
+          "value": "Solar eclipse in Sītā-related land episode; not birth eclipse",
+          "source": "Sāra 1.3.255–57; numbering pending",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "AN.F23",
+          "event": "wedding",
+          "field": "event_note",
+          "value": "Astrologer selected wedding lagna and day, no named sign",
+          "source": "Sāra 1.3.287,314; §17.4",
+          "grade": "context",
+          "natal": false
+        }
+      ],
+      "equalities": [
+        {
+          "id": "AN.E01",
+          "a": "sara_2",
+          "b": "birth",
+          "fields": [
+            "month",
+            "paksha",
+            "tithi",
+            "birth_star",
+            "lagna",
+            "time",
+            "daylight",
+            "ucca_count",
+            "own_ucca",
+            "Sun.rasi",
+            "Moon.rasi",
+            "Mars.rasi",
+            "Mercury.rasi",
+            "Jupiter.rasi",
+            "Venus.rasi",
+            "Saturn.rasi",
+            "Rahu.rasi",
+            "Ketu.rasi",
+            "Sun.nakshatra",
+            "Moon.nakshatra",
+            "Mars.nakshatra",
+            "Mercury.nakshatra",
+            "Jupiter.nakshatra",
+            "Venus.nakshatra",
+            "Saturn.nakshatra",
+            "Rahu.nakshatra",
+            "Ketu.nakshatra"
+          ],
+          "source": "§20.3 same-manifestation reconciliation hypothesis; inferred fields remain derived"
+        },
+        {
+          "id": "AN.E02",
+          "a": "manohara_9",
+          "b": "birth",
+          "fields": [
+            "month",
+            "paksha",
+            "tithi",
+            "birth_star",
+            "lagna",
+            "time",
+            "daylight",
+            "ucca_count",
+            "own_ucca",
+            "Sun.rasi",
+            "Moon.rasi",
+            "Mars.rasi",
+            "Mercury.rasi",
+            "Jupiter.rasi",
+            "Venus.rasi",
+            "Saturn.rasi",
+            "Rahu.rasi",
+            "Ketu.rasi",
+            "Sun.nakshatra",
+            "Moon.nakshatra",
+            "Mars.nakshatra",
+            "Mercury.nakshatra",
+            "Jupiter.nakshatra",
+            "Venus.nakshatra",
+            "Saturn.nakshatra",
+            "Rahu.nakshatra",
+            "Ketu.nakshatra"
+          ],
+          "source": "§20.3 same-manifestation reconciliation hypothesis; inferred fields remain derived"
+        },
+        {
+          "id": "AN.E03",
+          "a": "manohara_12",
+          "b": "birth",
+          "fields": [
+            "month",
+            "paksha",
+            "tithi",
+            "birth_star",
+            "lagna",
+            "time",
+            "daylight",
+            "ucca_count",
+            "own_ucca",
+            "Sun.rasi",
+            "Moon.rasi",
+            "Mars.rasi",
+            "Mercury.rasi",
+            "Jupiter.rasi",
+            "Venus.rasi",
+            "Saturn.rasi",
+            "Rahu.rasi",
+            "Ketu.rasi",
+            "Sun.nakshatra",
+            "Moon.nakshatra",
+            "Mars.nakshatra",
+            "Mercury.nakshatra",
+            "Jupiter.nakshatra",
+            "Venus.nakshatra",
+            "Saturn.nakshatra",
+            "Rahu.nakshatra",
+            "Ketu.nakshatra"
+          ],
+          "source": "§20.3 same-manifestation reconciliation hypothesis; inferred fields remain derived"
+        }
+      ],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "source": "Sāra 2.4–10 narrative order"
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "source": "narrative order"
+        },
+        {
+          "before": "sita_land_eclipse",
+          "after": "wedding",
+          "source": "Sāra 1.3.255–57, 287,314; narrative order"
+        }
+      ],
+      "relations": [
+        {
+          "description": "Candidate rising pair; not a quantitative same-direction constraint and not a named ucca membership.",
+          "source": "Manohara 9.97; §21.3",
+          "natal": true,
+          "grade": "provisional"
+        }
+      ]
+    }
+  ]
+}
