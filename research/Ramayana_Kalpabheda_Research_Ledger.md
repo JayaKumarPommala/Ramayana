@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.25 • 26 December 2026  
+**Version:** 1.26 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2434,3 +2434,48 @@ User-approved permanent menu **Astronomical research** is the consolidated astro
 - v1.25 is a publication/organization update, not a new astronomical inference. Existing 382 adjudicated event records and 50 natal records unchanged. 63,704 source display units, 39 collections; these counts do not mean unique verses or complete manual adjudication. Birth year, obliquity, and the physical stellar reference frame remain undetermined. Existing charts, comparisons, failed tests and uncertainties retained.
 
 Future updates must preserve the user's original-Sanskrit-only current research, independent charts, no birth-year searches, no changed constants, and explicit distinction of conditional models versus attested observations.
+
+## 36. Obliquity inverse problem from the four stellar clues (v1.26)
+
+### 36.1 Authentication and independence
+
+Rechecked 99 existing SF01–SF99 adjudications byte-for-byte against the 39 indexed Sanskrit mūla collections (source SHA-256 and displayed text both verified). This is a mathematical re-adjudication of the four-clue audit, not 99 new observations or an exhaustive new manuscript collation. Seven independent witness/passage charts: Vālmīki CE, received, Adhyātma, Ānanda SAT and flattened print/OCR, and Manohara 9 and 12 separately. Sāra/Yātrā/Vivāha are parts of the same Ānanda work but their events are not joined. No external stellar coordinates, Sūrya Siddhānta revolutions, birth year, commentary, new constants or assumed contemporary obliquity. No change to the 382 reviewed event records or 50 natal rows.
+
+| Work / witness | Pole clue | Agastya | Hemanta–Puṣya | Graha contacts | Numeric constraints on ε |
+|---|---|---|---|---|---|
+| Vālmīki CE | SF01–05, SF10: southern sages, lights, circumambulation, not measured pole | SF21–23: sage, southern region, Vindhya | SF34–37: southern Sun, longer nights, frosty full Moon description | SF48,51,53: named associations, no angles | 0 |
+| Vālmīki received | SF06–09,13 independently, no measured axis | SF25–27 | SF41–44 independently | SF54,57,59 independent received root | 0 |
+| Adhyātma | SF67–69 human sages | SF70–73 human hermitage | SF75 Śarad, no winter Puṣya pair | SF74 yathā simile | 0 |
+| Ānanda SAT | SF76,78 Dhruvatva and genealogy | SF80 human journey | SF83,85–86 separate Vivāha winter pastime and Yātrā election | SF89–93 uparāga explanation | 0 |
+| Ānanda print/OCR | SF77,79 independently | SF81–82 | SF84,87–88 separate events | SF94–98 etiology | 0 |
+| Ānanda Manohara 9 | 118.96–97 natal passage has no metric pole | No metric Agastya | No coupled winter Puṣya | No timed occultation | 0 |
+| Ānanda Manohara 12 | 121.4–5 natal passage has no metric pole | No metric Agastya | No coupled winter Puṣya | No timed occultation | 0 |
+
+Manohara 113.10 (SF99) invokes Dhruva as a Vasu, a separate ritual passage; not a natal constraint for either Manohara account. Native refs and Sanskrit for each SF row preserved in the source concordance and the new machine-readable inference artifact; Adhyātma/Ānanda do not inherit Vālmīki winter data. Source checks: [CE GRETIL mūla](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAlmIki-rAmAyaNa-rev-2-3.htm); [CE 3.15 root](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.3.15); [received 3.16.12 mūla](https://heritage.iitk.ac.in/VRAM/3.16.12); [Adhyātma 4.5.9](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.4.5.9); [Ānanda print/OCR 23.6 election](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.23); [68.13 winter pastime](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.68). Only original Sanskrit main-text content used; no translations, commentary or automated grammatical glosses used as evidence.
+
+### 36.2 What Vālmīki actually permits: a constructive constraint instead of a fabricated value
+
+CE 3.15.8 **sevamāne dṛḍhaṃ sūrye diśam antakasevitām**, CE 3.15.12 **śītā vṛddhatarāyāmās triyāmā yānti sāmpratam**; received 3.16.8 and .12 independently carry the same qualitative statements. The words support southern solar direction and extended nights. They do NOT unambiguously describe a measured change between two specified dates; the following proof is conditional on interpreting extended nights as a geometric seasonal increase, and on a model with a fixed rotation axis, solar great circle and ideal horizon.
+
+Let P and E be unit normals of celestial equator and solar great circle. For the acute angle between their planes, ε = acos(|P·E|), with mathematical domain 0≤ε≤90° (not an observational range). Let θ be the unknown equinoctial longitude in an arbitrary stellar grid, L=λ−θ, δ=asin(sin ε sin L). At geographic latitude φ and ideal geometric horizon, H₀=acos(−tanφ tanδ), and night fraction N=1−H₀/π. An independently measured actual decrease of daylight with increasingly southern δ implies φ>0 where rise/set exist, because ∂H₀/∂δ has the sign of tanφ. The root does NOT establish two measured δ values, signed latitude, or the derivative, so this hemisphere result is also conditional.
+
+**Existence proof:** for ANY 0<ε≤90°, choose 0<u₁<u₂<90°, Lᵢ=180°+uᵢ, so δ₂<δ₁<0. Select any 0<φ<90°−|δ₂|; both rise/set exist and H₀₂<H₀₁, hence N₂>N₁. Each positive acute tilt is compatible with those qualitative relations. The pole/Agastya/contact clues supply no calibrated vectors or angles to exclude any of these constructions. At ε=0, δ=0 throughout the solar path and the ideal-model seasonal night change vanishes; zero is excluded ONLY under the literal geometric seasonal-change interpretation, not as an unconditional textual measurement. Five illustrative fractions of a right angle are checked in code as existence witnesses, not estimated values or astronomical constants. There is no positive numerical lower bound or tighter upper bound. No quantification of varying obliquity between yugas follows.
+
+### 36.3 Separate the solar-phase zero from tilt (new conditional inverse chart)
+
+Reuse exactly the earlier §34 comparison grid (equal 27 sectors, same zero and tithi interval), with the already-disclosed unproved conditions that Puṣyanītā is lunar Puṣya and Paurṇamāsī describes that same event. For positive ε, southern solar declination requires sin(λ−θ)<0, hence θ lies in the open cyclic interval (λ,λ+180°) modulo 360. Union over the conditional solar interval gives the limiting envelopes below. If we impose the STILL STRONGER hypothetical statement that the Sun is exactly at its southern extremum (L=270°), θ=λ−270°. This solves only a possible zero offset, never ε: at the extremum δ=−ε, and δ is not measured. These are phase offsets within the *hypothetical grid*, NOT ayanāṃśa, physical equinox coordinates or evidence of an exact solstice.
+
+| Independent witness | Conditional case | Solar longitude envelope | θ if merely southern (cyclic envelope) | θ IF exact southern solstice |
+|---|---|---|---|---|
+| Vālmīki CE 3.15.12–14 | Exact opposition | 273°20′–286°40′ | 273°20′–360° / 0°–106°40′ | 3°20′–16°40′ |
+| Vālmīki CE 3.15.12–14 | Full-moon tithi | 273°20′–298°40′ | 273°20′–360° / 0°–118°40′ | 3°20′–28°40′ |
+| Vālmīki received 3.16.12–14 | Exact opposition | 273°20′–286°40′ | 273°20′–360° / 0°–106°40′ | 3°20′–16°40′ |
+| Vālmīki received 3.16.12–14 | Full-moon tithi | 273°20′–298°40′ | 273°20′–360° / 0°–118°40′ | 3°20′–28°40′ |
+
+Endpoints are limiting bounds, not measured exact longitudes (the southern-declination arc excludes its outer endpoints; 0°/360° is just the wrap). Adhyātma and Ānanda have no corresponding authenticated coupled input; no θ chart for them. An exact graha/star alignment, even if proved, would give a common ray, and a measured separation would be a rotation-invariant dot product. Without a cross-layer calibrated orientation linking P and E to those rays, neither fixes ε. Mūla, Rohiṇī, Viśākhā, Agastya and Triśaṅku must not be assigned modern star vectors.
+
+### 36.4 Birth chart delta and unlock condition
+
+All independent natal charts (including Rāma's three brothers, Sītā, Hanumān alternatives, Rāvaṇa and all existing individuals) retain their previous values verbatim; zero new graha, nakṣatra, latitude or longitude placements. Vālmīki qualitative positive tilt is conditional on the winter interpretation, not a birth-event measurement; Adhyātma and Ānanda remain wholly unconstrained on tilt by these clues. Obliquity remains UNKNOWN in every witness. A measured solar extremum relative to the equator, or paired quantified solstitial day-length/latitude or signed zenith-distance observations, would add the missing metric relation; a named pole with no calibrated altitude and a named season cannot. Obtain original mūla data for such measurements before attempting a numerical inverse.
+
+Artifacts: `data/verse-register/obliquity_identifiability.py` (99 source-hash checks, exact rational phase envelopes, five constructive sanity tests) and `obliquity_identifiability_results.json` (seven source-local charts and actual Sanskrit adjudications). Astronomical research → Obliquity now shows the inverse chart, conditional phase envelopes, Sanskrit evidence and original §30 background. Four-clue audit links to it. Sidebar opens with all main groups collapsed; opening one closes the others, and clicking Overview/Complete research ledger closes groups. Frozen navigation rule recorded in AGENTS.md; existing deep links preserved.

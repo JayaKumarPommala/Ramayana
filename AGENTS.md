@@ -9,3 +9,5 @@ For every future astronomical research run, even if a hypothesis fails or no nat
 4. Run `node scripts/test_astronomy_hub.js` and verify the hub, changed evidence/visualization, and source counts; commit on `research/kalpabheda-birth-charts` and verify GitHub Pages deployment. Do not claim deployment or research completion when unverified.
 
 An event fact is a reviewed record, not necessarily a distinct observation. Lexical candidates are not authenticated facts. Original-source browsing stays Sanskrit-only.
+
+Frozen navigation rule (v1.26): all main sidebar menu groups start collapsed, including on a direct deep link. Opening a group closes all other groups; its own summary toggles closed; standalone Overview/Complete research ledger close all groups. Selecting a submenu keeps its parent open. Preserve the exclusive accordion and test it on every HTML update.

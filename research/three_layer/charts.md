@@ -340,3 +340,17 @@ All numerical physical longitudes, latitudes, obliquity and pole coordinates rem
 | Ānanda Manohara 12 | Ritual Vasu context, not stellar | Ritual sage | No new coupling | No new placement |
 
 All birth charts remain unchanged. For Vālmīki only, under the earlier equal-sector hypothesis at an independently unproven common lunar Puṣya and full-Moon event, exact opposition projects Sun onto Uttara Āṣāḍhā/Śravaṇa (273°20′–286°40′); full-moon tithi envelope adds Dhaniṣṭhā (273°20′–298°40′). Neither scenario is a measured placement or proof of a solstice. No physical obliquity assumed.
+
+## v1.26 — independent obliquity inverse charts
+
+| Work / passage | Attested geometry | Obliquity result | Birth chart change |
+|---|---|---|---|
+| Vālmīki CE | Southern Sun and extended Hemanta nights; qualitative pole and graha associations | Unknown; ε>0 only if modeled as seasonal geometric night increase | None |
+| Vālmīki received | Independently southern Sun and extended nights | Same conditional inference, independently derived | None |
+| Adhyātma | Human sages, Śarad and Rāhu simile | Unknown; no restriction | None |
+| Ānanda SAT | Separate winter pastime, Puṣya election, genealogy and uparāga narrative | Unknown; no restriction | None |
+| Ānanda print/OCR | Independent separate passages | Unknown; no restriction | None |
+| Ānanda Manohara 9 | Natal 118.96–97 | Unknown; no metric clue | None |
+| Ānanda Manohara 12 | Natal 121.4–5 | Unknown; no metric clue | None |
+
+The conditional exact southern-solstice phase offset within the prior hypothetical stellar grid is 3°20′–16°40′ (exact opposition) or 3°20′–28°40′ (Pūrṇimā tithi), computed separately for Vālmīki CE and received. This is NOT measured obliquity, physical equinox, or ayanāṃśa. No such phase calculation is warranted for other works. All 50 birth records unchanged. See §36 and Astronomical research → Obliquity.

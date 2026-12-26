@@ -9,7 +9,16 @@ function elem(id){const x=get(id);if(!Object.getOwnPropertyDescriptor(x,'innerHT
 let ctx={document:{getElementById:elem,querySelectorAll:()=>[]},location:{hash:''},window:{scrollTo(){}},console,Dseed:D,Sseed:S,loadGz:file=>JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/'+file)))};
 vm.createContext(ctx);vm.runInContext(js.slice(0,js.indexOf("$('menu').onclick"))+'\nD=Dseed;S=Sseed;gz=async file=>loadGz(file);',ctx);
 const call=x=>vm.runInContext(x,ctx),content=()=>elem('content').innerHTML;
-call('makeNav()');assert(elem('nav').innerHTML.includes('Astronomical research'));assert((elem('nav').innerHTML.match(/href="#astronomy\//g)||[]).length>=13);
+call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,4);
+const groupsMock=[{open:true},{open:false},{open:true},{open:false}];
+elem('nav').querySelectorAll=()=>groupsMock;
+const summary={closest:()=>groupsMock[1]};
+ctx.testEvent={target:{closest:q=>q==='summary'?summary:null}};
+call('navAccordion(testEvent)');assert(groupsMock.every(x=>!x.open));
+groupsMock[1].open=true;call('navAccordion(testEvent)');assert(groupsMock[1].open);
+ctx.testEvent={target:{closest:q=>q==='a.navlink'?{closest:()=>null}:null}};
+call('navAccordion(testEvent)');assert(groupsMock.every(x=>!x.open));
+assert(elem('nav').innerHTML.includes('Astronomical research'));assert((elem('nav').innerHTML.match(/href="#astronomy\//g)||[]).length>=13);
 call('astroOverview()');assert(content().includes(D.astronomy.counts.units.toLocaleString())&&content().includes(String(D.facts.length))&&content().includes('Research chapter index'));
 call("astroFindings('34')");assert.equal(elem('astroSection').value,'34');assert(elem('astroFindingBody').innerHTML.includes('Four-clue stellar-frame audit'));
 elem('astroSection').value='';elem('astroQuery').value='Hemanta';elem('astroQuery').oninput();assert(!elem('astroFindCount').textContent.startsWith('0 /'));
@@ -17,4 +26,5 @@ call('astroBirths()');assert.equal(elem('astroBirthCount').textContent,D.births.
 call('astroVerses()');assert(elem('astroEvPager').innerHTML.includes(D.facts.length+' / '+D.facts.length));elem('astroEvSearch').value='SF01';elem('astroEvSearch').oninput();assert(elem('astroEvPager').innerHTML.includes('1 / '+D.facts.length));assert(elem('astroEvRows').innerHTML.includes('SF01'));
 call('astroAudits()');assert.equal(elem('astroArtifactCount').textContent,D.astronomy.inventory.length+' / '+D.astronomy.inventory.length+' artifacts');elem('astroArtifactQuery').value='outer_layer_four_clues_candidates';elem('astroArtifactQuery').oninput();assert.equal(elem('astroArtifactCount').textContent,'1 / '+D.astronomy.inventory.length+' artifacts');assert(elem('astroArtifactBody').innerHTML.includes('download'));
 for(const k of ['charts','outer','propagation','obliquity','frame','four-clues','coverage']){try{call('research('+JSON.stringify(k)+')');assert(content().includes('<h1>'));}catch(e){throw new Error(k+': '+e.message)}}
-console.log('VM checks: 13 nav routes, overview, findings, independent birth filters, verse search, artifact search, seven retained specialist handlers passed.');
+call("research('obliquity')");assert(content().includes('four-clue inverse audit')&&content().includes('3°20′–28°40′'));elem('obWitness').value='2';elem('obWitness').onchange();assert(elem('obEvidence').innerHTML.includes('Śarad'));
+console.log('Accordion, inverse chart and VM checks: 13 nav routes, overview, findings, independent birth filters, verse search, artifact search, seven retained specialist handlers passed.');

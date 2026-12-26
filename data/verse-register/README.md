@@ -65,3 +65,5 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.25 — frozen Astronomical research publishing hub
 The HTML hub is rebuilt from the canonical registers and complete ledger automatically on every deployment. All text artifacts and compressed candidate registers in the research/register directories are discoverable, including older Ānanda lexical registers that were not in the previous narrow filename filter. The user-approved repeat-run workflow is in root AGENTS.md and ledger §35. No chart positions or observations changed in this organization update.
+
+v1.26: `obliquity_identifiability.py` reauthenticates existing SF adjudications against the indexed original roots and writes independent witness/passage inverse charts. No additional event or birth row was established; no cross-work transfer. The conditional phase bounds do not measure tilt. See ledger §36.
