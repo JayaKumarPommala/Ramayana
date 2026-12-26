@@ -1,0 +1,2184 @@
+{
+  "version": "1.8",
+  "scope": "source-local lexical concordance; no astronomy calculation, no commentary evidence",
+  "counts": {
+    "VAL_CE": {
+      "units": 18761,
+      "unique_refs": 18761,
+      "duplicate_ref_units": 0,
+      "matching_units": 4694,
+      "by_part": {
+        "1": 1941,
+        "2": 3160,
+        "3": 2060,
+        "4": 1987,
+        "5": 2487,
+        "6": 4436,
+        "7": 2690
+      },
+      "hits_by_part": {
+        "1": 465,
+        "2": 729,
+        "3": 540,
+        "4": 528,
+        "5": 580,
+        "6": 1164,
+        "7": 688
+      },
+      "category_counts": {
+        "chronology": 558,
+        "rasi": 851,
+        "jupiter": 264,
+        "moon": 309,
+        "naksatra": 977,
+        "sun": 937,
+        "graha": 112,
+        "node_comet": 89,
+        "time": 400,
+        "venus": 131,
+        "mercury": 246,
+        "saturn": 139,
+        "calendar": 283,
+        "mars": 38,
+        "ucca": 72,
+        "lagna": 5
+      },
+      "unit_types": {
+        "verse": 18761
+      }
+    },
+    "VAL_REC": {
+      "units": 23291,
+      "unique_refs": 23291,
+      "duplicate_ref_units": 0,
+      "matching_units": 7241,
+      "by_part": {
+        "1": 2217,
+        "2": 4262,
+        "3": 2439,
+        "4": 2445,
+        "5": 2772,
+        "6": 5693,
+        "7": 3463
+      },
+      "hits_by_part": {
+        "1": 655,
+        "2": 1347,
+        "3": 690,
+        "4": 734,
+        "5": 847,
+        "6": 1768,
+        "7": 1200
+      },
+      "category_counts": {
+        "chronology": 748,
+        "time": 2031,
+        "jupiter": 555,
+        "rasi": 908,
+        "moon": 367,
+        "naksatra": 876,
+        "calendar": 1384,
+        "sun": 920,
+        "graha": 226,
+        "node_comet": 100,
+        "venus": 266,
+        "mercury": 298,
+        "ucca": 61,
+        "saturn": 236,
+        "lagna": 11,
+        "mars": 60
+      },
+      "unit_types": {
+        "verse": 23205,
+        "variant_group": 37,
+        "source_record_fallback": 49
+      }
+    },
+    "VAL_REC_SUPPLEMENT": {
+      "units": 62,
+      "unique_refs": 62,
+      "duplicate_ref_units": 0,
+      "matching_units": 23,
+      "by_part": {
+        "2": 4,
+        "6": 1,
+        "7": 57
+      },
+      "hits_by_part": {
+        "2": 2,
+        "7": 21
+      },
+      "category_counts": {
+        "calendar": 7,
+        "sun": 2,
+        "naksatra": 3,
+        "time": 6,
+        "rasi": 5,
+        "chronology": 6,
+        "jupiter": 1,
+        "graha": 1,
+        "venus": 1
+      },
+      "unit_types": {
+        "group_fallback": 62
+      }
+    },
+    "ADH": {
+      "units": 4249,
+      "unique_refs": 4247,
+      "duplicate_ref_units": 2,
+      "matching_units": 1426,
+      "by_part": {
+        "1": 391,
+        "2": 729,
+        "3": 516,
+        "4": 560,
+        "5": 327,
+        "6": 1115,
+        "7": 611
+      },
+      "hits_by_part": {
+        "1": 147,
+        "2": 241,
+        "3": 167,
+        "4": 185,
+        "5": 87,
+        "6": 382,
+        "7": 217
+      },
+      "category_counts": {
+        "time": 473,
+        "sun": 154,
+        "chronology": 199,
+        "saturn": 53,
+        "moon": 55,
+        "jupiter": 147,
+        "rasi": 149,
+        "calendar": 287,
+        "naksatra": 152,
+        "mercury": 30,
+        "graha": 46,
+        "venus": 36,
+        "node_comet": 15,
+        "ucca": 4,
+        "lagna": 5,
+        "mars": 4
+      },
+      "unit_types": {
+        "verse_label": 4249
+      }
+    },
+    "AN_SAT": {
+      "units": 5851,
+      "unique_refs": 5851,
+      "duplicate_ref_units": 0,
+      "matching_units": 2142,
+      "by_part": {
+        "1": 2540,
+        "2": 653,
+        "3": 622,
+        "4": 668,
+        "5": 802,
+        "6": 566
+      },
+      "hits_by_part": {
+        "1": 922,
+        "2": 199,
+        "3": 225,
+        "4": 262,
+        "5": 297,
+        "6": 237
+      },
+      "category_counts": {
+        "time": 746,
+        "graha": 60,
+        "node_comet": 60,
+        "rasi": 274,
+        "chronology": 335,
+        "moon": 146,
+        "mars": 44,
+        "sun": 141,
+        "calendar": 672,
+        "naksatra": 245,
+        "lagna": 24,
+        "jupiter": 190,
+        "saturn": 62,
+        "ucca": 14,
+        "venus": 55,
+        "mercury": 14
+      },
+      "unit_types": {
+        "numbered_segment": 5851
+      }
+    },
+    "AN_SAT_SUPPLEMENT": {
+      "units": 2,
+      "unique_refs": 2,
+      "duplicate_ref_units": 0,
+      "matching_units": 1,
+      "by_part": {
+        "1": 1,
+        "5": 1
+      },
+      "hits_by_part": {
+        "5": 1
+      },
+      "category_counts": {
+        "graha": 1,
+        "node_comet": 1,
+        "chronology": 1
+      },
+      "unit_types": {
+        "unlabelled_tail": 2
+      }
+    },
+    "AN_PRAM_SUPPLEMENT": {
+      "units": 399,
+      "unique_refs": 327,
+      "duplicate_ref_units": 72,
+      "matching_units": 107,
+      "by_part": {
+        "1": 2,
+        "10": 2,
+        "101": 2,
+        "102": 1,
+        "103": 2,
+        "104": 1,
+        "105": 2,
+        "106": 2,
+        "108": 3,
+        "109": 3,
+        "11": 1,
+        "110": 2,
+        "111": 2,
+        "112": 2,
+        "113": 4,
+        "115": 3,
+        "116": 2,
+        "118": 1,
+        "119": 2,
+        "120": 1,
+        "121": 2,
+        "122": 3,
+        "123": 2,
+        "125": 2,
+        "126": 3,
+        "127": 4,
+        "128": 1,
+        "129": 3,
+        "130": 1,
+        "131": 2,
+        "132": 2,
+        "133": 1,
+        "134": 1,
+        "135": 1,
+        "136": 2,
+        "137": 2,
+        "138": 1,
+        "14": 2,
+        "141": 1,
+        "142": 2,
+        "143": 1,
+        "144": 1,
+        "145": 1,
+        "146": 4,
+        "147": 2,
+        "148": 1,
+        "149": 1,
+        "150": 2,
+        "151": 1,
+        "152": 2,
+        "153": 1,
+        "17": 2,
+        "2": 1,
+        "20": 1,
+        "21": 2,
+        "22": 4,
+        "23": 3,
+        "24": 1,
+        "25": 2,
+        "26": 2,
+        "28": 1,
+        "30": 2,
+        "31": 4,
+        "32": 4,
+        "33": 2,
+        "34": 2,
+        "35": 1,
+        "37": 1,
+        "38": 3,
+        "4": 5,
+        "40": 1,
+        "42": 2,
+        "43": 3,
+        "44": 3,
+        "45": 4,
+        "46": 4,
+        "47": 2,
+        "48": 1,
+        "49": 1,
+        "5": 5,
+        "50": 2,
+        "51": 3,
+        "52": 4,
+        "53": 2,
+        "54": 1,
+        "55": 3,
+        "56": 3,
+        "57": 4,
+        "59": 1,
+        "6": 2,
+        "60": 1,
+        "61": 2,
+        "62": 2,
+        "63": 1,
+        "65": 1,
+        "66": 2,
+        "67": 4,
+        "68": 5,
+        "69": 1,
+        "70": 1,
+        "71": 1,
+        "72": 3,
+        "74": 1,
+        "75": 2,
+        "78": 1,
+        "79": 2,
+        "8": 1,
+        "80": 4,
+        "81": 1,
+        "82": 3,
+        "84": 1,
+        "85": 4,
+        "87": 1,
+        "88": 3,
+        "92": 2,
+        "93": 2,
+        "94": 1,
+        "95": 3,
+        "96": 3,
+        "97": 2,
+        "98": 2,
+        "bharatakavaca": 37,
+        "ramakavaca": 40,
+        "satrughnakavaca": 33,
+        "sitakavaca": 37
+      },
+      "hits_by_part": {
+        "1": 1,
+        "10": 1,
+        "105": 1,
+        "106": 1,
+        "108": 1,
+        "113": 1,
+        "116": 1,
+        "119": 1,
+        "120": 1,
+        "121": 1,
+        "122": 1,
+        "125": 1,
+        "129": 1,
+        "131": 1,
+        "134": 1,
+        "135": 1,
+        "138": 1,
+        "142": 1,
+        "144": 1,
+        "152": 1,
+        "153": 1,
+        "2": 1,
+        "21": 1,
+        "22": 1,
+        "24": 1,
+        "30": 1,
+        "31": 1,
+        "32": 1,
+        "42": 1,
+        "45": 1,
+        "52": 3,
+        "54": 1,
+        "55": 1,
+        "56": 1,
+        "57": 1,
+        "59": 1,
+        "60": 1,
+        "62": 2,
+        "63": 1,
+        "66": 1,
+        "67": 1,
+        "68": 3,
+        "69": 1,
+        "70": 1,
+        "71": 1,
+        "72": 2,
+        "74": 1,
+        "78": 1,
+        "79": 1,
+        "80": 1,
+        "84": 1,
+        "85": 1,
+        "88": 2,
+        "98": 1,
+        "bharatakavaca": 9,
+        "ramakavaca": 19,
+        "satrughnakavaca": 8,
+        "sitakavaca": 10
+      },
+      "category_counts": {
+        "chronology": 25,
+        "calendar": 17,
+        "graha": 2,
+        "moon": 21,
+        "sun": 10,
+        "jupiter": 5,
+        "naksatra": 10,
+        "venus": 1,
+        "rasi": 15,
+        "time": 12,
+        "mars": 3,
+        "node_comet": 2,
+        "mercury": 5
+      },
+      "unit_types": {
+        "unlabelled_ocr_lead": 399
+      }
+    },
+    "AN_PRAM": {
+      "units": 11387,
+      "unique_refs": 11387,
+      "duplicate_ref_units": 0,
+      "matching_units": 3709,
+      "by_part": {
+        "1": 109,
+        "10": 122,
+        "100": 115,
+        "101": 87,
+        "102": 99,
+        "103": 1,
+        "104": 68,
+        "105": 149,
+        "107": 15,
+        "108": 101,
+        "109": 151,
+        "11": 199,
+        "110": 198,
+        "111": 198,
+        "112": 198,
+        "113": 84,
+        "114": 200,
+        "115": 129,
+        "116": 125,
+        "117": 1,
+        "118": 191,
+        "119": 1,
+        "12": 1,
+        "120": 164,
+        "121": 198,
+        "122": 106,
+        "123": 12,
+        "124": 5,
+        "125": 85,
+        "126": 101,
+        "127": 180,
+        "128": 65,
+        "129": 19,
+        "13": 200,
+        "130": 32,
+        "131": 2,
+        "132": 4,
+        "133": 7,
+        "134": 10,
+        "135": 7,
+        "136": 27,
+        "137": 14,
+        "138": 13,
+        "139": 53,
+        "14": 1,
+        "140": 20,
+        "141": 59,
+        "142": 1,
+        "143": 86,
+        "144": 65,
+        "145": 65,
+        "146": 51,
+        "147": 1,
+        "148": 55,
+        "149": 36,
+        "15": 200,
+        "150": 1,
+        "151": 69,
+        "152": 1,
+        "153": 87,
+        "154": 1,
+        "16": 200,
+        "17": 1,
+        "18": 200,
+        "19": 14,
+        "2": 31,
+        "20": 44,
+        "21": 74,
+        "22": 78,
+        "23": 102,
+        "24": 93,
+        "25": 137,
+        "26": 85,
+        "27": 50,
+        "28": 69,
+        "29": 1,
+        "3": 200,
+        "30": 59,
+        "31": 61,
+        "32": 61,
+        "33": 72,
+        "34": 54,
+        "35": 54,
+        "36": 1,
+        "37": 77,
+        "38": 88,
+        "39": 1,
+        "4": 166,
+        "40": 100,
+        "41": 1,
+        "42": 89,
+        "43": 74,
+        "44": 82,
+        "45": 92,
+        "46": 73,
+        "47": 1,
+        "48": 55,
+        "49": 53,
+        "5": 136,
+        "50": 1,
+        "51": 96,
+        "52": 55,
+        "53": 75,
+        "54": 54,
+        "55": 87,
+        "56": 86,
+        "57": 49,
+        "58": 1,
+        "59": 68,
+        "6": 1,
+        "60": 139,
+        "61": 1,
+        "62": 98,
+        "63": 144,
+        "64": 1,
+        "65": 9,
+        "66": 67,
+        "67": 95,
+        "68": 78,
+        "69": 55,
+        "7": 122,
+        "70": 47,
+        "71": 48,
+        "72": 52,
+        "73": 1,
+        "74": 96,
+        "75": 41,
+        "76": 107,
+        "77": 64,
+        "78": 78,
+        "79": 118,
+        "8": 167,
+        "80": 142,
+        "81": 75,
+        "82": 119,
+        "83": 1,
+        "84": 50,
+        "85": 48,
+        "86": 97,
+        "87": 143,
+        "88": 73,
+        "89": 57,
+        "9": 1,
+        "90": 62,
+        "91": 135,
+        "92": 173,
+        "93": 86,
+        "94": 100,
+        "95": 108,
+        "96": 101,
+        "97": 1,
+        "98": 139,
+        "99": 1
+      },
+      "hits_by_part": {
+        "1": 42,
+        "10": 38,
+        "100": 41,
+        "101": 29,
+        "102": 31,
+        "104": 20,
+        "105": 61,
+        "107": 3,
+        "108": 22,
+        "109": 32,
+        "11": 48,
+        "110": 73,
+        "111": 59,
+        "112": 41,
+        "113": 19,
+        "114": 73,
+        "115": 32,
+        "116": 42,
+        "118": 95,
+        "119": 1,
+        "12": 1,
+        "120": 95,
+        "121": 103,
+        "122": 19,
+        "123": 2,
+        "124": 3,
+        "125": 29,
+        "126": 31,
+        "127": 47,
+        "128": 8,
+        "129": 5,
+        "13": 49,
+        "130": 14,
+        "134": 4,
+        "135": 3,
+        "136": 11,
+        "137": 6,
+        "138": 1,
+        "139": 15,
+        "140": 4,
+        "141": 22,
+        "142": 1,
+        "143": 20,
+        "144": 26,
+        "145": 13,
+        "146": 17,
+        "148": 17,
+        "149": 16,
+        "15": 80,
+        "150": 1,
+        "151": 32,
+        "153": 37,
+        "16": 50,
+        "18": 72,
+        "19": 1,
+        "2": 16,
+        "20": 12,
+        "21": 16,
+        "22": 18,
+        "23": 29,
+        "24": 23,
+        "25": 52,
+        "26": 26,
+        "27": 14,
+        "28": 17,
+        "29": 1,
+        "3": 59,
+        "30": 18,
+        "31": 21,
+        "32": 16,
+        "33": 29,
+        "34": 19,
+        "35": 13,
+        "37": 24,
+        "38": 24,
+        "4": 41,
+        "40": 41,
+        "41": 1,
+        "42": 35,
+        "43": 25,
+        "44": 24,
+        "45": 45,
+        "46": 19,
+        "48": 16,
+        "49": 11,
+        "5": 44,
+        "51": 38,
+        "52": 22,
+        "53": 20,
+        "54": 19,
+        "55": 24,
+        "56": 24,
+        "57": 23,
+        "59": 18,
+        "60": 22,
+        "62": 31,
+        "63": 73,
+        "64": 1,
+        "65": 3,
+        "66": 20,
+        "67": 22,
+        "68": 34,
+        "69": 27,
+        "7": 46,
+        "70": 19,
+        "71": 26,
+        "72": 23,
+        "73": 1,
+        "74": 37,
+        "75": 26,
+        "76": 33,
+        "77": 22,
+        "78": 33,
+        "79": 31,
+        "8": 44,
+        "80": 39,
+        "81": 26,
+        "82": 44,
+        "84": 14,
+        "85": 38,
+        "86": 56,
+        "87": 35,
+        "88": 22,
+        "89": 8,
+        "90": 13,
+        "91": 40,
+        "92": 57,
+        "93": 19,
+        "94": 18,
+        "95": 39,
+        "96": 26,
+        "98": 47
+      },
+      "category_counts": {
+        "time": 293,
+        "graha": 70,
+        "node_comet": 104,
+        "rasi": 423,
+        "chronology": 637,
+        "moon": 370,
+        "mars": 92,
+        "sun": 346,
+        "naksatra": 512,
+        "calendar": 1121,
+        "lagna": 21,
+        "jupiter": 345,
+        "ucca": 42,
+        "saturn": 31,
+        "venus": 67,
+        "mercury": 56
+      },
+      "unit_types": {
+        "numbered_ocr_passage": 11387
+      }
+    },
+    "PADMA_5_116": {
+      "units": 305,
+      "unique_refs": 305,
+      "duplicate_ref_units": 0,
+      "matching_units": 109,
+      "by_part": {
+        "5": 305
+      },
+      "hits_by_part": {
+        "5": 109
+      },
+      "category_counts": {
+        "time": 13,
+        "moon": 8,
+        "calendar": 19,
+        "naksatra": 13,
+        "sun": 23,
+        "chronology": 22,
+        "jupiter": 6,
+        "venus": 9,
+        "rasi": 29,
+        "lagna": 4,
+        "mars": 7,
+        "ucca": 1,
+        "saturn": 1,
+        "graha": 4,
+        "node_comet": 2,
+        "mercury": 1
+      },
+      "unit_types": {
+        "numbered_verse": 305
+      }
+    }
+  },
+  "index_rows": {
+    "valmiki-ce": 4694,
+    "valmiki-received": 7264,
+    "adhyatma": 1426,
+    "ananda-satsangdhara": 2143,
+    "ananda-pramana": 3816,
+    "padma-5-116": 109
+  },
+  "input_sources": [
+    {
+      "local_input": "ad_zip.zip",
+      "url": "https://codeload.github.com/stotrasamhita/AdhyatmaRamayanam/zip/refs/heads/master",
+      "sha256": "08d76aa0e97c01a9a19ba22506cdc6d19294631203b14455f7d45b439618f124",
+      "bytes": 12789383
+    },
+    {
+      "local_input": "an_01_01.html",
+      "url": "https://satsangdhara.net/anand/anand-01-01.htm",
+      "sha256": "472fcd73a61a26ee95012897c11ba0e6cb478dd055ca2ee2f21e9754b23a9597",
+      "bytes": 138537
+    },
+    {
+      "local_input": "an_01_02.html",
+      "url": "https://satsangdhara.net/anand/anand-01-02.htm",
+      "sha256": "32747af541460671c0f6317932fc54e5173de8414cb6aa94807f9912862eefae",
+      "bytes": 118155
+    },
+    {
+      "local_input": "an_01_03.html",
+      "url": "https://satsangdhara.net/anand/anand-01-03.htm",
+      "sha256": "9cc10c293013da8e258e63108898392cbc07b4ec7d8b537f4318c37d828ced21",
+      "bytes": 211440
+    },
+    {
+      "local_input": "an_01_04.html",
+      "url": "https://satsangdhara.net/anand/anand-01-04.htm",
+      "sha256": "f4ddd54f776ef1e3490fe1fc80e9dedefeade571fa12bb325683b3cdf8a34ba3",
+      "bytes": 154746
+    },
+    {
+      "local_input": "an_01_05.html",
+      "url": "https://satsangdhara.net/anand/anand-01-05.htm",
+      "sha256": "1c20654bb8fd3a9a0d2da3d85b7bcf0191f8f3f09bb194d777ca879dbd15574b",
+      "bytes": 146367
+    },
+    {
+      "local_input": "an_01_06.html",
+      "url": "https://satsangdhara.net/anand/anand-01-06.htm",
+      "sha256": "e8bd0332d694dedc7ef47e202f2cea22ef6e864b682e4042e15a9f56170a8d94",
+      "bytes": 142756
+    },
+    {
+      "local_input": "an_01_07.html",
+      "url": "https://satsangdhara.net/anand/anand-01-07.htm",
+      "sha256": "61d0d7df74d73f74a97e902a1c374ce02f51b1b0edb2b9723c62713197b8f67b",
+      "bytes": 152459
+    },
+    {
+      "local_input": "an_01_08.html",
+      "url": "https://satsangdhara.net/anand/anand-01-08.htm",
+      "sha256": "d8d12c69edaa2e00439a2be2fa06d45cde993d7b9b7d1b5d253ce17047c4a0e2",
+      "bytes": 142050
+    },
+    {
+      "local_input": "an_01_09.html",
+      "url": "https://satsangdhara.net/anand/anand-01-09.htm",
+      "sha256": "f20e414725237ec98ee9a13281d137a60eae37c361eeec7e17081bc58aeab42f",
+      "bytes": 192828
+    },
+    {
+      "local_input": "an_01_10.html",
+      "url": "https://satsangdhara.net/anand/anand-01-10.htm",
+      "sha256": "6a17ae545b90764a69664bef1cb693fddad994a77029cc553338a14324339e8a",
+      "bytes": 181274
+    },
+    {
+      "local_input": "an_01_11.html",
+      "url": "https://satsangdhara.net/anand/anand-01-11.htm",
+      "sha256": "46c6c1ea81c0feef7e9a56b17fae43a4fbdb9fe7b02c8a304eece8d4cca2a2d0",
+      "bytes": 183764
+    },
+    {
+      "local_input": "an_01_12.html",
+      "url": "https://satsangdhara.net/anand/anand-01-12.htm",
+      "sha256": "0b110eca8dd27b4d0030b8393ea2a64665cc8562f98289d914f88d87c6b1c8eb",
+      "bytes": 162067
+    },
+    {
+      "local_input": "an_01_13.html",
+      "url": "https://satsangdhara.net/anand/anand-01-13.htm",
+      "sha256": "e8cae47f343d3010610b532b2898147803a6c86ef32592b4f8f14935b8626cdd",
+      "bytes": 165156
+    },
+    {
+      "local_input": "an_02_01.html",
+      "url": "https://satsangdhara.net/anand/anand-02-01.htm",
+      "sha256": "06532d14729146df358966428a4ee9fab4cc7e42047cd24eaa137b62c9839f66",
+      "bytes": 121600
+    },
+    {
+      "local_input": "an_02_02.html",
+      "url": "https://satsangdhara.net/anand/anand-02-02.htm",
+      "sha256": "006a370b4dc55b830a6c5e6feba9fdef542153693e67535e19f821cb6bde64bc",
+      "bytes": 130487
+    },
+    {
+      "local_input": "an_02_03.html",
+      "url": "https://satsangdhara.net/anand/anand-02-03.htm",
+      "sha256": "2b04ab131f25ddc2487844885148de763a4e3229ae380f1b8fc715cc57a72bb3",
+      "bytes": 131061
+    },
+    {
+      "local_input": "an_02_04.html",
+      "url": "https://satsangdhara.net/anand/anand-02-04.htm",
+      "sha256": "b8848db20b7919c1f25f81c2b7169a999338a5381a0d4b73e1778d407d506827",
+      "bytes": 137462
+    },
+    {
+      "local_input": "an_02_05.html",
+      "url": "https://satsangdhara.net/anand/anand-02-05.htm",
+      "sha256": "e8fe01cbf89b115ac3455649c365ba99820f52b91e9dbcfe6c7a5d2a9d26f075",
+      "bytes": 135085
+    },
+    {
+      "local_input": "an_02_06.html",
+      "url": "https://satsangdhara.net/anand/anand-02-06.htm",
+      "sha256": "783566a2ae88c6fb6ab977eea1aa69dafbd33a91168c87f43f129c679e7a65ae",
+      "bytes": 146586
+    },
+    {
+      "local_input": "an_02_08.html",
+      "url": "https://satsangdhara.net/anand/anand-02-08.htm",
+      "sha256": "421e036c2d1e3355f68bc8160adabf38c5ec6fcd58b2ee40f860f261ce6b5ea8",
+      "bytes": 123089
+    },
+    {
+      "local_input": "an_02_09.html",
+      "url": "https://satsangdhara.net/anand/anand-02-09.htm",
+      "sha256": "a0b12502a0089b1870d05e924dc34b0013e5d7e55bc9962190ddea005d431fd0",
+      "bytes": 128326
+    },
+    {
+      "local_input": "an_03_01.html",
+      "url": "https://satsangdhara.net/anand/anand-03-01.htm",
+      "sha256": "9f6e7ba75798dd91a823ea2b7195db987a1e63e6e6aca1b4e1a6a93725e88b53",
+      "bytes": 125596
+    },
+    {
+      "local_input": "an_03_02.html",
+      "url": "https://satsangdhara.net/anand/anand-03-02.htm",
+      "sha256": "40ff830e68e8a6b505ef791b1c30193fd76b94c824ed44a3e33698a612307f1d",
+      "bytes": 126403
+    },
+    {
+      "local_input": "an_03_03.html",
+      "url": "https://satsangdhara.net/anand/anand-03-03.htm",
+      "sha256": "d3cb23d6a0c61c3f3272afcfd13d4d62d0b360189d4469c698e5be2c26c15c05",
+      "bytes": 125965
+    },
+    {
+      "local_input": "an_03_04.html",
+      "url": "https://satsangdhara.net/anand/anand-03-04.htm",
+      "sha256": "d36504beeed56cf81608292b13ae86ad4037eb0cec43eb1b6db6a120216668e1",
+      "bytes": 128461
+    },
+    {
+      "local_input": "an_03_05.html",
+      "url": "https://satsangdhara.net/anand/anand-03-05.htm",
+      "sha256": "2e1bf3440b23cdf1e4e8493aa4b05397a4f990543b1dba9949c03af3762f76ea",
+      "bytes": 125327
+    },
+    {
+      "local_input": "an_03_06.html",
+      "url": "https://satsangdhara.net/anand/anand-03-06.htm",
+      "sha256": "ebacdea2f2fb66de4ce87d83a13f8ab80aed41e67be984179e439f1b90e04f75",
+      "bytes": 124277
+    },
+    {
+      "local_input": "an_03_07.html",
+      "url": "https://satsangdhara.net/anand/anand-03-07.htm",
+      "sha256": "53a15e1ae85af8d8f929fcc64d9dc3f259f848715d5fd8318d9f7ab7b5afb287",
+      "bytes": 130253
+    },
+    {
+      "local_input": "an_03_08.html",
+      "url": "https://satsangdhara.net/anand/anand-03-08.htm",
+      "sha256": "84e120f5de25988b6b59904f69c8532b4308fbb249138eeaf1b78e3fcc841cad",
+      "bytes": 132740
+    },
+    {
+      "local_input": "an_03_09.html",
+      "url": "https://satsangdhara.net/anand/anand-03-09.htm",
+      "sha256": "b198de5b4d1b5842d737f1f4a749b52424c1da2b3d15c7ae51bebd1a1fbaf92f",
+      "bytes": 136633
+    },
+    {
+      "local_input": "an_04_01.html",
+      "url": "https://satsangdhara.net/anand/anand-04-01.htm",
+      "sha256": "680ca79ca4c9d971ce8f86f2e9c387556ec5af3aaba09722bb653528c125e373",
+      "bytes": 134116
+    },
+    {
+      "local_input": "an_04_02.html",
+      "url": "https://satsangdhara.net/anand/anand-04-02.htm",
+      "sha256": "51a8bf9d2805fef87ae7e9a6853a66db0862b4c1588b8f15ce315cdc38633b36",
+      "bytes": 129389
+    },
+    {
+      "local_input": "an_04_03.html",
+      "url": "https://satsangdhara.net/anand/anand-04-03.htm",
+      "sha256": "d687091bdf96eeb84511423c5288575875470ea7617b3806afce9cad0527566f",
+      "bytes": 131144
+    },
+    {
+      "local_input": "an_04_04.html",
+      "url": "https://satsangdhara.net/anand/anand-04-04.htm",
+      "sha256": "834cf0b1a2338be957db47e6213140817e8147382285a0108d33902e595915a4",
+      "bytes": 135205
+    },
+    {
+      "local_input": "an_04_05.html",
+      "url": "https://satsangdhara.net/anand/anand-04-05.htm",
+      "sha256": "73f4c41f5d029b8b6707248fea41590fd3f953dd558e1e49c96949ac7b5281ca",
+      "bytes": 129441
+    },
+    {
+      "local_input": "an_04_06.html",
+      "url": "https://satsangdhara.net/anand/anand-04-06.htm",
+      "sha256": "2f3053161ece12eddd00587af3ad97ab5d518ff47dd436904971b43e84000fe2",
+      "bytes": 124786
+    },
+    {
+      "local_input": "an_04_07.html",
+      "url": "https://satsangdhara.net/anand/anand-04-07.htm",
+      "sha256": "6d094281ee927ca8d71ad52873028e327ffd9c51bd1d32ce72d718727110894d",
+      "bytes": 124066
+    },
+    {
+      "local_input": "an_04_08.html",
+      "url": "https://satsangdhara.net/anand/anand-04-08.htm",
+      "sha256": "c58f4adaff6a64eb1522bb21a7a3bec911d65b5e04de60632569e42346807ecc",
+      "bytes": 135741
+    },
+    {
+      "local_input": "an_04_09.html",
+      "url": "https://satsangdhara.net/anand/anand-04-09.htm",
+      "sha256": "34e036e0d9be87ac2847f44d6ed07fa7aefab550b8d25259f41f50bc36a2f37c",
+      "bytes": 125236
+    },
+    {
+      "local_input": "an_05_01.html",
+      "url": "https://satsangdhara.net/anand/anand-05-01.htm",
+      "sha256": "a0c021bf66282b61ca4348d160279644d384ae1bd53857b52a373d8c2102e967",
+      "bytes": 128980
+    },
+    {
+      "local_input": "an_05_02.html",
+      "url": "https://satsangdhara.net/anand/anand-05-02.htm",
+      "sha256": "dba569bf2434d6d107a8c046f44387607c3c570081563f446cea1441e4e3bc53",
+      "bytes": 123969
+    },
+    {
+      "local_input": "an_05_03.html",
+      "url": "https://satsangdhara.net/anand/anand-05-03.htm",
+      "sha256": "9b27fe701d94af93b671bc7b4451730bd4ae86fb1bf29e49e7dabb782d7bea47",
+      "bytes": 133332
+    },
+    {
+      "local_input": "an_05_04.html",
+      "url": "https://satsangdhara.net/anand/anand-05-04.htm",
+      "sha256": "5039e50cb9b38238f3c68daf994c7fbf2f096dbe5d2be9892d1effd2b80fb21a",
+      "bytes": 133267
+    },
+    {
+      "local_input": "an_05_05.html",
+      "url": "https://satsangdhara.net/anand/anand-05-05.htm",
+      "sha256": "5c672cebbba4cf5a39827f56a37dfcd4f75c32f19e8eccdea5df5523ba195cbc",
+      "bytes": 124878
+    },
+    {
+      "local_input": "an_05_06.html",
+      "url": "https://satsangdhara.net/anand/anand-05-06.htm",
+      "sha256": "44a9ba2ce6d32f913cbae02ae5368c679460e4702c9f96c9e0916b214766faab",
+      "bytes": 127955
+    },
+    {
+      "local_input": "an_05_07.html",
+      "url": "https://satsangdhara.net/anand/anand-05-07.htm",
+      "sha256": "1c15fa09adfe83e5960f4980027cb40a05c2a503fa27704c83b0ee8bf884b45e",
+      "bytes": 146948
+    },
+    {
+      "local_input": "an_05_08.html",
+      "url": "https://satsangdhara.net/anand/anand-05-08.htm",
+      "sha256": "bc449c08d1e33837cc8efc4d1a7e8576da01e429f5ceea5a15a364760efa9f57",
+      "bytes": 135461
+    },
+    {
+      "local_input": "an_05_09.html",
+      "url": "https://satsangdhara.net/anand/anand-05-09.htm",
+      "sha256": "d72169934aa12892da9d024d8d0dae0c717e3123cf868e01503c880f799a32fd",
+      "bytes": 149679
+    },
+    {
+      "local_input": "an_06_01.html",
+      "url": "https://satsangdhara.net/anand/anand-06-01.htm",
+      "sha256": "ac8754ad1da6e1604c30554b3a9512c793fc60cb70f744e335b2aa5035ca5560",
+      "bytes": 128516
+    },
+    {
+      "local_input": "an_06_02.html",
+      "url": "https://satsangdhara.net/anand/anand-06-02.htm",
+      "sha256": "132ab35444af76aebbdfd0814ca4b7722be5f046603c1fac6bae3ca902f57c96",
+      "bytes": 134520
+    },
+    {
+      "local_input": "an_06_03.html",
+      "url": "https://satsangdhara.net/anand/anand-06-03.htm",
+      "sha256": "ddf604133c4c1f1f633549d07a9a0972eacf3a66449f821a8919e93dfecd38ff",
+      "bytes": 130521
+    },
+    {
+      "local_input": "an_06_04.html",
+      "url": "https://satsangdhara.net/anand/anand-06-04.htm",
+      "sha256": "f11e51f44bfa42d5f9d1e261ea6819409c2f73bcdc8abf1a31cf8c9a2bbed4bc",
+      "bytes": 125793
+    },
+    {
+      "local_input": "an_06_05.html",
+      "url": "https://satsangdhara.net/anand/anand-06-05.htm",
+      "sha256": "603124a7b2b5b0867c2e854f9ca3462e0bbe69dfc247e1ceb5a5f2c3be0d5eed",
+      "bytes": 122376
+    },
+    {
+      "local_input": "an_06_06.html",
+      "url": "https://satsangdhara.net/anand/anand-06-06.htm",
+      "sha256": "99075d290d714f82be220973231c6ef0e1c251fa499c540af85a3fd4cabae7da",
+      "bytes": 122792
+    },
+    {
+      "local_input": "an_06_07.html",
+      "url": "https://satsangdhara.net/anand/anand-06-07.htm",
+      "sha256": "7aaa75482f960d1ce3c5c429d8004e8690aabac91abd151dc8715235c4ff6f4a",
+      "bytes": 123749
+    },
+    {
+      "local_input": "an_06_08.html",
+      "url": "https://satsangdhara.net/anand/anand-06-08.htm",
+      "sha256": "97658902b14749848e7959f4348a2de2649b64cd5fd1a162ade753947157b98f",
+      "bytes": 135501
+    },
+    {
+      "local_input": "an_06_09.html",
+      "url": "https://satsangdhara.net/anand/anand-06-09.htm",
+      "sha256": "731034d853b2f84373a158daca9de972b8745e7a2e192f17552df8ab94d8ab1f",
+      "bytes": 121828
+    },
+    {
+      "local_input": "an_ocr.txt",
+      "url": "https://archive.org/download/srimad-ananda-ramayana/Srimad%20Ananda%20Ramayana_djvu.txt",
+      "sha256": "20826f2859f1867469d0d32eb1c17c462a5baf60169fd418fb25437e9da99a8e",
+      "bytes": 6300353
+    },
+    {
+      "local_input": "an_pram_1.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1",
+      "sha256": "150c64e31a46a74040902f774a05b287b59ff29ba7cae80490cf0fd1f5496071",
+      "bytes": 39893
+    },
+    {
+      "local_input": "an_pram_10.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.10",
+      "sha256": "5fb5c458b65541b2b78c12c7c440bea1238c6dc142851136e12f9793ad4b5e00",
+      "bytes": 43363
+    },
+    {
+      "local_input": "an_pram_100.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.100",
+      "sha256": "dadc532f661eb44fc84a52b39de6f83e2adf8c50e21cfb4e5aa8dd22871287f4",
+      "bytes": 67914
+    },
+    {
+      "local_input": "an_pram_101.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.101",
+      "sha256": "cd135e95b548706a3e06f0fada259eee443a0de6cf4b0d4799c60802b2d83dfc",
+      "bytes": 34420
+    },
+    {
+      "local_input": "an_pram_102.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.102",
+      "sha256": "c0dff2961b67eff59e614844ca61c0ba4c3ec009a68661f7159a8b9022d2b025",
+      "bytes": 38124
+    },
+    {
+      "local_input": "an_pram_103.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.103",
+      "sha256": "3db3e787c84b69f18f1027c910cd6d8bc08ba011a7e25abb825eef8cd97a8b14",
+      "bytes": 10524
+    },
+    {
+      "local_input": "an_pram_104.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.104",
+      "sha256": "ad5dbeded9eecdc4be2cbca4981f3cae5ce261d40b097b3875dbcc973c02bbf8",
+      "bytes": 28658
+    },
+    {
+      "local_input": "an_pram_105.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.105",
+      "sha256": "08eee22992b793a7968cefa051b27a139d15a19f1088f4f593b309b5894dfa92",
+      "bytes": 51196
+    },
+    {
+      "local_input": "an_pram_106.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.106",
+      "sha256": "441c52880437404c3d74421f92ede30488fac4cea2990df71bda074c30722bdf",
+      "bytes": 10663
+    },
+    {
+      "local_input": "an_pram_107.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.107",
+      "sha256": "327fc1dc138a6de855bc3f8e93537a87e8d2f7fc9bbd9ea6adf982c2e123c2b1",
+      "bytes": 14044
+    },
+    {
+      "local_input": "an_pram_108.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.108",
+      "sha256": "b15159e385e84c9db0f0d21f4aca17101dc4a4ba5e540ca82494ee6ba5d52d4d",
+      "bytes": 38397
+    },
+    {
+      "local_input": "an_pram_109.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.109",
+      "sha256": "8074752c3aff943c466ae4859e603407b362a0e58c071bbfaea8568ed7bc007b",
+      "bytes": 50990
+    },
+    {
+      "local_input": "an_pram_11.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.11",
+      "sha256": "d985eb75fbf6209c053af3df6f1a5f087422ae161e6f4060630fd9153fefbc55",
+      "bytes": 65104
+    },
+    {
+      "local_input": "an_pram_110.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110",
+      "sha256": "2c0dc781824dddaf2471ce18c6e20146a444ed9b56d476cb36835bc48bf449fe",
+      "bytes": 65012
+    },
+    {
+      "local_input": "an_pram_111.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.111",
+      "sha256": "236276377f4c366b090738cc8d345c0c0f6001517e65968a938195f6e3c38443",
+      "bytes": 64098
+    },
+    {
+      "local_input": "an_pram_112.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.112",
+      "sha256": "4092edd9ee1badf992e6636a9e03bc6a8334ae4b750cf755335ab40656706ec3",
+      "bytes": 63927
+    },
+    {
+      "local_input": "an_pram_113.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.113",
+      "sha256": "cb4080d8b42e4221abef4ecfb03c9f222634ac9332a8c798d3b2156797d17905",
+      "bytes": 30858
+    },
+    {
+      "local_input": "an_pram_114.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.114",
+      "sha256": "4586d193764d38318185e77671d12495c53e9ea788e3265c291c805c38c55e02",
+      "bytes": 65017
+    },
+    {
+      "local_input": "an_pram_115.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.115",
+      "sha256": "26d61c52fb2ddfaea4e3a38a6ec7d6d64561a5e44d3f244b7bae7cd01bee4f12",
+      "bytes": 46144
+    },
+    {
+      "local_input": "an_pram_116.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.116",
+      "sha256": "3a598aad7e99a472607fb87cc35d18c09b0fa82f695de2cf41c3b7cfbec98072",
+      "bytes": 44299
+    },
+    {
+      "local_input": "an_pram_117.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.117",
+      "sha256": "8c52d8a2090971257dba5f7e5b84131bdb05cf54006e5d3bff876505e69fac8f",
+      "bytes": 10006
+    },
+    {
+      "local_input": "an_pram_118.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118",
+      "sha256": "df9f705341b16b05af7aa8e4a4153849cd986495fc6a2c95eb55dc269aa23fdc",
+      "bytes": 62904
+    },
+    {
+      "local_input": "an_pram_119.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.119",
+      "sha256": "be2aa38564504199c5f6997219b810fc0c48efd179d9e8c333b2af0ad4ca178b",
+      "bytes": 10523
+    },
+    {
+      "local_input": "an_pram_12.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.12",
+      "sha256": "41a16d3356257d7467d2d121dbe84f272a1fd0869f5b97d9ba21b2a142843184",
+      "bytes": 9943
+    },
+    {
+      "local_input": "an_pram_120.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.120",
+      "sha256": "2d7f9fd82385ab7323f90e26653cd254d0118c6d4364c0feab3d121345f4ac10",
+      "bytes": 56215
+    },
+    {
+      "local_input": "an_pram_121.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.121",
+      "sha256": "5702eb93c8f461fd454ec472b70fc4f8ff87e788f6408536e0cf6768d1f4dae0",
+      "bytes": 64886
+    },
+    {
+      "local_input": "an_pram_122.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.122",
+      "sha256": "624e30240ffda130cecba681dbc98e80a0e02ea4e274bfdd8e1deb5cc13ed88b",
+      "bytes": 39254
+    },
+    {
+      "local_input": "an_pram_123.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.123",
+      "sha256": "a5fdeeaa880ad2d7542659a8c566bcfd5a207e1eb991b62b47cb8b142e78d50d",
+      "bytes": 13722
+    },
+    {
+      "local_input": "an_pram_124.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.124",
+      "sha256": "db9ed7d38e76b8f34f4458cfa66056635d65e129019025faed1bc5f85e435578",
+      "bytes": 13371
+    },
+    {
+      "local_input": "an_pram_125.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.125",
+      "sha256": "99c92356b9e91b0a0cdfe4c297b8574ddb7ca2402d440d5b88745d15a1d436fc",
+      "bytes": 37110
+    },
+    {
+      "local_input": "an_pram_126.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.126",
+      "sha256": "93a63df09f44d1a25237967db11bdd465a0420e4dce9313d3805cccd39b10b38",
+      "bytes": 40257
+    },
+    {
+      "local_input": "an_pram_127.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.127",
+      "sha256": "c7822a53baba59da2de3c6dd6af33fa8a48d51921f139a45c29f2a9ec4c82778",
+      "bytes": 64706
+    },
+    {
+      "local_input": "an_pram_128.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.128",
+      "sha256": "ef0b3c741bde2ac7dd752fc8adce71c5543573088c9713bda309b5370242b7ef",
+      "bytes": 28115
+    },
+    {
+      "local_input": "an_pram_129.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.129",
+      "sha256": "31b3e701f0f3d0bbe5bacf0fc328d5ef394b5f68180cdd88e5267eda648ae7d6",
+      "bytes": 15466
+    },
+    {
+      "local_input": "an_pram_13.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.13",
+      "sha256": "6126894f21d90db24008f10f222fa5e25e699e9c3404eca8587b30696d9dd2bd",
+      "bytes": 63997
+    },
+    {
+      "local_input": "an_pram_130.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.130",
+      "sha256": "25c1989d149b59be4ea7f5aec2d8d46598ec35440381eddd7dea067a3ed3074a",
+      "bytes": 18623
+    },
+    {
+      "local_input": "an_pram_131.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.131",
+      "sha256": "4f95c84afbfcbb9d3fd0a5e2e2f8053e0a9e25abcc030d865307b99f20633846",
+      "bytes": 10914
+    },
+    {
+      "local_input": "an_pram_132.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.132",
+      "sha256": "fc7b23765f4f80d3c743e75792f0099bf93a4ec65ae9600aa4e1b00c309fcb7f",
+      "bytes": 11278
+    },
+    {
+      "local_input": "an_pram_133.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.133",
+      "sha256": "be6ac52ba6e1e834d29586388b2c32f87701cb49dd82d86a2e9c793f8632ed57",
+      "bytes": 11859
+    },
+    {
+      "local_input": "an_pram_134.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.134",
+      "sha256": "ed3d7b040f74ec688a0828bab693562ee56f177c2aea629ea79faf8bb2c9d031",
+      "bytes": 12866
+    },
+    {
+      "local_input": "an_pram_135.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.135",
+      "sha256": "b8071ef6bdfbe11354477d267581065842200518c70b8b6da38de006c1d680a8",
+      "bytes": 12074
+    },
+    {
+      "local_input": "an_pram_136.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.136",
+      "sha256": "dabd7590fb6a8785a74ae98d060d37dcd53a9bddc061de99a176de69800d5cd9",
+      "bytes": 17316
+    },
+    {
+      "local_input": "an_pram_137.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.137",
+      "sha256": "705312295488d452f1512dbcda3117823c132409f340cbca418f30bf094b232d",
+      "bytes": 14081
+    },
+    {
+      "local_input": "an_pram_138.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.138",
+      "sha256": "644227532b0207313d1236d3434edc18ed83837c9e4f98541bcfaa2853b81c18",
+      "bytes": 13808
+    },
+    {
+      "local_input": "an_pram_139.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.139",
+      "sha256": "7f75bea8accaa8af791968b5d37cd3084642e4c16a13176458d80217bd528e02",
+      "bytes": 24272
+    },
+    {
+      "local_input": "an_pram_14.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.14",
+      "sha256": "7d3106c6f4ba977b1ce8a3506f5d8f71c0801fb3ed6c72a72d55a2424e3b0d04",
+      "bytes": 10124
+    },
+    {
+      "local_input": "an_pram_140.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.140",
+      "sha256": "1613d4abd4e8c8bf23d746cf439ca8080952306520ddc30e41fd45cbb08f0689",
+      "bytes": 13614
+    },
+    {
+      "local_input": "an_pram_141.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.141",
+      "sha256": "886b7858c82bfbddaa62405cbb02cbc1ce416cf0e9956e61586d41e553cd57a5",
+      "bytes": 26099
+    },
+    {
+      "local_input": "an_pram_142.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.142",
+      "sha256": "6412d3a316503ee33ad94189415686b0421a9bb143fae82d9ddcc222d8c3898c",
+      "bytes": 10494
+    },
+    {
+      "local_input": "an_pram_143.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.143",
+      "sha256": "4ef1699ae4c6cc4af08f9606a64b32cdb3fdbb09d9f1e7285a68afa375e6b36f",
+      "bytes": 33874
+    },
+    {
+      "local_input": "an_pram_144.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.144",
+      "sha256": "de63c3aec2924f2d01ce1f0da6573e49867de9bb77348e4b7236ba8e9484bc56",
+      "bytes": 27670
+    },
+    {
+      "local_input": "an_pram_145.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.145",
+      "sha256": "9b2c2d6b60d605ddd911204ca0a6f665a710b60feda6394e8852086c4c3b2230",
+      "bytes": 27832
+    },
+    {
+      "local_input": "an_pram_146.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.146",
+      "sha256": "e1b287d858af41d536946dd1844200e5019f72c649502b52c064a66b8d180cf2",
+      "bytes": 24425
+    },
+    {
+      "local_input": "an_pram_147.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.147",
+      "sha256": "dd3be2aebc20d194db36d41fe5fe7709ebd74e6e49137490712e98e29721c8f8",
+      "bytes": 10459
+    },
+    {
+      "local_input": "an_pram_148.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.148",
+      "sha256": "695fd6dcacfd2c44954eb4bf9963a14fe632a225428acc1f1102d4fae3b3c742",
+      "bytes": 26406
+    },
+    {
+      "local_input": "an_pram_149.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.149",
+      "sha256": "b5f5d5c60bad9c0dccdda0360baf9ff888d49183ffcf8bbb79de355ae99aeaa4",
+      "bytes": 19958
+    },
+    {
+      "local_input": "an_pram_15.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.15",
+      "sha256": "616ecc419eb64a94016f9ff4e9d8c90943afb443887b5285bfe3a81a387aaefc",
+      "bytes": 64122
+    },
+    {
+      "local_input": "an_pram_150.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.150",
+      "sha256": "546d1ee2cbe05292dd6f5a4fdc2faa01d8424d4ef262f8b45a97eae7902c74c2",
+      "bytes": 10466
+    },
+    {
+      "local_input": "an_pram_151.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.151",
+      "sha256": "94b519cd79e414f4fb75c620f2023e52b3a0ba932465854a9e0aa41a2d5932a6",
+      "bytes": 28574
+    },
+    {
+      "local_input": "an_pram_152.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.152",
+      "sha256": "3d07a0fda7731627a3281b874e71db061b0bb35acdbfcb35dbb60bfc229dd1cf",
+      "bytes": 10453
+    },
+    {
+      "local_input": "an_pram_153.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.153",
+      "sha256": "9d15ffec2b4747c9fd0fa79f1942d0e3d13ca240067582043b73f06c8afeb51f",
+      "bytes": 35382
+    },
+    {
+      "local_input": "an_pram_154.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.154",
+      "sha256": "d4d55abe29f8f776a24f8dda98c8f5eed39a2ce1305a696aa4db56dafeac4319",
+      "bytes": 9916
+    },
+    {
+      "local_input": "an_pram_16.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.16",
+      "sha256": "0c030ce3ffaff797df8de7c2741c41fa0a04d38918cff725de10c9819e0b34cc",
+      "bytes": 63922
+    },
+    {
+      "local_input": "an_pram_17.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.17",
+      "sha256": "145bfbfa4e7ac5f5bcdaf0a04824e63e77fe8c442bcc317f16f5d6401d97fb9f",
+      "bytes": 10497
+    },
+    {
+      "local_input": "an_pram_18.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.18",
+      "sha256": "1e12f1a9d91cee7bbb618c3f5e5fe98ead733ad090e06157aedaff4a4040294b",
+      "bytes": 63665
+    },
+    {
+      "local_input": "an_pram_19.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.19",
+      "sha256": "7b9b2e5767e5e4ddf9a8f83778bdf919f88bf2c81ea7567b711dfd6db698d34e",
+      "bytes": 12086
+    },
+    {
+      "local_input": "an_pram_2.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.2",
+      "sha256": "8868d9eae2bf8cd0467ced8081a29fe5a1170dc67c985e297ea09c75d9101faf",
+      "bytes": 18665
+    },
+    {
+      "local_input": "an_pram_20.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.20",
+      "sha256": "2657785d2a38386e274e0e052f35c07cc162c0b0f78a3bf82120bb4fa5058c1b",
+      "bytes": 22701
+    },
+    {
+      "local_input": "an_pram_21.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.21",
+      "sha256": "1e270d500f7def5e707eaee416c97348d768a1eaecd719f9d674b2dc5c9cefce",
+      "bytes": 30038
+    },
+    {
+      "local_input": "an_pram_22.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.22",
+      "sha256": "f5c2660230ac8f8e53cfca832f9af3f45cb99af3ca58859b4a047e0102323156",
+      "bytes": 31678
+    },
+    {
+      "local_input": "an_pram_23.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.23",
+      "sha256": "2a7e8dddcac93f6d40ccc9a5432bdfbcd6eb5a35ef5c75457bf5184260ed2fe2",
+      "bytes": 37613
+    },
+    {
+      "local_input": "an_pram_24.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.24",
+      "sha256": "8238c89990c83126bb8850c0373894d04c6e8caf9f913b16ca036800e3062e3b",
+      "bytes": 35355
+    },
+    {
+      "local_input": "an_pram_25.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.25",
+      "sha256": "6fce7a7fd87d9e9f75c02e41a24921f2d3edd1958db9b4ffb96c5b9dbf07a1ad",
+      "bytes": 47228
+    },
+    {
+      "local_input": "an_pram_26.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.26",
+      "sha256": "7ed4607057ea50a1b4004df32d4185c4335c10f6879152a45b08d9c9bd0021c6",
+      "bytes": 33455
+    },
+    {
+      "local_input": "an_pram_27.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.27",
+      "sha256": "3a2bb3f7b460f1cf6ce948266b0e4750e1464dc97a4d4d23d17e67580722cdf0",
+      "bytes": 22922
+    },
+    {
+      "local_input": "an_pram_28.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.28",
+      "sha256": "c91215d1ae1027ebfafa5812c7c1691c185555b21065159b7d66270acdc8675f",
+      "bytes": 28452
+    },
+    {
+      "local_input": "an_pram_29.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.29",
+      "sha256": "6adac4054ea4460bd6023c8d7207a14aa6ce2e2d3a1c6da1f073f6a8c3930734",
+      "bytes": 9955
+    },
+    {
+      "local_input": "an_pram_3.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.3",
+      "sha256": "9127ae7067eb81a887e5f8c2e75d5b505662a65247f13f55f6689bbe6da54faf",
+      "bytes": 63612
+    },
+    {
+      "local_input": "an_pram_30.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.30",
+      "sha256": "ad9648246645667b5342b8a43ef4690ccd2c118977d4a62c8b3229a0fedf1ed1",
+      "bytes": 26082
+    },
+    {
+      "local_input": "an_pram_31.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.31",
+      "sha256": "b05ba5f7500c70fe2bd988452eaf359df1fd5f0a5294f6cee781e6fe8686d3a1",
+      "bytes": 26931
+    },
+    {
+      "local_input": "an_pram_32.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.32",
+      "sha256": "53f859024a6f0395352cf16bafabef009c9f64d8496c5548e7702206807ee039",
+      "bytes": 26880
+    },
+    {
+      "local_input": "an_pram_33.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.33",
+      "sha256": "4f9b614554e680afddfbb14800071ccdb8d0db2fb3aa26edcc8fb181deb83711",
+      "bytes": 29064
+    },
+    {
+      "local_input": "an_pram_34.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.34",
+      "sha256": "4e2bc73514d462f37c05d5227ebb8e4837d09c5a8719e589e2a9888d24692535",
+      "bytes": 25182
+    },
+    {
+      "local_input": "an_pram_35.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.35",
+      "sha256": "8ce5ae4f9f02b984905cc1d051332d2afcf3f696caf39677aed264ab4ed02f03",
+      "bytes": 23807
+    },
+    {
+      "local_input": "an_pram_36.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.36",
+      "sha256": "bebc8912de236ceffa7d8a972ad14943bd09fa6eeaf8f12247c487ab6b85a4b5",
+      "bytes": 10006
+    },
+    {
+      "local_input": "an_pram_37.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.37",
+      "sha256": "327f980883cb01a5d95d7147ed5c9162e16fe1561e80581e991759f14c959485",
+      "bytes": 31553
+    },
+    {
+      "local_input": "an_pram_38.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.38",
+      "sha256": "7e09d31abf971767114c5cc14adcc965d70d3908e0ffda88558c5e1089343007",
+      "bytes": 34283
+    },
+    {
+      "local_input": "an_pram_39.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.39",
+      "sha256": "4dfdef98467211c29d86e1b24582286ee5d4af3e29643ac36eec4ad334496d00",
+      "bytes": 9952
+    },
+    {
+      "local_input": "an_pram_4.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.4",
+      "sha256": "044ca843a9163f2621b300ffb1f067fe805ce17aa357ac29f07b66855281afc6",
+      "bytes": 56006
+    },
+    {
+      "local_input": "an_pram_40.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.40",
+      "sha256": "8b145041288d3b15b03716d9c89a9d2eeb3442ab1ea8baada9018ed8df6c3cd5",
+      "bytes": 37232
+    },
+    {
+      "local_input": "an_pram_41.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.41",
+      "sha256": "36462b85f319a607fd9db2cf4b35c054c49034c757013e4d52f5bff4dfb51fe1",
+      "bytes": 9588
+    },
+    {
+      "local_input": "an_pram_42.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.42",
+      "sha256": "e658b57a8f2b0024acf7b279c298f194dc6b0b87661ee6008a47a0f7502b52c2",
+      "bytes": 35850
+    },
+    {
+      "local_input": "an_pram_43.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.43",
+      "sha256": "26db89c5aca0c048b71bb39e0f47ca2cbe67251f14b8d5fac8cabf8c6937459a",
+      "bytes": 29934
+    },
+    {
+      "local_input": "an_pram_44.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.44",
+      "sha256": "702506a8d4447a52b18fbeb70509036e207a05994899879b7db625338602d60f",
+      "bytes": 31769
+    },
+    {
+      "local_input": "an_pram_45.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.45",
+      "sha256": "066ce044b8aaf46c2902ac3a14025c06d037897c394521fb90bd24dfc6d77817",
+      "bytes": 35142
+    },
+    {
+      "local_input": "an_pram_46.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.46",
+      "sha256": "441f490f644245e57631cd7966a574c066e8e099e82953fb3f44b8a76bb1d62f",
+      "bytes": 29662
+    },
+    {
+      "local_input": "an_pram_47.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.47",
+      "sha256": "f96e677b52e617956ae0146e768f3132b01fd6aa05181e5476a8b107c3df2e52",
+      "bytes": 10432
+    },
+    {
+      "local_input": "an_pram_48.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.48",
+      "sha256": "167141326be7019b89eaee7be49310326b2dade9655a86cfbc492374e97db266",
+      "bytes": 25250
+    },
+    {
+      "local_input": "an_pram_49.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.49",
+      "sha256": "c61d0c4a8b0c9d10d1b3e3827a7d295a61a340475cfe0706d596a0688f2d1334",
+      "bytes": 24221
+    },
+    {
+      "local_input": "an_pram_5.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.5",
+      "sha256": "a313a285dd2ea774f1339dfbcebbf441731c1c4dc4ee0207337c0cdeeec5f608",
+      "bytes": 47692
+    },
+    {
+      "local_input": "an_pram_50.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.50",
+      "sha256": "3566d9a68d850e28c9513368f12bab15d975e9d1ef4ec8995447b888231d7682",
+      "bytes": 10073
+    },
+    {
+      "local_input": "an_pram_51.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.51",
+      "sha256": "deae6c1add94efc2e96135f961d27683247caa7d548cde7e9bfa3e2e89d96d58",
+      "bytes": 36249
+    },
+    {
+      "local_input": "an_pram_52.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.52",
+      "sha256": "ad983f7822bc88803b9bae252191789719e1dd3822fe74061cf9b24c50d474d8",
+      "bytes": 25607
+    },
+    {
+      "local_input": "an_pram_53.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.53",
+      "sha256": "8942b3413899e42e6264b2389bf911785d2bea3b23ca80be50c11f27a1a5ef44",
+      "bytes": 30270
+    },
+    {
+      "local_input": "an_pram_54.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.54",
+      "sha256": "6f24d24eaa2921ba78980f0ddd29cda91012dfe1fa183618fe20fa21b0632510",
+      "bytes": 24335
+    },
+    {
+      "local_input": "an_pram_55.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.55",
+      "sha256": "176259fa76db8b7a53c0bb175fba852a94dbad212aaa88a90c608b793c8a8c57",
+      "bytes": 33969
+    },
+    {
+      "local_input": "an_pram_56.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.56",
+      "sha256": "6a9bbfd950611429263f6aedfb500f9def7bd20e906c37d59945a725791bd263",
+      "bytes": 33512
+    },
+    {
+      "local_input": "an_pram_57.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.57",
+      "sha256": "2534e415fb1295055bd940972d123a4fc5970250106ffecde55483a06f064830",
+      "bytes": 26109
+    },
+    {
+      "local_input": "an_pram_58.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.58",
+      "sha256": "99e22972e6e50b839fe9af750a5a7a9c6f9f4156fbae430ce9705ed9ffdf917d",
+      "bytes": 9937
+    },
+    {
+      "local_input": "an_pram_59.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.59",
+      "sha256": "ec84cd068df4a1a327cd3bd9f476218addc3d39d0c2956f05a02b07d84ac13c2",
+      "bytes": 28067
+    },
+    {
+      "local_input": "an_pram_6.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.6",
+      "sha256": "f4e1578b37f2f5f3a0b2ea11078813ccad7b479c862d5477e79277a1bee8810a",
+      "bytes": 10050
+    },
+    {
+      "local_input": "an_pram_60.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.60",
+      "sha256": "a4b9ac2e1aa6b1ca69d5c8762ab6cff676e008130fc7a79e2d95da45bce6609a",
+      "bytes": 47113
+    },
+    {
+      "local_input": "an_pram_61.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.61",
+      "sha256": "97352e8d9342e942e1dab8fc047c32810f71f364fd612a7dfa2a1b9952b39d5d",
+      "bytes": 10473
+    },
+    {
+      "local_input": "an_pram_62.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.62",
+      "sha256": "1653b723833d37685c20c791927c87b6416ef1a194df99198a6c41f73fedc9a6",
+      "bytes": 36318
+    },
+    {
+      "local_input": "an_pram_63.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.63",
+      "sha256": "1f22d8fb1500da88438b9aa4ff838ad31b99fab79f56573d10002448e271fe9d",
+      "bytes": 48829
+    },
+    {
+      "local_input": "an_pram_64.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.64",
+      "sha256": "581ce50f82617078880cfa809073dfc5f0dca7ba2abb4013fd9f5a163ac27498",
+      "bytes": 10018
+    },
+    {
+      "local_input": "an_pram_65.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.65",
+      "sha256": "4aff3605d67bddf70b07bca94699190c4b439b89aed08d81b2f1f09e555f0c5d",
+      "bytes": 11317
+    },
+    {
+      "local_input": "an_pram_66.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.66",
+      "sha256": "2624974837f41b4e1c97ad294b5c39a7d781d82b17873ca867d86fb6e44842ed",
+      "bytes": 28288
+    },
+    {
+      "local_input": "an_pram_67.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.67",
+      "sha256": "687924ba310e99ca9621641ce0cbbccd334d5824582a0127cb231e3a9ebc1c06",
+      "bytes": 35410
+    },
+    {
+      "local_input": "an_pram_68.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.68",
+      "sha256": "32d0e77e1ab009268e50cbe3e40b642f4bf8c6c436eb29feea7713c381a834de",
+      "bytes": 31278
+    },
+    {
+      "local_input": "an_pram_69.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.69",
+      "sha256": "1656821fe198ba036e803df23b15892e80680c1bb6ca2e9994be1dff0561a349",
+      "bytes": 25321
+    },
+    {
+      "local_input": "an_pram_7.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.7",
+      "sha256": "bc881692412f7ddf340a0b26ce49711a1ff5024496ef818fa1df837e9db22146",
+      "bytes": 42948
+    },
+    {
+      "local_input": "an_pram_70.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.70",
+      "sha256": "311de4a4c249c83f8f42891798c914aac38ee0f18580c92463da0d0a3a94d638",
+      "bytes": 22187
+    },
+    {
+      "local_input": "an_pram_71.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.71",
+      "sha256": "b62ec8ff656bd8c05e73c0152ecbc20e376a3b195b07175056df5dafc0ff48c9",
+      "bytes": 23043
+    },
+    {
+      "local_input": "an_pram_72.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.72",
+      "sha256": "eb1acf45532abdf24bba7f53ad35639bc63771fb34a41abe5e46a3f18c99e1af",
+      "bytes": 23961
+    },
+    {
+      "local_input": "an_pram_73.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.73",
+      "sha256": "9dd882c2c85f6f7fc01271d1f164e3798620003fa5a3fd19809daf344c5d3723",
+      "bytes": 9946
+    },
+    {
+      "local_input": "an_pram_74.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.74",
+      "sha256": "7b4acfd5da4c3a30550b3730550c1b9f3ddcc4e576620a7029799a09888e5908",
+      "bytes": 36105
+    },
+    {
+      "local_input": "an_pram_75.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.75",
+      "sha256": "223a35b76963fd8005cc17a3db12f0552318c95b2df300e21639fc4b45eb181d",
+      "bytes": 21673
+    },
+    {
+      "local_input": "an_pram_76.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.76",
+      "sha256": "f9e056d4dcaed155892b876f309bf55926b794ce29e8af66c72b1eec25c1e13b",
+      "bytes": 40055
+    },
+    {
+      "local_input": "an_pram_77.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.77",
+      "sha256": "b320cc2114237adbf6febe7dc525e4724ad494d7ad3be21329c5a05e591e1f79",
+      "bytes": 27736
+    },
+    {
+      "local_input": "an_pram_78.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.78",
+      "sha256": "5adc05640c4cae6cb703f667fd45ee62adce401da4453329e6671e112c4c7091",
+      "bytes": 30347
+    },
+    {
+      "local_input": "an_pram_79.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.79",
+      "sha256": "1434bcd168ed3de04fcbff372e1e606b6bfa9287746029faed7f580f312d675e",
+      "bytes": 42663
+    },
+    {
+      "local_input": "an_pram_8.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.8",
+      "sha256": "8bba0e76a45d2f31eba975f244f749af2880254fa5c7a8da9fab4c5fe1e38a1f",
+      "bytes": 54628
+    },
+    {
+      "local_input": "an_pram_80.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.80",
+      "sha256": "7e8961633bab07e83ed23e3630b19471e53a96112e196a75da82561b16b37133",
+      "bytes": 48808
+    },
+    {
+      "local_input": "an_pram_81.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.81",
+      "sha256": "bf6d0c73804369ab86c0f81507213f9bfb1a243cbd438f67c804c2efd6576e08",
+      "bytes": 30617
+    },
+    {
+      "local_input": "an_pram_82.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.82",
+      "sha256": "092ce536167365ac600cf4c6c68198ae1102c3f1651993e1af5ce804004958f2",
+      "bytes": 42210
+    },
+    {
+      "local_input": "an_pram_83.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.83",
+      "sha256": "f43b807ceb06e2877fa0a8bb165343143a913a8faa6da1a97644bba6d8805b6b",
+      "bytes": 9958
+    },
+    {
+      "local_input": "an_pram_84.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.84",
+      "sha256": "10ff8c7961f0099125d5aeceaa53db0678795d751b56763f982d61de41596989",
+      "bytes": 23749
+    },
+    {
+      "local_input": "an_pram_85.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.85",
+      "sha256": "a7b6b9ef14ae653b0eb7799e1617a3d611ff7df2ae9f90979472dd32ba259ccf",
+      "bytes": 26345
+    },
+    {
+      "local_input": "an_pram_86.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.86",
+      "sha256": "c276cefd93504aeae26d322eba55c9183cc4de7224ea1a35cd9d68e37932569d",
+      "bytes": 36082
+    },
+    {
+      "local_input": "an_pram_87.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.87",
+      "sha256": "a387f417cceefdece3ff6168c30b0a216886699e849ac9171b6405f9f09fb065",
+      "bytes": 48797
+    },
+    {
+      "local_input": "an_pram_88.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.88",
+      "sha256": "6eb6abb969389aaa68297b52c679418c5c9c7e7d063eff9cebaaeb7422303b21",
+      "bytes": 30099
+    },
+    {
+      "local_input": "an_pram_89.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.89",
+      "sha256": "b2f92020520c9d43051f667a6b3957f22253e01973e6f2eaae8d3fcd6dcb45ad",
+      "bytes": 26159
+    },
+    {
+      "local_input": "an_pram_9.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.9",
+      "sha256": "1cac4144b294d6965cf8314cf5c46cbcad68ad1204153207d660cd4e70bc0cbd",
+      "bytes": 9883
+    },
+    {
+      "local_input": "an_pram_90.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.90",
+      "sha256": "48703e3f629e25a881f6b59e7ad2187fc4a3f344accf3e36319cfbc8217719aa",
+      "bytes": 27042
+    },
+    {
+      "local_input": "an_pram_91.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.91",
+      "sha256": "8a32be4e1e34bc293350544a15510c113b2533af145406a2131ddab95da4ad9a",
+      "bytes": 45629
+    },
+    {
+      "local_input": "an_pram_92.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.92",
+      "sha256": "fb7a5f8b763cc94f2507a30f57e18b1896c9631dc1397b8291f1cbca64776ec1",
+      "bytes": 57359
+    },
+    {
+      "local_input": "an_pram_93.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.93",
+      "sha256": "5d21c10d4264a60665bad52d65906140bbb286e7a18a671cc8bbcdda44f3dd6b",
+      "bytes": 33473
+    },
+    {
+      "local_input": "an_pram_94.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.94",
+      "sha256": "42ece2ec37ed4fcccd66ca91e6aec3a972440b78b48d1b4195bc0c44f4949f85",
+      "bytes": 37457
+    },
+    {
+      "local_input": "an_pram_95.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.95",
+      "sha256": "14e834d3703438ce8c038fd4c45e61d3ef6f989d95af4df8f59c58c9a331b31b",
+      "bytes": 39951
+    },
+    {
+      "local_input": "an_pram_96.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.96",
+      "sha256": "f88a6d7d29e98f5dc002dd3a4364575f8b204e876de398991f287ff2738dcfcd",
+      "bytes": 37437
+    },
+    {
+      "local_input": "an_pram_97.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.97",
+      "sha256": "8eb046553795749b18194063bedf5ef80fdc0dc2c1dacedf8fbd2c1130fef8de",
+      "bytes": 10466
+    },
+    {
+      "local_input": "an_pram_98.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.98",
+      "sha256": "6c617c45fdd6003c0a9c52c709c07a504698dc6a1af841c29d83c1e76cd6af78",
+      "bytes": 47815
+    },
+    {
+      "local_input": "an_pram_99.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.99",
+      "sha256": "1e2193a1c112602ab73ac23fe6796f7d8b458ffbfba6edc5ce939842723ebb9a",
+      "bytes": 10000
+    },
+    {
+      "local_input": "an_pram_bharatakavaca.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.bharatakavaca",
+      "sha256": "79c57b1234ea34798a80c8cd6121253cb5dfdffb8ec48af54a8fa171bb9ed239",
+      "bytes": 38632
+    },
+    {
+      "local_input": "an_pram_ramakavaca.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.ramakavaca",
+      "sha256": "f45bd13024c8160998589b95bf7b1b27528ddf3722ced25489b8ae2a0c648514",
+      "bytes": 45467
+    },
+    {
+      "local_input": "an_pram_satrughnakavaca.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.satrughnakavaca",
+      "sha256": "c2ef3ccee3bae910ac2feeb3b7331ac5b8ec519b047f489271e91ce09f87f65e",
+      "bytes": 37179
+    },
+    {
+      "local_input": "an_pram_sitakavaca.html",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.sitakavaca",
+      "sha256": "855706a8ead69c86e1c2bace079dc7781f79da4634b483247e451506d282fb4f",
+      "bytes": 41715
+    },
+    {
+      "local_input": "anp682.jpg",
+      "url": "https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg",
+      "sha256": "d15a13b925a5d526ff94c7472929fc18783f27191c40c6c4098241be6b2ff14c",
+      "bytes": 157606
+    },
+    {
+      "local_input": "padma-lines.json",
+      "url": "https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html",
+      "sha256": "a2b838d126ca38bbc7c89a5e3754672dd5279a4059187263dff3e1a23321e563",
+      "bytes": 51667
+    },
+    {
+      "local_input": "v_ce.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml",
+      "sha256": "a569551e8a972935d540bc53e57effa919868367234ab3b5334d07a1e7f84901",
+      "bytes": 4244751
+    },
+    {
+      "local_input": "v_rec_1.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/01_Bala_Kanda.json",
+      "sha256": "1bbc3a981bf29fb6c17e091d8a7aa70226de9d9a96e29e104814a481fbe529a1",
+      "bytes": 2767023
+    },
+    {
+      "local_input": "v_rec_2.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/02_Ayodhya_Kanda.json",
+      "sha256": "7bec569652b3d8a75083d1ca6d85d74898c232d0b9541b355cef93c3ad5989a6",
+      "bytes": 5288985
+    },
+    {
+      "local_input": "v_rec_3.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/03_Aranya_Kanda.json",
+      "sha256": "85565f28d62e5a692061ac3240ae3894e717bd0df0d1d02fcb063aa522bfe116",
+      "bytes": 2934945
+    },
+    {
+      "local_input": "v_rec_4.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/04_Kishkindha_Kanda.json",
+      "sha256": "819ec61e6cff13bbd74e0ca4376e684b758ac7e9a358b295a6266acf99788f33",
+      "bytes": 3174674
+    },
+    {
+      "local_input": "v_rec_5.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/05_Sundara_Kanda.json",
+      "sha256": "891a52e8790a7d2a5a4db3460ddf1357d6202f3da88413b8f06729639437190e",
+      "bytes": 3680686
+    },
+    {
+      "local_input": "v_rec_6.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/06_Yuddha_Kanda.json",
+      "sha256": "6fdbd3ac7b75f9b304a10c3d2b200677482f5ef18b32cf9d43935497b1493932",
+      "bytes": 7094543
+    },
+    {
+      "local_input": "v_rec_7.json",
+      "url": "https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/07_Uttara_Kanda.json",
+      "sha256": "8475060f2931ac6d246f995a78539b26a8dbd92ce9f2273d0f1eb714f2b1d04d",
+      "bytes": 3773134
+    }
+  ],
+  "source_caveats": {
+    "VAL_REC": "secondary dataset; 37 variant groups and 49 fallbacks; 62 supplemental groups not additional verses",
+    "ADH": "4249 source labels, 4247 distinct references; 2 repeated labels",
+    "AN_SAT": "57 of 120 menu-linked chapter pages accessible; printed labels occasionally omit hundreds or repeat; @div:ordinal distinguishes them",
+    "AN_PRAM": "158 linked pages retrieved, 11387 numbered OCR passages; 399 unlabelled OCR sections separately recorded as leads, not evidence; displayed catalogue 12565 passages, coverage of original printed edition not certified",
+    "PADMA_5_116": "all numbered verses 1–305 parsed from web-rendered Sanskrit root",
+    "match": "substring/stem candidate index, not semantic assertion; lexical false positives expected and compounds/orthography may be missed"
+  },
+  "semantic_result": {
+    "VAL_REC": "five unnamed; 2.15.3 confirms natal Karkaṭa lagna independently in received text",
+    "VAL_CE": "birth exaltation verse and natal lagna clause absent from main text",
+    "ADH": "five unnamed; Sun Meṣa, Punarvasu, Karkaṭa suggested",
+    "AN_SAT": "Sāra natal passage has no count",
+    "AN_PRAM": "Manohara 9.96–98 new root witness, five unnamed; separate from 12.4–5; printed scan corroborates 9.97",
+    "PADMA_5_116": "no natal ucca count or named individual exaltations"
+  }
+}
