@@ -1,0 +1,135 @@
+{
+  "VAL_CE": {
+    "records": 1941,
+    "astro_candidate_records": 543,
+    "character_candidate_records": 1309,
+    "distinct_character_candidate_ids": 159,
+    "duplicate_labels": 0,
+    "source_ref_format": "raw; AN_SAT @div:ordinal retained; duplicate occurrence is 1-based",
+    "file": "valmiki-ce.tsv"
+  },
+  "VAL_REC": {
+    "records": 2217,
+    "astro_candidate_records": 677,
+    "character_candidate_records": 1385,
+    "distinct_character_candidate_ids": 154,
+    "duplicate_labels": 0,
+    "source_ref_format": "raw; AN_SAT @div:ordinal retained; duplicate occurrence is 1-based",
+    "file": "valmiki-received.tsv"
+  },
+  "ADH": {
+    "records": 391,
+    "astro_candidate_records": 148,
+    "character_candidate_records": 292,
+    "distinct_character_candidate_ids": 67,
+    "duplicate_labels": 0,
+    "source_ref_format": "raw; AN_SAT @div:ordinal retained; duplicate occurrence is 1-based",
+    "file": "adhyatma.tsv"
+  },
+  "AN_SAT": {
+    "records": 2540,
+    "astro_candidate_records": 940,
+    "character_candidate_records": 1926,
+    "distinct_character_candidate_ids": 128,
+    "duplicate_labels": 0,
+    "source_ref_format": "raw; AN_SAT @div:ordinal retained; duplicate occurrence is 1-based",
+    "file": "ananda-sara.tsv"
+  },
+  "AN_SAT_SUPPLEMENT": {
+    "records": 1,
+    "astro_candidate_records": 0,
+    "character_candidate_records": 1,
+    "distinct_character_candidate_ids": 1,
+    "duplicate_labels": 0,
+    "source_ref_format": "raw; AN_SAT @div:ordinal retained; duplicate occurrence is 1-based",
+    "file": "ananda-sara-supplement.tsv"
+  },
+  "source_inputs": [
+    {
+      "file": "ad_zip.zip",
+      "sha256": "08d76aa0e97c01a9a19ba22506cdc6d19294631203b14455f7d45b439618f124",
+      "bytes": 12789383
+    },
+    {
+      "file": "an_01_01.html",
+      "sha256": "472fcd73a61a26ee95012897c11ba0e6cb478dd055ca2ee2f21e9754b23a9597",
+      "bytes": 138537
+    },
+    {
+      "file": "an_01_02.html",
+      "sha256": "32747af541460671c0f6317932fc54e5173de8414cb6aa94807f9912862eefae",
+      "bytes": 118155
+    },
+    {
+      "file": "an_01_03.html",
+      "sha256": "9cc10c293013da8e258e63108898392cbc07b4ec7d8b537f4318c37d828ced21",
+      "bytes": 211440
+    },
+    {
+      "file": "an_01_04.html",
+      "sha256": "f4ddd54f776ef1e3490fe1fc80e9dedefeade571fa12bb325683b3cdf8a34ba3",
+      "bytes": 154746
+    },
+    {
+      "file": "an_01_05.html",
+      "sha256": "1c20654bb8fd3a9a0d2da3d85b7bcf0191f8f3f09bb194d777ca879dbd15574b",
+      "bytes": 146367
+    },
+    {
+      "file": "an_01_06.html",
+      "sha256": "e8bd0332d694dedc7ef47e202f2cea22ef6e864b682e4042e15a9f56170a8d94",
+      "bytes": 142756
+    },
+    {
+      "file": "an_01_07.html",
+      "sha256": "61d0d7df74d73f74a97e902a1c374ce02f51b1b0edb2b9723c62713197b8f67b",
+      "bytes": 152459
+    },
+    {
+      "file": "an_01_08.html",
+      "sha256": "d8d12c69edaa2e00439a2be2fa06d45cde993d7b9b7d1b5d253ce17047c4a0e2",
+      "bytes": 142050
+    },
+    {
+      "file": "an_01_09.html",
+      "sha256": "f20e414725237ec98ee9a13281d137a60eae37c361eeec7e17081bc58aeab42f",
+      "bytes": 192828
+    },
+    {
+      "file": "an_01_10.html",
+      "sha256": "6a17ae545b90764a69664bef1cb693fddad994a77029cc553338a14324339e8a",
+      "bytes": 181274
+    },
+    {
+      "file": "an_01_11.html",
+      "sha256": "46c6c1ea81c0feef7e9a56b17fae43a4fbdb9fe7b02c8a304eece8d4cca2a2d0",
+      "bytes": 183764
+    },
+    {
+      "file": "an_01_12.html",
+      "sha256": "0b110eca8dd27b4d0030b8393ea2a64665cc8562f98289d914f88d87c6b1c8eb",
+      "bytes": 162067
+    },
+    {
+      "file": "an_01_13.html",
+      "sha256": "e8cae47f343d3010610b532b2898147803a6c86ef32592b4f8f14935b8626cdd",
+      "bytes": 165156
+    },
+    {
+      "file": "v_ce.xml",
+      "sha256": "a569551e8a972935d540bc53e57effa919868367234ab3b5334d07a1e7f84901",
+      "bytes": 4244751
+    },
+    {
+      "file": "v_rec_1.json",
+      "sha256": "1bbc3a981bf29fb6c17e091d8a7aa70226de9d9a96e29e104814a481fbe529a1",
+      "bytes": 2767023
+    }
+  ],
+  "limitations": [
+    "Lexical candidates not exhaustive name recognition or manual adjudication; no-match is not absence.",
+    "AN_SAT display label shortening and mixed numbering retained, no guessed numbering.",
+    "Source text hashes allow retrieval verification; source URL map in README and prior concordance manifest.",
+    "No cross-witness identity transfer; candidate ID is interpreted only with its witness + source_ref + occurrence."
+  ]
+}
