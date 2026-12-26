@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.13 • 26 December 2026  
+**Version:** 1.14 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -1773,3 +1773,139 @@ Delta: **no new natal field, no graha identity, no angular coordinate**. The wed
 | Other grahas, degrees, latitudes | Unknown |
 
 No code or generated chart numerical data changed; §22 engine and chart files remain valid. This entry is a methodological advance, not a birth-chart solution.
+
+## 24. Reconstructing the source-local nakṣatra and tithi clock — v1.14
+
+**User-frozen workflow:** whenever a Sanskrit root unit is encountered, register astronomy, ritual/calendar, chronological and person-specific evidence under its own witness and reference; record even no-match units; preserve unresolved names, variants, family roles and event identity. Reuse the register rather than rerunning the entire corpus for each subsequent question. Maintain separately Vālmīki CE, Vālmīki received, Adhyātma, Ānanda Sāra and individual Manohara records. No commentaries, no historical birth year, no ephemeris, no changed constants, no cross-work borrowing. Ānanda has no Bālakāṇḍa: Sāra 1–13 was scanned but only its opening narrative is Bāla-equivalent; later chapters are separate events.
+
+### 24.1 Persisted research data
+
+New [verse register](../data/verse-register/README.md): one indexed record per source unit, root Sanskrit fingerprint, original source reference, unit type, candidate astro terms, candidate characters, review state. [Event facts](../data/verse-register/event_facts.tsv) stores adjudicated evidence with fact ID, original Sanskrit key, witness, person IDs, event, category and status; [alias register](../data/verse-register/character_aliases.tsv) is an open, ambiguous name-search vocabulary. [Manifest](../data/verse-register/manifest.json) preserves input SHA-256 and coverage; [builder](../data/verse-register/build_register.py) reproduces indexes. 
+
+| Witness | Every source unit | Astro candidate rows | Character candidate rows |
+|---|---:|---:|---:|
+| Vālmīki CE | 1941 | 543 | 1309 |
+| Vālmīki received | 2217 | 677 | 1385 |
+| Adhyātma Bāla | 391 | 148 | 292 |
+| Ānanda Sāra | 2540 | 940 | 1926 |
+| Sāra unlabelled supplement | 1 | 0 | 1 |
+| Total | 7090 | 2308 | 4913 |
+
+187 searchable alias IDs (NOT 187 proven distinct persons), 61 manually selected evidence rows including two earlier Manohara records; candidate categories overlap. Automated screening does not constitute full manual adjudication or complete named-entity recognition. Raw Sanskrit is retrievable by source locator and verified by normalized hash; entire textual editions are not redistributed. Raw abbreviated Sāra displayed labels and @div:ordinal are retained, not silently renumbered; some segments combine verses or contain malformed numbering. The original Git path for the separate §19 character-register.tsv returned 404 in this run, so do not claim to have updated or verified that historical TSV; all §19 ledger findings remain preserved. New register is a distinct reusable index. Access/retrieval notes and source locators in README. Every future pass should append person-specific claims as found; do not merely add ambiguous names to a roster. Priority: manual semantic review, expand person dictionary, resolve namesake/aliases and undocumented cases, extend across the remaining kāṇḍas and recensions.
+
+### 24.2 Vālmīki CE — clock without natal anchor
+
+Root: [GRETIL CE Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm).
+
+| Event | Sanskrit locus | Clock value | Limits |
+|---|---|---|---|
+| Sacrifice preparation | 1.11.1; 1.12.1; 1.13.1 | Vasanta returns; completed saṃvatsara | No civil-day count; repeated year statements may refer to same year |
+| Election of sacrifice | 1.12.33 | śubhe divasa nakṣatre | No names |
+| Births | 1.17.6–13 | No natal tithi/nakṣatra in CE main; Rāma eldest | Proṣṭhapadā simile in .10 is not natal evidence |
+| Naming | 1.17.11 | atītyaikādaśāhaṃ | After 11 days; precise initial instant unspecified |
+| Viśvāmitra request | 1.19.2,10 | Rāma under 16; Daśaratha reports 60,000 years | Age report, not calendar calibration |
+| Siddhāśrama | 1.28.20; 1.29.4–7 | Overnight, then six day/night guard; battle sixth day | No initial tithi or star |
+| Journey | 1.30.2,19; 1.33.14–17 | Dawn, sunset; midnight-passed statement, rising Moon | Lunar phase cannot be determined exactly |
+| Janaka messengers | 1.67.1 | Three nights en route | No exact instants |
+| Wedding instruction | 1.70.23–24 | Maghā today, Uttara Phalgunī on ordinal third day | Qualitative nakṣatra order, no tithi |
+| Wedding execution | 1.71.20; 1.72.1,7–8 | Godāna following dawn, Yudhājit arrives on same day; one overnight then wedding in Vijaya muhūrta | No independent indication that day-2 Moon was in Pūrva Phalgunī |
+
+The wedding sequence is stronger when treated as an ordinal clock rather than one exact elapsed interval. **Correction/refinement to §23:** Janaka recommends cow/ancestor rites when Maghā is named, but the described actual cow donation occurs after the following dawn. The Vedic ritual association is a comparison of prescriptions; it is not proof that the execution took place in Maghā. Day 2 Pūrva Phalgunī is a comparative sequence inference, not a reported observation. CE has no birth horoscope, so its clock has separate disconnected segments.
+
+### 24.3 Vālmīki received — separate clock
+
+[Received Sanskrit birth](https://indike.org/pramana/in.lit.ramayana.valmiki*gitapress.1.18.8), [IITK root twin clause](https://heritage.iitk.ac.in/VRAM/1.18.14), [secondary Sanskrit dataset](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas).
+
+| Event | Root reference | Actual constraint |
+|---|---|---|
+| Seasonal sacrifice clock | 1.12.1; 1.13.1; 1.14.1 | Spring to returning spring; year completed |
+| Rāma birth | 1.18.8–10 | Six ṛtus, twelfth month, Caitra Navamī, Aditi star mapped Punarvasu, Karkaṭa lagna, five uccas; pakṣa unspecified |
+| Bharata birth | 1.18.12–15 | Puṣya and Mīna lagna; no tithi |
+| Lakṣmaṇa and Śatrughna | 1.18.13–15 (IITK 1.18.14) | sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau. Serpent star mapped Āśleṣā, Kulīra and risen Sun; noun lagna not repeated, no individual angular placement by assumption |
+| Naming | 1.18.20–21 | After 11 days; no exact initial instant |
+| Siddhāśrama | 1.29.31;1.30.4–7 | Overnight, six days/nights, sixth-day encounter |
+| 1.29.25 | śaśīva ... punarvasusamanvitaḥ | Simile for Viśvāmitra, not observed Moon/Punarvasu |
+| Journey/night | 1.31.2,20;1.34.14–17 | Morning, sunset, midnight-passed and rising Moon |
+| Wedding | 1.71.24;1.72.13;1.72.21;1.73.1,7–9 | Maghā ordinal day 1, Uttara Phalgunī ordinal day 3; next dawn donation and same-day Yudhājit, overnight then Vijaya wedding |
+
+If the four birth descriptions refer to the immediately successive lunar passages, the named nakṣatra order is Punarvasu → Puṣya → Āśleṣā. This is a conditional relative succession, not proof of day-by-day adjacent births, intervening whole cycles excluded, or Bharata's/twins' tithis. Different rising signs cannot alone establish birth spacing. Received dataset omits part of twin clause; complete Sanskrit checked independently, with native verse-number variant retained. No CE field imported.
+
+### 24.4 Adhyātma Bāla — independent event clock
+
+[Root Sanskrit](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html). All 391 labeled units screened.
+
+| Locus | Sanskrit | Clock |
+|---|---|---|
+| 1.3.12–13 | गर्भसमन्विताः; दशमे मासि | Pregnancy narrative; Kausalyā bears in the tenth month; no conception instant |
+| 1.3.14–15 | मधुमासे सिते पक्षे नवम्यां; पुनर्वस्वृक्षसहिते; मेषं पूषणि | Madhu, bright Navamī, Punarvasu, Sun Meṣa, Karkaṭa suggested, five uccas |
+| 1.3.38 | पूर्णेन्दुसदृशाननौ | Twin faces like full Moon, NOT natal Pūrṇimā |
+| 1.3.50–51 | मासि मासि; वर्षवृद्धौ | Monthly and annual childhood rites |
+| 1.5.1 | उषित्वा रजनीमेकां प्रभाते | One night at Kāmāśrama; depart morning |
+| 1.5.5 | मध्याह्ने ददृशाते तौ | Mārīca and Subāhu seen at midday |
+| 1.5.11–12 | दिवसत्रयम्; चतुर्थेऽहनि सम्प्राप्ते | Viśvāmitra hosts brothers for three days, departs on fourth day |
+| 1.6.45 | शुभे दिने लग्ने सुमुहूर्ते | Wedding election unnamed |
+| 1.1.37 | अयोध्यानगरे वासो मया द्वादशवार्षिकः | Retrospective twelve-year residence, not precise day interval |
+
+Do not import Vālmīki's six-night guard or named wedding nakṣatra. No second exact tithi/asterism pair established in Bāla. Birth Navamī is explicitly bright, unlike received Vālmīki where pakṣa is unstated.
+
+### 24.5 Ānanda Sāra — newly recovered calendar anchors and Kalpabheda
+
+Root [Sāra 2](https://satsangdhara.net/anand/anand-01-02.htm), [3](https://satsangdhara.net/anand/anand-01-03.htm), [4](https://satsangdhara.net/anand/anand-01-04.htm), [6](https://satsangdhara.net/anand/anand-01-06.htm), [12](https://satsangdhara.net/anand/anand-01-12.htm), [13](https://satsangdhara.net/anand/anand-01-13.htm). Source-local date clocks only; chapters 6–13 are later events, not Bāla-equivalent. 
+
+**Opening events:** 1.2.4 Caitra Navamī and madhage ravau, separate Manohara birth clauses (§20); 1.2.6–10 Lakṣmaṇa son of Sumitrā, Bharata and Śatrughna twins of Kaikeyī, distinct from the other two works. 1.2.26 *garbhāt saṃvatsare ṣaṣṭhe janmataḥ pañcame same* upanayana in sixth year from womb, fifth from birth; 1.2.30 six months pilgrimage. 1.3 displayed 55–59 (normalized 255–259, @1:251–255) solar eclipse at land donation, subsequent annual search for muhūrta, box emerges later; not Sītā's birth time. Wedding displayed 87@1:283, 14@1:308, 17@1:311, 330@1:324: Jyotirvid chooses day/lagna; muhūrta and Tāra/Candrabala terms, fourth-day evening festivities. No named tithi/nakṣatra at wedding. 1.4.2 Śarat Aśvina invitation after marriage, not necessarily wedding month. 1.5.54 eleventh year from marriage in narrative, no age since Sītā's birth.
+
+**New Māgha clock:** 1.6.72–73: *māghamāse site pakṣe pañcamyāṃ*; *prāpte hy aṣṭādaśe varṣe*. Rāma departs city for Tamasā on Māgha bright Pañcamī in his eighteenth year (ordinal, not necessarily 18 completed). Sītā, Lakṣmaṇa accompanying. 1.6.75–77: one night at Tamasā, next night with Guha, then dawn ferry crossing; do not derive exact intervening tithi. 1.12.61: *māghaśuklacaturthyāṃ hi pūrṇe varṣe caturdaśe* (Bharadvāja receives Rāma in completed fourteenth year). 1.12.83 (combined digital label 84@1:83): *māghasya sitapañcamyāṃ prāpte pañcadaśe 'bdake; prabhāte* (Bharata sees Puṣpaka at dawn and welcomes Rāma). 
+
+| Event | Month | Pakṣa | Tithi | Relative year |
+|---|---|---|---|---|
+| Rāma departure | Māgha | Sita | 5 | Rāma's eighteenth (age ordinal) |
+| Bharadvāja reception | Māgha | Śukla | 4 | 14th exile year fulfilled |
+| Bharata meeting | Māgha | Sita | 5 | 15th exile year reached, dawn |
+
+Same calendar label at exile departure and return; Caturthī before Pañcamī. This fixes relative narrative calendar, but not exact number of civil days, intercalary months or longitude; lunar-year intervals cannot be substituted for fixed solar days without a rule. Do not infer an exact elapsed 14×366 days. No nakṣatra specified for any of these three events. The two age/year counters are distinct.
+
+**Hanumān natal alternatives — original Sanskrit explicitly attributes variation to Kalpabheda.** 1.13.162–163, exact Satsangdhara raw reading:
+
+> चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे ।
+> नक्षत्रे स समुत्पन्नो हनुमान् रिपुसूदनः ॥
+> महाचैत्रीपूर्णिमायां समुत्पन्नोऽञ्जनीसुतः ।
+> वदन्ति कल्पभेदेन बुधा इत्यादि केचन ॥
+
+Raw माति likely a māsi reading; no silent emendation. First account: Caitra, bright pakṣa, Haridinī, Maghā. Haridinī is an Ekādaśī hypothesis, NOT explicit numeral; no ordinal authenticated through source-local rule in this run. Second account: Mahācaitrī Pūrṇimā; some learned people say this owing to Kalpabheda. No Maghā in alternate verse. Neither account names the Kalpa. 1.13.164–165 *bālabhāve ... rāhus tasmin dine darśe yayau sūryam*: child leaps at rising Sun; Rāhu approaches Sun on Darśa (new-moon observance). Same day is that of the leap; no explicit equality to birth. Even under either natal alternative no conflict requires inserting a new-moon tithi at birth. 1.13.180–184 *graho 'ṣṭamo 'bhavat so 'pi* explicitly calls Rāhu eighth graha, describes Sun and Moon eclipses. This is a source-local graha taxonomy clue, NOT proof Ketu was excluded from all Jyotiṣa, nor a node calculation. Verse 1.13.203–205 separately asserts a Tretā/Kali reign-count comparison; recorded without using it for any astronomical constant or duration conversion.
+
+Other newly indexed individual details: 1.13.9–25 Viśravas/Bhāradvāja's daughter → Vaiśravaṇa; Sumāli's daughter Kaikasī approaches at *sandhyāyām* and *dāruṇāyāṃ velāyām* (twilight, not specified AM/PM, conception narrative not birth time). Lists sons Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa and daughters Krauñcī, Śūrpaṇakhā, Kumbhīnasī. Retain different family roster independently. 1.13.140–152 Vāli/Sugrīva Indra/Sun progenitors in same episode, no graha position. 1.13.155–161 Añjanī receives Kaikeyī-linked pāyasa, Vāyu father, Keśarī spouse; Māṛjārāsyā/Nirṛti and Ghargharasvana separate family. No exact elapsed birth intervals imposed. See facts A12–A19.
+
+### 24.6 Fixed Lagadha compatibility tests, no historical year
+
+[Ārca Vedāṅga Jyotiṣa mūla, GRETIL](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm), vv. 1–7,16–21,25–32. Reuse the previously frozen user's Lagadha mean rates 603/610 nakṣatras/civil day and 62/61 tithis/civil day (1809 and 1860 in 1830 days). No modification or claim that this is the 24th Tretā system. Candidate model: 27 equal nakṣatra sectors, Śraviṣṭhā = 0; Punarvasu offset 11, Maghā offset 14; tithi ordinal q is the interval [q−1,q); cycle starts with simultaneous luminaries at Śraviṣṭhā and zero separation. These are explicit model conventions, not imported historical coordinates. No zodiac signs or 7 planetary positions derived from VJ.
+
+For an exact hypothetical two civil days between the wedding markers: ΔN = 603/305 = 1.977049... sectors; ΔT = 124/61 = 2.032786... tithis. To reach ordinal +2 sectors, starting fractional Maghā phase must be at least 7/305. Compatible for many phases, but text gives ordinal days and no observed starting fraction or Tithi. Therefore neither rate can be uniquely determined.
+
+Additional anonymous-cycle check: for each of 62 lunations (no named month assignment, date, year, intercalation schedule or ephemeris), intersect mean nakṣatra sector interval with the observed tithi interval. [Exact rational code](../data/verse-register/fixed_clock.py), [outputs](../data/verse-register/fixed_clock_results.json). The following counts are **compatibility before month-name calibration**, not confirmed birth phases or a proof of VJ.
+
+| Independent witness | Input | Number of compatible anonymous lunation slots / 62 |
+|---|---|---:|
+| Vālmīki received, bright branch if | Punarvasu, bright Navamī | 4 |
+| Vālmīki received, dark branch if | Punarvasu, dark Navamī | 5 |
+| Adhyātma | Punarvasu, bright Navamī | 4 |
+| Ānanda Manohara (same-work chart) | Punarvasu, bright Navamī | 4 |
+| Ānanda Sāra Hanumān branch A if Haridinī=Ekādaśī | Maghā, bright 11 | 5 |
+
+No specific named Caitra/Madhu month assignment, Sun Meṣa, lagna or physical degrees tested by this calculation. Haridinī conditional only. VJ lacks the natal five-graha dignity scheme. The comparable Ānanda 14-year Māgha clock cannot identify mean rates without elapsed civil-day count, exact lunar crossing or star at both endpoints. No Sūrya Siddhānta profile used per user constraint. Verdict: Vedic/Gṛhya electional pattern strongly supported for Vālmīki; Lagadha mean clock conditionally compatible but underdetermined; Adhyātma and Ānanda explicitly Horā-style birth vocabulary, Ānanda also electional terminology and eighth graha; no unique computational Jyotiṣa identified. Next gate: authenticated additional tithi–nakṣatra pairs **with measured elapsed civil intervals**, source-local month/intercalation rule, or explicit numerical prescription. No cross-witness pooling to manufacture a solution.
+
+### 24.7 Frozen charts and source-local changes
+
+[Updated independent chart file](three_layer/charts.md). Rāma's birth fields unchanged from §23; no new graha membership or exact direction.
+
+| Field | Vālmīki received | Adhyātma | Ānanda (internal Manohara/Sāra reconciliation only) |
+|---|---|---|---|
+| Māsa | Caitra | Madhu | Caitra |
+| Pakṣa/tithi | Unknown / Navamī | Sita / Navamī | Sita or prākpakṣa / Navamī |
+| Star | Aditi/Punarvasu | Punarvasu | Punarvasu |
+| Lagna | Karkaṭa | Karkaṭa suggested | Karkaṭaka |
+| Sun | Unknown | Meṣa | Meṣa |
+| Moon/Guru | Rising association, signs unknown | Unknown | Candidate rising pair; manuscript unresolved |
+| Birth time | Unknown | Unknown | Madhyāhna |
+| Five ucca identities | 0/5 | 0/5 | 0/5 |
+
+CE main remains no natal chart. Sibling, Sītā, Rāvaṇa and Hanumān records kept separate. New Hanumān chart: Branch A Caitra, Sita, Haridinī, Maghā; Branch B Mahācaitrī Pūrṇimā, nakṣatra not stated; no sign, hour, exact angular coordinates or named Kalpa in either. Infancy Darśa is a distinct event. All graha coordinates and latitudes remain unknown. The three-layer numerical engine and its prior valid outputs are not modified; chart markdown reflects event-clock data and additional individual birth branches only. 
