@@ -1,0 +1,392 @@
+witness	source_ref	occurrence	unit_type	normalized_sanskrit_sha256	astro_term_candidates	character_candidates	review_state
+ADH	1.1.1	1	verse_label	a9e7ae8663ab7210aa21f83df7063b86175f9e3c8447807bc76b2e3a6167b606	time=याम;sun=रवि;chronology=जात	manu;maya;sita;surya	lexical_candidate
+ADH	1.1.2	1	verse_label	ccd8948088c85de33a334922aebe3817364cb37f226cb8089bf0a181345a841d		sita	lexical_candidate
+ADH	1.1.3	1	verse_label	ac80e01f10e00fbfbe650a6f007d2807ee9a1c4d9d3ab252aec88a9c791d7314		rama_dasharathi;vishnu	lexical_candidate
+ADH	1.1.4	1	verse_label	16afade582a4f9495ecfcf68a7dfae459cb2fa477f32c83575233cd91418fd3f		rama_dasharathi	lexical_candidate
+ADH	1.1.5	1	verse_label	10490bc048d066a203ee5bff871e34ee7a32e75deec45768310fedf133082706		ganga;rama_dasharathi	lexical_candidate
+ADH	1.1.6	1	verse_label	22833b4c1baec9b358b079f46da2ef99cc38d58d5ff7867a1b559380f6857625	sun=रवि;saturn=मन्द	surya;uma	lexical_candidate
+ADH	1.1.7	1	verse_label	4b31ae35b6eb333bd55d82ba3f4600118c3ab80d7585c1800aaa91d98bfa24df			screened_no_match
+ADH	1.1.8	1	verse_label	782e5c6d683eacd15fbdf09386a0ce7dab45e584047104ef1fec0b257fd64f96			screened_no_match
+ADH	1.1.9	1	verse_label	c73be7d9565fb632161659525196013724ffa20090459c597f58941b6196bace			screened_no_match
+ADH	1.1.10	1	verse_label	f6cf7147bdad2492906ee67cda2c41537ca5a392f5f1759d56599e94edbc588e	moon=चन्द्र	chandra;rama_dasharathi	lexical_candidate
+ADH	1.1.11	1	verse_label	cf4840e4f6d5f618ffc98d8ddf456d01fc2be2cd8a6ee6b7fa550689dd026dbc			screened_no_match
+ADH	1.1.12	1	verse_label	364a7f9a40a1dadf42b98a025284a15794236dc74a56f9f5a37815e33bb861be		rama_dasharathi	lexical_candidate
+ADH	1.1.13	1	verse_label	35548ec1f507f81a59ce99e7da319869937697fb63dce0bbee5e027ac774cc16		rama_dasharathi	lexical_candidate
+ADH	1.1.14	1	verse_label	55236351848b50231d8206cdd84c8cadd2cfbd195343e9a19e60a12d2181fe18	jupiter=जीव;chronology=जात	sita	lexical_candidate
+ADH	1.1.15	1	verse_label	e2934780ff650cf998094e505be571b69ee41537c80e2469cfc0627ea6298a08			screened_no_match
+ADH	1.1.16	1	verse_label	e0867a5e05dbf0b284ba73238fd16e066817694a6f6f03aba341eaa26b17ace2		rama_dasharathi	lexical_candidate
+ADH	1.1.17	1	verse_label	aa9b2aace51139c6aa6026414c8afd5a4a7db6f73ac2a4175163fac15107ce45		rama_dasharathi	lexical_candidate
+ADH	1.1.18	1	verse_label	614fbca4dc6d5afdd505f4767fe81b585c732e8d2033ac6b3faf9ab3f0c0ef1f			screened_no_match
+ADH	1.1.19	1	verse_label	0464d4740b765cb6465be2a25b0c63064312199502a74462c38ff141ff8a27d3			screened_no_match
+ADH	1.1.20	1	verse_label	bcd462cd1903e3ae8e69bd8940d00d65c40a8552d3a57fbf5181c407ebf3a631		maya	lexical_candidate
+ADH	1.1.21	1	verse_label	42f4b5791c0815578ef3e360aaa6b627963269c55010a2789b640fd3eac8cf6a		rama_dasharathi	lexical_candidate
+ADH	1.1.22	1	verse_label	e70f66023ffb7ace360192523062e4b7dbe507090a2908a585d4ffc007e01c90			screened_no_match
+ADH	1.1.23	1	verse_label	a76767931231b83e30b4ad2a01a22e170b2adc782593158ac7b2c5afb4340e58	sun=सवित;relative_clock=रात्र	rama_dasharathi;surya	lexical_candidate
+ADH	1.1.24	1	verse_label	40361ca57d1d808f0642d778643a43ed64226988738a24404e63818a985fd298	sun=रवि	aja;maya;rama_dasharathi;surya	lexical_candidate
+ADH	1.1.25	1	verse_label	ea2adfd6861b5d92b73b0bf16f8afdfefd9b29e082b1a1432268c179fcf39fa2	time=याम	maru;rama_dasharathi;sita;tara	lexical_candidate
+ADH	1.1.26	1	verse_label	047fb8f7c30268ba5060f283118e410450805686fd804cd235d3ebdc35168909		lava;rama_dasharathi;ravana	lexical_candidate
+ADH	1.1.27	1	verse_label	42e33f0f9499dfa6618e4e47f10e4a7ba2d5e7fd2b993d118f4ab8f7b14f7984	time=याम	hanuman;laksmana;rama_dasharathi;sita;sugriva	lexical_candidate
+ADH	1.1.28	1	verse_label	e75797642fcd776fd94a119707262c8ed4f16dda3a5107e4a77d5bafc297d0e7	rasi=सिंह;calendar=मास;sun=सूर्य	surya;vasistha	lexical_candidate
+ADH	1.1.29	1	verse_label	364941730403f76db79098cddf59b53ce4b266e57e8b7aaa549ed8f730565567		hanuman	lexical_candidate
+ADH	1.1.30	1	verse_label	bdb06c6cbecf750c26054de63f985fa1a85ae2b10532d915437ceae94bf5bfc5		hanuman;rama_dasharathi;sita	lexical_candidate
+ADH	1.1.31	1	verse_label	68f4061543ca04f89c29fd3983024ed903cb14db3a4eb1b0fc4b6dcfc841559d		hanuman;rama_dasharathi;sita	lexical_candidate
+ADH	1.1.32	1	verse_label	b32bcac999f563c7baa1597d14cf9e2e6a44b5c97ea4803eaa0dfa526b19e63b		rama_dasharathi	lexical_candidate
+ADH	1.1.33	1	verse_label	32daa8286a45e2ad37bd89c606e1bb3216cd64288dd35ba68a718c9387605163			screened_no_match
+ADH	1.1.34	1	verse_label	7a38d79c4298bc1fbde05369a0cb6033cb445c33bb00281d30562977b1f1ae45	naksatra=मूल		lexical_candidate
+ADH	1.1.35	1	verse_label	c424ae03053e187bbd4b5ac79265631c663abff7b955847ae1ee36a70f24fca7	mercury=बुध;chronology=जन्म	maya;raghu	lexical_candidate
+ADH	1.1.36	1	verse_label	fe0dbc2c57ee623182000501385a93ef26c2b1f742ff0e200e5ae212d9a89833		ahalya;visvamitra	lexical_candidate
+ADH	1.1.37	1	verse_label	e2265b4eb25f598516d65fec09bba94daecb7da72083d1e7973ccc53a2bebb50	graha=ग्रह;venus=भार्गव;node_comet=ग्रहण	daksa;maya;parashurama	lexical_candidate
+ADH	1.1.38	1	verse_label	16b7a50b0068a58955f4f2020a5aab43a6963559039fa34bb0e591df8ddd9547	time=याम	marica;sita;viradha	lexical_candidate
+ADH	1.1.39	1	verse_label	559e63e8e758b67a534930eed37541584f6f8753fe5eb30d81c4d8a49b709a15		jatayu;kabandha;sabhari;sugriva	lexical_candidate
+ADH	1.1.40	1	verse_label	abf2d539a4bddb411179a4c961861dc5eb491ee65203a20173b63cdf081a9823		sita;vali	lexical_candidate
+ADH	1.1.41	1	verse_label	4644afb853600fb7ba8b30e913aaf822b2aa3f3964705a1267446b2b9bce4d70		maya;ravana;vibhisana	lexical_candidate
+ADH	1.1.42	1	verse_label	6880f5e2145d87593f217f17026328d1a832e8b9ac1d2383be7dc069fb22e974		maya;rama_dasharathi	lexical_candidate
+ADH	1.1.43	1	verse_label	fc517e86423809ecb9112b620d750da21a2385d49e62f9dd4f7e62a5616a97da		rama_dasharathi	lexical_candidate
+ADH	1.1.44	1	verse_label	607cf23f4855df8de8954abed5ebe07c9271dfbb2aff8523c45467f691ba0ad2	time=याम	hanuman;rama_dasharathi	lexical_candidate
+ADH	1.1.45	1	verse_label	a18a9ce5490216bb180fcff259cc2f1d02a932552d41528651b0c58923caaf6d			screened_no_match
+ADH	1.1.46	1	verse_label	44099fb3090f8ffb53ed7c4c09829ff3a7adf496a6b1a445f51498098592f917			screened_no_match
+ADH	1.1.47	1	verse_label	ec388a8cc00c7235fdd66ff3dbd5fc7e7d40953ce7f882dbc76e1a54d8412c93	mercury=बुध;jupiter=जीव		lexical_candidate
+ADH	1.1.48	1	verse_label	cae1914c2afebc04ef4f92c4dd4a4931ef8bf153901776e57952aa29a1af20e1	sun=रवि	surya	lexical_candidate
+ADH	1.1.49	1	verse_label	9d533b9a6fcb37d08c8f394ebe11958cf71364126d1688c01a005b07d452cf2a			screened_no_match
+ADH	1.1.50	1	verse_label	923194f80fbe155852323857e0a2f7bee0b71ac5a00493c59c65334e6f516e94			screened_no_match
+ADH	1.1.51	1	verse_label	0d48cc2d7b6d85896695df76428addc42efc4778c1144da856ea939ba5768f21	chronology=जन्म		lexical_candidate
+ADH	1.1.52	1	verse_label	5f3159a921fd05d9f1b1157961a022a8a56f381973b294bcd90f3678b8158549		mainda;maya	lexical_candidate
+ADH	1.1.53	1	verse_label	562963b94a44db0ce42960f340b08e26707de881177a529803f7f75338daac3a		guha;maya;rama_dasharathi	lexical_candidate
+ADH	1.1.54	1	verse_label	c5e9ebdce58658df0e4d2c7df1c1e19acdeb4679c7bde737fe71cad2e5b4ac21	graha=ग्रह	rama_dasharathi	lexical_candidate
+ADH	1.1.55	1	verse_label	cb8b66db7951a1aeeb63a013cf9f5bcd94f9bb6f4e8ead7f7836b3126c18b800	chronology=जन्म	rama_dasharathi	lexical_candidate
+ADH	1.1.56	1	verse_label	47d50471ff8f3c73a691a9caeba97a2c50be3fe730dcf138169dff864f8c5335	moon=चन्द्र	chandra;rama_dasharathi	lexical_candidate
+ADH	1.2.1	1	verse_label	8b695c87668ec788f0fd31875e600cd72bf20fded1e4ebd76eac445955fe4361	graha=ग्रह	tara	lexical_candidate
+ADH	1.2.2	1	verse_label	5abd03df29a24bfb987297b4174deeade54e2bfccecfa8eba2ca867d8d65a840		rama_dasharathi	lexical_candidate
+ADH	1.2.3	1	verse_label	61037b7e9d2f31edaf8e853b2b78b15aa92df9080198b2d875c7348aa635ebdb		maya;rama_dasharathi	lexical_candidate
+ADH	1.2.4	1	verse_label	14d9cf5cf49a729220a86673759cc3752174ec82c63ae5833dd952d226e519b1	time=याम	guha;rama_dasharathi	lexical_candidate
+ADH	1.2.5	1	verse_label	21508b691869deb9a6b5ab2252244d89e301dea1c011c638193ab9ad9f34f41d	time=याम		lexical_candidate
+ADH	1.2.6	1	verse_label	954e1ad70d0e77fa6256fa7d1bc6a76a2760684a7376502100788a55956d9f90	time=मुहूर्त	brahma;ravana	lexical_candidate
+ADH	1.2.7	1	verse_label	fefe5b18782a7822e65139c416dde9542645e49a08acd056b953beca4800efe6		brahma;vishnu	lexical_candidate
+ADH	1.2.8	1	verse_label	75940d8b84f702927e25e9e71ff3ba6ce1a9a22b38539916ed643a6eb9d0a79a	chronology=आविरास		lexical_candidate
+ADH	1.2.9	1	verse_label	f4ff6d242480132ef08d725421fd3e5715ff1e1dbb9b156ef6b74cb39c26d877		brahma;indra;nila	lexical_candidate
+ADH	1.2.10	1	verse_label	6213d5e48de96cd992452a156fa7cef0982ebcb27e8397c624fc39e9e0fae80b			screened_no_match
+ADH	1.2.11	1	verse_label	ec0a6974d58b5660d6b823774080cb0b7324a7f62c64d230cc46d2080fc80b7a			screened_no_match
+ADH	1.2.12	1	verse_label	2e899c790d67ef7cc6328d96ee51a66832400c2beec87d5fb6d9f376bb312fc3			screened_no_match
+ADH	1.2.13	1	verse_label	302bdd0200e53a950403df2ac550a4d084c1df4040237b0cd1735e322617df3b			screened_no_match
+ADH	1.2.14	1	verse_label	1bc9ecf9af8b82c4516b2f12629f7560dccfb3f7c6911016285ee3fc19bc2bf1			screened_no_match
+ADH	1.2.15	1	verse_label	ec8c6528b7049cd03136d1135341e22a1387c610fece45db239e2ad08e5671f6		maya	lexical_candidate
+ADH	1.2.16	1	verse_label	de80983144fbf87fb4fce4838212bed71cf3671e23b185f5ff6bfde4a0602064			screened_no_match
+ADH	1.2.17	1	verse_label	81b130832098aea298a52a2e1584827264bfcf897f523cfd991b574e3be0b619			screened_no_match
+ADH	1.2.18	1	verse_label	018c4987c59288b16f26ffd6c50f56f89f36302405228b4e6eca0f09e4febfd4		brahma	lexical_candidate
+ADH	1.2.19	1	verse_label	9335dceefa6bfb2f5609d8b0e044bcf415a0c73609b42c989490a34545609bc1			screened_no_match
+ADH	1.2.20	1	verse_label	2fbfa6a438013af52fa39e2021b2013737e6d61183ddba35ff414c83cec5f7f2			screened_no_match
+ADH	1.2.21	1	verse_label	7b4b0d3b30afee4418a757cb50f92384fd91d272e31996396ccc089923a1c91a		maya	lexical_candidate
+ADH	1.2.22	1	verse_label	c26343ceb9c1939a3a1dde29b6b60fdbc0e4d0080d77b03699a25dacb1e10a33		bhaga;brahma;vishnu	lexical_candidate
+ADH	1.2.23	1	verse_label	c98f2d3fce5776055b5591f115f4b6e00201b283d73d46058dc39d135221595a		bhaga;ravana	lexical_candidate
+ADH	1.2.24	1	verse_label	c2f7b6c31dda458f1754562d799b8b6bbd42ea967c1e66c884fb4556f72496bf		maya	lexical_candidate
+ADH	1.2.25	1	verse_label	23fc792b24a1054a9fb4a8cb6ce62bc51512cd65d9885fcbd21a2cf3d9cd30b6			screened_no_match
+ADH	1.2.26	1	verse_label	1c9a4e3f9ecad233f93b73ad512329c8c2ff50605bc6400520c6198b51275a1f		dasharatha;kasyapa;maya	lexical_candidate
+ADH	1.2.27	1	verse_label	d4c3549fb4c009b406bfa1b8178d8b67c376634f7752b75b38a9577bb135d3db		kausalya	lexical_candidate
+ADH	1.2.28	1	verse_label	5b917bd998619f30606ca192fa04b9d7471fbcb878be36f3ebc2400e7cf424e0	time=याम	brahma;janaka;sita;vishnu	lexical_candidate
+ADH	1.2.29	1	verse_label	f32e6862d9332ac65b918bb5e05ecd030a6f2ece7f885b1d8f4384e6f88ecc4e		vishnu	lexical_candidate
+ADH	1.2.30	1	verse_label	524d6f68e4e044d091fde833db47dfcd04d865623bec067b86ee2209ac0e2004		vishnu	lexical_candidate
+ADH	1.2.31	1	verse_label	194d0b1a312f81b72d93ab309351b280b18d3700eca21698e4c122736534e8d3	calendar=मास	brahma	lexical_candidate
+ADH	1.2.32	1	verse_label	70c0d5c6184ff73c1b057b8c787880805a8663b8e3358b24f17ac27372688556		bhaga;vishnu	lexical_candidate
+ADH	1.3.1	1	verse_label	18f34e75b4f3ed98a314582925cda9b1641d4dfb7c0e4ba00fe1eb243d616b26		dasharatha	lexical_candidate
+ADH	1.3.2	1	verse_label	76608b4ecc625fc935b74f1702362c9e40f5b6181d237e9c6f07384f122e5d61	jupiter=गुरु	vasistha	lexical_candidate
+ADH	1.3.3	1	verse_label	a2eefec7eade3b11441a52ac4587d138d61c698d3162d81af5c5300c12615773			screened_no_match
+ADH	1.3.4	1	verse_label	ce71799d97fa4b0618ebefe82c1d0af36df18898a9dcb59950858732a5b8917c		vasistha	lexical_candidate
+ADH	1.3.5	1	verse_label	958f16b1478c69835802ee6b9d30f56eec7eced0567ab0431cd47b38413d2605	rasi=मेष	rsyasrnga;santa;tara	lexical_candidate
+ADH	1.3.6	1	verse_label	ec88aec2ecbf3810e28ad7959b5523a2064244afd31f0e9a70ca515a389bce39			screened_no_match
+ADH	1.3.7	1	verse_label	4bfb8f3a9461b0b883e547138d53235538c16e111d81c39431b3d9329af8e3e1		agni	lexical_candidate
+ADH	1.3.8	1	verse_label	bb13347107f4effe47252112bb262c0566a417a3fcaa13d0f73d642b61aa9500			screened_no_match
+ADH	1.3.9	1	verse_label	98371519e025b8a3c0224d55259222d4c2c59dd11726014a4199d8164ff469c3		nala	lexical_candidate
+ADH	1.3.10	1	verse_label	2b0ae282e61672c9ce9001b79503c2355b6e316104414e2490b90dd8264fd080	time=याम	kaikeyi;kausalya;manu;rsyasrnga;vasistha	lexical_candidate
+ADH	1.3.11	1	verse_label	f63fe38bed1a2fae757ae72cb895c2ec33276e26c483486454800d7f9c8dff7d		kausalya;sumitra	lexical_candidate
+ADH	1.3.12	1	verse_label	b97a7847709fd8d48fdfca28b58e5326519846df0b87de01342c9799e1708311	chronology=गर्भ	kaikeyi	lexical_candidate
+ADH	1.3.13	1	verse_label	fd238904d7c620ad1ca9a2565eb79c1abf48c9e13293f2478f1c09eb8a327c50	calendar=मास;saturn=मन्द;chronology=सुषुव	kausalya	lexical_candidate
+ADH	1.3.14	1	verse_label	d28608afc65317edabcede24a340b319a415d72e2c7d2e589f714773a8c361a7	ucca=उच्च;graha=ग्रह;rasi=कर्कट;naksatra=पुनर्वस;calendar=पक्ष,मास;venus=सित		lexical_candidate
+ADH	1.3.15	1	verse_label	29a08bef7ef2855573d580e923795d08980ed7cdfc30835aed818840980bc30a	rasi=मेष;sun=पूषण;chronology=आविरास	surya	lexical_candidate
+ADH	1.3.16	1	verse_label	3173ad41ef9f468eb19346f3595a3d97fb4085ef5e2ef64ec8ee4dff927b0369	time=याम	nila	lexical_candidate
+ADH	1.3.17	1	verse_label	cdb108eb9606df67601598ac7d7e65fccf37ce6147814411ed2fc41e25887e57			screened_no_match
+ADH	1.3.18	1	verse_label	f940f37c9f5b3a046212d7e58b3e29bdb720a541ac1aa5aefb8f481814868a5d	graha=ग्रह;moon=चन्द्र	chandra	lexical_candidate
+ADH	1.3.19	1	verse_label	82a715ad1fc67b88b4c0e03d58a901082bb0c71432a0dc9687131a45e97005c4		kausalya;maya	lexical_candidate
+ADH	1.3.20	1	verse_label	a37e6329968bfa55e6b550921205f50d988c1c097fcebe762da61b8cfdee8e3b			screened_no_match
+ADH	1.3.21	1	verse_label	513ce917bf4dada7a6f89a7fbd013350c1660b11297cf1cfb72cc6c718ede88f	graha=ग्रह		lexical_candidate
+ADH	1.3.22	1	verse_label	96edf5632989d514dc0bf35e8b8a2d1aa66204c2c2c67ea69f65c47c8f60c77b			screened_no_match
+ADH	1.3.23	1	verse_label	70ed30c7932c1b7f6bf657db317b6dc148704414bd15a078b7ab5c86ac7f1fc7			screened_no_match
+ADH	1.3.24	1	verse_label	09157a64b81b2328ba3d270c6b36f26e8353edaf3c887758f8d81ad4559522b9			screened_no_match
+ADH	1.3.25	1	verse_label	8571b5363eb11399561b3c4292258fa4043c16b17d9a73d39cabc9b5da9a0034		aja;brahma	lexical_candidate
+ADH	1.3.26	1	verse_label	9bbee10e5c7fa20636f4926aa99ef8d0e6083377c4b42a8eef64aae44197e984		rama_dasharathi	lexical_candidate
+ADH	1.3.27	1	verse_label	7842ff2de8ad0def1b7d2a270c5d071fd69273fa5597faff0c80be291f3a49ae	naksatra=मूल		lexical_candidate
+ADH	1.3.28	1	verse_label	6be4c79ea0692f67f5b012c6ea6227df75e9bd7907a522d9f32fcd74b0101680			screened_no_match
+ADH	1.3.29	1	verse_label	05c1ae006af0e1d573868356982be374027ca70dadd5d1a3de8a9dfdaa2c1360	time=याम		lexical_candidate
+ADH	1.3.30	1	verse_label	13e7b7fa64142509a566a8ea5bc0acdee0dfae7fd784b45855d331e792bd3c0e			screened_no_match
+ADH	1.3.31	1	verse_label	7bf8cdfa7874faa5abf1fa0eb253f17aecb487c7b9aad5e8f00da75411dcec1a		brahma;ravana	lexical_candidate
+ADH	1.3.32	1	verse_label	f16a9699fd86e88832ed1f1e65c19a1b8e855c00b146436c720626156056d54e		dasharatha	lexical_candidate
+ADH	1.3.33	1	verse_label	8e8a7bb8048c46e9c62e0ebf6d8c29c633ee54732627b5af76d0c2d9ea0fbb76			screened_no_match
+ADH	1.3.34	1	verse_label	eb25ee77f6c95e2b806e9e3ddcbf11cf03d0d09eabdd1408fc3c0b4d34e2d494			screened_no_match
+ADH	1.3.35	1	verse_label	9a8ceab7af7c213c85b708f1d1a4cae3aa0466e634583d263b1037918293a722		nila;rama_dasharathi;sunda	lexical_candidate
+ADH	1.3.36	1	verse_label	cff740e740c3c622341ad800225f2b570ec4562570bd04ecb3b80696650844d6	jupiter=गुरु	dasharatha	lexical_candidate
+ADH	1.3.37	1	verse_label	43ad7461a2a589776ef085715aecaba3d3e3692140908d3646ac317f3d026f72	jupiter=गुरु,जीव;chronology=जात	rama_dasharathi	lexical_candidate
+ADH	1.3.38	1	verse_label	46de3e7bd55257075a4eda34f2936bfe69f7c7d10162c3737ed5488d93b0aba9	chronology=जात	bharata;kaikeyi;sumitra	lexical_candidate
+ADH	1.3.39	1	verse_label	14c6c7d248553bd163518679c3b617b965ea2ad91fc15ec381a6a592305e0a3b		rama_dasharathi	lexical_candidate
+ADH	1.3.40	1	verse_label	e52171f876ed7b7297e9e663cd5ed880bf7b18cd2b3bcc2258351dfcad290b73	jupiter=गुरु	lava;rama_dasharathi	lexical_candidate
+ADH	1.3.41	1	verse_label	8ced155d1e1f3356cc96b7639efd99f4bd82d90236e38279c14f2c0be36cf23f	jupiter=गुरु	bharata;laksmana;satrughna;tara	lexical_candidate
+ADH	1.3.42	1	verse_label	ca3f1c71dc29287573051ce5a32a3587f919d5bdcff707db5e9975052b460c65	moon=चन्द्र	bharata;chandra;laksmana;rama_dasharathi;satrughna	lexical_candidate
+ADH	1.3.43	1	verse_label	4228a8037c2d67ba2ea6ef44536ffb93d629c0c1a00456e3934c1a454e63869c	calendar=मास;time=याम	laksmana;maya;rama_dasharathi	lexical_candidate
+ADH	1.3.44	1	verse_label	e81953bdad15c0e74efe7c275bff24751d72dabf2fb2340f1ed4d60e5e333693		maya	lexical_candidate
+ADH	1.3.45	1	verse_label	18f82e6c989b33850e5069e35fac5b4ea0063cb1d0eb4d7c031e194eb771d26d			screened_no_match
+ADH	1.3.46	1	verse_label	851fd3d2099303bee1fb3e828fd2615d8c5f8f7bf44b8395f8ffce30de54d628		dasharatha;kausalya;nila	lexical_candidate
+ADH	1.3.47	1	verse_label	2acd1201bc5242ee39c8f4747a621cbf2f455608e3cbb084cd1fbc249d02d903		dasharatha;rama_dasharathi	lexical_candidate
+ADH	1.3.48	1	verse_label	ec51c3dd5ff71b4b58e9a7dd7ff1477b47e4bcad82059bf81cb195c11b89b3d7	time=याम	kausalya	lexical_candidate
+ADH	1.3.49	1	verse_label	12f629d37162683040ac29b77ba8b7e5d6d494b5ae4092be22ec43f134df4797			screened_no_match
+ADH	1.3.50	1	verse_label	1c7061e3de2947e75d3deff92d3fa7a7807651f1fc365da21d153ddcc2662598	naksatra=चित्रा;calendar=मास	kausalya;rama_dasharathi	lexical_candidate
+ADH	1.3.51	1	verse_label	d7be62fbbec7b6d34615f61bab984a7ae3de15c461167ef8dbf585cf48baf554	chronology=वर्ष		lexical_candidate
+ADH	1.3.52	1	verse_label	da24deb89f402343383969a2be6726669ed3cf56c343de395785ff353f5f6ca2		raghu	lexical_candidate
+ADH	1.3.53	1	verse_label	6af080e98f4d39da002294c909acef739628e2f19f6399d6715d2fcda38ca536			screened_no_match
+ADH	1.3.54	1	verse_label	a46ab86124a6a99c6e98e6e3c6d6fe65c5ad394ad3194491755da81d8b068872	calendar=मास;time=याम	bharata;laksmana;rama_dasharathi	lexical_candidate
+ADH	1.3.55	1	verse_label	3c616ada5cc1996f60d8caab6e2dd2a07013e547c8a8f6d27bd3c30724af01a7		satrughna	lexical_candidate
+ADH	1.3.56	1	verse_label	b54a652ddcf8e1821581363b0483041f9c5cfd929f87a247dd22d3e18ad3f447		kausalya	lexical_candidate
+ADH	1.3.57	1	verse_label	213c30dba6b328ac8535b48ec49573fced45103b0908c48394c7e62976c2fdf1	saturn=मन्द	raghu	lexical_candidate
+ADH	1.3.58	1	verse_label	3bd659b542a43780a73a87ad15d57320e4de4edd73c7f39faf136041a21add2f			screened_no_match
+ADH	1.3.59	1	verse_label	c37fe542ba555a23cec67ad71286117a751a24d9767543aa3c48240fa9004590	calendar=मास;time=याम	lava;maya	lexical_candidate
+ADH	1.3.60	1	verse_label	72b710c5f534c109b7062049d40fea4a1c328d6a32c51421bf1fb0f246f013c7	rasi=धनुर्	vasistha	lexical_candidate
+ADH	1.3.61	1	verse_label	a178eb369d6a957edb407fe87ddafa531f7d11af1f1ad7d67e6c16cb5773fe82		laksmana;manu;rama_dasharathi	lexical_candidate
+ADH	1.3.62	1	verse_label	f8ea5f1486235c523e7577aa8833c60f3580ef96c1c352ede70bc67243028677		bana;bharata;rama_dasharathi;satrughna	lexical_candidate
+ADH	1.3.63	1	verse_label	ba85ea80d56f44ab4fc3c506aa70db8193247c2d343fb09d843b0e35d6d52af2		laksmana	lexical_candidate
+ADH	1.3.64	1	verse_label	74374475b1ea8851aa29b2cc4b958f1e954d1c6cf299c30bca6c36c4b96496c8			screened_no_match
+ADH	1.3.65	1	verse_label	3464f1fc8f31918235dd8ebd76a9f9e32d78934009a9b889e0e913d941a2ea12			screened_no_match
+ADH	1.3.66	1	verse_label	39b7e6a60fb0242e15ef6b764648b5518635e79ff06be0786af286c217ddbd22		manu;tara	lexical_candidate
+ADH	1.4.1	1	verse_label	58725dd63e266aaeb227a31575aedf9125b8a4d77d2fb8e38701ee0932ad2f54	chronology=जात	rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.4.2	1	verse_label	b5766e7f9ca0b6b43398be1be40ed5c5e696a3e5a4a48b7294ddbf548f0c898b		dasharatha;vasistha	lexical_candidate
+ADH	1.4.3	1	verse_label	066434167832668381e3069acfab6b07f71454214fddc9f532dc039ff0107799		tara	lexical_candidate
+ADH	1.4.4	1	verse_label	7b44a735f9974a3164da7f65ce70abcdf9c7bf3283879680d57c1b6c303ddc20			screened_no_match
+ADH	1.4.5	1	verse_label	c6a02456cffd4dae037b79ead4228f1edefed8d51d09e0b58524483ddfbfe448		visvamitra	lexical_candidate
+ADH	1.4.6	1	verse_label	8606fa0e7f01453d3ddffb5e025b8e706143fc0fff2fd4981515ab0d6c658355		marica;subahu	lexical_candidate
+ADH	1.4.7	1	verse_label	0aa572f5723cedade7bbd0a4493c5f8da14c8f8931042480e5e57c3e96d92876	naksatra=ज्येष्ठ;relative_clock=रात्र	laksmana;rama_dasharathi	lexical_candidate
+ADH	1.4.8	1	verse_label	3cc0437afcadc74ea6cf062daa66a0d9c4ad1aae6ff2d7501d8f277bd31bc545	jupiter=गुरु	vasistha	lexical_candidate
+ADH	1.4.9	1	verse_label	966d5d95b75104a44341a5ec2cb187f4fe8be6890f2e35a25f65115df11d129e	jupiter=गुरो;chronology=वर्ष	rama_dasharathi	lexical_candidate
+ADH	1.4.10	1	verse_label	6f7f255b86ee96e146360716ce652f88357e7ecf7dab063fde58df48ce19bd87	jupiter=जीव	rama_dasharathi	lexical_candidate
+ADH	1.4.11	1	verse_label	40127bdaba03f50176d47f648019f3036b0d2a5cb493a003210e599a4e236bf3			screened_no_match
+ADH	1.4.12	1	verse_label	30ead7a80214218c8411f6c233f868398094865180f7e61804c2a894a9a79a90	chronology=जात	guha;rama_dasharathi	lexical_candidate
+ADH	1.4.13	1	verse_label	8dd50b61b8306de9bca09915a48565c4481cdbb120af154c1c261670d710d83e	chronology=जात	brahma;kausalya;tara	lexical_candidate
+ADH	1.4.14	1	verse_label	daea0b71808fd105056397b3a57c87b2ef1432c961ab546ab0c5ab0d9b827a8e		brahma;diti;kasyapa;kausalya	lexical_candidate
+ADH	1.4.15	1	verse_label	f8e29b004d8b275066cc518968ad339236293a2c51cc75d83b76ad432d7008c9		bhaga;rama_dasharathi;vishnu	lexical_candidate
+ADH	1.4.16	1	verse_label	9bb3276c5d3e16ec4193483c67138cafdcd4ee2b79211d0afe9d71b07ec1da2f		bhaga	lexical_candidate
+ADH	1.4.17	1	verse_label	91bbb14ea457b86c107567d5849bb8eb758f605101f0e644da550959c329e69a	chronology=जात	laksmana;rama_dasharathi	lexical_candidate
+ADH	1.4.18	1	verse_label	d95be340d77b49df336db31e1c55d5904fa662fc4d854304e5f2a69b7fae32e3	chronology=जात	bharata;janaka;nandi;satrughna;sita	lexical_candidate
+ADH	1.4.19	1	verse_label	953262f2cba914f1f3ad06b858454b69b5ea035ddf455328122dad94a7148390		guha;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.4.20	1	verse_label	986492a549298fb62bc13df28096acb12fa15f876830ffbe011a9f634005f1e7		laksmana;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.4.21	1	verse_label	9cbe98a7d521029cc7d2bc4a45600c981d620b8edc2ca071a3d116628dadcfa7		dasharatha;vasistha	lexical_candidate
+ADH	1.4.22	1	verse_label	66fb67fa53b3b7edae0aaebbfc19c856c0d410e4f522d5b0dd6a8150c8ec15ac		laksmana;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.4.23	1	verse_label	838c44001d0db532026b8cc1bd0ed118102b74e3b22e45ea353ff2410d040ba5		bana;bhaga;laksmana;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.4.24	1	verse_label	2fbe80ae78a9e082dc1fae7326a52137a98c58072115292cc0ad6baa3c5e1954		rama_dasharathi	lexical_candidate
+ADH	1.4.25	1	verse_label	3b27c22c29bfcbf0b71b476fa73fde55998e34af4bc017e1a909a446ae817052	graha=ग्रह;node_comet=ग्रहण		lexical_candidate
+ADH	1.4.26	1	verse_label	b04c0377b40f34bac7c9b98774cd28c76165236bdabb413100e356e1bf8d03d4		ganga;rama_dasharathi;tataka;visvamitra	lexical_candidate
+ADH	1.4.27	1	verse_label	ce78847f9f7c22977e371b9870068bb9aff83bfb2d9aea0d7d44dfb6209e0988		tataka	lexical_candidate
+ADH	1.4.28	1	verse_label	61447fb6e00901a822bea253f8d62751753863cee6732ec583fcda7f55d662b5	rasi=मकर	raghu;rama_dasharathi	lexical_candidate
+ADH	1.4.29	1	verse_label	7e7f7bdbaf8a6b1c763bde16419bed16a5310e356d031eebcce5463ff7d0670e		rama_dasharathi;tataka	lexical_candidate
+ADH	1.4.30	1	verse_label	e5cd2ddb9996d9bd380673cce9bbdee6484df421f321ca3df60389fecce8b8f0	calendar=मास;time=याम		lexical_candidate
+ADH	1.4.31	1	verse_label	89d14ed9cff24a1bf2a3e71a7d4a1b48f8cf24d61f9c2f869d5a978b1ad497c6		rama_dasharathi;sunda	lexical_candidate
+ADH	1.4.32	1	verse_label	c74bcce868bc4ddd6d70fca607e7ff3b32f14b6c6dc0a32dc1545a0b3db88138		rama_dasharathi	lexical_candidate
+ADH	1.4.33	1	verse_label	520b060b64fad6a25035295da100a5b9c3982b4238073e922a30bb085e6e506f		rama_dasharathi	lexical_candidate
+ADH	1.5.1	1	verse_label	a700a6d9f717fd00fd4192c5644f6a7d6a4698421adf09908396df226a56d7c5	time=प्रभात;relative_clock=प्रभात,रजनी		lexical_candidate
+ADH	1.5.2	1	verse_label	0e3a2a2ae7530bc43674c3349e26567b448607ba76151c5eecd549f6ee7c2f75		visvamitra	lexical_candidate
+ADH	1.5.3	1	verse_label	4bcee9cb70cd161115d97f6d55f6d511f056d26155bd299bdefeb7a34e2dfe6b	sun=रवि	laksmana;rama_dasharathi;surya;visvamitra	lexical_candidate
+ADH	1.5.4	1	verse_label	b3836bc85ed62e865a1eb97673334ac798c5877c6b22ce8dc0103681119bda99			screened_no_match
+ADH	1.5.5	1	verse_label	b8d23b65e1aa4748683da3131469f6cde460b771b7ec2aafb8bc1ab9f45a2c0f	time=मध्याह्न;chronology=वर्ष;relative_clock=मध्याह्न	marica;subahu	lexical_candidate
+ADH	1.5.6	1	verse_label	ded7390cf85fdb1c571f33602c45938c4eb96ac7d0305a396616164771e436ec		bana;rama_dasharathi	lexical_candidate
+ADH	1.5.7	1	verse_label	096962d794bd92b2f684cd841a03a2b3f2ae04dfecfdc34bbe69c1e6cb0ad0f9	calendar=मास;time=याम	marica;maya;rama_dasharathi	lexical_candidate
+ADH	1.5.8	1	verse_label	d2f4ef26828e631984c1728c4fdf24532d43ceb6ff954ac5732eb931caf2c3c1		bana;laksmana;maya;subahu	lexical_candidate
+ADH	1.5.9	1	verse_label	35727d40018b4bdb158bc253bd6f6ef91d088e4f469dbde00e31a96c43ff47ff		laksmana;rama_dasharathi	lexical_candidate
+ADH	1.5.10	1	verse_label	7a4adf2369fedb6d1fd1b8091f14bf0b29935483bbc11c0981f3ee6f03a3e5a4		raghu;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.5.11	1	verse_label	829b23d21fb8f68f35aa9576314994126911676707861e7872ca0a2e231771a1	relative_clock=दिवस,रात्र	rama_dasharathi	lexical_candidate
+ADH	1.5.12	1	verse_label	78b73418001d249e152bbe357827c81e1e0c93b54410cc775614d94543d7ddc9		rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.5.13	1	verse_label	8a69c2a915742ec4814a50b371ea4d9edcc028849b958fdea53ab0cf38500cae		janaka	lexical_candidate
+ADH	1.5.14	1	verse_label	b41dbfeed644bf2f9afb0cd2afccf4d422ce2a0ede16965cb4f80b8307650199		ganga;janaka	lexical_candidate
+ADH	1.5.15	1	verse_label	498cac195d12ad6a959ab1a59fd96ddc2806cb1e35a5f14feccebde032b82252		gautama	lexical_candidate
+ADH	1.5.16	1	verse_label	842b3b17af260992cfacd377436ca499169c4552ccb9b52f0be2df93f5c63efb	calendar=पक्ष;jupiter=जीव	rama_dasharathi	lexical_candidate
+ADH	1.5.17	1	verse_label	639f7fb28782342ffa5aef8e605dfb8a9733242515ce01935d63adfe36cdbc8d			screened_no_match
+ADH	1.5.18	1	verse_label	dc2922809a04991c78e71cfc2b01b57a223966e617dfa81ec038b9894d0311d1		bhaga	lexical_candidate
+ADH	1.5.19	1	verse_label	ed6c6338ac3deb8696e7080712f3249adb4c960d1150f97d0d5c954e15801ed2		gautama;rama_dasharathi;vishnu	lexical_candidate
+ADH	1.5.20	1	verse_label	f53032bbfd0c348e499d567f09c6bc5b215f9f151666599ab84f25182f8a0aca	rasi=कन्या;time=याम	brahma;sunda	lexical_candidate
+ADH	1.5.21	1	verse_label	8d29cd3b43c948773045975a876f7203fb0dce76aa1b51b635045dc4920ec141		gautama;indra	lexical_candidate
+ADH	1.5.22	1	verse_label	1d42532506d8f097df1150962d58510c4861bdb3454f3a5d6f2532abf0405c94		gautama	lexical_candidate
+ADH	1.5.23	1	verse_label	ddeafa7b4d6610b3ea9ff97f9be8679392eb598a539234345ac6550eb8531c8a			screened_no_match
+ADH	1.5.24	1	verse_label	a077c95c02cdd94c2eb6fa471d83f512d4975899456659589b9500f4e41bb54e	time=याम		lexical_candidate
+ADH	1.5.25	1	verse_label	01b36693facd04bb9849c60444be73b576e04cfdb60bcb70a0835f1c09cf756b	venus=सित	gautama;maya	lexical_candidate
+ADH	1.5.26	1	verse_label	aeff3fd1b053725232b8678145368c3a884193ddaa66f2793c85ccd9aa3de5ca	sun=रवि	bhaga;surya	lexical_candidate
+ADH	1.5.27	1	verse_label	6d4cf83816008e0a175892a8252dc1c1ae9eecdfd32132a48fd781dede672dfe	time=याम	gautama	lexical_candidate
+ADH	1.5.28	1	verse_label	08fff10047aa4405ebe8784ea3b07ab1436787d6b16aa74ddc895bb6130cc9ff	calendar=मास;chronology=वर्ष;relative_clock=रात्र	lava	lexical_candidate
+ADH	1.5.29	1	verse_label	1e0bbe7bb6f6d258bc25e59ab5128390abf8e452f2a65a2b78f48f18817803b9		rama_dasharathi	lexical_candidate
+ADH	1.5.30	1	verse_label	cc9c0f2962d1b5bb96aade56f8115c0a95593fb9d9d1220b17add1e5aa6186a5	chronology=वर्ष	rama_dasharathi	lexical_candidate
+ADH	1.5.31	1	verse_label	eda0032a9cfe54b46020eee2eeab4e4015ac315991331a1b61e416a8c7321172	time=याम	rama_dasharathi	lexical_candidate
+ADH	1.5.32	1	verse_label	2e7dceb84214d3ec05439bdabaa419e5ad0ab2e9b893fea5532702d556535945			screened_no_match
+ADH	1.5.33	1	verse_label	425ba4bdbbf64fe08639e63c27e57b556a2eee50370f556f3411103f3f1684fa		gautama	lexical_candidate
+ADH	1.5.34	1	verse_label	a8b21f21eb4d1b94f76bf5530caa0e82142be23dadd423a7cbba89b0a9c45831	calendar=मास	raghu;vayu	lexical_candidate
+ADH	1.5.35	1	verse_label	f27a35fbad9f4b3deb588bc0d769b61587b7cc59c2b3a4434e4e7419e5015f43	naksatra=हस्त;time=याम	brahma;rama_dasharathi	lexical_candidate
+ADH	1.5.36	1	verse_label	e494bd660368dcdaf4e6523c50d570ca2f7f42edd53639d8a37ab62e5c0508bf	calendar=मास;time=याम	rama_dasharathi	lexical_candidate
+ADH	1.5.37	1	verse_label	a5838c2fb14e666af12d5c44ae4eeb3b927f9d8d69f0ea06e20fabe721dc7a56		raghu;rama_dasharathi	lexical_candidate
+ADH	1.5.38	1	verse_label	1b2898c197ffc70f9aa73b1ed45f878c9e937c9b7f80b4b1674c2af556d3440f	rasi=धनुर्	bana;laksmana;rama_dasharathi	lexical_candidate
+ADH	1.5.39	1	verse_label	38daa9a1b4cc44d6997a979b5d00ce4c0223cb46f3c80e6fb02bdbb83c5025ac		nila	lexical_candidate
+ADH	1.5.40	1	verse_label	1a9bfe384948ed513374a63ff3623741e7577bb1ec8cf167a236808634e54d31		gautama;rama_dasharathi;vishnu	lexical_candidate
+ADH	1.5.41	1	verse_label	3cd2ade77c84748a26aa540078222df1fc6dc2100b747f86fc4c397e05b5c588		rama_dasharathi	lexical_candidate
+ADH	1.5.42	1	verse_label	b9ebe4f302146467d077ff8f7d7672cfeacb711cc60519277d8afaab72a5faa1	jupiter=जीव	rama_dasharathi	lexical_candidate
+ADH	1.5.43	1	verse_label	387bc35c7f38a7f40e02f96e869c27bde465efcfed6dde1932b882403bc6954b	lagna=लग्न	shiva;tara	lexical_candidate
+ADH	1.5.44	1	verse_label	7cd6963595a66d86a65f9f388eb06c93f8d910d00f2b83de6f3bdcb9279c0807		manu;maya;rama_dasharathi	lexical_candidate
+ADH	1.5.45	1	verse_label	de4bc72b000ad89df07d8b2eed00dfa077e8c1cce3395db77266fcc60cfff2ad			screened_no_match
+ADH	1.5.46	1	verse_label	628871d387cda44e9bb1dd44d5ce30424cd519248a401e1f081735b2be8625b7	rasi=धनुर्	manu;rama_dasharathi;tara;vishnu	lexical_candidate
+ADH	1.5.47	1	verse_label	eb56e480bf4ca50ff82317c5f7b5b58280fc6cd87522bd5f1d6e3f4be162e53e	time=याम;moon=चन्द्र	bhaga;chandra;rama_dasharathi	lexical_candidate
+ADH	1.5.48	1	verse_label	3c9a7f0c412a58ccfba302c02a799e97b2341bca12db2c7b6919f8347441b698		narada;tara	lexical_candidate
+ADH	1.5.49	1	verse_label	00155f2c8cc624a61c535230df4916ac8e3a84f5ed58f0105f4c70fdfe057c36	graha=ग्रह	rama_dasharathi	lexical_candidate
+ADH	1.5.50	1	verse_label	78a2bb05ed0407e0b9017b8de570a3a27f8b7235e7312d2cfdd0875ce19ca6e2		vishnu	lexical_candidate
+ADH	1.5.51	1	verse_label	f015b109d90ea60f85a9a98dcdc3f16f4f6b458f18d4ed5aebab6b2cd0b70f3d		rama_dasharathi	lexical_candidate
+ADH	1.5.52	1	verse_label	c5a8e77fb8508edbc03a840318c1040944ab9ee4a83eb126c068ad572fb626b5			screened_no_match
+ADH	1.5.53	1	verse_label	badfa791b09d54dbd5014b21a3cf6686a26a35a8082ac1994d6ae09a2bf024dd		maya;rama_dasharathi	lexical_candidate
+ADH	1.5.54	1	verse_label	e8ae805d32e5958a656d62cc21ce24682db28bcca5f3e7832b4cfd4c26c0d573		rama_dasharathi	lexical_candidate
+ADH	1.5.55	1	verse_label	43f04b6cc0b90e248f2d037d47670d9dfc0a1db6bdd7a290e1e8a1c1a9f5bb69	time=याम		lexical_candidate
+ADH	1.5.56	1	verse_label	601403cae295bb4aa7e6fc6e24a57b6c8a81385690bd0fb51e246c3b27ced759			screened_no_match
+ADH	1.5.57	1	verse_label	1f69d36b472576b586719239eb5612d2bab4bfd27945cd0908027341afc66472	time=याम	rama_dasharathi	lexical_candidate
+ADH	1.5.58	1	verse_label	29f9a50ef8d4c452181784c51966d0b3587799a4d8b2b2a2eaaf88ce356c2a4e			screened_no_match
+ADH	1.5.59	1	verse_label	886c1b258aac02eea6580a403b75bf9ae3fd1d2991dc033db2b83c068353f8d7		vishnu	lexical_candidate
+ADH	1.5.60	1	verse_label	cf4025c605075b8486d69df96883c227e3b541ac0dd4b89a63db4214c6e62a33	sun=भानु	lava;rama_dasharathi;surya	lexical_candidate
+ADH	1.5.61	1	verse_label	0b1ed337e7b3337773d4866c4bda770f11a54931467ba62693cb8c9d1b82de41		rama_dasharathi	lexical_candidate
+ADH	1.5.62	1	verse_label	149135091a739b6c9d8ee98952e2effce7214d5d415f00098b20fca536c80155		ahalya;brahma	lexical_candidate
+ADH	1.5.63	1	verse_label	cc360619e6a088b0d4305242ff0342118bc4ca07b3d674fbab94a186e24bd052	calendar=संवत्सर	rama_dasharathi	lexical_candidate
+ADH	1.5.64	1	verse_label	88affe4c3f12c6b063915299165606607f9ae250867d30db855aefbd692d5a8c	moon=चन्द्र	chandra;rama_dasharathi	lexical_candidate
+ADH	1.5.65	1	verse_label	5a0477556367d8c0297654b3dd5b0f768dbbf6978690c7b06d3fa40581e58655	jupiter=गुरु	raghu	lexical_candidate
+ADH	1.6.1	1	verse_label	a946324901c6931f29c29ce30e8bbe9ab3a4994a041b75a9a24336fae7abcea1		janaka;laksmana;mithi;rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.6.2	1	verse_label	34a1142b387e8f369d60fb11cbff7dff2778ed156b5ffbd858ab02caa1b19f24		ganga;raghu;rama_dasharathi	lexical_candidate
+ADH	1.6.3	1	verse_label	85c786588eff7a35a2a7076908df7271821c93e239feefcbfcfc1586389e954b	time=याम		lexical_candidate
+ADH	1.6.4	1	verse_label	739a3770636106032bcb798dc89649d41cdb3fdfbd9389d9f94c5fc55555ebc7	time=याम		lexical_candidate
+ADH	1.6.5	1	verse_label	d352c9fa094c6880278cd671ed0708a1d279a94615d8c34ccb91aa77b9fb08c2		mithi;raghu;visvamitra	lexical_candidate
+ADH	1.6.6	1	verse_label	3e093d64b478d826f53b46b41828e4861a5dad73adba2bc8926244c597dc8116		janaka;visvamitra	lexical_candidate
+ADH	1.6.7	1	verse_label	fcd659c24da699530e2e7411c94e6a79565ddf96ca3ff6925df76d51a0080dc7	calendar=मास;time=याम	visvamitra	lexical_candidate
+ADH	1.6.8	1	verse_label	793dd88e8b02bf18297535e46afd13bc7e925fcd65e08ebdc32b4ec1cfe6a112	sun=सूर्य;moon=चन्द्र	chandra;rama_dasharathi;surya	lexical_candidate
+ADH	1.6.9	1	verse_label	487bf5d745b8881a77794967d13d9bddeb38623c19c10839a7a84030a9d5fa7c		vasu;vishnu	lexical_candidate
+ADH	1.6.10	1	verse_label	b725128271e8df0932d95e3fa0de42783057ae500679a78e93270e7c178804af		dasharatha;janaka;laksmana;rama_dasharathi	lexical_candidate
+ADH	1.6.11	1	verse_label	2c432d2c4477e9ba1b00b1e9ed839b551e3f7877c4af7793f0a858b8c650b303		maya;rama_dasharathi;tataka	lexical_candidate
+ADH	1.6.12	1	verse_label	23262a4670d8aa921d1e8702e564d2c0a6a37617826454a81ec24053a5b7c5d2			screened_no_match
+ADH	1.6.13	1	verse_label	8d489ac1a428857fa4b7bc18359faff4d3e72778ddcd54fddc43be3fddcb024c		ganga;gautama;marica;subahu	lexical_candidate
+ADH	1.6.14	1	verse_label	539e3eb780aea6be1bbcfde81c54f667a65257dfbcb941013f566daa8eccbcd1		gautama	lexical_candidate
+ADH	1.6.15	1	verse_label	76e9bacaeab7c668c147aaa1f68217c48255e64e9301f8da4caffa7fb472921a			screened_no_match
+ADH	1.6.16	1	verse_label	90f5154f359dd9debb8c10fdaaf6c5a20387afaf41a259af9eb32a5873af4cb2		manu	lexical_candidate
+ADH	1.6.17	1	verse_label	339122e3a6e6127e1f31cb90c62287d5b0d2d27041653efc2142f55fff366bca	calendar=मास;time=याम		lexical_candidate
+ADH	1.6.18	1	verse_label	c625400cdcb815283a261d2e5f129d89d2379b034c58f122e12f03a69822cdfb		rama_dasharathi	lexical_candidate
+ADH	1.6.19	1	verse_label	2879ec14395051111e4885e77c5c2e61c6f2568c24b81ea626f6f5cb21fb475b	rasi=धनुर्;time=याम	rama_dasharathi;visvamitra	lexical_candidate
+ADH	1.6.20	1	verse_label	9de884cfa8d1e113b5fcb5b6edbd7c62f8afedf74fc2b2f958c973e4b3959310		maya;rama_dasharathi;sita;visvamitra	lexical_candidate
+ADH	1.6.21	1	verse_label	0308956db82f94655395e618aabe0af92eeb0197ea8ab47cb7366f6f4d71741d	time=याम	rama_dasharathi	lexical_candidate
+ADH	1.6.22	1	verse_label	8f70674deca858a51b44d89df0de9badb443724638acf70d042f3e2561e95d4d		bali	lexical_candidate
+ADH	1.6.23	1	verse_label	f59c88c2ead4db9cacbf3db5659782f92cc64f723408cd5e27537101fc612818	calendar=मास;time=याम	rama_dasharathi	lexical_candidate
+ADH	1.6.24	1	verse_label	bded20c83cd0e86487a8d0328dd012d2870b8a35475aef879b1c941e59e9e05b	naksatra=हस्त;calendar=मास;time=याम		lexical_candidate
+ADH	1.6.25	1	verse_label	e6557755fe4783c85631205ef2aea5b18b082714574d961feeef7327dfc1746d	calendar=मास;time=याम	daksa	lexical_candidate
+ADH	1.6.26	1	verse_label	d45c7ae237dad8eff8a840670e523a788ec096305447a14b24b72648bd466a66			screened_no_match
+ADH	1.6.27	1	verse_label	5b510e9cc0ec210dd1655dc1c357a2d1e9a5d8aa7fdb5e6dbf95d2879bba15ff			screened_no_match
+ADH	1.6.28	1	verse_label	c5ecc91fd25edb5bcf7696c083152e218576047e75c54d7de1cb68831647d966	rasi=धनुर्	bhaga;maya;sita	lexical_candidate
+ADH	1.6.29	1	verse_label	fb36a901d1855727fbd2cfa452df689419bdfb857955bbb72075b6f8ba6a6904		daksa;maya;sita	lexical_candidate
+ADH	1.6.30	1	verse_label	3be4aa86a6082f9000bdf6c12729fa000b33b3e7cd79dfc5933ba5f69cc1e490			screened_no_match
+ADH	1.6.31	1	verse_label	3457f6fa7bf1da387f2bac54aee6416a99131e8e29db8c5bd03bb0028ee281a5		maya;rama_dasharathi	lexical_candidate
+ADH	1.6.32	1	verse_label	02be00dc5763cc5402fb9563b0402650a340f6ddf8c50aba2c042fb24f87fa55	sun=रवि	surya	lexical_candidate
+ADH	1.6.33	1	verse_label	3ca0592b43297c838892d0b54b63156ace6194d3f3bf102554fa858aeb1ad731		dasharatha;visvamitra	lexical_candidate
+ADH	1.6.34	1	verse_label	7571e9b822726fc09a7b60e044ad65d18c281af3513ab4e1df5ddbcc08a0de6f	calendar=मास;time=याम;chronology=विवाह		lexical_candidate
+ADH	1.6.35	1	verse_label	31e0b35872ddf095c58175a70e3193b1e436cac6c8c585a5eed8d9c2f9f66320		rama_dasharathi	lexical_candidate
+ADH	1.6.36	1	verse_label	f6d92de7be497afeb8c0237eaa72d0b391cecbc9f7bd90453b7931f2d179de6d	calendar=मास;time=याम	mithi	lexical_candidate
+ADH	1.6.37	1	verse_label	2231dae1117abd06beed167dfe96cf7471912e40d967534854aa64591657e37f		vasistha	lexical_candidate
+ADH	1.6.38	1	verse_label	70e961c8dc8bc5049e97632dfbc94c7e7fae94d33ad867db272bab8ab6b2f2ca	jupiter=गुरु	bhaga;rama_dasharathi	lexical_candidate
+ADH	1.6.39	1	verse_label	b36ae7d4f76a08fd556b22d112552e1d097682f9920f25550ab95ab426305e2c		rama_dasharathi	lexical_candidate
+ADH	1.6.40	1	verse_label	ff7c6a4598e3fe19aea9942499405806e9a2c3875226949345280aff24277b1f	calendar=मास;time=याम	janaka;satananda	lexical_candidate
+ADH	1.6.41	1	verse_label	575dc57e532cfa71f1efe453d87525a280023fe720c7247303f77e8c6cb2f7e5		dasharatha;laksmana;rama_dasharathi	lexical_candidate
+ADH	1.6.42	1	verse_label	3c09f27247054b19d955c25ddd2deb7f10b6e726ed80bdf1fd25fd918c8bcd95	graha=ग्रह;time=याम	rama_dasharathi	lexical_candidate
+ADH	1.6.43	1	verse_label	6af3e66fa59cae69ac4b6fd9ee839fc259cf493fb208b1767d8ca3476b5ea314		brahma	lexical_candidate
+ADH	1.6.44	1	verse_label	ebc7b5698cab2d43e1ba32b6cfe2f260e5e2088f2c7fb27aa1853278cca115e4	saturn=मन्द	janaka	lexical_candidate
+ADH	1.6.45	1	verse_label	a914af556ca60300c69cb7bf45ee79522e21e43868101df38add548d52c6ce2b	lagna=लग्न;calendar=मास;time=मुहूर्त,याम	rama_dasharathi	lexical_candidate
+ADH	1.6.46	1	verse_label	fd3e6174cffbffbf1f6512403b4cc8d644f50adf3440d7d88c3f9b576c6d3318		tara	lexical_candidate
+ADH	1.6.47	1	verse_label	d1e73db3c003348ca79c1a441be547b47b2416733e6dbcdc56256be9e89bfd32			screened_no_match
+ADH	1.6.48	1	verse_label	02cb1558d28c061c161959b231d765c77a166f251c7cf54c1ca5ed40b73219c3		rama_dasharathi	lexical_candidate
+ADH	1.6.49	1	verse_label	a2f725407326612e7e194e3ffc841d02bf32dfda38568676a09814845783ffdb		rama_dasharathi;satananda;vasistha;visvamitra	lexical_candidate
+ADH	1.6.50	1	verse_label	4fc8fa946d481e643e690daff5391eea3dbf18404584cc30879f7cef028ebb8a		sita	lexical_candidate
+ADH	1.6.51	1	verse_label	0f1843ae489d51bc620dfe1f6c582fe4058521009ca54fd808970b3ff0fa16c4	jupiter=जीव	janaka;rama_dasharathi	lexical_candidate
+ADH	1.6.52	1	verse_label	283df0c436e4b29182173ac068d19e06699a95c346e6e16962378b6ce45d2c50		brahma;sita	lexical_candidate
+ADH	1.6.53	1	verse_label	f9cc0f767a6bd12dfd1cddf75b08084ff6c0f4c98f590dc142d80fc96c0c3f6d	graha=ग्रह	rama_dasharathi;sita	lexical_candidate
+ADH	1.6.54	1	verse_label	46b2c1d2161ba44e1b9c1c65daa27c092cf396ad4c4341e0c59c5dad9f694eee	rasi=मकर	rama_dasharathi;sita	lexical_candidate
+ADH	1.6.55	1	verse_label	f6807123e3fe26e80cf8e61167e8d3942db5e6146033d92c63aa694b63cd73ab	rasi=कन्या	janaka;laksmana;urmila;vishnu	lexical_candidate
+ADH	1.6.56	1	verse_label	f376a2087701fd74c24d1823c9387b47e50c64d8e00c30143c211fe01346944d		bharata;mandavi;satrughna	lexical_candidate
+ADH	1.6.57	1	verse_label	beb8f31ccc2cc03684ff84a2b57f8f228887c1cf8514d9f32ba8ab97403750d7			screened_no_match
+ADH	1.6.58	1	verse_label	8fd226588a33e01c24f44e18a3a68485e2b2b76c88631433177ac836cf1b6c88		janaka;narada;sita;vasistha;vasu;visvamitra	lexical_candidate
+ADH	1.6.59	1	verse_label	add3cf1774abf1b9352d8c38433eac7db0c126addbce046f61594b36503922cc		sita	lexical_candidate
+ADH	1.6.60	1	verse_label	a83f8f4de3ed5377f350234e729b6ac81fc1093372a22df18e780624f14c4705	moon=चन्द्र	chandra	lexical_candidate
+ADH	1.6.61	1	verse_label	465d0c286420685093519d10f8406adbb304eae23175f9695bfacac6109df4cc		maya;narada;vishnu	lexical_candidate
+ADH	1.6.62	1	verse_label	b442dde7ce8e9990c43ccd88d75cd7e60c7ab737e4785a08c3915289e0952e06	calendar=मास	guha	lexical_candidate
+ADH	1.6.63	1	verse_label	fbf4e5965f99626162ebf681bbad4a850eba952e8ad8d7416b0ee372b26f2ca4	graha=ग्रह	ravana	lexical_candidate
+ADH	1.6.64	1	verse_label	af85b4f55be2a09f01e4f0189bd8a5c9c07a82f98c7f76da3a3fa7a46b0afee0	time=याम;chronology=जात	rama_dasharathi	lexical_candidate
+ADH	1.6.65	1	verse_label	71cc7875537f461e93886848e30cc8ecb34e9a7da68079f9918899548de53f3c	chronology=जात	rama_dasharathi;sita	lexical_candidate
+ADH	1.6.66	1	verse_label	ff19bac24c7630f3e3ca8a1c76e12c1276fa8d6d464086b11e3b3d6530ee8c88		rama_dasharathi	lexical_candidate
+ADH	1.6.67	1	verse_label	d01015982e3737caf3ddfb032fe7a2f99d801b2e3cf9a02dcf93569b8fe43d4b		maya;rama_dasharathi;sita;vishnu	lexical_candidate
+ADH	1.6.68	1	verse_label	09482ee4279983d9d8941c56222e90cefdd941acb9a66cda124c8401cee5ce81		brahma	lexical_candidate
+ADH	1.6.69	1	verse_label	f35cd8d116fba94621bdbc3fb9d7822499b1e2b4578ce8a4298c185bc93e7c99			screened_no_match
+ADH	1.6.70	1	verse_label	40c4ebc8199e5daa4bc8a11ba275e94db2e89bb2b1d3f5526442510a4cd17b8c	graha=ग्रह;jupiter=जीव	rama_dasharathi;sita	lexical_candidate
+ADH	1.6.71	1	verse_label	7a4acceac27d32da9e8602353c04a2b9d144d8b5d572a770b1d55794ae4169d7	rasi=धनुर्;chronology=जन्म	rama_dasharathi;sita	lexical_candidate
+ADH	1.6.72	1	verse_label	b5b7992fb8657a88eb300307eb7d6c0e5063f310d663dacb76e996adfa5197b7	time=याम;sun=रवि	surya	lexical_candidate
+ADH	1.6.73	1	verse_label	44f7526157753d737459acc0dc7cc0cf6e67358a4416238687c2284e6259a163	mercury=बुध	bali;brahma	lexical_candidate
+ADH	1.6.74	1	verse_label	b8d8edc4877f003be3d43dc12fc065db57a6555ea998c8e81016e6ed9eab29f3			screened_no_match
+ADH	1.6.75	1	verse_label	9971bacc772ca1935810e4d08036d6585009706ec04a84cbb4cab5a9ab32d38b			screened_no_match
+ADH	1.6.76	1	verse_label	1c7057550f9b87352b0a5ed15d6a74b9189b1622fbdd10b799230acf127ce593		maya;rama_dasharathi	lexical_candidate
+ADH	1.6.77	1	verse_label	d8d61017ca164ec5e1189c2ad5f8329afe2c8459db57ffc477702c8b37f68847			screened_no_match
+ADH	1.6.78	1	verse_label	8044777850e72b90e25822a85dfe18d746a8415d2058f53e707b5fe0a4366f01	time=याम	janaka;maya;sita;tara	lexical_candidate
+ADH	1.6.79	1	verse_label	40fe907a077c78bfa8edf462caea22bb36b3cd18d58e7f7ac47d6cf211fce85c		bharata;dasharatha;laksmana;vasistha	lexical_candidate
+ADH	1.6.80	1	verse_label	b4519979b67152451a7817583b0da3e79d7860569416208ec041dc4e6d84fa2f	calendar=मास;time=याम	raghu;sita	lexical_candidate
+ADH	1.6.81	1	verse_label	a84f69667b1fc7e9021580dab254297104c09c74f7fe913a906af7be9373b70e		manu;rama_dasharathi	lexical_candidate
+ADH	1.6.82	1	verse_label	f5fa829cc2ff721cd2aa7110424ad8c0cd88cde703df92fff0bc3a50f06fb737		raghu;rama_dasharathi	lexical_candidate
+ADH	1.7.1	1	verse_label	d668dae2c0823b58cf67c36c4b80b85fd0fcba23b27275dda748d986024f8a04		nemi;rama_dasharathi;sita	lexical_candidate
+ADH	1.7.2	1	verse_label	8f43b5a06d522630b3e628d5ec6f33c0e794e11357fb1a2e92730e4e173986b9		nemi;vasistha	lexical_candidate
+ADH	1.7.3	1	verse_label	0eb491e3b99b0a828eb0a6b3cbc199e5f20c55f9cd95385a40a26f72792456f4		vasistha	lexical_candidate
+ADH	1.7.4	1	verse_label	ec5384ee276e687f51070e897270ee5f9483144eefce87075a9e92d523366855		daksa	lexical_candidate
+ADH	1.7.5	1	verse_label	223d8ee71c596e6de4d65330fe1db93c3e7bac8c8378edbd644c95dab3486450	rasi=राशि		lexical_candidate
+ADH	1.7.6	1	verse_label	1552412ebbfcafd64f445e995f322a585d11b78cdb99019a290d47a701a31498	rasi=राशि;sun=सूर्य	parashurama;surya	lexical_candidate
+ADH	1.7.7	1	verse_label	cd48e1b2d0ba179368dd46afc1bc4bb1bd26ec30519a633bada23d1f379ef60d		nila	lexical_candidate
+ADH	1.7.8	1	verse_label	b3e6fa1f3842f1ae24a5f88d149796c9f0a0ffcfea632d8002a0252fb5a83285		dasharatha;kartavirya;rama_dasharathi	lexical_candidate
+ADH	1.7.9	1	verse_label	161b7e04e1d3210164918355ecbb9f482f3b77941b5e75658f0fe8cf774c22f6		dasharatha	lexical_candidate
+ADH	1.7.10	1	verse_label	3662684e36da736202979ff23719d0b8bc830702d1c566a9fe385de2526fa02e		rama_dasharathi	lexical_candidate
+ADH	1.7.11	1	verse_label	cc45f87d5dde6203448b71686b36e630d7c83bf1b10401373713af176717c278		rama_dasharathi	lexical_candidate
+ADH	1.7.12	1	verse_label	a99e39ce39af59000a3722219d0d5523f6ecee73ea9d6604ec432dd1b85fcdf1			screened_no_match
+ADH	1.7.13	1	verse_label	aac169d75deffd5d0da1b671cdefb7440f5d26c4fa87e49cb5eb09455d2847ba		raghu	lexical_candidate
+ADH	1.7.14	1	verse_label	e1e11eb37ad6647cab51f1ee4a1aa705b1bcf36a03f825db3a754d18a5eb12df	time=याम	vasu	lexical_candidate
+ADH	1.7.15	1	verse_label	575251f5c440bd12c26d162b100f5bd3254a6f67a99786f058dc5261bde80b0b	venus=भार्गव	parashurama;rama_dasharathi	lexical_candidate
+ADH	1.7.16	1	verse_label	8cb453173f518bd059304852a68ebd34a36c3d8aa5fc839a28bf04f73d411259		bana	lexical_candidate
+ADH	1.7.17	1	verse_label	530867463cf3a58a67abed8b17837200ec380e81184b1697a9668257c0c4ad8c	venus=भार्गव	bana;parashurama;rama_dasharathi	lexical_candidate
+ADH	1.7.18	1	verse_label	64311dd5967cf79c7ceb271a26672399646c4c9a4bfd34e9070580ea2dd3da73			screened_no_match
+ADH	1.7.19	1	verse_label	3cfd008193dab463d1a80ca0f50fd19750c09cb897bfdca0fecd4b6104bd4da4	venus=भार्गव	parashurama;rama_dasharathi	lexical_candidate
+ADH	1.7.20	1	verse_label	afd39bb48ed9c70cf0b1cca0661595766cb2db7649fd02ffa7290363a37fa317		rama_dasharathi	lexical_candidate
+ADH	1.7.21	1	verse_label	963626dc93f107db6916a20ec9c86a7c82cf61e0bb7bcd012b6c2475dd86281e		vishnu	lexical_candidate
+ADH	1.7.22	1	verse_label	ec6bd1c5191c96ceff1d7a1d512c26cef7299e10d1c04b06f79dea9c6eba40a9		vishnu	lexical_candidate
+ADH	1.7.23	1	verse_label	517423f40186eceb6da7ea127493a0e0fec89202a7e9f4e165481cbe470726a0		raghu	lexical_candidate
+ADH	1.7.24	1	verse_label	422f059bed2b3ab75e3820f93dafd80c79f78734b59ed61fb61545d466310248			screened_no_match
+ADH	1.7.25	1	verse_label	cbeda45d59d321c5850c92d42d096d2a2ca3f80a4af5a9e5439ca89622391a8c		kartavirya	lexical_candidate
+ADH	1.7.26	1	verse_label	d3d8cb8a31ed221db96642d49a35fff0014e50a5b3c0a030844e83bbcea8c625		kasyapa;rama_dasharathi	lexical_candidate
+ADH	1.7.27	1	verse_label	124a9c6f1e58890855701f8ad7ecd2a7cbf8868f90bbde74719f29b820fd8314		maya	lexical_candidate
+ADH	1.7.28	1	verse_label	6b12c321ca76504889b0415f538344f9b1b926707f8ca8d21ebde875925869a1		brahma;maya	lexical_candidate
+ADH	1.7.29	1	verse_label	f1d8b27ceb2c192ae11ab93296825b882627e434da9c4f7b06cd91ed8db39348	chronology=जात	brahma;maya;rama_dasharathi;vishnu	lexical_candidate
+ADH	1.7.30	1	verse_label	8d10808b6604335131e60c093ee3f415bba435b8e1be5531d11ef3f7764f69d2	chronology=जन्म	brahma	lexical_candidate
+ADH	1.7.31	1	verse_label	b65ee4b666f08802b1c59139739aeab0682642847fb79cb3ada752bd68249f0d	chronology=जन्म		lexical_candidate
+ADH	1.7.32	1	verse_label	387f4cc587d029dd13fdfe18fa11418f88a1ea100324699a959263a2a9b99568			screened_no_match
+ADH	1.7.33	1	verse_label	3589b70a2bb8d2cb84a5ed53607ef5c3bd71105ef813422bea292a77bfc318fa			screened_no_match
+ADH	1.7.34	1	verse_label	372e7b70085b0bc8e0aa6f73b1afbca07697ab95eb9a67d8a1e42d186a848e83	jupiter=जीव		lexical_candidate
+ADH	1.7.35	1	verse_label	79d1a8b0e569801e330d0437d09547904a9d71da9dba756f16b48e77fe2b8392		vasu	lexical_candidate
+ADH	1.7.36	1	verse_label	a2d718642219ee5eca38af4cedd3603372a222024544d613139d66d22d8f8cc7	chronology=जात		lexical_candidate
+ADH	1.7.37	1	verse_label	a0b39921f8cd3e5a1f573c2998f9df344b98c6923329cb56c4cd7d123cb3d71b			screened_no_match
+ADH	1.7.38	1	verse_label	175611afc41b85395e486f14d2fc37be996861d5c77d71d163d44e6142ed769c			screened_no_match
+ADH	1.7.39	1	verse_label	a7dcd453fd658943a224e4645985fa9c88353be3e792794418fb2d238d398cb1	calendar=प्रतिपद		lexical_candidate
+ADH	1.7.40	1	verse_label	10e77686c8c97887b71911bdf2d6ffbe5edb045a5c155cef0630683a15c0aeda	jupiter=गुरु,गुरो		lexical_candidate
+ADH	1.7.41	1	verse_label	830b4d6900d779a1df69b95a3f5980d6ec2d668da2f66e2c0b6c29fb4f017a0a			screened_no_match
+ADH	1.7.42	1	verse_label	ec1984b15c43acef3eb055f7050ec94041b854cac33100f274dd38843b7dc344	chronology=जन्म		lexical_candidate
+ADH	1.7.43	1	verse_label	b9970f744b6ff4afbff89647228737d059f74334dabaf4484e03c83c4fa51a52	chronology=वर्ष		lexical_candidate
+ADH	1.7.44	1	verse_label	e273f37887a791b672c1d3c20475b06568ea826b8682b7d7a0174f292e98a2b0	moon=चन्द्र	chandra;rama_dasharathi	lexical_candidate
+ADH	1.7.45	1	verse_label	900c98d32b59a875597b08976de1f35baf2a00874e2a1fe4626cf0ec67973397		bana;maya;rama_dasharathi	lexical_candidate
+ADH	1.7.46	1	verse_label	6bf440f8d4af8c95d87fb6bf26fb35280515ec8e1422d9a1b446a127e622c605		bhaga;maya;rama_dasharathi	lexical_candidate
+ADH	1.7.47	1	verse_label	26ee10deb00996343a9fc51a9db37b052df5477a7ecd28a65185a766a4316ae0	venus=भार्गव	parashurama;rama_dasharathi	lexical_candidate
+ADH	1.7.48	1	verse_label	4c9b15b50e1c203fb946697a6c37c1dcbd42ca5b1acd87b9990e0cda8685b149	graha=ग्रह	rama_dasharathi	lexical_candidate
+ADH	1.7.49	1	verse_label	39fa59aab77aa7b39188ec16ea3d471a545050953247ebcdf806107a50391471			screened_no_match
+ADH	1.7.50	1	verse_label	22e3f843b68b5f1c21786c5336c0f056fe829911a0642b156b99321b89336d5f		rama_dasharathi	lexical_candidate
+ADH	1.7.51	1	verse_label	c8bbcffa91b99240fdd8df1cb6c2e67bdd7846ae22a2e2bddeb0dafb0ae10037		dasharatha;rama_dasharathi	lexical_candidate
+ADH	1.7.52	1	verse_label	3bb9b62bef887810908fbea5d72af18f6bcd64d5cb1aa612f3e724ee42976d3c		bharata;laksmana;rama_dasharathi;satrughna	lexical_candidate
+ADH	1.7.53	1	verse_label	0e3dc7abb7be974b99d8c856d480df5109c8041f98f9db1b0ea4008f375cbbff	time=याम;saturn=मन्द	rama_dasharathi;sita;vishnu	lexical_candidate
+ADH	1.7.54	1	verse_label	bbfb5d01e9f1a1bb0d123ca7f1f1cc55f5de7e750fca011b863ba7399052a2a5		bharata;kaikeyi	lexical_candidate
+ADH	1.7.55	1	verse_label	4dfb5133e4b062ac0fee0b4ea6e1a908130035575555f2ab5c6dbad61ad7acd1	calendar=मास;time=याम	bharata;satrughna;yudhajit	lexical_candidate
+ADH	1.7.56	1	verse_label	e3a9d1f364d21cab0db85a7621de60605a2840823e5db4048978094a84ec2605		indra;kausalya;rama_dasharathi;sita	lexical_candidate
+ADH	1.7.57	1	verse_label	72c32aae49682595ba1123da73e641890b6ebb14147b85a558571aaca96c8684		manu;rama_dasharathi;sita	lexical_candidate
