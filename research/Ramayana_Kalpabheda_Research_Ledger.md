@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.16 • 26 December 2026  
+**Version:** 1.17 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -2022,3 +2022,59 @@ This independently corroborates the explicit Pūrṇimānta naming convention as
 Event facts M03–M13 (11 new rows, total 78); individual birth register five added source-local rows (40 total, not distinct persons); speaker and story character aliases expanded. `data/verse-register/ananda-manohara.tsv`, `ananda-manohara-coverage.json`, `build_manohara_index.py`, `calendar_convention.py`, `calendar_convention_results.txt` record reproducible work. Chart updates preserve unknowns. New exact birth-order constraint is genealogical, not a celestial angle: Rāma precedes Lakṣmaṇa and Bharata; Bharata precedes Śatrughna; no relative time or ordering between Lakṣmaṇa and Bharata inferred from these Kavacas. Ānanda Hanumān A and B independent and previous conditional same-lunation slots stay unchanged. No new Rāma chart coordinates in any work.
 
 Next gate: finish the truncated 459 parent-page units from a complete Sanskrit edition, check print page number for 121.4–5, and search birth/conception/gestation narratives in other Ānanda kāṇḍas (particularly Janmakāṇḍa). Do not assign a brother birth-festival by analogy or from a different Rāmāyaṇa.
+
+## 27. Ānanda Janmakāṇḍa — gestational chronology, next generation and election clock (v1.17)
+
+**26 December 2026.** Sanskrit root text only. All three work-level natal charts, received/CE distinction and Hanumān alternatives remain independent. This kāṇḍa concerns Sītā's pregnancy and the next generation after Rāma's coronation, not the original conception of Daśaratha's sons. No original four-brother natal tithi newly authenticated.
+
+### 27.1 Evidence coverage
+
+All nine [Satsangdhara Janmakāṇḍa chapter pages](https://satsangdhara.net/anand/anand-05-01.htm) and [Pramāṇa flattened 53–65](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.53) downloaded; indexed 811 + 833 = 1,644 source units incl. auxiliary/colophon/summary, with 1,385 lexical candidates, 219 no-match, 40 auxiliary-review. Not 1,644 unique ślokas, complete language classification or complete manual semantic review. Root 65.1 advertises nine sargas, 804 ślokas; raw display numbering has skips, embedded labels, OCR and auxiliary units. Native IDs and hashes preserve these differences; no inferred renumbering. Pramāṇa 56.86.p1 has vilāsakāṇḍe in colophon while 57.4 identifies Kuśa-Lava birth as fourth sarga; Satsangdhara explicit Janma 4. Preserve anomaly, not distinct event. 50–52 and 66 are adjacent Vilāsa/Vivāha checked for boundaries only. Earlier Manohara truncation backlog remains unresolved.
+
+### 27.2 Sītā's gestation and Kuśa birth
+
+| Event | Satsangdhara / Pramāṇa native ID | Root key and result |
+|---|---|---|
+| Puṃsavana | 5.1.2,6–9 / 53.2,6–9 | māse dvitīye'hni; second-month phrase; day grammar uncertain, not a tithi. Vasiṣṭha officiates; Janaka and Sumedhā attend. |
+| Garden stay | 5.2.20 / 54.20 | māsam ekaṃ; one month, not additional independent gestation increment. |
+| Sīmantonnayana | 5.2.24–33 / 54.24–33 | ṣaṣṭhe māse; sixth gestation month, guests stay one month. |
+| Departure plan | 5.3.3–13 / 55.3–13 | māse'ṣṭame; eighth month; five-year return promise; Rāma predicts Kuśa natural son and Lava from sage's power. |
+| Kuśa birth | 5.4.20–32 / 56.20–32 | māsadvayaṃ; sudine suṣuve rātrau; two months spent at hermitage, auspicious day, night birth. Unnamed māsa, tithi, star, lagna. |
+| Naming | 5.4.57–58 / 56.57–58 | dināni daśa ... ekādaśe dine; protection ten days, naming eleventh day (ordinal, not Ekādaśī lunar tithi). |
+
+Sources: [Satsangdhara 1](https://satsangdhara.net/anand/anand-05-01.htm), [2](https://satsangdhara.net/anand/anand-05-02.htm), [3](https://satsangdhara.net/anand/anand-05-03.htm), [4](https://satsangdhara.net/anand/anand-05-04.htm); [Pramāṇa 53](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.53), [54](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.54), [55](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.55), [56](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.56). This is narrative chronology not medical guidance. Gestation month length and conception date not given; conditional arithmetic below is not an asserted exact pregnancy duration.
+
+### 27.3 Lava — separately anchored creation event
+
+Janma 4.61–77 / Pramāṇa 56.61–77: āśvine ravivāre ca (4.62) describes Sītā's departure for river bathing; 4.70–76 describes Vālmīki's creation of the second child while Kuśa is away and explicitly names the elder/younger relation kuśo jyeṣṭho'nujo lavaḥ. Original Devanāgarī supports the material-name lavair in 4.70 and 4.75 where Pramāṇa 56.70 has damaged OCR. No ordinary natural twin birth in this account. The Āśvina Sunday attaches contextually to the creation episode, not an explicitly repeated time clause in 4.70. Daylight is only a contextual inference, no exact birth hour. Naming of Kuśa is narrated before Lava's creation; exact elapsed days not proved. Pramāṇa 59.14 (Janma 6.14) describes Lava age five (pañcavarṣavayaḥsthitaḥ), while 63.71 (Janma 9.71) says Kuśa fifth year, Lava slightly less. Preserve ordinal/rounded age ambiguity; no exact age gap. Janma 6.2–8 bright Pratipad to Navamī vow and 6.25–26 seven days then Aṣṭamī collection are ritual events, not births. [Satsangdhara 6](https://satsangdhara.net/anand/anand-05-06.htm), [Pramāṇa 59](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.59).
+
+### 27.4 Eight royal children: separate genealogy and unknown chart fields
+
+Janma 9.1–11 / Pramāṇa 63.1–11 ([Sanskrit root](https://satsangdhara.net/anand/anand-05-09.htm); [second digitization](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.63)) explicitly identifies Ūrmilā and Māṇḍavī's first births, Śrutakīrti's yamalau sutau (twins), and later second sons of Ūrmilā and Māṇḍavī. kālāntareṇa / kāle kāle krameṇa plus 9.11 explains grouped narration, not same-day birth.
+
+| Parent pair | Elder / first | Younger / second | Birth clues |
+|---|---|---|---|
+| Rāma–Sītā / Vālmīki creation | Kuśa | Lava | Kuśa night; Lava Āśvina Sunday context |
+| Lakṣmaṇa–Ūrmilā | Aṅgada | Citraketu | Separate later second birth; no natal sky |
+| Bharata–Māṇḍavī | Puṣkara | Takṣa | Separate later second birth; no natal sky |
+| Śatrughna–Śrutakīrti | Subāhu (listed first) | Yūpaketu (listed second) | Twin birth; exact order/hours unknown |
+
+Both Janma witnesses read Puṣkara, not silently Puṣkala. Aṅgada distinct from Vāli's son, Subāhu from demon, Takṣa ambiguous lexical carpenter word. All eight lagna/graha directions/individual stars unknown. Narrative sequence first Ūrmilā then Māṇḍavī then Śrutakīrti, later second sons of first two; no numerical intervals and no absolute age equality. No transfer to Vālmīki or Adhyātma.
+
+### 27.5 Astronomical election vocabulary, not a natal chart
+
+Janma 9.69–77 / Pramāṇa 63.69–77: gaṇakān, Kuśa fifth year, Lava slightly less; guruśukrādikaṃ balam and pañcāṅgapaṭṭeṣu show election astrologers consulted Jupiter/Venus and other strength factors with pañcāṅga tables. The fifteenth day from consultation (pakṣāntareṇa) is appointed for Kuśa; ordinal day not a named full moon. 9.92–93 invokes lagna, sudina, tārābala, candrabala in blessing; no actual numerical strengths or positions. 9.112–116 says month-long celebration then Lava's separate rite after an interval and other boys' rites at proper times. These are election constraints, not nativities. Additional Jyotiṣa-layer evidence, cannot derive specific dignity system or equate with Lagadha alone.
+
+### 27.6 Fixed relative clock consistency (conditional only)
+
+Use T=62/61 tithi/day, N=603/610 nakṣatra/day, five-year 1830-day cycle, 62 mean lunations. No epoch, constant modification, natal date inference, or absolute stellar geometry.
+- If eighth month is ordinal [7,8) mean lunar months since conception and two full lunar months pass in hermitage, hypothetical birth elapsed [9,10) mean months = [8235/31,9150/31) days (265.645–295.161). Travel/start phase and month-count convention unspecified; not exact gestation.
+- If return exactly 1830 days after departure and Kuśa's birth exactly two lunar months later (1830/31 days), return age = 54900/31 days = 150/31 fixed 366-day years (~4.839 years). Compatible with running fifth year, not exact age five. Five-year promise 5.3.8 and 5.8.38 marker distinct from Lava age descriptor.
+- Janma 4.36,45,52–55 / Pramāṇa 56: 100 rites planned, Navamī of each fortnight for avabhṛtha, 99 completed before final; four-day horse circuit. 7.1 and 8.84–86 continuation and 100 completed. If 100 events have uninterrupted successive Navamī anchors, first-to-hundredth equal-phase span 99×15 tithis = 90585/62 days (~1461.048), not 100 full intervals. Conditional available Kuśa-birth-to-return time minus this span = 19215/62 days (~309.919). This is a residual for start/end preparation, gaps, or chronology/phase assumptions; rules do not establish first rite immediately at birth or last exactly at reunion, not contradiction. No invention of missing 21 fortnightly rites.
+- Āśvina Sunday alone does not uniquely assign a tithi, nakṣatra or anonymous lunation; origin weekday unknown, 1830 mod 7=3. Pūrṇimānta Manohara naming evidence remains source-local, no direct Janma month-name convention proof. No phase origin calibrated.
+
+Janma 8.94–98 / Pramāṇa 62.94–98 lists alternative reign spans and kasminkalpe / kalpabhedataḥ; preserve separate alternatives, no named kalpa or natal epoch. 62.97 first count unit context-dependent and Satsangdhara wording/OCR divergent; no new quantitative reign assertion.
+
+### 27.7 Deliverables and open items
+
+J01–J13 added (91 total event facts), eight next-generation birth rows (48 total source-local entries), eight alias candidates, 1,644 index rows and deterministic clock. `data/verse-register/ananda-janma.tsv`, `ananda-janma-coverage.json`, `build_janma_index.py`, `janma_clock.py`, `janma_clock_results.json`. All earlier natal charts preserved, separate next-generation chart added. Source-local dual witness references are paired corroboration of a single Ānanda work, not independent work mixing. No new four-brother natal field. Remaining: look at Vivāhakāṇḍa for exact ages, named lunar wedding times and other character constraints; inspect Manohara missing 459 preview units; seek direct Sanskrit statements about original queen gestations and five elevated grahas.
