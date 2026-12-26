@@ -1,0 +1,831 @@
+# Rāmāyaṇa across Kalpas — textual chronology and research ledger
+
+**Version:** 1.4 • 26 December 2026  
+**Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
+**Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
+
+**Version 1.1 update:** Original Sanskrit commentary checks and an explicit same-treatise chronological synthesis in Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta* are recorded in §11. The synthesis is stronger than merely combining unrelated Purāṇas, but is not an explicit assertion in Vālmīki’s epic or in a verified direct commentary on it.
+
+**Version 1.2 update:** §12 freezes a birth-chart-only audit: original Govindarāja, Tilaka and Maheśvaratīrtha glosses, Sūrya Siddhānta angular definitions, exact impossibility certificate, executable angular-grid cross-check, and open textual alternatives. No birth year selected and no astronomical constant changed.
+
+**Version 1.3 update:** §13 supersedes any unconditional application of the received Sūrya Siddhānta ephemeris or stellar grid to the 24th Tretā. Mūla-only audit of lunar month naming, Navamī, Punarvasu Yogatārā and kālabheda; exact natal positions and obliquity remain unknown. No commentary used as evidence in this pass and no constants changed.
+
+**Version 1.4 update:** §14 audits five exalted Grahas from Sanskrit mūla only, distinguishes the explicit solar Meṣa claim in Adhyātma Rāmāyaṇa from Vālmīki’s unenumerated five, and registers received horā tables as comparative witnesses rather than ancient natal constraints. No birth date selected.
+
+## 1. Findings and evidence rules
+
+The twenty-fourth **Tretā** of the Purāṇic avatāra lists and the twenty-fourth **Kalpa** of a later commentarial interpretation are distinct propositions. The former is directly attested in Sanskrit; the latter is reported in a modern study of the *Rāmacaritamānasa* commentaries and concerns the timing of Śiva's dialogue with Agastya/Satī's encounter with Rāma. Neither is a historical date established by archaeology or astronomy.
+
+| Grade | What it signifies |
+|---|---|
+| A | Sanskrit passage located and consulted in an identified online textual witness; wording checked against its local context, not manuscript-certified |
+| B | Translation, scholarly discussion, or limited digital excerpt located; original edition/complete context still needed |
+| P | Pending investigation; no positive or negative verdict |
+| I | Inference from distinct passages; cannot be promoted to direct text |
+| V | Recension-dependent evidence retained separately |
+
+The ledger is a targeted first research register, **not a word-by-word exhaustive audit of every edition or manuscript**. Repeated parallel Purāṇic wording may arise from shared transmission and is not counted as independent observation. Numbering differs across editions; cite both text and locus. Ancient Sanskrit excerpts below are from traditional texts, not modern translations; English glosses are analytical paraphrases.
+
+## 2. Direct chronological witnesses
+
+### C01 — Matsya Purāṇa 47.244 [A]
+
+> चतुर्विंशे युगे रामो वसिष्ठेन पुरोधसा ।  
+> सप्तमो रावणस्यार्थे जज्ञे दशरथात्मजः ॥
+
+IAST: caturviṃśe yuge rāmo vasiṣṭhena purodhasā / saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ.
+
+Rāma, son of Daśaratha, was born in the twenty-fourth yuga for the matter of Rāvaṇa, with Vasiṣṭha as priest, as the seventh manifestation in this list. Verse 243 places Jāmadagnya in the nineteenth Tretā; verse 245 places Vyāsa in the twenty-eighth Dvāpara. Therefore the ordinal counts recurring four-yuga cycles; seventh here counts manifestations, **not** Manus. Verse 244 itself says yuga, not kalpa or treta. Compare C02–C05.
+
+Sources: [Sanskrit verse](https://vedapath.app/sa/matsya-purana/yadu-lineage-vishnus-human-descents-devaasura-wars-and/244); [chapter and neighboring verses](https://nithinpalal.com/granthalaya/purana/matsya/47); [GRETIL corpus index](https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm) (full retrieval not successful in this run).
+
+### C02 — Vāyu Purāṇa 70.48 [A, printed bilingual edition OCR]
+
+Normalized reading (compare C03 and C04):
+> त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात् ।  
+> रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान् ॥
+
+The locative expression *tretāyuge caturviṃśe* directly states the twenty-fourth Tretā; *dāśarathim* identifies Daśaratha's son. The passage describes Rāvaṇa's demise, not the exact birth year of Rāma. The accessible scan's OCR contains errors (e.g. tretāyugo, tāpasaḥ); normalized text agrees with the parallels. A facsimile collation remains pending.
+
+Verses 45–47 associate earlier Hiraṇyakaśipu with thirteen four-yuga cycles and give very long durations. These statements are not automatically the interval between any two individual Rāma events. The Hiraṇyakaśipu figure 13 × 4.32 million = 56.16 million years helps interpret the stated magnitude, but the precise syntactic attribution and variant numbers require comparison.
+
+Source: [Vāyu Purāṇa, Narinder Sharma bilingual vol. 2, printed p. 72, v. 48](https://www.explorehinduheritage.in/public/pdf/Vayu%20Purana/Vayu%20Purana%202%20-%20Narinder%20Sharma.pdf#page=77).
+
+### C03 — Brahmāṇḍa Purāṇa 2.8.54 (Upodghātapāda) [A]
+
+> त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात् ।  
+> रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान् ॥
+
+Same explicit chronological language as C02. This parallel occurs in the lineage material, distinct from the avatāra sequence in C05. Chapter numbering follows digital edition, not a universal chapter index. [Sanskrit](https://vedapath.app/sa/brahmanda-purana/madhyama-bhaga/8/54).
+
+### C04 — Skanda Purāṇa, Prabhāsakhaṇḍa, Prabhāsakṣetramāhātmya 7.1.20.31 [A]
+
+> त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात् ।  
+> रामं दाशरथिं प्राप्य सगणः क्षयमेयिवान् ॥
+
+Variant ending *kṣayameyivān* instead of *kṣayamīyivān*; the date is unchanged. Verses 32–33 identify the ten-headed figure's subsequent Śiśupāla identity and parents Damaghoṣa and Śrutaśravas. Verse 33–34 places Rāvaṇa, Kumbhakarṇa, Śūrpaṇakhā and Vibhīṣaṇa as Kaikasī's children; verse 38 context mentions Vaivasvata's interval. This is valuable linkage, not an independent astronomical timestamp. [Sanskrit chapter](https://sa.wikisource.org/wiki/स्कन्दपुराणम्/खण्डः_७_(प्रभासखण्डः)/प्रभासक्षेत्र_माहात्म्यम्/अध्यायः_०२०).
+
+### C05 — Brahmāṇḍa Purāṇa 2.73.88–94, 96–97 [A]
+
+The text is also cited as Madhyabhāga 2.3.73.91–92 in another division system. Chronological sequence:
+
+| Cycle | Yuga | Manifestation | Associated priest/figure in text |
+|---:|---|---|---|
+| 10 | Tretā | Dattātreya | Mārkaṇḍeya |
+| 15 | Tretā | Māndhātṛ | Utathya |
+| 19 | Tretā | Jāmadagnya | Viśvāmitra |
+| 24 | Tretā, supplied by sequence and C03 | Daśaratha Rāma | Vasiṣṭha |
+| 28 | Dvāpara | Vedavyāsa, born of Parāśara | Jātūkarṇya |
+| 28 | end of Dvāpara (96–97) | Kṛṣṇa, Vṛṣṇi lineage | Gārgya/Sāndīpani in surrounding account |
+
+The wording identifying Rāma spans the latter half of 91 and first half of 92: *caturviṃśe yuge rāmo* … *jajñe daśarathātmajaḥ*. Do not attribute the full phrase to verse 91 alone. Note difference in Dattātreya's cycle and Māndhātṛ's priest in Matsya textual tradition; the Rāma and Vyāsa ordinals coincide. This prevents uncritical merging of the entire lists.
+
+Sources: [Sanskrit, vv. 88–104](https://indike.org/pramana/in.purana.brahmanda.2.73); [English parallel](https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana/d/doc362931.html).
+
+### C06 — Harivaṃśa Critical Edition 31.110–111 [A]
+
+> चतुर्विंशे युगे चापि विश्वामित्रपुरःसरः ।  
+> जज्ञे दशरथस्याथ पुत्रः पद्मायतेक्षणः ॥
+
+*caturviṃśe yuge cāpi viśvāmitrapuraḥsaraḥ / jajñe daśarathasyātha putraḥ padmāyatekṣaṇaḥ.*
+
+Daśaratha's son was born in the twenty-fourth yuga, with Viśvāmitra preceding him. The next verse identifies Rāma and his fourfold manifestation. Unlike C01/C05, this text associates Viśvāmitra, not Vasiṣṭha, with the manifestation formula; the distinction may reflect different roles or transmission and should not be erased. This is an epic supplement witness, not a direct Kalpa assignment. [CE 31.110](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.31.110); [chapter](https://indike.org/pramana/in.lit.mahabharata.harivamsa%2Acrit.31).
+
+### C07 — Vāyu Purāṇa 98.88–93 [B]
+
+English AITM vol. 2, chapter numbered 36 in the second part, has the same 10th/15th/19th/24th/28th sequence as C05; verse 91 gives Daśaratha Rāma and Vasiṣṭha. Full original Sanskrit at this specific locus not independently collated here; do not count it as an additional A-grade witness. [Translation excerpt](https://www.scribd.com/document/467920842/Vayu-Purana-2-AITM-pdf).
+
+### C08 — Bhāgavata Purāṇa 9.10.51 (9.10.52 in another numbering) [A]
+
+*tretāyāṃ vartamānāyāṃ kālaḥ kṛtasamo 'bhavat* — while Tretā prevailed, Rāma's reign resembled Kṛta. This is a direct yuga-type statement; no ordinal is given. Compare [9.10.51](https://vislesaka.sastranidhi.org/puranatilakam/canto/9/chapter/10/verse/51), [alternate numbering](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.9.10).
+
+## 3. Establishing the Kalpa and Manvantara without circular assumptions
+
+| ID | Text | Direct finding | Limits |
+|---|---|---|---|
+| K01 | Bhāgavata 3.11.37 (alternate numbering varies) | Current Kalpa of Brahmā's second parārdha = Vārāha | Does not say Rāma lived in it |
+| K02 | Bhāgavata 8.13.1–3 | Vivasvat's son Śrāddhadeva is seventh and current Manu; Ikṣvāku is among his sons | Defines current Manvantara |
+| K03 | Bhāgavata 9.1.2–4 | Satyavrata received knowledge at end of previous Kalpa (*atītakalpānte*), became Vivasvat's son Manu; his dynasties follow | Establishes narrative transition into present creation |
+| K04 | Vālmīki Rāmāyaṇa, Southern 1.70.21–43 (edition varies) | Vivasvat → Manu Vaivasvata → Ikṣvāku → dynasty → Aja → Daśaratha → Rāma | Genealogy directly names Manu but not ordinal of Rāma's Tretā |
+| K05 | Bhāgavata 9.10.1–3 | Khaṭvāṅga, Dīrghabāhu, Raghu, Aja, Daśaratha, four sons | Independent lineage bridge to K03; genealogical details differ |
+| K06 | Viṣṇu Purāṇa 3.3.9–10 | Veda divided 28 times in successive Dvāparas of this Vaivasvata Manvantara | Explicitly establishes ordinal system |
+| K07 | Viṣṇu Purāṇa 3.3.18 (read with full list) | Ṛkṣa, a Bhārgava also called Vālmīki, is 24th Vyāsa | Identity with epic poet is a hypothesis, not stated |
+| K08 | Bhāgavata 9.12.8 (edition varies) | Bṛhadbala, in Ikṣvāku succession, killed by Parīkṣit's father (Abhimanyu) | Relative succession anchor, not elapsed years |
+
+Key Sanskrit:
+- K01: *vārāha iti vikhyātaḥ*; the passage names Vārāha, not explicitly Śveta-Vārāha. The latter is the conventional expanded saṅkalpa designation and must be separately authenticated.
+- K02: *saptamo vartamāno yaḥ* — the seventh, the one presently ruling.
+- K06: *vaivasvate 'ntare tasmin dvāpareṣu punaḥ punaḥ* — in that Vaivasvata interval, repeatedly in Dvāpara.
+
+Sources: [Bhāgavata 3.11](https://indike.org/pramana/in.purana.bhagavata.3.11), [3.11.37 other numbering](https://vedabase.io/en/library/sb/3/11/37/), [8.13](https://indike.org/pramana/in.purana.bhagavata.8.13), [9.1](https://indike.org/pramana/in.purana.bhagavata%2Astiehl.9), [Vālmīki 1.70.21](https://heritage.iitk.ac.in/VRAM/1.70.21), [1.70 summary](https://heritage.iitk.ac.in/VRAM/section/842/summary), [Bhāgavata 9.10](https://indike.org/pramana/in.purana.bhagavata.9.10), [Viṣṇu 3.3](https://nithinpalal.com/granthalaya/purana/vishnu/3-3), [Bhāgavata 9.12](https://indike.org/pramana/in.purana.bhagavata.9.12).
+
+**Adjudication [I]:** Vārāha Kalpa + seventh Vaivasvata Manvantara + twenty-fourth Tretā is the strongest combined traditional placement. It is not a quotation from a single Rāmāyaṇa verse. The identity of the entirety of every recension with that manifestation remains open. No text in the consulted passages of Vālmīki explicitly says “24th Kalpa”.
+
+## 4. A register of distinct manifestations or narrative claims
+
+### R01 — Daśaratha Rāma, present-cycle traditional placement
+
+C01–C06 plus K01–K06. Named parents: Daśaratha/Kauśalyā; siblings Bharata, Lakṣmaṇa, Śatrughna; Sītā and Rāvaṇa. Kalpa Vārāha (inferred); Manus 7 (inferred through dynasty), Mahāyuga 24 (explicit ordinal in avatāra and Rāvaṇa accounts). Astronomical constraints belong to specific Vālmīki witnesses, section 7.
+
+### R02 — Padma Purāṇa, Pātālakhaṇḍa 5.116: purākalpīya Rāmāyaṇa [A]
+
+The framing Rāma hears a Brahmin recount a sequence he finds different from his own. Jāmbavān explains at 12 that it is not Rāma's own account; at 16 he introduces the ancient Rāmāyaṇa. The colophon explicitly calls it *purākalpīyarāmāyaṇakathana* — narration of the Rāmāyaṇa of a former Kalpa. This is stronger than relying on a translated chapter title.
+
+| Attribute | Received Vālmīki | Padma former-Kalpa account |
+|---|---|---|
+| Daśaratha's wives | Kauśalyā, Kaikeyī, Sumitrā | Kauśalyā, Sumitrā, Surūpā, Suveṣā (38) |
+| Rāma | Kauśalyā | Kauśalyā (43) |
+| Lakṣmaṇa | Sumitrā | Sumitrā (43) |
+| Bharata | Kaikeyī | Surūpā (43) |
+| Śatrughna | Sumitrā | Suveṣā (43) |
+| Ritual/naming | Vasiṣṭha in received birth account | Brahmā himself performs birth rites and naming (44–45) |
+| Daśaratha's earlier episode | no corresponding episode in received birth story | conflict with Sādhya and his son Bhūṣaṇa (18–24) |
+| Wedding timing | separate Vālmīki calendrical passage | Nārada discusses solar nakṣatra and discourages next-day wedding (78–79) |
+
+Original key words at 38: *rājamahiṣyaścatasraḥ* (four royal consorts). Verse 43 assigns all four sons to different mothers. This is not merely a spelling variant.
+
+Astronomy: vv. 78–79 mention *sūryanakṣatradarśana* and consulting the electional astrologer Gārgya. No explicit named birth nakṣatra or planet longitude was located in the inspected birth passage (37–45). Full chapter astronomy and ritual dating remain open. The actual name/ordinal of the prior Kalpa, Manvantara and Mahāyuga remain unknown. Do not call it Pādma merely because the source is Padma Purāṇa.
+
+Sources: [Sanskrit complete chapter, incl. colophon](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html); [English chapter](https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc365428.html).
+
+### R03 — Yogavāsiṣṭha, Nirvāṇaprakaraṇa Pūrvārdha 6.1.22.30 [A]
+
+> राक्षसक्षतये विष्णोर्महीमवतरिष्यतः ।  
+> अधुनैकादशं जन्म रामनाम्नो भविष्यति ॥
+
+IAST: rākṣasakṣataye viṣṇor mahīm avatariṣyataḥ / adhunaikādaśaṃ janma rāmanāmno bhaviṣyati.
+
+Bhuśuṇḍa says the birth under the name Rāma will now be the eleventh. Verse 29 describes recurring phenomena *yuge yuge*; verses 31–32 mention three Narasiṃha manifestations and a forthcoming sixteenth birth in Vasudeva's house. The future tense *bhaviṣyati* is important: not eleven completed past Rāmāvatāras, but the forthcoming eleventh as framed by this passage. The previous ten are not individually dated here. No one-to-one mapping to eleven Kalpas is warranted. The edition's chapter heading is Cirajīvitavarṇanam; consult Mokṣopāya and Sanskrit commentaries for transmission variants. [Sanskrit and translation](https://indike.org/pramana/in.lit.ramayana.upajivya.yogavasistha%2Avulgate.6.22).
+
+| Local ordinal | Kalpa | Manu | Mahāyuga | Individual genealogy / astronomy |
+|---|---|---|---|---|
+| 1 | unknown | unknown | unknown | unknown |
+| 2 | unknown | unknown | unknown | unknown |
+| 3 | unknown | unknown | unknown | unknown |
+| 4 | unknown | unknown | unknown | unknown |
+| 5 | unknown | unknown | unknown | unknown |
+| 6 | unknown | unknown | unknown | unknown |
+| 7 | unknown | unknown | unknown | unknown |
+| 8 | unknown | unknown | unknown | unknown |
+| 9 | unknown | unknown | unknown | unknown |
+| 10 | unknown | unknown | unknown | unknown |
+| 11 (forthcoming in narration) | unknown | unknown | unknown | not dated in v.30 |
+
+These local identifiers are not historical dates and cannot be correlated with R01 or R02 without evidence.
+
+### R04 — Adhyātma Rāmāyaṇa, Ayodhyākāṇḍa 2.4.77–78 [A]
+
+Sītā appeals to many Rāmāyaṇas heard from Brahmins: *rāmāyaṇāni bahuśaḥ śrutāni bahubhirdvijaiḥ*. She asks if Rāma ever went to the forest without Sītā. This is evidence of plural narrative tradition, not an explicit count of Kalpas. The text's distinctive Māyā-Sītā narrative and birth passage need separate collation; its inclusion in Brahmāṇḍa does not automatically make every associated Purāṇic ordinal explicit within this text. [Sanskrit and 1913 translation](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.2.4).
+
+### R05 — Ānanda Rāmāyaṇa [B/P]
+
+Previous discussion cited Pūrṇakāṇḍa 7.29–30 as a repeated-manifestation passage. Exact Sanskrit and numbering have NOT been authenticated in this run; do not rely on the quoted fragment as verified. Caracchi discusses Manoharakāṇḍa 8.62–72's enumeration of 25 Rāmāyaṇas derived from the vast primordial epic. This is a literary enumeration, not 25 dated incarnations. Acquire complete Sanskrit edition and transcribe each title/verse individually, then test for explicit kalpa/manu/yuga fields. [Caracchi, PDF p. 6](https://iris.unito.it/retrieve/e27ce426-c13f-2581-e053-d805fe0acbaa/Kalpabheda%20FEST.pdf).
+
+### R06 — Adbhuta Rāmāyaṇa [B]
+
+Opening sarga refers to a vast original Rāmāyaṇa. Its expanded Sītā and two-Rāvaṇa narrative must be distinguished from a previous Kalpa claim: no precise Kalpa assignment authenticated here. [Grierson, BSOAS 4 (1926), 11–27](https://doi.org/10.1017/S0041977X0010254X); [Sanskrit-edition descriptor](https://chaukhambabooks.co.in/product/Adbhuta-Ramayana-of-Srimad-Valmiki-HHLRN). Sanskrit chapter-level comparison pending.
+
+### R07 — Mahābhārata Rāmopākhyāna, Āraṇyakaparvan 3.258–275 (CE) [B]
+
+Mārkaṇḍeya recounts Rāma's story to Yudhiṣṭhira. The reference index of Peter Scharf records Aja → Daśaratha, Daśaratha's four sons and his three wives at 3.258.6–8; this resembles R01 rather than Padma R02. The narrative frame supplies relative precedence to the Pāṇḍavas but not an absolute interval. Exact Sanskrit for each genealogy and any astronomical observations must be collated. [Sanskrit reader description](https://samagra.sanskritlibrary.org/pubdesc/ramoromandesc.html); [proper-name index](https://sanskritlibrary.org/documentation/ramopakhyanaProperNames.pdf).
+
+## 5. Commentarial Kalpabheda and the numbered Kalpas
+
+### T01 — Govindarāja's Rāmāyaṇabhūṣaṇa on received Bālakāṇḍa 1.23.15–16 [A]
+The Sanskrit commentary says *purāṇāntare kalpāntaramapekṣya*. It reconciles the account locating Kāma's affront to Śiva in Himavat with that associated with Aṅga in Vālmīki. This directly demonstrates a Sanskrit commentator invoking a different Kalpa, **for that event**, not a date of Rāma. Verse numbering must not be substituted with CE 1.23.15 (different text). [Govindarāja Sanskrit](https://indike.org/pramana/in.lit.ramayana.valmiki%21govindaraja.1.23).
+
+### T02 — Rāmacaritamānasa commentaries, Caracchi (2010) [B, not original Sanskrit]
+
+Tulasīdāsa wrote in Awadhi. Caracchi's Italian paper independently accessed; PDF pp. 8–10 addresses RCM I.33.2–34, I.48 and the Satī episode. The reported positions concern which Kalpa the **Śiva–Agastya dialogue/Satī episode** occurred in, connected to the Manu–Śatarūpā antecedent.
+
+| Commentator | Kalpa claim | Manvantara / yuga | Confidence |
+|---|---|---|---|
+| Paṇḍit Śukdevlāl | unspecified | unspecified Tretā | B |
+| Baijanāthjī | first Kalpa | Tretā; Manu becomes Daśaratha | B |
+| Unnamed view in Mānas-pīyūṣa | 24th Kalpa | Tretā; unspecified Manu interval | B |
+| Unnamed view | 27th Kalpa | Tretā; unspecified Manu interval | B |
+| Unnamed view | 28th Kalpa | Tretā; unspecified Manu interval | B |
+| Vijayānanda Tripāṭhī | Tulsī narrative at least 27 Kalpas before Vālmīki's present-Kalpa narrative | unspecified | B, interpretive |
+| Prajñānanda Sarasvatī, Gūḍhārtha-candrikā | Kalpabheda and recurrent sacred stories; transmission via long-lived beings | exact ordinal not established | B |
+
+Do not identify first Kalpa here with Brāhma Kalpa of Brahmā's first parārdha without an explicit mapping. The 24th/27th/28th Kalpa numbers have no resolved month/year of Brahmā. Caracchi notes this very ambiguity. Her discussion also extends the concept to variation among Mahāyugas; this does not turn the Sanskrit word *yuga* in C01–C06 into *kalpa*.
+
+Source: Pinuccia Caracchi, “La kathā nel tempo e nell'eternità: note in margine a Rāmcaritmānas I, 33.2–34,” in *Tīrthayātrā*, 2010, pp. 63–84. [Institutional record](https://iris.unito.it/handle/2318/77756); [author postprint](https://iris.unito.it/retrieve/e27ce426-c13f-2581-e053-d805fe0acbaa/Kalpabheda%20FEST.pdf).
+
+### T03 — Kākabhuśuṇḍi, Rāmacaritamānasa Uttarakāṇḍa 114.5–7 [B]
+
+Caracchi reports 27 Kalpas of residence at Nīlagiri, with repeated visits to see young Rāma. Residence duration, number of witnesses and age of Vālmīki's event are separate variables. No individual roster of 27 Kalpas or corresponding Manvantaras is established. Exact Awadhi edition collation pending. Do not equate this count to Yogavāsiṣṭha's eleven without solving narrator, scope and time-reference differences.
+
+### T04 — Rāmacaritamānasa five antecedents [P for original-text collation]
+
+Retain separately: Jaya–Vijaya's curse, Jalandhara–Vṛndā, Nārada's curse, Svāyambhuva Manu–Śatarūpā, Pratāpabhānu. These are explanations for descent; not five demonstrated distinct Kalpas. Earlier discussion's verse boundaries were preliminary. The Brahmāṇḍa/Vāyu avatāra lists enumerate different divine manifestations, not five separate Daśaratha Rāmas.
+
+## 6. Genealogical and cross-epic tests
+
+| Test | Finding | Consequence |
+|---|---|---|
+| G01 Rāma's paternal descent | Vālmīki 1.70.21 onward: Vivasvat, Manu, Ikṣvāku; 1.70.43 Aja → Daśaratha → Rāma and Lakṣmaṇa | Vaivasvata linking evidence; exact genealogy varies by recension |
+| G02 Janaka's family | Vālmīki 1.71.3 onward: Nimi → Mithi → first Janaka; subsequent Videha kings | Distinguish dynasty title Janaka from individual; no absolute dating |
+| G03 Padma four-wife account | Different parent mapping (R02) | separate narrative register; not a merged pedigree |
+| G04 Rāvaṇa's lineage | Skanda 7.1.20.33–35 gives Kaikasī and related Pulastya descendants | compare precise family names in other Purāṇas |
+| G05 Jaya–Vijaya | Bhāgavata 7.1.44–46 (numbering varies) records Rāvaṇa/Kumbhakarṇa, Viśravā and Keśinī; then later births associated with Kṛṣṇa | Relative theological continuity; mother-name variant Keśinī versus Kaikasī requires analysis |
+| G06 Bṛhadbala | Bhāgavata 9.12.8 killed by Parīkṣit's father; context Kuśa's descendants | establishes relative dynasty link to Mahābhārata |
+| G07 24th Vālmīki | Viṣṇu 3.3.18: Ṛkṣa/Vālmīki, 24th Vyāsa | candidate corroboration but identity not proven |
+| G08 Jāmadagnya | Mahābhārata 1.2.3 refers to Rāma who slew Kṣatriyas at Tretā–Dvāpara junction | this is Paraśurāma; do not assign Daśaratha Rāma to that junction |
+
+Important unresolved problem: ordinary finite royal genealogies, if taken as continuous biological generations with normal human lifetimes, do not by themselves bridge the ~17–19 million years implied by the 24th/28th cycle chronology. Possible omitted generations, nonordinary lifetimes or nonidentical recurring dynasties are hypotheses only. Do not solve this by multiplying reign lengths or assuming every named sage/person is the same across cycles.
+
+Sources: [Vālmīki 1.70](https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga70/balaroman70.htm), [1.71](https://heritage.iitk.ac.in/VRAM/section/843/read), [Bhāgavata 7.1.44](https://vedabase.io/en/library/sb/7/1/44/), [Bhāgavata 7.1](https://indike.org/pramana/in.purana.bhagavata.7.1), [Mahābhārata 1.2](https://enjoylearningsanskrit.com/scriptures/mahabharata/book-1/chapter-2/).
+
+## 7. Astronomical constraint register (no epoch search)
+
+| ID | Witness / locus | Raw clue | Interpretation and priority |
+|---|---|---|---|
+| A01 | Southern Vālmīki 1.18.8–11 [A/V] | Caitra, navamī, Aditi's nakṣatra, five exalted grahas, Cancer lagna, Vākpati with Moon | distinct constraints; see CE exclusion below |
+| A02 | Govindarāja, received birth verses [B/Abridged translation] | identifies Punarvasu, Sun/Mars/Jupiter/Venus/Saturn exaltations | commentary supplies specific planet names; not all named in epic verse |
+| A03 | Vālmīki Ayodhyā 2.4, received v.18 [B] | Daśaratha's nakṣatra afflicted by Sun, Mars, Rāhu | omen; not necessarily conjunction or eclipse |
+| A04 | same coronation sequence [P] | Puṣya electional day; previous nakṣatra context | authenticate entire passage, both recensions before treating as day interval |
+| A05 | Yuddha 6.4.5 Southern; corresponding 6.4.4 elsewhere [A/V] | current Uttarā Phalgunī, tomorrow Hasta | strong relative next-day constraint; no date/longitude specified |
+| A06 | Yuddha 6.4.45–47 (enumeration varies) [A/V] | Viśākhā clear for Ikṣvākus; Mūla afflicted by dhūmaketu | omen vocabulary; physical comet interpretation not guaranteed; needs CE collation |
+| A07 | Padma 5.116.78–79 [A] | next-day wedding concern, solar nakṣatra, Gārgya consultation | previous-Kalpa account; no identical event assumed between R01/R02 |
+| A08 | R01 birth in CE 1.17.6 [A] | Kausalyā bore Rāma, divine marks, Ikṣvāku lineage | does not retain the detailed Southern birthday horoscope |
+
+**Critical textual result:** Baroda CE main text, Bāla 1.17.6, reads *kausalyājanayad rāmaṃ divyalakṣaṇasaṃyutam*. The immediately surrounding main text does not contain the common received 1.18.8–9 horoscope. This is not proof the received passage is false; it establishes different evidentiary weight and the need to inspect the CE apparatus and manuscript witnesses. Model runs must retain CE and received-text constraints as separate profiles.
+
+Received natal chart, conditional on traditional interpretation: Sūrya Meṣa, Maṅgala Makara, Guru Karkaṭa, Śukra Mīna, Śani Tulā; Moon Punarvasu, Guru conjoined/associated, Cancer ascendant. Exact exaltation degrees are not stated in the epic. Punarvasu pāda 4 follows if Moon is actually within Cancer, but rising Cancer alone is not proof of precise lunar longitude. Bright fortnight is interpreted from the context, not an explicit *śukla* in the cited 1.18.8 phrase. The verse cannot date a Kalpa. It must be tested against independent events with uncertainty on ayanāṃśa, nakṣatra scheme, interpretation of *uccha*, and calendar conventions. Do not extrapolate current Siddhāntic rates 18 million years and call the result an authenticated planetary configuration; such a calculation would be a formal model, not physical validation.
+
+Sources: [IIT Kanpur 1.18.9](https://heritage.iitk.ac.in/VRAM/1.18.9), [Govindarāja translation](https://srivalmikiramayana.com/en/1/18/9-11/), [CE 1.17](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.1.17), [Ayodhyā omen selection, verify against full text](https://vedicpupil.in/library/books/valmiki-ramayana/chapter-2), [IIT Kanpur 6.4.5](https://heritage.iitk.ac.in/VRAM/6.4.5/read), [Yuddha 6.4 surrounding verses](https://jigsawergo.com/timeline/texts/ramayana/read/6-4.html).
+
+## 8. Exact arithmetic: Kalpa is not Mahāyuga
+
+Under the conventional 4:3:2:1 durations including junctions:
+- Kṛta = 1,728,000 years; Tretā = 1,296,000; Dvāpara = 864,000; Kali = 432,000.
+- Mahāyuga = 4,320,000 years; Kalpa = 1,000 Mahāyugas = 4,320,000,000 years.
+- Four Mahāyugas between same phase in 24th and 28th = 17,280,000 years.
+- Four Kalpa daytime durations = 17,280,000,000 years, one thousand times the preceding interval. Four successive full Brahmā day–night cycles = 34,560,000,000 years.
+- A *24th Kalpa* ordinal, with unspecified base, is not a *24 Kalpa elapsed difference*. If 27 complete day–night cycles really elapsed between equal phases, that conditional model gives 233.28 billion conventional terrestrial years, but the residence text alone is not that measurement.
+
+Let k be years elapsed in Kali 28 and M = 4,320,000. Within Vaivasvata, the 24th Tretā starts at 23M + 1,728,000 = 101,088,000 years and ends at 102,384,000 years (excluding any other Manvantara boundary conventions, which cancel for an internal difference). Kali 28 starts at 27M + 3,888,000 = 120,528,000 years. Therefore time before a point k in Kali 28 is:
+
+- end of Tretā 24: 18,144,000 + k years;
+- beginning of Tretā 24: 19,440,000 + k years.
+
+Illustration with k ≈ 5,127–5,128 years under the traditional 3102 BCE Kali anchor: roughly 18.149–19.445 million years. This is a cosmological model interval, **not** a historical date nor proof of physical recurrence. Tretā may include its sandhyās here because the calculation uses their conventional complete duration.
+
+## 9. Corpus coverage and unresolved ledger
+
+The following tracks sources individually; 'pending' means neither presence nor absence of Kalpabheda has been demonstrated. No text has been certified against manuscript facsimiles in this run.
+
+| Text / corpus | Status | Required follow-up |
+|---|---|---|
+| Vālmīki Rāmāyaṇa, Baroda CE | A targeted | all seven kāṇḍas, apparatus, appendix horoscope and genealogy; search kalpa/yuga/manu compounds and astronomy |
+| Vālmīki Southern recension | A targeted | compare all astronomical and chronological verses with CE |
+| Northern/Bengal/other recensions | P | edition-by-edition mapping |
+| Govindarāja Bhūṣaṇa | A targeted | full Sanskrit search and manual contexts |
+| Tilaka | P | verify author attribution from edition, all kalpabheda references |
+| Śiromaṇi | P | full commentary and manuscript witness |
+| Maheśvaratīrtha Tattvadīpikā | P | full commentary |
+| Rāmānujīya / Vivekatilaka | P | verify titles/authors/availability |
+| Dharmākūṭa | P | astronomical and Purāṇic references |
+| Amṛtakataka | P | full commentary |
+| Taniślokī | P | full commentary |
+| Yoga Vāsiṣṭha vulgate | A targeted | Bhuśuṇḍa chapter; assess all earlier and later recurrent narrative passages |
+| Mokṣopāya / Laghu-Yogavāsiṣṭha | P | check 6.1.22 correspondence and textual variants |
+| Adhyātma Rāmāyaṇa | A targeted | birth, Māyā-Sītā, cosmological passages |
+| Ānanda Rāmāyaṇa | B/P | Pūrṇa 7.29–30; Manohara 8.62–72 exact text, enumerate each |
+| Adbhuta Rāmāyaṇa | B | original verses and Rāvaṇa parentage |
+| Agastya Rāmāyaṇa / Agastya Saṃhitā traditions | P | identify actual independent textual witnesses |
+| Bhūśuṇḍi Rāmāyaṇa | P | distinguish from Yoga Vāsiṣṭha and Tulsī's Kākabhuśuṇḍi |
+| Rāmāyaṇa-mañjarī of Kṣemendra | P | Sanskrit abridgment; check chronological statements |
+| Mahābhārata Rāmopākhyāna | B | original CE 3.258–275; compare genealogy and omens |
+| Harivaṃśa CE | A targeted | complete avatāra chapter and variants; Nīlakaṇṭha |
+| Brahma Purāṇa | P | Ikṣvāku dynasty, Rāma episodes |
+| Padma Purāṇa | A targeted | 5.116 full narrative and adjoining chapters; other khaṇḍas |
+| Viṣṇu Purāṇa | A targeted | 3.3 and Solar dynasty 4.4; commentaries and variants |
+| Śiva Purāṇa | P | Rāma and cycle variation |
+| Bhāgavata Purāṇa | A targeted | 3.11, 7.1, 8.13, 9.1–13; Śrīdhara, Viśvanātha, others |
+| Nārada Purāṇa | P | Rāma and alternate manifestations |
+| Mārkaṇḍeya Purāṇa | P | genealogy and cycles |
+| Agni Purāṇa | P | condensed Rāmāyaṇa, individual chronological clues |
+| Bhaviṣya Purāṇa | P | recension and interpolations; chronology |
+| Brahmavaivarta Purāṇa | P | Rāma/Sītā manifestations |
+| Liṅga Purāṇa | P | cosmological cycle references |
+| Varāha Purāṇa | P | current Kalpa nomenclature; Rāma material |
+| Skanda Purāṇa | A targeted | Prabhāsa 7.1.20.31 and 7.1.19; distinguish early Skandapurāṇa from later khaṇḍa corpus |
+| Vāmana Purāṇa | P | avatāra chronology |
+| Kūrma Purāṇa | P | Vyāsa sequence and Rāma; compare parallel material |
+| Matsya Purāṇa | A targeted | 47.244, full surrounding context, manuscript/edition comparison |
+| Garuḍa Purāṇa | P | Rāma narrative / avatāra lists |
+| Brahmāṇḍa Purāṇa | A targeted | 2.8, 2.73; textual dependency with Vāyu |
+| Vāyu Purāṇa (separate witness) | A/B targeted | 70.48 compare scans; 98.91 Sanskrit |
+| Rāmacaritamānasa (Awadhi, ancillary) | B | original I.33–34, I.122–176, VII.114.5–7 |
+| Mānas-pīyūṣa | B | direct edition pages; locate each attributed commentator |
+| Gūḍhārtha-candrikā | B | original commentary and exact statements on each Tretā |
+
+### Completion gates
+
+1. Source editions locked: full bibliographic details, manuscript/edition provenance and verse numbering.
+2. Every relevant passage transcribed in Sanskrit with surrounding text, variant apparatus and independent gloss, not just keyword matches.
+3. Each claimed manifestation has a separate record: source, narrator, relationship to event, Kalpa name/ordinal, Brahmā year/month if specified, Manvantara, Manu, local Mahāyuga, individual yuga, genealogy, relative chronology, astronomy, uncertainty.
+4. No cross-text identity assigned merely by reused names. No inferred phase treated as direct.
+5. Astronomical reconstruction only after profiles are locked; use native Lagadha/Sūrya Siddhānta constraints separately from modern physical tests. No adjustment of constants to force an outcome.
+
+**Main outstanding leads:** (i) direct Mānas-pīyūṣa pages and Sanskrit Ānanda passage; (ii) identify whether Padma's former Kalpa gets a name in adjacent chapters; (iii) Sanskrit commentary searches across all seven kāṇḍas; (iv) genealogy count and variant Bṛhadbala bridge; (v) CE manuscript apparatus for birth horoscope; (vi) precise traditional Śveta-Vārāha naming vs bare Vārāha; (vii) test whether Ṛkṣa Vālmīki is explicitly identified with the epic poet in commentary.
+
+## 10. Verdict
+
+- **Resolved philologically:** 24th Tretā / Mahāyuga is not 24th Kalpa. Direct text gives *tretāyuge caturviṃśe* in Vāyu, Brahmāṇḍa and Skanda lineages, and *caturviṃśe yuge* in Matsya, Harivaṃśa and Brahmāṇḍa avatāra lists.
+- **Strong combined inference:** Daśaratha Rāma's placement in Vārāha Kalpa, Vaivasvata (7th), 24th Tretā. No single inspected Vālmīki verse proves all levels.
+- **Distinct former-Kalpa account:** Padma 5.116, confirmed by original colophon and different mothers of Bharata and Śatrughna.
+- **Recurrent birth count:** Yogavāsiṣṭha explicitly predicts the eleventh Rāma birth, but no individual Kalpa series is provided.
+- **Disputed numbered Kalpas:** later Rāmacaritamānasa commentary positions are separate interpretive chronologies, not replacements for the Sanskrit Purāṇic 24th Tretā.
+- **No historical or astronomical epoch established.** Full source and manuscript coverage remains incomplete; this file is the starting audit register, not an exhaustive certification.
+
+ 
+## 11. Sanskrit commentarial authentication and same-treatise chronology (v1.1)
+
+### 11.1 Precise question and verdict
+
+Does a direct Sanskrit commentary on the Vālmīki Rāmāyaṇa explicitly identify the narrated Daśaratha Rāma as belonging to **the present Śveta-Vārāha Kalpa, Vaivasvata Manvantara, Tretā of the 24th Caturyuga**? No such complete declaration has yet been located in the direct commentaries examined. This is a targeted negative finding, not proof of absence from every commentary or manuscript.
+
+A positive, unusually strong witness exists in a separate Sanskrit theological treatise, Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta*. It supplies all three coordinates within one work, identifies Rāma with the same family configuration as Vālmīki, and explicitly discusses recurrence of incarnations and Manu names. The prior verdict in §10 should be read with this qualification. It is traditional textual chronology, not a physical date or proof of historicity.
+
+### 11.2 Rūpa Gosvāmin, Laghu-bhāgavatāmṛta [A for wording; I for synthesis]
+
+Edition: GRETIL electronic Sanskrit text, *Pūrvakhaṇḍa*, chapters 3–4. [Full Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/vaisn/laghbh_u.htm). Verse IDs are those printed by GRETIL. Contemporary digitization is not a manuscript collation.
+
+**LB01 — 1.3.78: 24th Caturyuga, Tretā, family.**
+
+> kauśalyāyāṃ daśarathān navadūrvādala-dyutiḥ /
+> tretāyām āvirabhavat caturviṃśe caturyuge /
+> bharatena sumitrāyā nandanābhyāṃ ca saṃyutaḥ //
+
+Rāma appeared from Daśaratha in Kauśalyā, in Tretā in the twenty-fourth four-yuga cycle, accompanied by Bharata and the two sons of Sumitrā. The word **caturyuge** rules out interpreting twenty-four as a Kalpa. The family configuration matches Vālmīki’s account (compare §4), and differs from the former-Kalpa Padma narrative’s four maternal figures. This is positive corroboration of the identity of the Rāma discussed, not a universal rule that a name never recurs.
+
+**LB02 — 1.3.96: Manvantara.**
+
+> aṣṭau vaivasvatīye'mī kathitā vāmanādayaḥ
+
+These eight beginning with Vāmana are assigned to Vaivasvata. The preceding discussion includes Rāghavendra (1.3.77–80). Thus the Rāma of LB01 is in Vaivasvata’s Manvantara according to this same treatise. Vaivasvata is conventionally the seventh Manu; see §3.
+
+**LB03 — 1.4.28: Kalpa name and current status.**
+
+> vṛttā brāhmādayaḥ kalpāḥ pādmāntās te sahasraśaḥ /
+> vartamānas tu kalpo'yaṃ śveta-vārāha ucyate //
+
+Thousands of Kalpas beginning with Brāhma and ending with Pādma have elapsed; the present Kalpa is called Śveta-Vārāha. [Independent Devanagari digital witness, chapter 4](https://sanskritvidya.com/hi/library/laghubhagavatamrta/2).
+
+**LB04 — 1.3.97: recurrence qualification.**
+
+The list is designated kalpāvatāras (25); the verse uses *pratikalpaṃ* and *prāyaḥ* to describe their manifestation generally once per Kalpa. Do not turn *prāyaḥ* into an absolute once-per-Kalpa law. The digital text has an apparent typographical error in the verb; scan check pending.
+
+**LB05 — 1.4.30–33: recurrence of Manu names.**
+
+The author discusses the repetition of Manu names in successive Kalpas, citing a Rudra–Mārkaṇḍeya dialogue from Viṣṇudharmottara. Many names recur, some differ. Therefore merely finding Vaivasvata in Vālmīki’s genealogy does not uniquely determine the Kalpa. The context of LB03 is essential to the synthesis.
+
+| Coordinate | Sanskrit evidence | Result |
+|---|---|---|
+| Kalpa | LB03 *vartamānas ... śveta-vārāha* | Present Śveta-Vārāha |
+| Manvantara | LB02 *vaivasvatīye* | Vaivasvata (7th in conventional order) |
+| Mahāyuga | LB01 *caturviṃśe caturyuge* | 24th |
+| Yuga | LB01 *tretāyām* | Tretā |
+| Identity | LB01 Kauśalyā, Daśaratha, Bharata, two sons of Sumitrā | Strong match to Vālmīki’s narrative |
+
+**Interpretive limit:** this is a same-work synthesis across chapters, not one verse naming all levels or explicitly declaring that the entire extant Vālmīki text is an account of the current Kalpa. Rūpa’s relative chronology of the avatāras and present-Kalpa definition are the grounds for the synthesis. Different recensions and episodes still need individual identity checks.
+
+### 11.3 Direct Sanskrit commentary register — each witness kept distinct
+
+National Sanskrit University [Rāmāyaṇa on Internet](https://nsktu.ac.in/index.php/ramayana-on-internet/) identifies eight commentaries; Clay Sanskrit Library’s [Rāmāyaṇa I ancillary bibliography](https://claysanskritlibrary.org/book-extras/ramayana-book-i-boyhood-ancilliaries/) provides additional titles and edition leads (including the 1914–1920 multi-commentary edition). Digital OCR can have mismatched verse tags and gaps; verify printed folios before certification.
+
+| ID | Commentary | Examined loci and result | Current grade |
+|---|---|---|---|
+| DC01 | Govindarāja, Bhūṣaṇa | 1.70 genealogy; 1.18 birth context; previously 1.23 kalpāntara gloss (Kāma, not Rāma); 7.76 partial | A targeted; not exhaustive |
+| DC02 | Tilaka | 1.70 Manu, 1.18 horoscope; 7.74 future Kali; 7.76 partial | A targeted; not exhaustive |
+| DC03 | Maheśvaratīrtha, Tattvadīpikā | 1.70 digital OCR accessed; no usable explicit combined date located | A limited; incomplete OCR |
+| DC04 | Śiromaṇi | Index located; original target passages not successfully retrieved; 7.74/76 modern digest only | B/P |
+| DC05 | Dharmākūṭa | Sanskrit index located; relevant passage not yet verified | P |
+| DC06 | Amṛtakaṭaka | Digital index; target tag 1.18 mismatches original lemma (1.1.18); no date determination | P |
+| DC07 | Vālmīkibhāvadīpa (Anantācārya Prativādibhayaṅkara) | Opening page identities poet with Bhārgava Ṛkṣa by Viṣṇu Purāṇa verse; see DC07a | A targeted, OCR |
+| DC08 | Taniślokī | Bibliographic witness; original Sanskrit of Ātreya Ahobala’s work pending; do not conflate with separately named Tamil work | P |
+| DC09 | Rāmānujīya | Bibliographic witness; text pending | P |
+| DC10 | Vivekatilaka | Bibliographic witness; text pending | P |
+| DC11 | Munibhāvaprakāśikā | Sanskrit digital index located; target evidence pending | P |
+| DC12 | Kalpavallikā | Digital index located; no date in limited displayed excerpt; full text unverified | P |
+| DC13 | Rāmāyaṇaviṣamapadārthavyākhyāna, Bhaṭṭa Devarāma | Additional title lead; edition and relevant text pending | P |
+| DC14 | Manoharā, Lokanātha | Additional title lead; edition and relevant text pending | P |
+| DC15 | Satyatīrthīyākhyāna | Additional title lead; edition and relevant text pending | P |
+
+**DC01a — Govindarāja on Bāla 1.70 (underlying genealogy lemma).** Sanskrit OCR: *vaivasvataḥ vivasvatputraḥ prajāpatiḥ rājā āsīditi śeṣaḥ*. Manu Vaivasvata is explained as the son of Vivasvat; the implied expression is that he was king. Nearby use of *pratikalpam* relates to the discussion of Brahmā, not a numbered date for Rāma. [Sanskrit commentary](https://indike.org/pramana/in.lit.ramayana.valmiki!govindaraja.1.70). The site’s internal verse tags may not match the base verse; identify by lemma.
+
+**DC02a — Tilaka on Bāla 1.70.** *manoḥ prajāpatitvaṃ prajāsargādhikāritvena*: Manu’s status as Prajāpati is explained by his authority over the creation of progeny. No explicit numbered Kalpa or Mahāyuga was located in this gloss. [Sanskrit commentary](https://indike.org/pramana/in.lit.ramayana.valmiki!tilaka.1.70).
+
+**DC01b / DC02b — Birth narrative, Bāla 1.18.** Govindarāja discusses relative chronology of the birth of vānaras and Rāma; Tilaka discusses graha positions. Neither inspected passage explicitly computes a numbered Kalpa or Mahāyuga. [Govindarāja](https://indike.org/pramana/in.lit.ramayana.valmiki!govindaraja.1.18); [Tilaka](https://indike.org/pramana/in.lit.ramayana.valmiki!tilaka.1.18). Astronomical clues alone cannot resolve a cosmic-cycle index.
+
+**DC07a — Vālmīkibhāvadīpa, opening page 2.** The original commentary quotes Viṣṇu Purāṇa 3.3’s Ṛkṣa/Bhārgava verse and explicitly understands the sage as a son of Bhṛgu (*muner asya ... iti viṣṇupurāṇavacanena bhṛguputratvameva pratīyate*). The quotation’s OCR is corrupted; normalized underlying Purāṇa reading: *ṛkṣo 'bhūd bhārgavas tasmād vālmīkir yo 'bhidhīyate*. [Sanskrit original OCR](https://indike.org/pramana/in.lit.ramayana.valmiki!valmikibhavadipa-anantacarya-prativadibhayankara.p2). This advances the §9 outstanding lead on the epic poet: a commentator explicitly links him with the figure named in the Vyāsa succession. The 24th Vyāsa ordinal follows from that succession, not a direct ordinal in the gloss. The identification is not a statement fixing Rāma’s exact date, and the page is not facsimile-certified.
+
+### 11.4 Uttarakāṇḍa: earlier Tretā and future Kali
+
+**UT01 — Southern 7.74.26; CE 7.65.23.** Nārada’s Dvāpara language needs careful interpretation, not automatic relocation of Rāma to Dvāpara. Tilaka’s later gloss uses *bhaviṣyatkālavartinyāṃ ... kalau yuge tapaścaryā bhaviṣyati, na tvetatkālike iti bhāvaḥ*: the Kali austerities are future, not of the present narrative time. [Tilaka chapter](https://indike.org/pramana/in.lit.ramayana.valmiki!tilaka.7.74). A modern commentary digest reports that Tilaka, Govindarāja and Śiromaṇi take the Dvāpara argument a fortiori (*kim uta tretāyām*). This digest is AI-authored and **not accepted as original Sanskrit authentication**; original lines for all three need printed edition verification. [Digest, lead only](https://itihasa.io/ramayana/7/74).
+
+**UT02 — Southern 7.76.50–51 / CE 7.67.18.** Agastya’s story invokes *purā tretāyuge yuge* (Southern) / *purā tretāyuge gate* (CE). This distinguishes an earlier Tretā narrative from the telling; it supplies no cycle number or Kalpa name. [Govindarāja partial chapter](https://indike.org/pramana/in.lit.ramayana.valmiki!govindaraja.7.76); [Tilaka partial chapter](https://indike.org/pramana/in.lit.ramayana.valmiki!tilaka.7.76). Both available OCR excerpts ended before the target verse. An AI-authored digest attributes earlier-Tretā interpretation to all three traditional commentators; mark B as a lead, not authenticated Sanskrit. [Digest](https://itihasa.io/ramayana/7/76). An earlier Tretā may be an earlier Mahāyuga in the same Kalpa; it does not by itself imply a preceding Kalpa.
+
+### 11.5 Further Purāṇic control
+
+**LP01 — Liṅga Purāṇa 1.7.28–30 [A targeted].** The wording *vārāhaḥ sāmprataṃ jñeyaḥ saptamāntarataḥ kramāt* identifies the present Vārāha and seventh Manvantara in the context of Śiva’s manifestations. It corroborates the current cosmic framework, but does not independently date Daśaratha Rāma, nor is bare Vārāha identical to an explicit occurrence of the compound Śveta-Vārāha. [Sanskrit chapter](https://sa.wikisource.org/wiki/लिङ्गपुराणम्/पूर्वभागः/अध्यायः_०७).
+
+### 11.6 Final status and remaining verification
+
+- **Explicit in Sanskrit treatise:** 24th Caturyuga Tretā and Vaivasvata, plus present Śveta-Vārāha elsewhere in the same treatise (LB01–LB03).
+- **Direct Vālmīki text:** genealogy names Vaivasvata Manu; no verified combined calendar declaration.
+- **Direct Vālmīki Sanskrit commentary:** targeted passages confirm the genealogical name and illuminate chronology; no authenticated passage yet states all three coordinates explicitly.
+- **Do not conflate:** present Śveta-Vārāha versus a numbered 24th Kalpa; 24th Caturyuga versus current 28th; prior Tretā versus prior Kalpa.
+- **Unresolved:** original facsimiles and full seven-kāṇḍa cross-commentary collation; exact original Uttara glosses; alternative recensions; the Vyāsa identification’s manuscript and textual history; whether any other commentator directly uses *śvetavārāha*, *vartamānakalpa*, *caturviṃśac-caturyuga*, *caturviṃśatitretā* or synonymous expressions about this Rāma. Verify inflected and sandhi forms rather than search one spelling.
+- **No astronomical epoch established**; no fitting to a modern BCE date done.
+
+**Current research conclusion:** the traditional identification is strongly supported and particularly explicit in Rūpa Gosvāmin’s same-work chronology. The stronger assertion that Vālmīki or his original Sanskrit commentators explicitly give the entire coordinate is still unproven. This version does not certify all available Sanskrit commentaries.
+
+ 
+## 12. Rāma Janma-kuṇḍalī: source-first audit (v1.2)
+
+### 12.1 Scope and method
+
+User clarification: investigate birth-chart contents slowly, independently of a birth year; do not fit epochs or tune constants. The initial request for a whole-24th-Tretā search is addressed for the strict chart by an all-time analytic exclusion. No temporal ephemeris scan of relaxed branches has been undertaken; such a scan would be premature and is deferred under the narrower scope. The question is whether these factors can coexist at one astronomical instant, not whether the epic is historically true or false.
+
+### 12.2 Original epic witness and readings
+
+Southern/transmitted Bālakāṇḍa 1.18.8–10 (numbering varies):
+
+> ततश्च द्वादशे मासे चैत्रे नावमिके तिथौ ।
+> नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु ॥
+> ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह ।
+> प्रोद्यमाने जगन्नाथं ...
+
+[Original text, IIT Kanpur](https://heritage.iitk.ac.in/VRAM/1.18.9); [chapter](https://valmikiramayan.org/baala/sarga18/bala_18_frame.htm).
+
+| ID | Sanskrit expression | Literal information | Status |
+|---|---|---|---|
+| R01 | चैत्रे | Caitra month | Direct; month convention unresolved |
+| R02 | नावमिके तिथौ | ninth tithi | Direct; bright half confirmed by commentaries, not explicit śukla in this lemma |
+| R03 | अदितिदैवत्ये नक्षत्रे | Aditi's nakṣatra | Direct deity; Punarvasu identification confirmed |
+| R04 | स्वोच्चसंस्थेषु पञ्चसु ग्रहेषु | five grahas in their own exalted positions | Direct count; names inferred/identified by commentaries |
+| R05 | कर्कटे लग्ने | Cancer Lagna | Direct |
+| R06 | वाक्पताविन्दुना सह प्रोद्यमाने | Jupiter rising with Moon | Direct relationship; exact conjunction tolerance unspecified |
+| R07 | Punarvasu 4th pāda | Moon in Cancer portion of Punarvasu | Govindarāja's explicit derived interpretation, not separate mūla number |
+| R08 | Birth at exact noon | Not explicitly specified in these verses | Do not equate Lagna with fixed civil clock time |
+
+Baroda CE 1.17.6–10 retains the birth narratives but not the detailed horoscope in its running text. [CE](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.1.17). Exact apparatus and manuscript families supporting the additional verses remain pending. Do not treat omission as proof the verses never existed in older witnesses.
+
+### 12.3 Original Sanskrit commentaries (separate evidence)
+
+**BC01 — Govindarāja, Rāmāyaṇabhūṣaṇa, Bāla 1.18.8–10 [A targeted].** [Sanskrit transcription](https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/drAviDa-pAThaH/govindarAja-bhUShaNam/1_bAlakANDam/02-putrakAmaH/018_rAmajanma/). The following clauses are directly present in the indexed original Sanskrit; printed facsimile not yet collated:
+
+- *caitra-māse sūryasya meṣa-praveśāt sūryo'py uccagata eva* — derives solar exaltation from the Sun entering Meṣa in Caitra.
+- *budhaḥ sadā ravi-sannihitaḥ, na tadoccā-sthānasthaḥ* (sandhi normalization of the digital reading *na tadocc-sthānasthaḥ*) — Mercury stays near the Sun and is not exalted there.
+- *candraś ca karkaṭa-go nocc-asthaḥ* — Moon in Cancer is not exalted; by elimination the remaining Saturn, Mars and Venus are assigned Libra, Capricorn, Pisces.
+- *uccasthena bṛhaspatinā samaṃ candrasya sthitiḥ karkaṭaka iti punarvasu-caturtha-pādatvaṃ siddham* — explicitly infers Punarvasu fourth pāda from Moon in Cancer with exalted Jupiter.
+- *caitra-punarvasū śukla-pakṣa eveti siddham* — explains bright fortnight.
+
+Govindarāja cites Varāhamihira's Bṛhat Jātaka exaltation rule and discusses astrological fruits; identifies the five as Sun, Mars, Saturn, Jupiter, Venus. He does not provide a mathematical reconciliation of Navamī with those positions in the inspected passage. His premise that Caitra entails the Sun entering Meṣa must be tested against calendrical conventions; the lunar month alone does not generally fix solar rāśi at every instant.
+
+**BC02 — Tilaka, Bāla 1.18.8–10 [A targeted].** [Original Devanagari e-text](https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/audIchya-pAThaH/TIkA/rAma-tilakam/1_bAlakANDam/02-putrakAmaH/018_rAmajanma/?transliteration_target=modi); [parallel original OCR](https://indike.org/pramana/in.lit.ramayana.valmiki!tilaka.1.18).
+- *nāvamike navamyāṃ tithau* — explicitly ninth tithi.
+- *aditidaivatye punarvasau* — Punarvasu.
+- *pañcasu ravibhaumaśaniguruśukreṣūccasaṃstheṣu meṣamakaratulākarkamīnastheṣu* — names all five and their signs, respectively Meṣa, Makara, Tulā, Karkaṭa, Mīna.
+- *sacandragurau karkaṭe lagne sthite sati* — Moon and Jupiter in Cancer Lagna.
+- *prodyamāne tatra lagne ... udayaṃ gacchati sati* — rising Lagna, not independently a numerical noon timestamp.
+No alternative tithi or solar rāśi is offered here.
+
+**BC03 — Maheśvaratīrtha, Tattvadīpikā, Bāla 1.18 [A targeted OCR].** [Original Sanskrit](https://indike.org/pramana/in.lit.ramayana.valmiki!mahesvaratirtha.1.18), target gloss under *tataś cetyādi*:
+*nāvamike navamyām ... aditidaivatye punarvasau ... pañcasu sūryāṅgārakaśaniguruśukreṣu svoccasthānasthiteṣu*. Confirms Navamī, Punarvasu, and the same five planets. OCR renders the Lagna gloss imperfectly (*rājyudaye*); do not infer an alternative astronomical system from that corruption. Original page scan pending.
+
+**BC04 — Śiromaṇi [P].** Modern digest reports similar exaltation interpretation, but direct Sanskrit target gloss not independently retrieved. Not counted in the three direct confirmations.
+**BC05 — Amṛtakaṭaka [P].** Sanskrit edition lead located; birth passage not yet verified. 
+**BC06 onward —** other commentaries listed in §11 remain individually pending for this specific birth-chart problem. Do not confuse chronology-audit and birth-chart-audit completion.
+
+### 12.4 Sūrya Siddhānta: native angular definitions
+
+**SS 1.28**: *tattriṃśatā bhaved rāśir bhagaṇo dvādaśaiva te* — 30 degrees per rāśi and 12 per circle. [Sanskrit](https://www.siva.sh/surya-siddhanta/1/28).
+
+**SS 2.64**
+> भभोगोऽष्टशतीलिप्ताः खाश्विशैलास्तथा तिथेः ।
+> ग्रहलिप्ताभभोगाप्ता भानि भुक्त्या दिनादिकम् ॥
+
+Nakṣatra span 800 arcminutes and tithi span 720 arcminutes. Raṅganātha's Gūḍhārthaprakāśaka on this verse derives 800 from 21,600/27 and 720 from 21,600/30. [Original Sanskrit, commentary and Burgess](https://vishvasa.github.io/jyotiSham/observation/history/hindu/sUrya-siddhAntaH/sarva-prastutiH/02/).
+
+**SS 2.66**
+> अर्कोनचन्द्रलिप्ताभ्यस्तिथयो भोगभाजिताः ।
+> गता गम्याश्च षष्टिघ्न्यो नाड्यो भुक्त्यन्तरोद्धृताः ॥
+
+Subtract solar longitude from lunar longitude, divide by tithi span. Raṅganātha explains quotient as elapsed tithis, remainder as elapsed portion of current tithi; remaining portion is obtained by subtracting remainder from span. Same source. Thus ninth current tithi has eight completed tithis, not nine. SS 2.65 is yoga, not the tithi subtraction verse.
+
+**Independent exaltation authority cited by Govindarāja:** Varāhamihira, Bṛhat Jātaka 1.13, assigns Sun/Aries, Moon/Taurus, Mars/Capricorn, Mercury/Virgo, Jupiter/Cancer, Venus/Pisces, Saturn/Libra; exact highest solar exaltation 10° Meṣa. [Sanskrit](https://www.siva.sh/brihat-jataka/1/13). Do not conflate horoscopic ucca with the dynamic mandocca of SS.
+
+### 12.5 Exact angular feasibility certificate (continuous time)
+
+All quantities are in arcminutes, with a common nirayaṇa zodiac origin and true longitudes. Use half-open intervals.
+
+| Constraint | Arcminutes |
+|---|---|
+| Circle | 21600 |
+| Sun in Meṣa | [0,1800) |
+| Moon in Punarvasu | [4800,5600) |
+| Moon Punarvasu pāda 4 (Cancer) | [5400,5600) |
+| Śukla Navamī elongation | [5760,6480) |
+
+For Sun in Meṣa and Moon anywhere in Punarvasu, the positive elongation is strictly less than 5600 arcminutes (93°20′). Navamī requires at least 5760 arcminutes (96°). The gap has infimum 160 arcminutes (2°40′); neither boundary choice nor a tiny correction can create overlap. Hence **there is no instant in the real-valued angular domain satisfying all three**, even without requiring the fourth pāda, four other exaltations, or Lagna.
+
+Retaining Navamī and all Punarvasu, the solar longitude must lie strictly between 332° and 357°20′ (Mīna). With pāda 4 specifically, it lies strictly between 342° and 357°20′. Thus prior range in chat is refined to strict continuous endpoints. Retaining Punarvasu pāda 4 and Meṣa Sun permits Ṣaṣṭhī, Saptamī, Aṣṭamī only. At solar exaltation point 10° Meṣa the pāda 4 Moon admits Saptamī only. If exact Jupiter exaltation is 5° Cancer (95°), it is outside the 90°–93°20′ lunar interval; requiring exact equality of both planets would add another conflict, but same-sign association is the safer original interpretive constraint.
+
+### 12.6 Executed integer arcminute enumeration
+
+Cross-check, using Python standard library; no planetary revolution or epicycle constant changed. This is a complete pairwise grid over the relevant angular rectangles, not an ephemeris or an enumeration of actual historical instants. Reproducible code:
+
+```python
+from collections import Counter
+C = 21600
+for label, lo, hi in [('Punarvasu',4800,5600),('pada4',5400,5600)]:
+    h = Counter(1+((m-s)%C)//720
+                for m in range(lo,hi) for s in range(1800))
+    print(label, sum(h.values()), dict(sorted(h.items())), h[9])
+    sun = {(m-d)%C for m in range(lo,hi) for d in range(5760,6480)}
+    print(min(sun),max(sun),len(sun & set(range(1800))))
+```
+
+| Moon domain | Tested Moon/Sun grid pairs | Tithi 5 | Tithi 6 | Tithi 7 | Tithi 8 | Tithi 9 |
+|---|---:|---:|---:|---:|---:|---:|
+| Entire Punarvasu | 1,440,000 | 179,700 | 555,900 | 547,320 | 157,080 | 0 |
+| Punarvasu pāda 4 (subset) | 360,000 | 0 | 123,900 | 144,000 | 92,100 | 0 |
+
+For Navamī plus entire Punarvasu, grid solar range 19921–21439 arcminutes; for Navamī plus pāda 4, 20521–21439 arcminutes. Meṣa overlap zero in both. Counts are angular combinations, not probability or time counts. The continuous inequality is stronger than grid sampling: it excludes every instant of the entire 1,296,000-year 24th Tretā and any other period, for the strict simultaneous reading. No chronological day-by-day search is necessary for an impossible conjunction. No birth year computed.
+
+### 12.7 Interpretation branches — not accepted corrections
+
+| Branch | Retained | Consequence | Status |
+|---|---|---|---|
+| A strict | Navamī, Punarvasu, Meṣa Sun | Empty solution set | Rejected geometrically; covers whole Tretā |
+| B | Navamī + Punarvasu pāda 4 | Meṣa rejected; Sun in Mīna | Feasible angular subset only; not an authenticated chart |
+| C | Meṣa Sun + Punarvasu pāda 4 | Tithi 6–8, not 9 | Feasible angular subset only |
+| D | Meṣa 10° + Punarvasu pāda 4 | Tithi 7 only | Not textual substitute for Navamī |
+| E | Civil-day festival label rather than instantaneous tithi | Must prove distinct times and actual convention, not just rename tithi | Pending; no original commentator found endorsing this |
+| F | Mixed tropical and sidereal coordinates | Would need a separately justified frame for exaltation, with consistent transformations | Pending; uniform frame rotation leaves elongation unchanged, no arbitrary ayanāṃśa tuning |
+| G | Different manuscript reading or different nakṣatra meaning | Requires explicit source | Pending; not silently emended |
+| H | Auspicious literary horoscope rather than literal simultaneous measurement | Govindarāja explains astrological fruits; this is an interpretive possibility, not proof of authorial intention | Unresolved |
+
+SS's star coordinates and lunar mansion boundaries are not interchangeable; compare SS chapter 8 separately if exploring G. A name of a star does not by itself convert a lunar mansion into a single observed longitude.
+
+### 12.8 New relative clues for brothers (do not yet model their dates)
+
+Govindarāja on the corresponding Bāla 1.18.15 gloss explicitly reports Rāma/Navamī, Bharata/Puṣya/Daśamī, and the twins/Āśleṣā/Daśamī. [Original Sanskrit OCR](https://indike.org/pramana/in.lit.ramayana.valmiki!govindaraja.1.18) under *trayāṇāṃ janmakālamāha*. This is important additional commentarial information, not all explicitly in the base verse.
+
+On *ravāv abhyudite* he offers an interpretation marking Bharata's birth before sunrise, or *udite prakṛṣṭe madhyāhnakāla* (midday), noting difficulty with Caitra Cancer Lagna at sunrise. Tilaka 1.18.15 glosses *abhyudita ity asya uccastha ity arthaḥ* (high/exalted), not invariably exact sunrise; he explicitly notes twin birth. Preserve these temporal readings separately. Do not impose sunrise as a hard constraint on Lakṣmaṇa, nor assume exact solar exaltation degrees at his birth. This discovery will guide the next chart-only pass after Rāma's textual alternatives are explored.
+
+### 12.9 Completion and next checkpoint
+
+- Three original Sanskrit commentaries corroborate the strict reading; two independently supply explicit signs or pāda.
+- Native SS angular definitions authenticated in original Sanskrit with Raṅganātha's explanation.
+- Exact contradiction established for all instants; executed 1.44 million distinct full-domain arcminute pairs, including the 360,000-pair pāda-4 subset; no Navamī.
+- No alteration of text, solar exaltation, tithi lengths, planetary constants, ayanāṃśa or epoch; no birth year assumed or output.
+- Still open: facsimile/CE apparatus; direct Śiromaṇi, Amṛtakaṭaka and other commentaries; lunar-month definitions and calendar-day versus precise time; SS chapter 8 star data; consistency of Daśamī birth profiles as a subsequent separate study.
+
+**Verdict:** The mathematical inconsistency is resolved as an exact incompatibility of the conventional simultaneous chart, not yet reconciled textually. Keep the explicit and commentarial attributes as distinct evidence. No physically or Siddhāntically valid complete chart has yet been established. This is not a claim against the epic narrative itself.
+
+ 
+## 13. Mūla-only audit: Caitra, Navamī, Punarvasu Yogatārā and Yuga-specific model limits (v1.3)
+
+### 13.1 Scope and correction to §12
+
+User's clarified instruction: no Sanskrit commentaries in this pass. Consult only received Sūrya Siddhānta (SS) mūla and the Vālmīki birth passage already recorded. Earlier commentary findings remain archived in §12, not used as fresh authoritative assumptions. Reject transfer of received SS planetary revolution numbers, epochs, obliquity and stellar positions to the proposed 24th Tretā unless independently demonstrated. No ancient parameters are estimated, no date is sought, no astronomical constant is modified and no SS ephemeris is extrapolated.
+
+The earlier all-time contradiction (§12) is mathematically exact **only for the simultaneous specification of the same 27-sector zodiac, the conventional Meṣa solar exaltation assignment, lunar Punarvasu sector and instantaneous bright Navamī**. It is NOT an unconditional exclusion of Rāma's birth across all possible ancient celestial configurations or interpretations of the epic. An ancient coordinate grid must first be authenticated. Neither changing a common longitude origin nor changing planetary speed alone rescues that same strict set of angular inequalities.
+
+Source witnesses for this pass: [GRETIL Sanskrit mūla, Michio Yano's electronic edition, mirrored](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm); [SS Ch. 8 Sanskrit](https://surya-siddhanta.vidhyamitra.com/8/); [SS Ch. 14 Sanskrit](https://surya-siddhanta.vidhyamitra.com/14/). Only the verse text, not the accompanying interpretation or commentary, is used. These are electronic textual witnesses, not manuscript-certified ancient Tretā editions.
+
+### 13.2 SS itself acknowledges kālabheda
+
+**SS 1.8–9 (mūla):**
+
+> शृणुष्वैकमनाः पूर्वं यदुक्तं ज्ञानमुत्तमम् ।
+> युगे युगे महर्षीणां स्वयमेव विवस्वता ॥
+> शास्त्रमाद्यं तदेवेदं यत्पूर्वं प्राह भास्करः ।
+> युगानां परिवर्तेन कालभेदोऽत्र केवलः ॥
+
+GRETIL registers *kevalaḥ* / edition B *kevalam*. The point of 1.8–9 is that the teaching is transmitted Yuga after Yuga; the change of Yugas entails a difference of time (kālabheda). This is direct mūla support for caution about a universal epoch-independent numerical calibration. It does NOT enumerate different revolution numbers or a different obliquity for the 24th Tretā, nor explicitly say every planetary revolution constant changes at every Yuga boundary. Treat those quantities as unknown for that epoch, not as either proven equal or proven changed.
+
+**SS 2.28:** *paramāpakramajyā tu saptarandhraguṇendavaḥ* supplies maximum declination sine 1397 (with received radius 3438 from Ch. 2 sine table). This corresponds to approximately 24° in that system. It is not a direct ancient Tretā observation. No value, including modern 23.44° or received SS 24°, is assigned to Rāma's epoch.
+
+**SS 3.9–10:** *triṃśatkṛtyo yuge bhānāṃ cakraṃ prākparilambate*; *taddos trighnā daśāptāṃśā vijñeyā ayanābhidhāḥ ...*. Received model describes an ayana correction before declination, shadow and ascensional computations. The term cannot establish the unknown ancient equinox, stellar reference grid, or obliquity by itself. No coefficient of this model is applied backward here.
+
+### 13.3 Caitra: lunar month, not a mandatory solar sign
+
+**SS 14.10** (solar time):
+
+> द्विराशिनाथ ऋतवस् ततोऽपि शिशिरादयः ।
+> मेषादयो द्वादशैते मासास् तैरेव वत्सरः ॥
+
+The twelve solar months are reckoned by Meṣa and successive rāśis. This is not the same naming rule as a lunar month.
+
+**SS 14.12** (lunar time):
+
+> अर्काद् विनिःसृतः प्राचीं यद् यात्य् अहरहः शशी ।
+> तच् चान्द्रमानम् अंशैस् तु ज्ञेया द्वादशभिस् तिथिः ॥
+
+Lunar time follows the Moon's eastward motion relative to the Sun; twelve degrees specify a tithi.
+
+**SS 14.14–16**:
+> त्रिंशता तिथिभिर् मासश् चान्द्रः पित्र्यम् अहः स्मृतम् ।
+> निशा च मासपक्षान्तौ तयोर् मध्ये विभागतः ॥
+> भचक्रभ्रमणं नित्यं नाक्षत्रं दिनम् उच्यते ।
+> नक्षत्रनाम्ना मासास् तु ज्ञेयाः पर्वान्तयोगतः ॥
+> कार्तिक्यादिषु संयोगे कृत्तिकादि द्वयं द्वयम् ।
+> अन्त्योपान्त्यौ पञ्चमश् च त्रिधा मासत्रयं स्मृतम् ॥
+
+Thirty tithis make the lunar month. Months are named by conjunction with a nakṣatra at the parvan boundary; 14.16 starts from Kṛttikā and Kārttika, normally allocates two successive nakṣatras per month and assigns three to the fifth, penultimate and last months in that enumeration. Reading this as full-moon month naming yields the following direct rule-derived register (zero-based indexes used internally).
+
+| Month (from Kārttika) | Nakṣatra allocation at full-moon boundary |
+|---|---|
+| Kārttika | Kṛttikā, Rohiṇī |
+| Mārgaśīrṣa | Mṛgaśīrṣa, Ārdrā |
+| Pauṣa | Punarvasu, Puṣya |
+| Māgha | Āśleṣā, Maghā |
+| Phālguna | Pūrvaphalgunī, Uttaraphalgunī, Hasta |
+| **Caitra** | **Citrā, Svātī** |
+| Vaiśākha | Viśākhā, Anurādhā |
+| Jyeṣṭha | Jyeṣṭhā, Mūla |
+| Āṣāḍha | Pūrvāṣāḍhā, Uttarāṣāḍhā |
+| Śrāvaṇa | Śravaṇa, Dhaniṣṭhā |
+| Bhādrapada | Śatabhiṣaj, Pūrvabhādrapadā, Uttarabhādrapadā |
+| Āśvina | Revatī, Aśvinī, Bharaṇī |
+
+SS 1.48 further uses *madhuśuklādibhir gataiḥ* for months elapsed from Madhu's bright half; SS 1.49–51 includes calendrical intercalation. These are received rules, not a computed ancient calendar. The name Caitra does not logically require the Sun to be in Meṣa at the exact Navamī birth instant. Do not replace Chaitra with a solar month.
+
+For a conditional calculation using only the received angular partition (not ancient star positions): Citrā sector is [173°20′,186°40′); Svātī [186°40′,200°). Thus at exact full-moon opposition the Sun can be [353°20′,360°) or [0°,20°) in this grid. This is the solar position **at full moon**, not a constraint to apply unchanged at Navamī; rate of intervening motion is unknown for ancient epoch.
+
+### 13.4 Navamī: portable geometry versus nonportable timestamps
+
+SS 2.64 and 2.66 as in §12, now using only the mūla:
+*arkonacandraliptābhyas tithayo bhogabhājitāḥ* — tithi from difference between lunar and solar longitude and division by angular span.
+
+Under the twelve-degree instantaneous definition, with a shared ecliptic/reference frame:
+D = (lambda_C - lambda_S) mod 360°; bright Navamī means 96° <= D <108° (eight tithis completed). This definition does not require obliquity, planet revolution rate, civil-day count, ayanāṃśa or year. It is a conditional application of a mathematical definition; we do not presume an unverified ancient observation or a different tithi convention.
+
+SS 14.18 distinguishes sāvana sunrise-to-sunrise time. This does not itself authenticate a civil-day-only interpretation of the epic's *nāvamike tithau*. The precise birth tithi is retained, and civil-day alternative is unresolved.
+
+### 13.5 Punarvasu Yogatārā: three distinct quantities in SS Ch. 8
+
+**SS 8.1–2**:
+> प्रोच्यन्ते लिप्तिका भानां स्वभोगोऽथ दशाहतः ।
+> भवन्त्य् अतीतधिष्ण्यानां भोगलिप्तायुता ध्रुवाः ॥
+> अष्टार्णवाः शून्यकृताः पञ्चषष्टिर् नगेषवः ।
+> अष्टार्था अब्धयोऽष्टागा अङ्गागा मनवस् तथा ॥
+
+Punarvasu is seventh from Aśvinī; its seventh code *aṣṭāgā* (eight, mountains seven) = 78. Per 8.1 multiply by ten and add completed nakṣatra spans. Hence **received SS Dhruvaka = 6×800+78×10 = 5580′ = 93° = Karkaṭa 3°**. This is a text-tabulated polar coordinate, not an ephemeris output or certified physical ecliptic longitude of the star at 24th Tretā.
+
+**SS 8.6–7:** *vikṣepāḥ svād apakramāt* and *saumye rasāḥ* (north, six) give the corresponding Punarvasu offset 6° north in the text's polar/declination-relative convention. Do not insert this as a plain modern ecliptic latitude without defining the conversion.
+
+**SS 8.19:**
+
+> रोहिण्यादित्यमूलानां प्राची सार्पस्य चैव हि ।
+> यथा प्रत्यवशेषाणां स्थूला स्याद् योगतारका ॥
+
+The eastern member is the junction/reference star of Rohiṇī, Āditya (Punarvasu), Mūla and Sārpa (Āśleṣā). The verse identifies the eastern member, not a modern catalogue identifier, and does not claim that Rāma's Moon coincided exactly with it.
+
+| Quantity | Received text value/rule | 24th Tretā status |
+|---|---|---|
+| Equal Punarvasu sector under SS 2.64 | [80°,93°20′) | Grid transfer unverified |
+| Fourth pāda | [90°,93°20′), derived | Transfer and natal assignment unverified |
+| Punarvasu Yogatārā Dhruvaka | 93° | Actual ancient pole-relative/stellar coordinate unknown |
+| Vikṣepa | 6° north, text convention | Actual ancient value unknown |
+| Reference member | Eastern star | Identification by rule, ancient physical configuration unknown |
+| Moon at birth | Epic gives Aditi's nakṣatra, no numerical stellar coordinate | Unknown |
+
+SS 8.12 says to examine Vikṣepa and true Dhruvaka with a sphere (*golaṃ labdhvā parīkṣeta*). SS 8.14–15 calls for dṛkkarma and conjunction treatment. This confirms that sector membership, nominal Dhruvaka and the computed observational conjunction are distinct tasks. No unknown obliquity is supplied to perform the latter. Even a hypothetical substitution of 93° as actual lunar longitude would give Sun in (345°,357°] for Navamī; it would not rescue solar Meṣa. This substitution is diagnostic only, not an approved identification.
+
+### 13.6 Birth-chart inconsistency: precise conclusions and conditional witnesses
+
+The epic mūla says *nāvamike tithau*, Aditi's nakṣatra, *svoccasamstheṣu pañcasu graheṣu*, Cancer lagna, Jupiter with Moon rising. The five are not enumerated there; no numerical degree for Sun is stated. This pass does not import the commentator assignment as an independently attested epic statement. Do not infer that Sun is NOT exalted either: it remains unresolved as a named member.
+
+A. Keep current received equal-sector Punarvasu and instantaneous Navamī. Then Sun must lie in Mīna (strict interval in §12); no solar exaltation in Meṣa. Caitra itself is NOT inconsistent with this pair.
+
+B. Keep Meṣa Sun and Navamī but omit imported ancient Punarvasu longitude. The resulting lunar constraint is [96°,138°), using the same coordinate frame. If independently requiring Moon in Cancer [90°,120°), it becomes [96°,120°) and the solar interval becomes [0°,24°). This is a required angular window, not a reconstruction of ancient Punarvasu. The sector of received SS is disjoint; unknown ancient coordinates prevent an empirical verdict for the 24th Tretā. A common rotation of both zodiac frames cannot change their interval comparison; only a substantively different mapping or interpretation could matter.
+
+C. Two purely geometric witness pairs, verified by integer minutes; neither is a computed ephemeris, nor a proposed birth chart.
+| Witness | Sun at birth | Moon at birth | Elongation | Illustrative later full-moon Sun / Moon | What it shows |
+|---|---:|---:|---:|---:|---|---|
+| Current-grid Caitra + Navamī + Punarvasu pāda 4 | 353° | 91° | 98° | 359° / 179° (Citrā) | Three clues compatible; solar Meṣa is not satisfied |
+| Conditional Meṣa + Navamī + Cancer Moon | 5° | 105° | 100° | 11° / 191° (Svātī) | Angular geometry possible; 105° is NOT Punarvasu in received SS and no ancient star assignment claimed |
+
+Both illustrative later Sun advances are 6° and full moon elongations 180°. The examples use free endpoint angles, not a rate constant or elapsed civil days. They establish compatibility of specified geometric subsets only. The second example is not a licence to move Punarvasu artificially. Neither solves five exalted Grahas, Lagna, or actual conjunctions.
+
+Verification (Python, integer arcminutes): allocation starting at index 2 (Kṛttikā), count 3 for months 5,11,12 else 2, advances 27 and returns Caitra indexes 13,14, interval [10400,12000). Both witness pairs satisfy 5760<=D<6480 at birth and D=10800 at full moon, with full moon within that interval. Dhruvaka computation returns 5580′. No time propagation or planetary constants used.
+
+### 13.7 Frozen next-stage protocol
+
+| Category | Research status |
+|---|---|
+| Caitra as lunar designation | Resolved; no compulsory Meṣa Sun at birth |
+| Navamī under SS angular definition | Resolved conditionally |
+| Punarvasu reference star rule, received SS coordinates | Resolved as text; not ancient measured positions |
+| 24th Tretā orbital/revolution parameters | Unknown; no transfer of received SS counts |
+| 24th Tretā obliquity, ayana and stellar configuration | Unknown |
+| Five grahas in mūla | Count retained; identities and zodiac exaltation system not fixed in this pass |
+| Karkaṭa Lagna, observed Moon and Guru relation | Recorded; no local time/longitude computation |
+| Complete natal chart | Unresolved; do not fit missing fields |
+| Birth-year or ephemeris search | Excluded by user scope |
+
+**Verdict:** Caitra–Navamī–Punarvasu is not in itself an inconsistency under the received angular definitions. The conflict is with the additional solar Meṣa inference in the received grid. For the proposed ancient epoch, neither an exact traditional chart nor an unconditional impossibility claim is justified. Preserve unknown stellar mapping, orbital parameters and obliquity; do not modify constants or extrapolate. Further original-text evidence needed before resuming any numerical reconstruction.
+
+ 
+## 14. Five exalted Grahas — source-separated mūla audit (v1.4)
+
+### 14.1 Scope
+
+Study the birth chart only. No year, epoch, ancient obliquity, orbital periods, ayanāṃśa, or ephemeris calculation. No Sanskrit commentary relied on in this pass. Prior commentary register (§12) is retained as historical research but not a constraint source here. Read the original verses in each received text independently; no transfer of later exaltation conventions to the proposed 24th Tretā. A source may repeat a motif without being an independent observation. Original Sanskrit quotations below are short ancient root-text excerpts; modern translations are not reproduced. Digital witnesses are not facsimile-certified.
+
+### 14.2 Vālmīki mūla: directly stated versus inferred
+
+**EX01 — Vālmīki Rāmāyaṇa Bāla 1.18.8–10, Southern/transmitted text.**
+
+> नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु ।
+> ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह ॥
+
+[Original Sanskrit text, IIT Kanpur](https://heritage.iitk.ac.in/VRAM/1.18.9); [full transmitted chapter](https://valmikiramayan.org/baala/sarga18/bala_18_frame.htm). The detailed clauses are absent from the Baroda CE main text 1.17.6–10; compare [CE chapter](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.1.17). Critical apparatus/manuscript collation remains pending.
+
+Independent grammatical unpacking:
+- *svocca-saṃstheṣu pañcasu graheṣu* = locative plural: five Grahas situated in their respective ucca positions; a collective natal circumstance. Does not enumerate the five, name their rāśis, give exact paramocca degrees, or say that each lies on a physical orbital apsis.
+- *vākpatau indunā saha prodyamāne* = Vākpati (Jupiter in the usual Sanskrit planetary vocabulary) rising with Indu (Moon), separately from the five-Graha count. It does not by itself state that Jupiter or Moon is one of the five. A precise angular conjunction or exact equal longitude is not specified.
+- *karkaṭe lagne* = Cancer ascendant. This does not explicitly assert an exact clock time, separate planetary degrees, or by itself enumerate which grahas are exalted.
+- *pañcasu* asserts a group of five. It does not explicitly exclude an additional graha from ucca outside a specified inventory; solver must not silently infer a complete seven- or nine-Graha universe.
+
+**EX02 — Taittirīya Saṃhitā 4.4.10.1.**
+> पुनर्वसू नक्षत्रमदितिर्देवता
+
+[Original Sanskrit](https://arshavela.com/hi/text/k-taittiriya-samhita/23); [independent Krama-pāṭha PDF](https://vedavms.in/docs/TSK4-Kramam/TS%204.4%20Kramam%20Sanskrit.pdf#page=36). This gives the name Punarvasu for the deity clue without any commentary; does not assign a natal longitude, fourth pāda, exaltation system or ancient coordinate frame.
+
+### 14.3 Separate original Rāmāyaṇa: important new evidence
+
+**EX03 — Adhyātma Rāmāyaṇa Bāla 1.3.14–15.**
+
+> मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे ।
+> पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके ॥
+> मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले ।
+> आविरासीज्जगन्नाथः परमात्मा सनातनः ॥
+
+[Original Sanskrit, Sanskrit Documents](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html), sarga 3; [parallel 1.3.14](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.1.3.14) and [1.3.15](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.1.3.15). The verse says Madhu month, bright fortnight, Navamī, auspicious Cancer, Punarvasu, five exalted grahas, and **the Sun having reached Meṣa** (*meṣaṃ pūṣaṇi samprāpte*). Verse 13 introduces Kauśalyā giving birth. This is an original Sanskrit narrative witness, NOT a commentary on Vālmīki. The explicit solar placement is therefore real in this text, not merely a commentator's invention. It does not explicitly say Sun is among the five, name the other grahas, enumerate their signs, or give degrees. Do not import this stronger solar statement into the Vālmīki mūla; relationship/recurrence of narrative accounts remains a separate question.
+
+| Attribute | Vālmīki received verse | Adhyātma received verse |
+|---|---|---|
+| Month | Caitra | Madhu |
+| Bright fortnight | Not explicitly specified in the birth lemma | Explicit *site pakṣe* |
+| Ninth tithi | Explicit | Explicit |
+| Punarvasu | Aditi deity (EX02 identifies) | Explicit name |
+| Cancer | Explicit Lagna | Cancer explicit; no separate word lagna here |
+| Five exalted grahas | Explicit count only | Explicit count only |
+| Sun in Meṣa | Not explicitly assigned | Explicit |
+| Jupiter with Moon | Explicit relationship | Not in these two verses |
+| Five named grahas | No | No |
+
+Because EX03 includes Meṣa Sun explicitly, the conditional incompatibility with exact Navamī plus received equal-sector Punarvasu (§12–13) is not eliminated for that text by separating Caitra from the solar month. The same source boundary matters: geometric exclusion holds under that later grid, not for an unknown ancient configuration. No change of constants or reinterpretation of the actual verse has been attempted.
+
+### 14.4 Received Sanskrit horā texts: independently register tables; do not apply them
+
+**EX04 — Sphujidhvaja, Yavanajātaka 1.58–60.** The order of planets is stated explicitly in 1.58: *ravīndujīvārkiśukraindavārā yathākramam* — Sun, Moon, Jupiter, Saturn, Venus, Mercury, Mars. The sign list is *meṣo vṛṣaḥ karkituleśamīnāḥ kanyā mṛgaś coccagṛhāṇi vindyāt*. Verses 59–60 assign maximum exaltation degrees in that order. [1.58](https://www.wisdomlib.org/hinduism/book/yavanajataka-by-sphujidhvaja-sanskrit/d/doc1501085.html), [1.59](https://www.wisdomlib.org/hinduism/book/yavanajataka-by-sphujidhvaja-sanskrit/d/doc1501086.html), [1.60](https://www.wisdomlib.org/hinduism/book/yavanajataka-by-sphujidhvaja-sanskrit/d/doc1501087.html). Received electronic edition; exact older manuscript readings remain pending, no chronological priority claimed.
+
+**EX05 — Varāhamihira, Bṛhajjātaka 1.13.** *ajavṛṣabhamṛgāṅganākulīrā jhaṣavaṇijau ca divākarādituṅgāḥ*. The Sun-first order is Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn. The second pāda uses number words for 10,3,28,15,5,27,20. [Original Sanskrit verse](https://www.siva.sh/brihat-jataka/1/13); [GRETIL full text](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhajjAtaka.htm). It defines a horā system, not an eternal physical longitude of these bodies.
+
+**EX06 — Kalyāṇavarman, Sārāvalī 3.35–36.** Explicitly distinguishes *svoccagṛha* (own exaltation sign) from *paramocca* (highest degree); 3.36 gives the degrees and seventh sign as nīca. [3.35 Sanskrit](https://indike.org/pramana/in.astro.hora.yavana.saravali.3.35), [3.36 Sanskrit](https://indike.org/pramana/in.astro.hora.yavana.saravali.3.36). 
+**EX07 — Sārāvalī, digital locus 44.44.24 (within chapter 44).** A generic natal doctrine describes four and five elevated planets by their consequences; the five-graha clause gives fame, royal favour and increasing wealth. [Original Sanskrit](https://indike.org/pramana/in.astro.hora.yavana.saravali.44.44). A count can describe a kind of auspicious birth without selecting specific planets. This does NOT prove that Vālmīki intended merely a figurative statement.
+
+**EX08 — Bṛhat Pārāśara Horāśāstra 3.49–50 (received edition).** *meṣo vṛṣo mṛgaḥ kanyā karko mīnas tathā tulā / sūryādīnāṃ kramād ete kathitā uccarāśayaḥ*. Next verse specifies precise degrees and opposite fall. [Original Sanskrit](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-3/verse-49/); [chapter with 3.50](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-3/). Received text/recension, no antiquity or direct birth connection assumed. Do not date this text to Rāma's epoch based on its attributed author.
+
+| Graha | Yavanajātaka 1.58–60 | Bṛhajjātaka 1.13 | Sārāvalī 3.35–36 | BPHS 3.49–50 | Applicability to Rāma |
+|---|---|---|---|---|---|
+| Sūrya | Meṣa 10° | Meṣa 10° | Meṣa 10° | Meṣa 10° | Ancient ucca unknown; EX03 Sun in Meṣa not explicit membership |
+| Candra | Vṛṣabha 3° | Vṛṣabha 3° | Vṛṣabha 3° | Vṛṣabha 3° | Ancient ucca unknown; EX01 with Guru |
+| Maṅgala | Makara 28° | Makara 28° | Makara 28° | Makara 28° | Unknown |
+| Budha | Kanyā 15° | Kanyā 15° | Kanyā 15° | Kanyā 15° | Unknown |
+| Guru | Karkaṭa 5° | Karkaṭa 5° | Karkaṭa 5° | Karkaṭa 5° | Ancient ucca unknown; EX01 with Candra |
+| Śukra | Mīna 27° | Mīna 27° | Mīna 27° | Mīna 27° | Unknown |
+| Śani | Tulā 20° | Tulā 20° | Tulā 20° | Tulā 20° | Unknown |
+
+The inspected received tables agree, not four independently observed ancient skies. The seven-planet list and its table are an explicit later/received horā convention, not a demonstrated exhaustive set for Rāma's text. No root-text witness examined explicitly attaches all five identities from these tables to the birth. No node exaltation assigned.
+
+### 14.5 Astronomical ucca is a different concept unless proven otherwise
+
+**EX09 — SS 2.1.**
+> अदृश्यरूपाः कालस्य मूर्तयो भगणाश्रिताः ।
+> शीघ्रमन्दोच्चपाताख्या ग्रहाणां गतिहेतवः ॥
+
+[Original Sanskrit](https://hreem.cc/library/Sury/2.1); [full SS mūla](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_sUryasiddhAnta.htm). Śīghrocca, Mandocca and Pāta are described as causes of graha motion. This is not a seven-Graha natal exaltation table. It neither fixes the Rāmāyaṇa five to apsides nor authenticates an ancient alternative to the horā table. No mandocca, śīghrocca or revolution count is calculated for the chart.
+
+### 14.6 Computational evidence register — no dating
+
+Represent five exalted Grahas as an unassigned constraint, rather than hard-coding the popular combination. For illustration only, if an explicitly hypothetical seven-member inventory is assumed and exactly five are selected, there are 21 five-member subsets (7 choose 5); each candidate graha occurs in 15. If the five specified do not exclude extra exalted grahas, the seven-member model has 29 subsets of size at least five. These are combinatorial possibilities, not realizable planetary configurations or likelihoods. A nine-member inventory and actual ucca coordinates are not presumed. The companion machine-readable register and check script preserve null values and verify this count; no astronomical constants needed.
+
+### 14.7 Frozen outcome and research gaps
+
+- Direct Sanskrit count of five: authenticated in EX01 and EX03. Identities unresolved; exact exaltation degree and convention unresolved for the ancient chart.
+- Sun in Meṣa is newly authenticated as explicit in EX03, not EX01; do not conflate.
+- Bright fortnight explicit in EX03; Vālmīki's deity-to-nakṣatra identification authenticated by EX02.
+- The four inspected horā tables agree, but cannot establish their applicability to the 24th Tretā. They are registered as comparative text data, not solver input.
+- Texts not presently authenticated for this specific question include Vṛddhayavana, Horāsāra, remaining Purāṇic/Ānanda Rāmāyaṇa birth passages, manuscript variants of Yavanajātaka and the CE apparatus. No exhaustive negative finding asserted.
+- Maintain unknown ancient coordinate mapping, Earth obliquity and planetary periods. No date/epoch fitting, no ephemerides, no changes to constants, no invented graha values.
