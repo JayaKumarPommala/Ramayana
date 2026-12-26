@@ -204,3 +204,26 @@ Do not combine A and B, and do not import infancy Darśa into either natal chart
 | Ānanda Sāra | Kaikeyī twin; natal sky unknown | Sumitrā; natal sky unknown | Kaikeyī twin; natal sky unknown |
 
 No physical latitude/longitude, five-ucca membership or rate changed. All event IDs and sources in `../../data/verse-register/event_facts.tsv`.
+
+## v1.15 — family pattern and exile clock
+
+Rāma work-level charts unchanged; no new authenticated individual exaltation member. The 1947 Ānanda edition's digitization (178-3 v.162) supports **haridine** and **māsi** against Sāra online OCR. Haridina = Ekādaśī is a lexical interpretation, not an explicit ordinal in the verse.
+
+| Witness / person | Mother | Tithi | Nakṣatra | Other natal field |
+|---|---|---|---|---|
+| Vālmīki CE Rāma, Bharata, Lakṣmaṇa, Śatrughna | Kauśalyā, Kaikeyī, Sumitrā, Sumitrā respectively | Unknown | Unknown | No received sky clauses transferred |
+| Vālmīki received Bharata | Kaikeyī | Unknown | Puṣya | Mīna lagna |
+| Vālmīki received Lakṣmaṇa | Sumitrā | Unknown | Sārpa (Āśleṣā candidate) | Kulīra, risen Sun |
+| Vālmīki received Śatrughna | Sumitrā | Unknown | Sārpa (Āśleṣā candidate) | Same shared clause, not separate exact instant |
+| Adhyātma Bharata | Kaikeyī | Unknown | Unknown | — |
+| Adhyātma Lakṣmaṇa | Sumitrā | Unknown | Unknown | Twin with Śatrughna |
+| Adhyātma Śatrughna | Sumitrā | Unknown | Unknown | Twin with Lakṣmaṇa |
+| Ānanda Bharata | Kaikeyī | Unknown | Unknown | Twin with Śatrughna |
+| Ānanda Lakṣmaṇa | Sumitrā | Unknown | Unknown | — |
+| Ānanda Śatrughna | Kaikeyī | Unknown | Unknown | Twin with Bharata |
+| Ānanda Hanumān A | Añjanā | Hari-day (Ekādaśī lexical) | Maghā | Caitra śukla |
+| Ānanda Hanumān B | Añjanā | Pūrṇimā | Unknown | Mahācaitrī; kalpabheda stated |
+
+Conditional model only (not natal fields): Ānanda Rāma and Hanumān A share anonymous lunation slots 14 and 39, if same lunation; elapsed 2.023217–2.951613 days (open bounds). Each slot predicts Hasta/Citrā during Pūrṇimā and Citrā at phase endpoint. Alternative B tested independently: all four Rāma-compatible slots allow Pūrṇimā; possible nakṣatras Uttaraphalgunī/Hasta or Hasta/Citrā; no actual natal star inferred. Vālmīki received adjacent lunar passage: bright-half hypothesis gives Bharata tithis 9–11 and twins 10–12; dark-half hypothesis gives Bharata 24–26 and twins 25–27 (continuous 1–30 ordinal). Not textual tithi assignments.
+
+Exile: Māgha bright Pañcamī departure → Caturthī completed year 14 → Pañcamī dawn year 15. Fixed 5124-day hypothesis fails repeat of tithi (18-tithi residual); 173 or 174 lunations compatible with matching phase, not uniquely resolved. No year, no physical latitude/longitude, no changes to rates.
