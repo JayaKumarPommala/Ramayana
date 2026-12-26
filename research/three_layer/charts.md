@@ -259,3 +259,18 @@ All earlier natal Rāma, four-brother and Hanumān A/B charts unchanged. Separat
 | Yūpaketu | Śrutakīrti, Śatrughna | Unknown | Unknown | Unknown | Unknown | Twin, listed second |
 
 No lagna or individual graha direction for any of these eight. Janma 9.71–77 uses gaṇakas, pañcāṅga, Guru/Śukra strength and fifteenth-day election, not natal positions. Kuśa fifth year and Lava slightly less at consultation; distinct subsequent upanayana rites. Āśvina Sunday is contextually the creation event, not a quantified calendar instant; all seven origin weekdays remain possible in fixed anonymous clock, 1830-day cycle shifts weekday by 3. No birth year, rates or cross-work identity transfer.
+
+## v1.18 — Ānanda Vivāhakāṇḍa: separate event charts
+All earlier Rāma and brother natal charts unchanged. Twelve wedding elections (6.6.39–48; flatten 71.39–48; actual rites 6.7.25–32 / 72.25–32):
+
+| Person | Month | Pakṣa | Tithi, nakṣatra, lagna degrees, grahas |
+|---|---|---|---|
+| Lava | Vaiśākha | Śukla | Unknown |
+| Aṅgada | Vaiśākha | Kṛṣṇa | Unknown |
+| Citraketu | Jyeṣṭha | Śukla (ordered mapping) | Unknown |
+| Puṣkara | Jyeṣṭha | Kṛṣṇa (ordered mapping) | Unknown |
+| Takṣa and Subāhu | Mārgaśīrṣa | Different halves; assignment unknown | Unknown |
+| Yūpaketu, Aṅgada, Citraketu | Māgha | Unknown | Unknown |
+| Puṣkara, Takṣa, Subāhu | Phālguna | Unknown | Unknown |
+
+Kuśa–Campikā and Lava–Sumati earlier joint election (6.3.43–48,76 / 68.43–48,76): fifth ordinal day, lagnapatrikā, no named lunar phase; 6.4.2 / 69.3 names tārābala and candrabala in benediction, not measured natal strengths. Atithi and Campakamālinī future birth chart: all celestial fields unknown, same parents Kuśa–Kumudvatī. Calendar tension: same named Vaiśākha bright→dark and Jyeṣṭha bright→dark support Amānta under ordered ordinary-month model, not Manohara's explicitly Pūrṇimānta ritual convention. Do not resolve by averaging or transferring into births. No numeric age, birth year, coordinate or new ucca member.
