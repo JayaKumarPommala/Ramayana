@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.17 • 26 December 2026  
+**Version:** 1.18 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -2078,3 +2078,47 @@ Janma 8.94–98 / Pramāṇa 62.94–98 lists alternative reign spans and kasmin
 ### 27.7 Deliverables and open items
 
 J01–J13 added (91 total event facts), eight next-generation birth rows (48 total source-local entries), eight alias candidates, 1,644 index rows and deterministic clock. `data/verse-register/ananda-janma.tsv`, `ananda-janma-coverage.json`, `build_janma_index.py`, `janma_clock.py`, `janma_clock_results.json`. All earlier natal charts preserved, separate next-generation chart added. Source-local dual witness references are paired corroboration of a single Ānanda work, not independent work mixing. No new four-brother natal field. Remaining: look at Vivāhakāṇḍa for exact ages, named lunar wedding times and other character constraints; inspect Manohara missing 459 preview units; seek direct Sanskrit statements about original queen gestations and five elevated grahas.
+
+## 28. Ānanda Vivāhakāṇḍa — twelve wedding elections, month-convention test, genealogy (v1.18)
+
+### 28.1 Source scope
+All nine chapter pages [Satsangdhara 6.1–9](https://satsangdhara.net/anand/anand-06-01.htm) (path anand-06-NN.htm), and [Pramāṇa flattened 66–75](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.66) (66–75; 73 is an isolated colophon, 75 ends Vivāha). Sanskrit only; no commentary or translation used as evidence. Two online witnesses, not independent manuscripts or critical edition. 588 Satsangdhara display units and 600 Pramāṇa sections (1,188 total) indexed with hashes, names and lexical classes; not 1,188 unique verses. Satsangdhara colophon advertises 585 verses; unrecognised punctuation/digits and Pramāṇa merged or absent verse numbers mean unit counts are not a coverage proof of each unique verse. Raw source labels retained. No year search or changed constants. New character alias candidates include royal suitors and their attendants; review homonyms (Vijaya king versus minister).
+ 
+### 28.2 Marriage election
+[6.3.43–48,76](https://satsangdhara.net/anand/anand-06-03.htm) / [68.43–48,76](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.68): the day after the svayaṃvara Bhūrikīrti requests a lagna-day and muhūrta. Vasiṣṭha with jyotiḥśāstrajñas states muhūrta on/for fifth day (pañcame'hani; no exact reference instant). Lagna-patrikā, gaṇakas explicitly. Kuśa–Campikā and Lava–Sumati separate platforms on the same chosen occasion. 6.2.89, 6.3.32–34 describe youth and younger Lava, not numeric age. 6.4.16–25 / 69.16–25: three days of festivities, fourth day night, one month in Vaṭapurī; no exact tithi counts.
+[6.4.2](https://satsangdhara.net/anand/anand-06-04.htm) / [69.3](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.69): tadeva lagnaṃ sudinaṃ tadeva tārābalaṃ candrabalaṃ tadeva. Benediction says auspiciousness is remembrance of Sītāpati; names technical categories but does not calculate stellar distance or lunar strength. No quantified natal relation.
+
+### 28.3 Twelve marriage schedule
+[6.6.39–48](https://satsangdhara.net/anand/anand-06-06.htm) / [71.39–48](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.71) election; [6.7.25–32](https://satsangdhara.net/anand/anand-06-07.htm) / [72.25–32](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.72) actual ritual order. Key: varṣamadhye; pakṣāntareṇa vaiśākhe; lagnaviniścayam. 
+| Month | Person(s) | Pakṣa | Count |
+|---|---|---|---:|
+| Vaiśākha (Mādhava) | Lava | śukla | 1 |
+| Vaiśākha | Aṅgada | kṛṣṇa | 1 |
+| Jyeṣṭha | Citraketu, Puṣkara | śukla then kṛṣṇa (ordered mapping) | 2 |
+| Mārgaśīrṣa | Takṣa, Subāhu | separate halves, assignment unknown | 2 |
+| Māgha | Yūpaketu, Aṅgada, Citraketu | unknown | 3 |
+| Phālguna | Puṣkara, Takṣa, Subāhu | unknown | 3 |
+Same year planning stated. All precise tithi, nakṣatra, planet directions and sign assignments unknown. Mārgaśīrṣa order is not expressly bright/dark; do not extend inference. 
+**Month-convention tension:** under uninterrupted regular month labels and strict chronological narrative, the first four weddings allow all 15^4=50,625 discrete tithi-label combinations for Amānta (bright-first) and 0 for Pūrṇimānta (dark-first). With frozen rates T=62/61, D=603/610, mean 15-tithi start-to-start 915/62 days, not actual event separation. The Pūrṇimānta result is conditional on no intercalary repeated labels and temporal order; the text offers no explicit Amānta rule. Earlier §21.4/Manohara 118.6 explicit pūrṇimānta in ritual context and §26 ritual interval support remain valid, creating source-local tension, not permission to alter constants or transfer to births. Need manuscript check and evidence of narrative/calendar conventions. No physical positions derive from these month labels.
+
+### 28.4 Sixteen annual festival-day anchors
+6.4.39–47 / 69.39–47: śrāvaṇasya kūhūḥ (new moon), Bhādra śukla caturthī, Vijayā Daśamī, four Dīpāvalī days, Mārgaśīrṣa Pañcamī and bright Ṣaṣṭhī (first phase not explicitly specified), Makara Saṃkrānti, Ratha Saptamī, Hutāśanī, Caitra bright Pratipad, Akṣayyā Tṛtīyā, Jyeṣṭha Paurṇimā, Śrāvaṇa bright Pañcamī. Count 16. No exact month/tithi inferred for festivals where the verse merely names them. Makara ingress and lunar dates coexist; no date relation precise enough to solve stellar calibration or identify a specific Siddhānta.
+
+### 28.5 Family register and other timing
+6.1.10 / 66.10 Bhūrikīrti's granddaughters Campikā and Sumati. 6.6.14–17 / 71.14–17 and 6.7.1–5,17 / 72.1–5,17: seven Nāga and five Gandharva brides; allocation (names retain variants):
+| Child | Spouses |
+|---|---|
+| Kuśa | Campikā; future Kumudvatī |
+| Lava | Sumati; Kañjānanā (allocation), Kañjanayanā (ceremony) |
+| Aṅgada | Kañjākṣī/Kañjanetrā; Candrikā |
+| Citraketu | Kañjāṅghrī; Candravadanā/Candrāsyā |
+| Puṣkara | Kalāvatī; Cañcalā |
+| Takṣa | Kālikā; Capalā |
+| Subāhu | Kamalā; Calā/Acalā |
+| Yūpaketu | Mālatī; Madanasundarī |
+
+6.8.40,51,56 / 74.40,51,56 sixth day travel, 6.9.7 / 75.7 wedding chosen muhūrta unnamed. 6.7.41–43 / 72.41–43 Sumitrā at Lakṣmaṇa house; Kaikeyī stays one month each with Bharata and Śatrughna; Kauśalyā at Rāma's home; residence not maternity statement.
+6.4.49–57, 6.6.5–12 / 69.49–57, 71.5–12: Kuśa marries Kumudvatī after Rāma's Vaikuṇṭha departure (prediction context); Atithi future heir. 6.9.14–19 / 75.14–19: nine daughters from Campikā, eight future sons and one future daughter Campakamālinī from Kumudvatī, eldest son Atithi. Fourteen other wives each eight sons and one daughter: arithmetic 112 sons, 14 daughters; adding future Kuśa children gives 120 sons, 24 daughters. Before future children daughters =23, consistent with trayoviṃśat; aggregate male counts dvādaśaśatam / viṃśacchatam require textual/numerical adjudication, not silently normalized. Individual birth entries for Atithi and Campakamālinī with all sky fields unknown. Rāma and Sītā see further generations per 6.6.12, no numeric year interval.
+
+### 28.6 Chart and Jyotiṣa impact
+Independent Vālmīki received, Vālmīki CE main, Adhyātma and Ānanda natal charts frozen unchanged. No new member of five uccas, angles, named natal lagna or quantifiable marriage age. Ānanda local wedding evidence: lagnapatrikā, muhurta, tārābala, candrabala, solar ingress, lunar phases and gaṇakas; does not name computational siddhānta, weights, or formula. Janma Guru/Śukra strength remains distinct. Added event chart and 10 event facts (101 total), two future individual birth entries (50 total), 36 character aliases, 1,188 source units. Remaining: Manohara 459 missing preview units and manuscript validation of month-convention conflict; seek Sanskrit horā/muhūrta texts explicitly defining tārābala/candrabala and compare structural features without adopting constants.
