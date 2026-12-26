@@ -1,0 +1,58 @@
+reference	kanda	kind	candidate_flags
+7.1.36	7	group_fallback	
+7.1.37	7	group_fallback	
+7.1.38	7	group_fallback	
+7.1.39	7	group_fallback	
+7.1.40	7	group_fallback	
+7.1.41	7	group_fallback	genealogy
+7.5.42	7	group_fallback	conception_birth
+7.5.43	7	group_fallback	genealogy
+7.5.44	7	group_fallback	conception_birth;age_elapsed
+7.5.45	7	group_fallback	genealogy
+7.5.46	7	group_fallback	genealogy
+7.8.24	7	group_fallback	
+7.8.25	7	group_fallback	
+7.8.26	7	group_fallback	
+7.8.27	7	group_fallback	
+7.8.28	7	group_fallback	
+7.8.29	7	group_fallback	conception_birth;genealogy
+7.17.24	7	group_fallback	
+7.17.25	7	group_fallback	
+7.17.26	7	group_fallback	
+7.17.27	7	group_fallback	genealogy
+7.17.28	7	group_fallback	genealogy
+7.17.29	7	group_fallback	
+7.17.30	7	group_fallback	age_elapsed
+7.17.31	7	group_fallback	genealogy
+7.17.32	7	group_fallback	genealogy
+7.17.33	7	group_fallback	
+7.17.34	7	group_fallback	conception_birth;genealogy;age_elapsed
+7.17.35	7	group_fallback	conception_birth;sky_calendar
+7.17.36	7	group_fallback	
+7.17.37	7	group_fallback	conception_birth;genealogy;age_elapsed
+7.17.38	7	group_fallback	
+7.17.39	7	group_fallback	age_elapsed
+7.17.40	7	group_fallback	conception_birth;genealogy
+7.17.41	7	group_fallback	
+7.17.42	7	group_fallback	
+7.17.43	7	group_fallback	age_elapsed;yuga
+7.51.5	7	group_fallback	
+7.51.6	7	group_fallback	
+7.51.7	7	group_fallback	
+7.51.8	7	group_fallback	genealogy;sky_calendar
+7.51.9	7	group_fallback	genealogy
+7.51.10	7	group_fallback	genealogy
+7.51.11	7	group_fallback	
+7.51.19	7	group_fallback	conception_birth;genealogy
+7.51.20	7	group_fallback	
+7.51.21	7	group_fallback	
+7.51.22	7	group_fallback	age_elapsed
+7.51.23	7	group_fallback	genealogy
+7.51.24	7	group_fallback	genealogy;age_elapsed
+7.51.25	7	group_fallback	genealogy
+7.51.26	7	group_fallback	genealogy;age_elapsed
+7.51.27	7	group_fallback	
+7.51.28	7	group_fallback	
+7.51.29	7	group_fallback	
+7.51.30	7	group_fallback	conception_birth
+7.51.31	7	group_fallback	conception_birth
