@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.12 • 26 December 2026  
+**Version:** 1.13 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -1670,3 +1670,106 @@ The complete South Indian-style categorical charts, including separate CE main t
 
 **Next gate:** supply authenticated source-local angular inputs or a user-defined, explicitly labeled scenario profile (candidate sets, star directions, numerical relations). Physical temporal back-propagation requires independently justified rates and elapsed intervals; absent those, chronology is qualitative. No year search or constant changes. The manuscript authentication of Manohara 9.97 and 118.6 remains open (§21). Until new evidence arrives, these charts do not gain additional physical graha placements.
 
+
+## 23. Ādikāṇḍa astronomical method fingerprint — independent mūla-only audit
+
+**Version 1.13 • 26 December 2026.** Ādikāṇḍa is interpreted as Bālakāṇḍa for Vālmīki and Adhyātma; for Ānanda the opening Sārakāṇḍa is examined and existing Manohara natal loci retained as separate provenance. No commentary, birth year, ephemeris, numerical stellar grid, new rates or new exaltation map. This is a targeted audit of the existing lexical concordance (§18) against Sanskrit electronic root texts, not an exhaustive new manuscript collation. The indexed opening units were 465 CE, 655 received, 147 Adhyātma and 922 Sāra; some units are grouped/segmented rather than exactly one verse. A new manual review of targeted clauses supplements the lexical search. The question is which **method** can be demonstrated, not a date or textual dependency.
+
+### 23.1 Vālmīki: seasonal calendar, nakṣatra election and distinct Horā vocabulary
+
+Root source: [GRETIL critical-edition Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm); received natal witness as in §§12–18. CE references are GRETIL's normalized verse labels.
+
+| ID | CE passage / received parallel | Sanskrit diagnostic | Result / limit |
+|---|---|---|---|
+| JY-V01 | 1.11.1; 1.12.1 | vasante samanuprāpte; punaḥ prāpte vasante tu pūrṇaḥ saṃvatsaro 'bhavat | Spring to spring is treated as a completed year; no specified year length, first month or epoch. |
+| JY-V02 | 1.12.33 | śubhe divasa nakṣatre | Election of ritual day and nakṣatra; no numeric rule or star named. |
+| JY-V03 | 1.13.33–35 | jyotiṣṭoma; abhijit; kalpasūtreṇa | Jyotiṣṭoma and Abhijit here designate sacrificial rites, not astronomy or the Abhijit star. Kalpasūtra indicates ritual prescription, not an astronomical kalpa/epoch. |
+| JY-V04 | 1.70.23–24 (REC 1.71.23–24) | godānaṃ kārayasva; pitṛkāryaṃ; maghā hy adya; tṛtīye divase; phalgunyām uttare | Today Maghā; cow donation and ancestor rite; marriage on the third day under Uttara Phalgunī. Direct ritual-calendar fingerprint. |
+| JY-V05 | 1.71.11–12 (REC 1.72.12–13) | ekāhnā; bhago yatra prajāpatiḥ | Four marriages one day, Phalgunī praised, Bhaga as deity. Compare Vedic devatā lists below. |
+| JY-V06 | 1.72.8 (REC 1.73.9) | yukte muhūrte vijaye | Auspicious/victorious muhūrta, possibly named Vijaya. No ordinal, duration, or numeric conversion attested. |
+| JY-V07 | 1.33.14–17 | nakṣatratārāgahanaṃ; uttiṣṭhati ... śaśī | Night narrative with rising Moon and numerous stars; no exact clock or phase. |
+| JY-V08 | 1.59.20–22,27–30 | southern Saptarṣi/nakṣatra creation; vaiśvānarapathād bahiḥ | Triśaṅku narrative cosmography; spatial vocabulary, not measured ecliptic or celestial coordinate. |
+| JY-V09 | REC 1.18.8–10 and sibling birth verses; absent CE main | svoccasaṃstheṣu pañcasu graheṣu; karkaṭe lagne; Mīna lagna in sibling account | Natal Horā-type signs, rising sign and dignity count; no list of five, degree table or exact school. CE chart not reconstructed from REC. |
+
+**Strongest parallel: rules for the wedding.** Janaka's sequence in CE 1.70.23–24 explicitly identifies Maghā today and Uttara Phalgunī on the third day. The next chapter confirms four marriages on one day and Bhaga as deity. The following original Sanskrit comparators share this specific ritual association:
+
+- [Atharvaveda Śaunaka 14.1.13](https://indike.org/pramana/in.veda.samhita.atharva*saunaka.14.1.13): maghāsu hanyante gāvaḥ phalgunīṣu vy uhyate. Cow action in Maghā, marriage in Phalgunī. The exact cow action differs from Janaka's godāna; the nakṣatra allocation aligns.
+- [Ṛgveda 10.85.13](https://dhee.apratiratha.in/scriptures/rigveda/excerpts/10.85.13): aghāsu hanyante gāvo 'rjunyoḥ pary uhyate. Retain its native Aghā/Arjunī names; wedding parallel to AV, not an independently proven stellar coordinate.
+- [Āpastamba Gṛhyasūtra 1.3.1–2](https://indike.org/pramana/in.vedanga.kalpa.grhya.krsnayajur.apastamba.1.3): maghābhir gāvo gṛhyante; phalgunībhyāṃ vyūhyate. Same cow/wedding category pairing. This is a specific match to Vedic/Gṛhya nakṣatra election; it does NOT establish exclusive allegiance to Āpastamba.
+
+Relative event chart (not natal): ordinal day 1 Maghā (explicit) → intermediate Pūrva Phalgunī (comparative order only, not attested as a day-2 observation) → ordinal day 3 Uttara Phalgunī (explicit planned election). No precise elapsed 48 h, lunar speed, pāda, or longitude follows. No cross-event equality of graha positions.
+
+**Devatā-order test.** [Taittirīya Saṃhitā 4.4.10.1](https://hreem.cc/library/TS/4) has Punarvasu–Aditi, Tiṣya–Bṛhaspati, Āśreṣā–serpents, Maghā–Pitṛs, then the two Phalgunī entries with Aryaman first and Bhaga second. [Ṛgvedāṅga Jyotiṣa of Lagadha, GRETIL vv. 25–28](https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm) has the four former deities in the same succession, but then lists bhagaś caivāryamāpi ca (Bhaga before Aryaman). Treat this as a **list-order discrepancy** needing recension collation, not a definitive reassignment of both stars. Vālmīki's explicit Bhaga/Uttara Phalgunī wedding sequence is compatible with the TS order; this is stronger than matching generic tithi terminology. It is not a unique author signature.
+
+**Lagadha identification test.** Ārca VJ vv. 1–7 explicitly names the five-year yuga, Lagadha, yajña-calendar purpose, solar/lunar northern entry at Śraviṣṭhā and Māgha/Śrāvaṇa markers; later verses give arithmetic. None of those distinctive anchors is jointly stated in the inspected Bālakāṇḍa passages. The received five elevated grahas are not the five-year yuga. VJ v.4 rāśi refers to a quantity of parvans, not a zodiacal sign in that context. Shared nakṣatra ritual rules support a common calendar tradition, but do not identify the mean rates of Lagadha. The received natal terminology resembles Horā texts, e.g. [Bṛhajjātaka 1.13 Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhajjAtaka.htm), which explicitly enumerates exaltation signs and degrees; Bāla does not. No Horā table imported. No inference about when a reading entered a text.
+
+### 23.2 Adhyātma: separate calendar and natal Horā
+
+Source: [Bālakāṇḍa mūla](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html).
+
+| ID | Locus | Signal | Interpretation |
+|---|---|---|---|
+| JY-D01 | 1.3.13–15 | Madhu, sita, Navamī, Punarvasu, solar Meṣa, five uccas | Explicit calendrical/natal Horā combination; Karkaṭa remains suggested lagna, not explicit lagna noun. |
+| JY-D02 | 1.6.45 | śubhe dine lagne sumuhūrte | Marriage election employs auspicious day, lagna and muhūrta; no named wedding day/nakṣatra or numeric algorithm. |
+
+Madhu is also a native seasonal name in the Vedic list of Madhu and Mādhava as spring months (TS fourth kāṇḍa, season list; linked above). That is a seasonal vocabulary parallel, not an independently sufficient Caitra month-model equivalence or an astronomical system identity. No Vālmīki wedding stars or rules transferred. No Lagadha-specific or Siddhānta-specific constants identified.
+
+### 23.3 Ānanda: explicit electional Jyotiṣa vocabulary
+
+Sources: [Sāra 1](https://satsangdhara.net/anand/anand-01-01.htm), [Sāra 2](https://satsangdhara.net/anand/anand-01-02.htm), [Sāra 3](https://satsangdhara.net/anand/anand-01-03.htm); Manohara manuscript/print loci as §§18,20–21.
+
+| ID | Locus | Signal | Interpretation |
+|---|---|---|---|
+| JY-A01 | Sāra 1.1.34,58 | lagna in wedding context | Electional term; not by itself a specified rising zodiac sign. |
+| JY-A02 | Sāra 1.2.4–7 | Caitra, Navamī, madhage ravau | Natal calendar; no named graha dignity table in this passage. |
+| JY-A03 | Sāra 1.3.255–57 | solar eclipse and ritual scheduling | Contextual eclipse/ritual calendar, not a birth observation. |
+| JY-A04 | Sāra 1.3.287 | kṛtvā jyotirvidā lagna-divasasya viniścayam | Actual election by an expert in Jyotiṣa (day and lagna). |
+| JY-A05 | Sāra 1.3.317 | tārābalaṃ caṃdrabalaṃ tad eva | Wedding benediction explicitly names both star-strength and lunar-strength. Digital text has typo चम्द्रबलं; read intended term provisionally, retain raw reading. |
+| JY-A06 | Manohara 9.96–98; 12.4–5 | Meṣa, Karkaṭaka, Punarvasu, prākpakṣa/sita, madhyāhna, dignity count | Natal Horā vocabulary, separate passage provenance; inherited unresolved Gurugaurāṃśvoḥ reading. |
+
+The complete JY-A05 stanza mentions auspicious lagna/day, tārābala/candrabala, vidyābala/daivabala and remembrance of Kāśīpati; it is a blessing, NOT a numerical recipe. The text nevertheless shows familiarity with the named election criteria. Comparative Sanskrit root only: [Nārada Saṃhitā, printed p.104, atha tārāḥ v.3](https://sa.wikisource.org/wiki/पृष्ठम्:नारदसंहिता.pdf/१११) lists janma/sampad/vipat/kṣema/pratyari/sādhaka/vadha/mitra/paramamitra cyclically from the birth star. The digitization is OCR; the Sanskrit labels are visible, but no equation or particular calculation is assigned to Ānanda from a Hindi gloss. No wedding nakṣatra is specified here, so neither tārābala nor candrabala can be calculated, much less propagated to a natal graha. No unique muhūrta treatise identified. Other kings' discussion of kumuhūrta/sumuhūrta (Sāra 1.3.165–67) is electional belief, not a physical time measurement.
+
+### 23.4 System-identification verdict and next evidence gate
+
+| System/family | Vālmīki CE | Vālmīki received | Adhyātma | Ānanda |
+|---|---|---|---|---|
+| Vedic/Gṛhya nakṣatra ritual timing | Direct specific match | Direct specific match | General election vocabulary only | General election vocabulary only |
+| Lagadha's exact 5-year algorithm | Not identified | Not identified | Not identified | Not identified |
+| Natal Horā sign/lagna/dignity | No birth chart in main CE | Direct family marker | Direct family marker | Direct family marker, Manohara |
+| Named tārābala/candrabala | Not found in inspected loci | Not found in inspected loci | Not found in inspected loci | Direct family marker, Sāra |
+| Particular siddhānta, revolution constants, obliquity, yogatārā coordinates | Undetermined | Undetermined | Undetermined | Undetermined |
+
+No claim of chronological layering, unique source dependence or astronomical historicity follows merely from vocabulary. Next highest-yield task is a **source-local event calendar concordance** of Bāla and subsequent passages: record each tithi/pakṣa, nakṣatra/devatā, sunrise/sunset, named muhūrta, explicit elapsed days, eclipse and season. Compare the internal sequences to the original Vedic nakṣatra lists and each VJ recension independently, and extract distinctive ratios/anchors only if a source supplies enough measured constraints. Compare the Horā terminology separately with earlier source-local exaltation tables. Treat all numeric system profiles as uninstantiated until independent authentication. A three-layer engine may use qualitative event ordering only; no additional natal ray or graha placement is justified this run.
+
+### 23.5 Frozen independent birth charts after this finding
+
+Delta: **no new natal field, no graha identity, no angular coordinate**. The wedding findings are stored at the wedding event, not at birth. Retain the following independent birth snapshots.
+
+| Vālmīki received | Value |
+|---|---|
+| Month; tithi; pakṣa | Caitra; Navamī; unknown |
+| Birth star; lagna | Aditi-devatā (Punarvasu identification); Karkaṭa |
+| Sun; Moon/Guru | Sun unknown; rising association, signs unknown |
+| Five own-ucca | 5; identities 0/5 |
+| Other grahas, degrees, latitudes, time | Unknown |
+
+**Vālmīki CE main:** no natal horoscope passage; all physical natal fields unknown. Do not transfer received values.
+
+| Adhyātma | Value |
+|---|---|
+| Month; tithi; pakṣa | Madhu; Navamī; sita |
+| Birth star; lagna | Punarvasu; Karkaṭa suggested |
+| Sun; Moon/Guru | Meṣa; both unknown |
+| Five ucca | 5; identities 0/5 |
+| Other grahas, degrees, latitudes, time | Unknown |
+
+| Ānanda (same-work reconciliation only, §20) | Value |
+|---|---|
+| Month; tithi; pakṣa | Caitra; Navamī; sita / prākpakṣa (native terms) |
+| Birth star; lagna | Punarvasu; Karkaṭaka |
+| Sun; time | Meṣa; madhyāhna |
+| Moon/Guru | Candidate rising pair; signs unknown, manuscript reading unresolved |
+| Five own-ucca | 5; identities 0/5 |
+| Other grahas, degrees, latitudes | Unknown |
+
+No code or generated chart numerical data changed; §22 engine and chart files remain valid. This entry is a methodological advance, not a birth-chart solution.
