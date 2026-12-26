@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.15 • 26 December 2026  
+**Version:** 1.16 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -1967,3 +1967,58 @@ For a hypothetical two-intercalary-months-per-five-year cycle with 12 or 13 mont
 - Continue source-local search for precise brother natal intervals, independent elapsed gestations, departure/return nakṣatras, numbered intercalations and names of individual elevated grahas. Resolve original printed glyphs/manuscripts before stronger claims.
 - Frozen character tracking: index every verse read with witness, native verse ID, character aliases and event type; preserve all linked individuals, including non-natal events, chronology, genealogies, astronomy, pregnancy, similes/exclusions. Add separate person records as evidence appears, never pretend unknown natal data are known. Do not transfer facts across Rāmāyaṇas. Refresh chart after substantive updates.
 - Reproducible exact arithmetic: `data/verse-register/family_clock.py`, `family_clock_results.json`; register A20–A25 and individual_birth_register.tsv. Archive digital witness is not manuscript authentication.
+
+## 26. Ānanda Manohara — individual brother Kavacas and ritual calendar convention (v1.16)
+
+**26 December 2026.** Original Sanskrit only, no commentary, new dates, ephemeris or rate fitting. Vālmīki CE/received, Adhyātma and Ānanda remain independent. In this pass the available digitized Manohara and adjacent ritual/summary material was indexed and targeted birth/calendar terms adjudicated. No separate brother natal tithi, nakṣatra, lagna or exaltation membership authenticated.
+
+### 26.1 Source-local scope and numbering
+
+Pramāṇa [root index](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda) exposes flattened chapter paths. Downloaded 110–131; extracted 2,336 visible numbered/auxiliary sections, plus seven direct single-passage aggregate checks = 2,343 indexed source units (not unique Sanskrit ślokas). Five parent-page previews truncate at 200; their advertised counts exceed visible sections by 459 collectively (110:48, 111:106, 112:172, 114:40, 121:93). Separate aggregate checks are not counted as completing the tails. 1,804 lexical candidates, 538 no-match units, one explicitly flagged possible non-Sanskrit OCR unit. Other title/colophon units may also contain non-Sanskrit material; no comprehensive language or semantic adjudication implied. Character matches are lexical and may be homonyms. Exposed sections 129–131 are adjacent summary fragments, not asserted as independent full Manohara chapters. No full-text redistribution; source locators and normalized hashes preserved in the reusable index.
+
+Source numbering caution: [114 Navamīkathā](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.114) is within flattened block, but direct 114.241 ends with rājyakāṃḍe ... ṣaṣṭhaḥ sargaḥ, so do not force a Manohara assignment. [121](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.121) heading 121.p1 reads ekādaśaḥ sargaḥ; direct [121.295](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.121.295) aggregate explicitly ends manoharakāṃḍe ... ekādaśaḥ sargaḥ. Thus birth verses 121.4–5 have a native Pramāṇa sarga-11 label, whereas prior printed-page audit (§20) reported 12.4–5. Preserve both source-specific locators; do not silently change printed witness numbering or construe them as distinct manifestations. 127.p1 says pañcadaśaḥ sargaḥ and 128.65.p1 explicitly Manohara 16. Further print heading verification remains a work item.
+
+### 26.2 Independent genealogy within Ānanda
+
+[Pramāṇa 127](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.127), independently accessible Sanskrit [Lakṣmaṇa Kavaca](https://sanskritdocuments.org/doc_raama/laxmanakavachaAnanda.html), [Bharata Kavaca](https://sanskritdocuments.org/doc_raama/bharatakavachaAnanda.html), [Śatrughna Kavaca](https://sanskritdocuments.org/doc_raama/shatrughnakavachaAnanda.html) (not presumed independent manuscripts).
+
+| Character | Sanskrit short keys (native Pramāṇa) | Adjudication |
+|---|---|---|
+| Rāma | kausalyāsutarāma (127.117) | Kauśalyā's son, mantra; no natal time |
+| Lakṣmaṇa | sumitrānaṃdana; rāmānuja (127.2,8) | Sumitrā son, younger than Rāma |
+| Bharata | kaikeyītanayaṃ; rāmānuja (127.27–28) | Kaikeyī son, younger than Rāma |
+| Śatrughna | kaikeyīnandanaḥ; bharatānujaḥ (127.64–65) | Kaikeyī son, younger than Bharata |
+| Śatrughna | daśarathātmajaḥ; śrutakīrtipatiḥ (127.62,67) | Daśaratha son, Śrutakīrti spouse |
+| Śatrughna | lakṣmaṇāṃśajaḥ (127.66) | Theological aṃśa identification, not biological paternity |
+
+Sāra 2.6–10 and Kavacas thus agree regarding mothers and add explicit seniority Bharata > Śatrughna. Both Lakṣmaṇa and Bharata are Rāma's younger brothers, but this does not specify Bharata vs Lakṣmaṇa's order from the Kavacas, nor number of hours between twin births. The conch, Śeṣa, Sudarśana and directional-protection formulae are theological/ritual identities, not graha placements. Do not transfer Ānanda parentage to Vālmīki or Adhyātma. No separate natal dates found in the inspected brother Kavacas; [128.1–3,65](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.128) Hanumat flag observance concerns hearing the epic, not a third Hanumān birth account. 121.293 Rāmadāsa narrates his birth as a result of Caitra bathing; antecedent needs fuller narrative review and no natal month/tithi is inferred.
+
+### 26.3 Calendar convention tested internally
+
+[Pramāṇa 118.3–6](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118):
+- 3–4: Māgha bright Pañcamī to Vaiśākha dark Pañcamī, sārdhamāsadvayam (two and a half months).
+- 5: Māgha dark Caturthī to Madhu bright Navamī, ekāśīti dināni (81 days) fruit diet.
+- 6: paurṇimāṃtāḥ smṛtāścātra māsāḥ sarvatra bho dvija (months here are full-moon-ending). This explicit textual marker was already noted in earlier ledger; the following simultaneous interval test is new.
+
+Assume uninterrupted regular named lunar months in the ritual sequence, no intervening Adhimāsa, equal tithi index for like phase boundaries. Compare conventions (dark first in Pūrṇimānta, bright first in Amānta).
+
+| Interval | Pūrṇimānta | Amānta | Root statement |
+|---|---:|---:|---|
+| Māgha bright 5 → Vaiśākha dark 5 | 75 tithi steps = 2.5 months | 105 = 3.5 months | 2.5 months |
+| Māgha dark 4 → Caitra bright 9 | 80 tithi steps, 81 inclusive labels | 50 steps, 51 inclusive labels | 81 dināni |
+
+This independently corroborates the explicit Pūrṇimānta naming convention as a phase-label structure. It does NOT establish literal 81 uniform civil days. Under fixed T=62/61, equal intra-tithi phase for 80 steps gives 2440/31=78.709677 civil days, admissible open interval (4819/62,4941/62) ≈ (77.725806,79.693548) for arbitrary intra-tithi phases. 81 sunrise samples inclusive at a fixed daily instant imply 80 elapsed days, not compatible with these bounds. But 81 civil-date labels with independent start/end clock times can overlap the range; inclusive tithi enumeration also directly matches. Thus preserve dināni and its ambiguity, not a forced tithi/civil equivalence. Amānta 50 steps cannot approach 81 without a separate intercalation assumption; the 75-step/2.5-month comparison and explicit wording still favor Pūrṇimānta here. This is a textual calendar convention test, no identification of an astronomical school or ancient epoch.
+
+[120.101–107](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.120) identifies Caitra bright Navamī as Rāma's birth occasion and saṃvatsarapratipadi flag observance; 118.54–56 describes Caitra bright Pratipad and vatsarādau. Annual ritual start on bright Pratipad is distinct from Pūrṇimānta named-month start at dark Pratipad. Do not mistake the two. Same Māgha bright Pañcamī appears in the exile narrative (§25); calendar vocabulary corroboration only, not proof that the ritual cycle was instituted on the historical exile date. No change to the 173/174-lunation ambiguity.
+
+### 26.4 Festivals versus natal weekday
+
+- [114.1–3](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.114): Caitra, bright fortnight, Navamī, bhānuvāsara (Sunday) and Punarvasu described as dear to Rāma. This is a preference series, not an explicit Sunday birth. 
+- 118.93–96: Punarvasu/Budha-associated bright Aṣṭamī is a ritual prescription (Budha likely weekday in this context), not an individual birth chart for any brother and not a proved Mercury conjunction. 
+- 118.96–98 is a natal account; 118.99–100 Punarvasu plus midday makes a bright Navamī particularly meritorious; even bare Navamī is observed. Distinguish historical birth clause from annual observance criterion. No weekday, Mercury sign, exact birth time, exaltation names newly authenticated.
+
+### 26.5 Register and unresolved targets
+
+Event facts M03–M13 (11 new rows, total 78); individual birth register five added source-local rows (40 total, not distinct persons); speaker and story character aliases expanded. `data/verse-register/ananda-manohara.tsv`, `ananda-manohara-coverage.json`, `build_manohara_index.py`, `calendar_convention.py`, `calendar_convention_results.txt` record reproducible work. Chart updates preserve unknowns. New exact birth-order constraint is genealogical, not a celestial angle: Rāma precedes Lakṣmaṇa and Bharata; Bharata precedes Śatrughna; no relative time or ordering between Lakṣmaṇa and Bharata inferred from these Kavacas. Ānanda Hanumān A and B independent and previous conditional same-lunation slots stay unchanged. No new Rāma chart coordinates in any work.
+
+Next gate: finish the truncated 459 parent-page units from a complete Sanskrit edition, check print page number for 121.4–5, and search birth/conception/gestation narratives in other Ānanda kāṇḍas (particularly Janmakāṇḍa). Do not assign a brother birth-festival by analogy or from a different Rāmāyaṇa.
