@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.8 • 26 December 2026  
+**Version:** 1.9 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
@@ -1300,3 +1300,98 @@ All 305 numbered Sanskrit verses in 5.116 have been screened, including birth 36
 - The received Vālmīki dataset contains fallback/group records and label variants. GRETIL CE apparatus and all regional manuscript variants not screened. Adhyātma duplicate labels need alternate-edition collation.
 - Original Sanskrit-only semantic review of every lexical hit is not claimed. High-specificity ucca/graha and natal/lagna candidates were checked; broad reference index facilitates subsequent per-verse adjudication of context.
 - Seek an express source-local rule mapping individual planets to ucca or an unequivocal named membership list, but avoid borrowing a separate work's chart even where it resembles another. No absolute birth chronology.
+
+## 19. Vālmīki Bāla–Araṇya–Uttara: independent character chronology and sky-event concordance (v1.9)
+
+**Scope lock:** Sanskrit root text only; no commentary, birth year, astronomical engine, epoch fitting, change of constants or assumed exaltation scheme. CE = GRETIL electronic critical-edition root; REC = secondary received Sanskrit dataset, with specifically checked lacunae corroborated by independent received-root editions. CE labels normalized from R_k.s.v. This pass is Vālmīki only, not Adhyātma or Ānanda by proxy; earlier BC01–BC06 charts remain independent.
+
+### 19.1 Coverage
+
+| Kāṇḍa | CE records | CE flagged | REC records | REC flagged |
+|---|---:|---:|---:|---:|
+| Bāla | 1941 | 783 | 2217 | 993 |
+| Araṇya | 2060 | 638 | 2439 | 755 |
+| Uttara | 2690 | 915 | 3463 | 1486 |
+| Total | 6691 | 2336 | 8119 | 3234 |
+
+57 further received grouped fallback records, 29 flagged, separately counted. Total indexed 14,867 records/groups, 5,599 flagged. Categories: conception/birth, genealogy, age/elapsed, sky/calendar, yuga. Each numbered record has a row, including no-match rows; flags overlap. This is a reproducible verse-level lexical screen, not a claim of exhaustive manual semantic adjudication. Sandhi, implicit references, textual truncation and false positive similes remain possible. Companion data/character-chronology/character-register.tsv contains 124 manually selected evidence rows (including independent witness rows and some shared event rows); source indexes and manifest preserve the lexical candidates for future review.
+
+Sources: [GRETIL CE Sanskrit XML](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml); [received dataset Sanskrit](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas); [Gorakhpur received root Araṇya 47](https://vishvasa.github.io/rAmAyaNam/vAlmIkIyam/goraxapura-pAThaH/hindy-anuvAdaH/3_araNyakANDam/04-sItApaharaNam/047_rAvaNena_svaishvaryakathanam/); [received 3.47.10 full Sanskrit](https://srivalmikiramayana.com/en/?pid=8728). Only Sanskrit root panels used, not translations or commentarial glosses. Edited electronic texts are not autographs; manuscript authentication is not claimed.
+
+### 19.2 Bālakāṇḍa — conception, births and wedding sequence
+
+CE 1.12.1 *punaḥ prāpte vasante tu pūrṇaḥ saṃvatsaro 'bhavat* — spring returned, year fulfilled. 1.13.1 horse returned at the completed year; do not automatically add these two year mentions, which may overlap. CE 1.15.17–28 progeny-producing pāyasa distributed: half Kauśalyā, quarter Sumitrā, one eighth Kaikeyī, remaining eighth Sumitrā. Not exact conception instant. REC 1.18.8 adds six seasons passed and twelfth month after sacrifice, not a measured individual gestation.
+
+| Character | CE evidence | Received evidence / limits |
+|---|---|---|
+| Rāma | 1.17.6,11,13, Kauśalyā's son, eldest; naming after eleven days | 1.18.8–10 Caitra Navamī, Aditi nakṣatra, five unnamed own-ucca, Karkaṭa lagna, Guru rising with Moon. CE 1.17.10 *rucyā proṣṭhapadopamāḥ* is simile for all four, not natal nakṣatra. |
+| Bharata | 1.17.8 Kaikeyī's son | 1.18.12–15 Puṣya, Mīna lagna; no exact tithi |
+| Lakṣmaṇa | 1.17.9,12 Sumitrā's son | 1.18.15 serpent-associated nakṣatra (Āśleṣā), Karkaṭa, Sun rising/risen; full verse corroborated in §18; source dataset truncation |
+| Śatrughna | 1.17.9,12 Sumitrā's son | same shared verse; no exact birth separation or individual tithi |
+| Daśaratha | 1.19.10 *ṣaṣṭir varṣasahasrāṇi jātasya mama* = 60,000 years since birth | 1.20.10 same reported age; epic duration without physical calibration |
+| Rāma at Viśvāmitra request | 1.19.2 *ūnaṣoḍaśavarṣaḥ* = under 16 | 1.20.2 same; no precise marriage age |
+| Sītā | 1.65.14–15 *lāṅgalād utthitā … ayonijā* = emerged from furrow, Janaka's daughter | 1.66.13–14 same; no biological mother, natal sky or explicit age of emergence |
+| Urmilā | 1.71.3, 1.72.18 Lakṣmaṇa's wife | no natal sky in passage |
+| Māṇḍavī | 1.71.5–10, 1.72.19 Kuśadhvaja's daughter, Bharata's wife | no natal sky |
+| Śrutakīrti | 1.71.5–10, 1.72.20 Kuśadhvaja's daughter, Śatrughna's wife | no natal sky |
+
+CE 1.70.24 / REC 1.71.24 *maghā hy adya … tṛtīye divase … phalgunyām uttare* — Maghā on instruction day, Uttara Phalgunī scheduled for third day; CE 1.71.11 all four couples marry on one day, REC 1.72.13 repeats Uttara Phalgunī. Event anchor only, not their natal nakṣatras.
+
+**Genealogy:** CE 1.69.17–30 Vasiṣṭha's Ikṣvāku line: Brahmā → Marīci → Kaśyapa → Vivasvat → Vaivasvata Manu → Ikṣvāku → Vikukṣi → Bāṇa → Anaraṇya → Pṛthu → Triśaṅku → Dhundhumāra → Yuvanāśva → Māndhātṛ → Susaṃdhi → Dhruvasaṃdhi (brother Prasenajit) → Bharata (ancestor) → Asita → Sagara → Asamañja → Aṃśumān → Dilīpa → Bhagīratha → Kakutstha → Raghu → Pravṛddha/Kalmāṣapāda → Śaṅkhaṇa → Sudarśana → Agnivarṇa → Śīghraga → Maru → Praśuśruka → Ambarīṣa → Nahuṣa → Yayāti → Nābhāga → Aja → Daśaratha → Rāma/Lakṣmaṇa. Other two sons established 1.17.8–12. CE 1.69.18 explicitly names Vaivasvata Manu as ancestor; this does not by itself specify the numbered Mahāyuga or named Kalpa at Rāma's birth.
+
+CE 1.70.3–13 Videha: Nimi → Mithi → first Janaka → Udāvasu → Nandivardhana → Suketu → Devarāta → Bṛhadratha → Mahāvīra → Sudhṛti → Dhṛṣṭaketu → Haryaśva → Maru → Pratīndhaka → Kīrtiratha → Devamīḍha → Vibudha → Mahīdhraka → Kīrtirāta → Mahāromā → Svarṇaromā → Hrasvaromā → the speaking Janaka (elder) and Kuśadhvaja (younger). Do not conflate the two Marus, Janaka titles or Sītā's emergence with womb-born genealogy.
+
+**Other individual births:** CE 1.16.19 Vāli (Indra), Sugrīva (Sun); REC 1.17.6,9–15 separately Jāmbavān (Brahmā's mouth), Tāra (male vānara, Bṛhaspati, not queen Tārā), Gandhamādana (Kubera), Nala (Viśvakarman), Nīla (Agni), Mainda and Dvivida jointly from Aśvins, Suṣeṇa (Varuṇa), Śarabha (Parjanya), Hanumān (Māruta). These deities are progenitors, not natal planetary coordinates. CE 7.36.35 separately calls Ṛkṣarajā father of Vāli and Sugrīva; keep parentage roles distinct. CE 1.24.5–9 Tāṭakā (Suketu's daughter, Sunda's wife) and Mārīca (their son). 1.31.1,9 ancestor Kuśa and Vaidarbhī produce Kuśāmba, Kuśanābha, Ādhūrtarajasa, Vasu; Kuśanābha and Ghṛtācī have 100 daughters. 1.32.16–18 Cūlin/Somadā and mind-born Brahmadatta; 1.33.1–4 Gādhi through son-seeking sacrifice. 1.34.13–14 Himavat and Menā daughters elder Gaṅgā and younger Umā; 1.36.7–27 Skanda's Agni/Gaṅgā conception and Kṛttikā nursing (not natal Moon position). 1.37.3–22 Sagara and Keśinī → Asamañja; Sagara and Sumati → sixty thousand sons; Asamañja → Aṃśumān. 1.45.1–14 Diti/Kaśyapa, thousand-year ritual condition, ten years remaining; mythic gestational condition, not human rule.
+
+### 19.3 Araṇyakāṇḍa — age variant, no averaging
+
+CE 3.45.4–5 *saṃvatsaraṃ cādhyuṣitā rāghavasya niveśane … tataḥ saṃvatsarād ūrdhvaṃ*: ONE year residence before intended coronation. REC 3.47.4–5 *uṣitvā dvādaśa samā ikṣvākūṇāṃ niveśane … tatas trayodaśe varṣe*: TWELVE years, then thirteenth. CE 3.45.10 and REC 3.47.10 both report *mama bhartā mahātejā vayasā pañcaviṃśakaḥ*, husband age 25. REC alone has **अष्टादश हि वर्षाणि मम जन्मनि गण्यते** (18 years counted since Sītā's birth), independently checked in Gorakhpur root and other complete verse witnesses; secondary dataset drops second half. CE lacks it. Both ages are Sītā's speech retelling intended coronation; exact temporal reference remains unresolved from root alone. If age 25 refers to coronation and marriage follows under-16 request soon thereafter, CE's one-year residence produces tension. Do not use received 12 years to repair CE or infer a definitive marriage age. Sītā's 18 applies to received only; seven-year age difference is conditional on the two age statements referencing the same moment. Lakṣmaṇa/Bharata/Śatrughna not assigned Rāma's age.
+
+CE 3.45.13 fourteen-year exile order (*nava varṣāṇi pañca ca*); 3.10.23–25 ten years at hermitages, not entirety of exile; 3.54.22 Rāvaṇa's twelve-month ultimatum, not actual captivity duration. 3.15.1,8,12,14 Hemanta, southern Sun, longer Puṣya-associated nights, frosted full-Moon light (REC 3.16.12); seasonal context only. 3.22.11–12 / REC 3.23.12 *svarbhānur aparvaṇi* — off-parvan solar seizure and darkness before Khara's battle, not ordinary eclipse identification. 3.64.12–13 *vindo nāma muhūrto* at Sītā's abduction according to Jaṭāyu, not natal or numerical clock timestamp.
+
+**Jaṭāyu** CE 3.13.32–33 / REC 3.14.31–32: Vinatā gives birth to Garuḍa, Aruṇa; Aruṇa → elder Sampāti and Jaṭāyu (also Śyenīputra). CE 3.48.19 / REC 3.50.19 *ṣaṣṭivarṣasahasrāṇi mama jātasya* = 60,000 years since birth, speaker claim only. CE 3.13.10–32 Dakṣa's daughters and Kaśyapa's wives Aditi, Diti, Danu, Tāmrā, Krodhavaśā, Manu, Analā and lineages (including Irāvatī/Airāvata, Surabhi/Rohiṇī/Gandharvī, Surasā/Kadrū, Vinatā). Genealogical Rohiṇī not lunar observation. 3.10.12 Māṇḍakarṇi's 10,000-year tapas is duration, not birth age.
+
+### 19.4 Uttarakāṇḍa — birth, conception and individual family records
+
+**Rāvaṇa family:** CE 7.2.4 / REC 7.2.4 *purā kṛtayuge rāma* sets Pulastya's story in former Kṛta (not numbered Mahāyuga or named Kalpa; not explicit Rāvaṇa birth yuga). CE 7.2.10–28 Pulastya and Tṛṇabindu's unnamed daughter → Viśravas after supernatural conception. 7.3.3–7 (REC 7.3.3) Viśravas and Devavarṇinī, Bhāradvāja's daughter → Vaiśravaṇa (Kubera), elder half-brother. CE 7.9.8–21 Sumāli's daughter Kaikasī approaches Viśravas at *dāruṇāyāṃ tu velāyām* (REC 7.9.21), terrible time, not named tithi, muhūrta or clock hour.
+
+| Character | Root anchor | Finding |
+|---|---|---|
+| Rāvaṇa | CE 7.9.21–25, REC 7.9.30 | First child; sun did not shine, meteors fell, blood rain; not explicitly eclipse |
+| Kumbhakarṇa | CE 7.9.26 | next child, no birth spacing |
+| Śūrpaṇakhā | CE 7.9.27 | next after Kumbhakarṇa |
+| Vibhīṣaṇa | CE 7.9.27 | youngest of Kaikasī |
+| Mandodarī | CE 7.12.16; REC 7.12.18 | Maya and Hemā's daughter; Rāvaṇa's wife |
+| Māyāvī | CE 7.12.12 | elder son of Maya and Hemā |
+| Dundubhi | CE 7.12.12 | younger son of Maya and Hemā |
+| Meghanāda | CE 7.12.26–28; REC 7.12.28–30 | Mandodarī bears Rāvaṇa's son; cloud-like cry gives name, not exact meteorological/natal sky clue |
+
+CE 7.9.24 *prababhau na ca khe sūryo maholkāś cāpatan bhuvi*: Sun did not shine in sky, meteors fell. No Rāhu, tithi, parvan, Sun–Moon angle or nakṣatra; not an authenticated eclipse. CE 7.10.1–12 Kumbhakarṇa 10,000 years tapas, Vibhīṣaṇa 5,000 + 5,000 (second interval follows Sun), Rāvaṇa 10,000 (head-offering intervals; Araṇya 3.30.17 corroboration), durations not ages since birth. CE 7.4.23–31 Sukeśa born of Vidyutkeśa and Sālakaṭaṃkaṭā; Śiva makes him equal to mother's age, Umā grants rākṣasīs immediate conception, birth and maturation (REC 7.4.31). Mythic boon not human calibration or proof that specific later births occurred at conception.
+
+**Hanumān:** CE 7.35.19–21 Keśarī named father, Añjanā his wife bears Vāyu's son. 7.35.22–25 hungry infant sees rising Sun and leaps. 7.35.31 *yam eva divasaṃ hy eṣa … tam eva divasaṃ rāhur jighṛkṣati divākaram*: same day as leap Rāhu intends to seize Sun. 7.35.35 / REC 7.35.35 *adyāhaṃ parvakāle tu jighṛkṣuḥ sūryam āgataḥ*. Solar parvan and eclipsing intention explicit IN INFANCY EPISODE; birth closely precedes in story but same day as birth is not expressly stated. No exact tithi name, nakṣatra, rāśi or observed eclipse geometry. Cannot combine with Rāvaṇa's portent or call Sun exalted from sunrise.
+
+**Sītā's pregnancy and twins:** CE 7.41.17,21–26 Śiśira elapsed; *apatyalābho vaidehi mamāyaṃ samupasthitaḥ* prospect of offspring approaching; desire to visit hermitages. No exact conception date or gestational month. CE 7.58.1–2 *yām eva rātriṃ śatrughna parṇaśālāṃ samāviśat tām eva rātriṃ sītāpi prasūtā dārakadvayam*: same night as Śatrughna entered hut Sītā bore two. At *ardharātrasamaye* the children notify Vālmīki. 7.58.5 Kuśa elder, .6 Lava later, .7 *yamajātakau*, .10 Śatrughna hears midnight news, .11 *vyatītā vārṣikī rātriḥ śrāvaṇī* rainy Śrāvaṇī night. REC 7.66.1–13 agrees (Śrāvaṇī .13); CE 7.87.16 / REC 7.96.18 Vālmīki declares them Rāma's sons.
+
+| Field | Kuśa | Lava |
+|---|---|---|
+| Parents | Rāma and Sītā | Rāma and Sītā |
+| Location | Vālmīki's hermitage | Same |
+| Order | First twin | Second twin |
+| Calendar | Rainy Śrāvaṇī night | Same night |
+| Time | Night, news at midnight | Night, news at midnight |
+| Tithi | Unknown | Unknown |
+| Nakṣatra | Unknown | Unknown |
+| Grahas | None specified | None specified |
+
+Śrāvaṇī as adjective of night need not be a specific full Moon or exact lunar nakṣatra. Midnight notification ≠ exactly midnight birth. CE 7.63.1,7 / REC 7.71.1 Śatrughna returns toward Ayodhyā in twelfth year of absence; chronology relates to twins' earlier birth-night visit but no exact completed age of either twin or secure start point of the interval. CE 7.87.17 Vālmīki self-identifies as Pracetas's tenth son, no age.
+
+**Ilā, Budha, Purūravas:** CE 7.80.4–24 Budha Moon's son, Ilā alternates female/male months, *tataḥ sa navame māsi … janayām āsa … purūravasam* (7.80.23; REC 7.89.23), births Purūravas in ninth month. Independent mythic gestation, Budha/Soma genealogical deities not longitudes.
+
+**Next generations:** CE 7.91.9 Bharata's Takṣa and Puṣkara; REC 7.101.11 Puṣkala spelling. CE 7.92.2 / REC 7.102.2 Lakṣmaṇa's Aṅgada (not Vāli's son) and Candraketu; CE 7.98.9 / REC 7.108.9 Śatrughna's Subāhu (not Bāla demon) and Śatrughātin. No natal sky in these passages. CE 7.90.20 Bharata departs at unnamed auspicious nakṣatra, not birth. CE 7.64.5 unnamed Brahmin child five years old at death. CE 1.1.76 Rāma's predicted 11,000-year reign, not age at coronation.
+
+### 19.5 Audit decisions / remaining questions
+
+- No new member of the five exalted grahas is identified. No borrowing between CE, REC, Adhyātma, Ānanda or Padma natal loci.
+- Pulastya's former Kṛta and Vaivasvata Manu's genealogical place do not demonstrate the numbered 24th Mahāyuga or named current Śveta-Vārāha Kalpa at Rāma's birth. Do not conflate 24th Kalpa and 24th Mahāyuga.
+- Birth constraints vs event constraints: wedding Maghā/Uttara Phalgunī, Hemanta, Vinda at abduction, Hanumān infancy Rāhu and seasonal Śiśira pregnancy context are separate from natal claims. No year or mathematical epoch search.
+- Remaining: manual semantic adjudication of the 5,599 flagged records and broader non-lexical cues, received-root lacunae and critical apparatus/manuscripts, Śrāvaṇī exact sense, age temporal attachment and residence variant, minor-character genealogies and name variants. This is not a complete manual verse-by-verse reading of every Sanskrit recension; independent Adhyātma and Ānanda chronology would require separate work.
