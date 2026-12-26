@@ -50,3 +50,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.20 — obliquity and celestial reference frame
 36 available Sanskrit collections, 63,698 displayed units and 1,649 broad lexical candidates (not unique or manually adjudicated verses). `obliquity_candidates.tsv.gz` retains source locators/hashes, `obliquity_coverage.json` counts per collection, `obliquity_evidence.tsv` holds 33 source-specific reviewed rows O01–O33, and `build_obliquity_evidence.py` merges them idempotently into event_facts.tsv (134 reviewed events overall). Candidate scan is reproducible with `obliquity_scan.py`. Ānanda OCR gaps remain. No numerical obliquity, birth year, new natal fields or adjustments.
+
+### v1.21 — graha/star layer concordance
+38 source collections (63,703 numbered/display units incl. 5 targeted Sanskrit root supplements), 8,199 lexical matches split into eleven compressed TSV parts. 65 reviewed source rows G01–G65 with original Sanskrit and SHA-256, 30 event-specific graphs, 36 semantic links, 199 reviewed event facts total, no natal changes. `outer_layer_geometry.py` conditional equal-sector comparator, not a physical ephemeris; no new constants. No full semantic adjudication or manuscript completion claimed.

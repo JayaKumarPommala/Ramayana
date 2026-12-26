@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.20 • 26 December 2026  
+**Version:** 1.21 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -2237,3 +2237,62 @@ A vertical measured gnomon g and horizontal noon shadow s give |φ−δ|=arctan(
 ### 30.7 Audit artifacts and next checkpoint
 
 Expanded Sanskrit-only catalogue with received Vālmīki books 2–7, Ānanda Satsangdhara 2–4 and remaining visible Pramāṇa groups. Candidate register `data/verse-register/obliquity_candidates.tsv.gz` (full 1,649 candidates), `obliquity_coverage.json` (36 collections), `obliquity_evidence.tsv` (33 verified source rows with hashes); reproducible `obliquity_scan.py` and `build_obliquity_evidence.py`. Character register now has 134 reviewed event facts overall; new source-specific associations use canonical character IDs and distinct Dhruva person/deity IDs. The atlas includes a Research → Obliquity & celestial frame view and source menu expansion. Next: manually adjudicate residual candidates, inspect unexposed Ānanda print/manuscript passages, and search for measured solar extrema or shadow/latitude pairs. Do not conflate lexical coverage with complete manuscript verification.
+
+## 31. Graha and stellar layers — event-local position and motion graph (v1.21)
+
+### 31.1 Scope and construction
+Original Sanskrit mūla only; no commentary, birth year, modern catalog star identification, imported rates, new obliquity or changed constants. Re-screened the 36 available collections (63,698 units) plus five targeted received Sanskrit root supplement units (38 collections, 63,703 units). 8,199 broad lexical candidates retained; mentions include homonyms, similes, deity lists and ritual expressions. 683 motion/position co-occurrences, 344 multiple-graha co-occurrences, 269 graha/star co-occurrences and 239 phase/graha co-occurrences (overlapping). Candidate screen is not full semantic adjudication or complete manuscript coverage. The 65 source-specific reviewed rows (G01–G65) yield 30 separate event graphs, 36 semantic inter-object edges; 199 total character-event register rows; 50 individual natal records unchanged.
+
+Earth is the center; grahas are a middle **direction layer**, stellar references an outer **direction layer**. Schematic ring slots are arbitrary label positions, no orbital radii, actual angular alignment, latitude or longitude represented. A link exists only when source semantics justify it; no Cartesian product of words in one verse. Each event has its own chart, with no union across births, march, battle, ritual, or work. For a source-local reference frame, let a graha direction be g and stellar direction s; a line from Earth through g may constrain s only if the text explicitly places the graha at/against a named star (categorical placement, unknown angular tolerance). Direction of apparent motion, angular velocity and latitude remain unknown except a stated ordered transition, approach, rising or relative association. Do not set g=s exactly or use current 27 sector boundaries unconditionally.
+
+### 31.2 Vālmīki CE and received positions and motions
+| Event | Original text locus | Middle layer | Outer layer / relation | Status |
+|---|---|---|---|---|
+| Birth (received) | 1.18.9–10 | Vākpati and Indu together in rising construction; five ucca unnamed | Aditi-deity star mapped to Punarvasu; Karkaṭa lagna | No exact longitude or Newtonian conjunction |
+| Bharata birth (received) | 1.18.14 | No named graha position | Puṣya, Mīna lagna | Natal label |
+| Lakṣmaṇa/Śatrughna birth (received) | IITK 1.18.15a | Sun risen | Sārpa star (Āśleṣā by prior Vedic mapping), Kulīra | Natal label, no numeric solar coordinates |
+| Coronation preparation | CE 2.4.21; received 2.4.21 | Moon | Punarvasu today → Puṣya yoga tomorrow | Direct ordered motion/prediction |
+| Daśaratha omen | CE/received 2.4.18 | Sun, Mars, Rāhu | Unnamed Daśaratha star afflicted | Omen relational, no conjunction/eclipsed longitude |
+| Exile departure | CE 2.36.10–11; rec 2.41.11–12 | Lohitāṅga, Bṛhaspati, Budha approach Soma | Triśaṅku joins approach; Viśākhā smoky | Qualitative omen, no measured positions |
+| March | CE 6.4.42–46; rec 6.4.48–52 | Venus follows Rāma; Dhūmaketu | Mūla touched; Viśākhā clear; sages around Dhruva; Triśaṅku bright | Venus direction relative to traveller, not Sun elongation |
+| March (CE/received) | CE 6.4.3–4; rec 6.4.5 | Moon inferred only by calendar interpretation | Uttara Phalgunī today → Hasta tomorrow | Conditional lunar motion |
+| Battle | CE 6.90.27,29–30; complete received supplement 6.103.29–30,32–33 | Mercury; Mars; Sun with Dhūmaketu | Mercury encroaches on Rohiṇī; Mars encroaches on Viśākhā | Strongest categorical planetary placements; exact angular distance unknown |
+| Return | CE 6.114.45 | No explicit lunar noun | Puṣya yoga tomorrow, Hanumān to Bharata | Election/prediction |
+| Hanumān return through sky | CE 5.55.1–4; rec 5.57.1–5 | Sun, Moon, Mars | Tiṣya, Śravaṇa, Punarvasu, Svātī, Airāvata | Poetic sky-as-ocean catalogue, not geometric relation |
+
+CE 6.90.27: prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ.
+CE 6.90.30: kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare.
+The verbal combination ākramya/samākramya + tasthau reports encroachment then standing, not a technical stationary/retrograde speed. Śaśinaḥ priyām is an epithet of Rohiṇī, not a contemporary Moon position. Dhūmaketu (smoky/tailed phenomenon) remains separate from Ketu; no automatic comet vs lunar node identification. In march the Viśākhā stars are clear, in battle Mars is reported there—this is not sufficient to derive Mars velocity or elapsed interval. CE 3.44.9 Śanaiścara–Citrā, CE 3.47.15 Budha–Rohiṇī and received 5.15.22 Mars–Rohiṇī are similes, not timed positions. Rāvaṇa likened to Rāhu grasping Rāma/Moon in CE 6.90.26 is an explicit metaphor, not actual eclipse.
+
+The received dataset 6.103.33 and 6.103.36 omit crucial action pādas; no transfer from CE to fill them. Independent Sanskrit root supplement [received 6.103.29–33](https://nithinpalal.com/granthalaya/ramayana/valmiki/6/103) and [parallel root](https://dharmartha.org/scripture/valmiki-ramayana/yuddhakanda/sarga-103) independently supply complete wording with alternate numbering; separate catalogue entry. [IITK 1.18.15](https://heritage.iitk.ac.in/VRAM/1.18.15) supplies twins' opening pāda omitted in dataset. Sanskrit only is retained in source browser. CE not promoted to received and vice versa.
+
+### 31.3 Adhyātma individual outer layers
+Bāla 1.3.14–15: पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके / मेषं पूषणि सम्प्राप्ते. Sun in Meṣa is a direct named sector, Punarvasu a natal stellar label, Moon identification by standard birth-star convention only conditional, Karkaṭa lagna suggested; five unnamed ucca. No explicit Sun–Moon elongation measured, named other graha placements, retrograde or travel trajectory identified in adjudicated rows. No import of Vālmīki Mars, Mercury or Venus results. Sibling birth statements have no quantified graha/star fields; 1.3.38 full-Moon-faced is not a phase. No zodiacal coordinates inferred.
+
+### 31.4 Ānanda individual layers
+Sāra 1.2.4 madhage ravau ambiguous; no named natal star in that passage. Pramāṇa 118.96–97 (Manohara 9) names Punarvasu, Meṣa Sun, Karkaṭa lagna and five ucca; disputed guru-gaurāṃśu reading remains provisional. Pramāṇa 121.4–5 (print Manohara 12; flattened chapter 11 witness) names Punarvasu, five ucca and midday. These are separate source-passage graphs; same-work combined birth chart remains conditional per §20. No new natal graha membership.
+
+Sāra 1.13.162–163: Hanumān birth A Maghā, bright Hari-day; B Mahācaitrī full moon due to Kalpabheda alternatives. Never combine. 164–165 infant leap rising Sun, Rāhu comes to Sun on Darśa; not birth. 180–182 explicitly Rāhu eighth graha, eclipse account Sun/Moon; Pramāṇa 98.30,105.40 independently enumerate nine named grahas, including Ketu, in deity/benediction contexts. This is an actual source-specific terminology distinction, not evidence of a nine-planet simultaneous position or proof of physical node motion.
+Pramāṇa 23.5–9 and Satsangdhara 2.4.8: Gopāla assesses pañcāṅga and selects Puṣya early watch for Sītā–Rāma pilgrimage. Moon/Jupiter/Rāhu in general election praise, no actual placements.
+
+### 31.5 New strongest Ānanda event — royal daily pañcāṅga
+[Pramāṇa 98.29–36](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.98). 98.1 says dinacaryāṃ rājyakāle kṛtā lokān hi śikṣitum, royal routine during reign described to teach people; not a recorded calendar date or birth. 98.29 the gaṇaka opens a pañcāṅga; 98.30 nine-graha invocation, distinct from actual positional claim.
+98.32: svasti śrīrāghavādyāsti tithiśca daśamī sitā / bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate.
+98.33: aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham / karkasthito'dya candro'sti dvitīyaste raghūttama.
+98.34: māso'yaṃ caitramāso'sti vasaṃtākhya ṛtustvayam.
+| Field | Source-local declaration |
+|---|---|
+| Month | Caitra |
+| Season | Vasanta |
+| Tithi | Bright Daśamī |
+| Weekday | Bhānuvāra (Sunday) |
+| Star | Puṣya |
+| Moon | Karka (Karkaṭa); dvitīyaste relative reference unspecified |
+| Yoga | Aindra |
+| Karaṇa | Bava |
+| Sun / other grahas | No direct positions |
+
+Conditional inverse only: apply §29 equal 27/30 sector and shared zero comparator (not an authenticated Ānanda system). Puṣya Moon in [93°20′,106°40′), bright Daśamī elongation [108°,120°). λ_S=λ_M−Δ mod 360 yields limiting envelope 333°20′–358°40′, entirely Mīna under this comparator. However the **complete tuple fails** if Aindra is the 26th equal-sum yoga (333°20′–346°40′) and conventional karaṇa sequence is used: 2λ_M−Δ mod360 is bounded by 66°40′–105°20′, disjoint from Aindra; Daśamī halves give Taitila/Gara, not Bava. These additional ordering assumptions are explicitly a test hypothesis, not imported as historical facts or constants, not established from this text. Results in outer_layer_geometry_results.json. No acceptance of conditional solar sign as direct placement, no Sunday date search or changes to constants. Next check printed original of 98.32–33 and seek root definitions of yoga/karana from the work itself. The Sanskrit tuple may be illustrative or variant; cannot force a solution.
+
+### 31.6 Implementation and limitations
+Source catalogue extended by five target units; full scan split into 11 reproducible compressed TSV parts (800 rows each except last) with native Sanskrit/hashes. `outer_layer_coverage.json`, `outer_layer_evidence.tsv`, `outer_layers.json`, `outer_layer_scan.py`, `build_outer_layers.py`, `outer_layer_geometry.py`, `outer_layer_geometry_results.json`. Atlas Research → Graha & stellar layers lets the reader select an event, view labelled concentric layers and source-explicit links, and view original Sanskrit rows. Unknown coordinates are not plotted as measured angles. 65 reviewed row additions, 199 register facts; 50 birth entries unchanged. Neither physical retrograde nor numerical speed/distance identified in reviewed passages; remaining candidates and incomplete manuscript witnesses must be adjudicated. No actual astronomical year, fixed nakṣatra coordinates, ayanāṃśa, obliquity or ephemeris assigned. 

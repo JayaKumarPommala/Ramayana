@@ -1,0 +1,2122 @@
+{
+  "schema": "outer_layers_v1",
+  "warning": "Every event is separate. Node slots are not measured celestial coordinates. Mention is not position. No modern star mapping, epoch, rates or constants imported.",
+  "events": [
+    {
+      "id": "VAL_REC_birth",
+      "title": "Received — Rāma birth",
+      "grahas": [
+        "Jupiter",
+        "Moon"
+      ],
+      "stars": [
+        "Punarvasu"
+      ],
+      "edges": [
+        {
+          "source": "Jupiter",
+          "target": "Moon",
+          "relation": "rising with",
+          "grade": "conditional"
+        },
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "birth-star convention",
+          "grade": "conditional"
+        }
+      ],
+      "unknown_grahas": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Lagna": "Karkaṭa",
+        "ucca_count": 5
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G01",
+          "event": "VAL_REC_birth",
+          "collection": "val_rec",
+          "ref": "1.18.9",
+          "bodies": [
+            "Jupiter",
+            "Moon"
+          ],
+          "stars": [
+            "Punarvasu"
+          ],
+          "kind": "conditional",
+          "note": "Aditi-deity birth star identified by earlier independent Vedic mapping; Guru with Indu at rising; not explicitly exact conjunction.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह",
+          "sha256": "47276b66c846cdd546a839d1c9169f50c633b21a79ecadc281851d6a23e5b5e8"
+        },
+        {
+          "id": "G02",
+          "event": "VAL_REC_birth",
+          "collection": "val_rec",
+          "ref": "1.18.10",
+          "bodies": [
+            "Jupiter",
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "context",
+          "note": "Rising grammar continues prior verse; no exact angular distance.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम्। कौसल्याऽजनयद्रामं सर्वलक्षणसंयुतम्",
+          "sha256": "ebdd667e75f975e1bfd35186c578d202dab5d04a4cde78f3583eda7006042016"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_coronation",
+      "title": "CE — coronation preparation",
+      "grahas": [
+        "Moon"
+      ],
+      "stars": [
+        "Punarvasu",
+        "Puṣya"
+      ],
+      "edges": [
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "today",
+          "grade": "direct_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "tomorrow predicted",
+          "grade": "direct_motion"
+        }
+      ],
+      "unknown_grahas": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G03",
+          "event": "VAL_CE_coronation",
+          "collection": "ce-2",
+          "ref": "R_2.004.021",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [
+            "Punarvasu",
+            "Puṣya"
+          ],
+          "kind": "direct_motion",
+          "note": "Today Moon reaches Punarvasu, before Puṣya; tomorrow Puṣya yoga predicted; two ordered named locations, not a measured angular rate.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+          "sha256": "fc5dcc4b7ff4915fdc677c3437ac428de8b6674675ab50bc344b4d207d9c4725"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_coronation",
+      "title": "Received — coronation preparation",
+      "grahas": [
+        "Moon"
+      ],
+      "stars": [
+        "Punarvasu",
+        "Puṣya"
+      ],
+      "edges": [
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "today",
+          "grade": "direct_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "tomorrow predicted",
+          "grade": "direct_motion"
+        }
+      ],
+      "unknown_grahas": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G04",
+          "event": "VAL_REC_coronation",
+          "collection": "val-rec-2",
+          "ref": "2.4.21",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [
+            "Punarvasu",
+            "Puṣya"
+          ],
+          "kind": "direct_motion",
+          "note": "Received parallel: today Punarvasu, tomorrow Puṣya yoga.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+          "sha256": "6b139de238f109423cc87c3caf3fa3f44ad212fd9c6e765b56644fdba81a0d4d"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_dasaratha_omen",
+      "title": "CE — Daśaratha omen",
+      "grahas": [
+        "Mars",
+        "Rahu",
+        "Sun"
+      ],
+      "stars": [
+        "Unnamed Daśaratha star"
+      ],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Mars",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Rahu",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        }
+      ],
+      "unknown_grahas": [
+        "Moon",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G05",
+          "event": "VAL_CE_dasaratha_omen",
+          "collection": "ce-2",
+          "ref": "R_2.004.018",
+          "bodies": [
+            "Sun",
+            "Mars",
+            "Rahu"
+          ],
+          "stars": [
+            "Unnamed Daśaratha star"
+          ],
+          "kind": "omen",
+          "note": "Three named grahas afflict unnamed star, reported by astrologers. No exact co-location or proof of eclipse.",
+          "people": "dasharatha;rama_dasharathi",
+          "sanskrit": "avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ",
+          "sha256": "f6a4ada5630326f2d1a40ebb56ee0768cab30f9c6035828c965ebc49127d29ed"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_dasaratha_omen",
+      "title": "Received — Daśaratha omen",
+      "grahas": [
+        "Mars",
+        "Rahu",
+        "Sun"
+      ],
+      "stars": [
+        "Unnamed Daśaratha star"
+      ],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Mars",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Rahu",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        }
+      ],
+      "unknown_grahas": [
+        "Moon",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G06",
+          "event": "VAL_REC_dasaratha_omen",
+          "collection": "val-rec-2",
+          "ref": "2.4.18",
+          "bodies": [
+            "Sun",
+            "Mars",
+            "Rahu"
+          ],
+          "stars": [
+            "Unnamed Daśaratha star"
+          ],
+          "kind": "omen",
+          "note": "Received parallel; not natal graha positions.",
+          "people": "dasharatha;rama_dasharathi",
+          "sanskrit": "अवष्टब्धं च मे राम नक्षत्रं दारुणैर्ग्रहैः। आवेदयन्ति दैवज्ञाः सूर्याङ्गारकराहुभिः",
+          "sha256": "4b0ef47189e7aaac13b6e623b16594878f6a45fcc9bc4666c14d155aff5cb791"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_exile",
+      "title": "CE — exile departure",
+      "grahas": [
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Moon"
+      ],
+      "stars": [
+        "Triśaṅku",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Mars",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Jupiter",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Mercury",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Triśaṅku",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        }
+      ],
+      "unknown_grahas": [
+        "Sun",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G07",
+          "event": "VAL_CE_exile",
+          "collection": "ce-2",
+          "ref": "R_2.036.010",
+          "bodies": [
+            "Mars",
+            "Jupiter",
+            "Mercury",
+            "Moon"
+          ],
+          "stars": [
+            "Triśaṅku"
+          ],
+          "kind": "omen",
+          "note": "Lohitāṅga, Bṛhaspati, Budha and Triśaṅku approach Soma; all grahas stand ominously. Qualitative approach, not common longitude or observed speed.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ",
+          "sha256": "db5f7372d1e375e79962859f6eabf55b6d1936df50492367e11094d2b4b371bd"
+        },
+        {
+          "id": "G08",
+          "event": "VAL_CE_exile",
+          "collection": "ce-2",
+          "ref": "R_2.036.011",
+          "bodies": [],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "omen",
+          "note": "Stars/grahas lose lustre, Viśākhā smoky. Not a planet coordinate.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "nakṣatrāṇi gatārcīṃṣi grahāś ca gatatejasaḥ / viśākhāś ca sadhūmāś ca nabhasi pracakāśire",
+          "sha256": "cf29cb7af4350f6c267c4123227fc8d181855fa75dbec2bf7f2a8314b2a8c416"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_exile",
+      "title": "Received — exile departure",
+      "grahas": [
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Moon"
+      ],
+      "stars": [
+        "Triśaṅku",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Mars",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Jupiter",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Mercury",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        },
+        {
+          "source": "Triśaṅku",
+          "target": "Moon",
+          "relation": "approaches",
+          "grade": "omen"
+        }
+      ],
+      "unknown_grahas": [
+        "Sun",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G09",
+          "event": "VAL_REC_exile",
+          "collection": "val-rec-2",
+          "ref": "2.41.11",
+          "bodies": [
+            "Mars",
+            "Jupiter",
+            "Mercury",
+            "Moon"
+          ],
+          "stars": [
+            "Triśaṅku"
+          ],
+          "kind": "omen",
+          "note": "Received parallel approach to Soma; no angular measure.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि। दारुणा स्सोममभ्येत्य ग्रहास्सर्वे व्यवस्थिताः",
+          "sha256": "889697918fb33d7d8dc0bae63f6cba15f39f40de1f68fc334d8c1200b3e90563"
+        },
+        {
+          "id": "G10",
+          "event": "VAL_REC_exile",
+          "collection": "val-rec-2",
+          "ref": "2.41.12",
+          "bodies": [],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "omen",
+          "note": "Received parallel smoky Viśākhā.",
+          "people": "rama_dasharathi;dasharatha",
+          "sanskrit": "नक्षत्राणि गतार्चींषि ग्रहाश्च गततेजसः। विशाखास्तु सधूमाश्च नभसि प्रचकाशिरे",
+          "sha256": "62cdaec906440bbb1d306729c80b188a747e96cec70070a6464ef771071946c0"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_march",
+      "title": "CE — march south",
+      "grahas": [
+        "Dhūmaketu",
+        "Moon",
+        "Sun",
+        "Venus"
+      ],
+      "stars": [
+        "Dhruva",
+        "Hasta",
+        "Mūla",
+        "Sages",
+        "Triśaṅku",
+        "Uttara Phalgunī",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Moon",
+          "target": "Uttara Phalgunī",
+          "relation": "today (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Hasta",
+          "relation": "tomorrow (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Dhūmaketu",
+          "target": "Mūla",
+          "relation": "touches/afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Sages",
+          "target": "Dhruva",
+          "relation": "circles",
+          "grade": "pole"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G11",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.042",
+          "bodies": [
+            "Sun",
+            "Venus"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Sun clear; Uśanas/Bhārgava follows Rāma with clear rays, not measured elongation or east/west relative to Sun.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "prasannāś ca diśaḥ sarvā vimalaś ca divākaraḥ / uśanā ca prasannārcir anu tvāṃ bhārgavo gataḥ",
+          "sha256": "30b01671cccb067cf500d2613b572582a243593ea329d5f96c206b059c4bca6e"
+        },
+        {
+          "id": "G12",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.043",
+          "bodies": [],
+          "stars": [
+            "Dhruva",
+            "Sages"
+          ],
+          "kind": "pole",
+          "note": "Sages around Dhruva, qualitative stellar frame.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ / arciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam",
+          "sha256": "a608a93c372cff5496bb54351b78a52ac7a2896b237837ec99eb9cc077b809f6"
+        },
+        {
+          "id": "G13",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.044",
+          "bodies": [],
+          "stars": [
+            "Triśaṅku"
+          ],
+          "kind": "visibility",
+          "note": "Triśaṅku appears clear, no catalogue identity.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "triśaṅkur vimalo bhāti rājarṣiḥ sapurohitaḥ / pitāmahavaro 'smākam iṣkvākūṇāṃ mahātmanām",
+          "sha256": "64f68ef1ce56a62ec2990665b9e9a91dc1d63a94848afa9b0fd72115777daa35"
+        },
+        {
+          "id": "G14",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.045",
+          "bodies": [],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "visibility",
+          "note": "Twin Viśākhā stars clear, Ikṣvāku family star.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "vimale ca prakāśete viśākhe nirupadrave / nakṣatraṃ param asmākam ikṣvākūṇāṃ mahātmanām",
+          "sha256": "f5dcbe644e32fcc1c1f9c9cb98835d0ddf921f4f5ebf4eb58310b47e5becada9"
+        },
+        {
+          "id": "G15",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.046",
+          "bodies": [
+            "Dhūmaketu"
+          ],
+          "stars": [
+            "Mūla"
+          ],
+          "kind": "omen",
+          "note": "Mūla touched/afflicted by Dhūmaketu; retain independent transient label, not Ketu node.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "nairṛtaṃ nairṛtānāṃ ca nakṣatram abhipīḍyate / mūlaṃ mūlavatā spṛṣṭaṃ dhūpyate dhūmaketunā",
+          "sha256": "9de1008c76efd9e937240165d50b5d37b38dd535ce48c6aff7fed324a010672e"
+        },
+        {
+          "id": "G63",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.003",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Vijaya muhūrta, Sun has reached middle; local midday, no altitude.",
+          "people": "rama_dasharathi;sugriva",
+          "sanskrit": "asmin muhūrte sugrīva prayāṇam abhirocaye / yukto muhūrto vijayaḥ prāpto madhyaṃ divākaraḥ",
+          "sha256": "6824dac3576cf774168d8bb9bdc1a2bf56e266f93fa9a225ef3318429621aa12"
+        },
+        {
+          "id": "G64",
+          "event": "VAL_CE_march",
+          "collection": "ce-6",
+          "ref": "R_6.004.004",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [
+            "Uttara Phalgunī",
+            "Hasta"
+          ],
+          "kind": "conditional_motion",
+          "note": "Today Uttara Phalgunī, tomorrow Hasta; conditional Moon agent, no angular rate.",
+          "people": "rama_dasharathi;sugriva",
+          "sanskrit": "uttarā phalgunī hy adya śvas tu hastena yokṣyate / abhiprayāma sugrīva sarvānīkasamāvṛtāḥ",
+          "sha256": "ba69518cb25bd930abf5f7e46b7a1bf1d44619bd33f2dd04b33a9dfe17de32a7"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_march",
+      "title": "Received — march south",
+      "grahas": [
+        "Dhūmaketu",
+        "Moon",
+        "Sun",
+        "Venus"
+      ],
+      "stars": [
+        "Dhruva",
+        "Hasta",
+        "Mūla",
+        "Sages",
+        "Triśaṅku",
+        "Uttara Phalgunī",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Moon",
+          "target": "Uttara Phalgunī",
+          "relation": "today (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Hasta",
+          "relation": "tomorrow (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Dhūmaketu",
+          "target": "Mūla",
+          "relation": "touches/afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Sages",
+          "target": "Dhruva",
+          "relation": "circles",
+          "grade": "pole"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G16",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.5",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [
+            "Uttara Phalgunī",
+            "Hasta"
+          ],
+          "kind": "conditional_motion",
+          "note": "Today Uttara Phalgunī, tomorrow Hasta; Moon not explicitly named as agent in this line, calendar reading conditional.",
+          "people": "rama_dasharathi;sugriva",
+          "sanskrit": "उत्तरा फल्गुनी ह्यद्य श्वस्तु हस्तेन योक्ष्यते । अभिप्रायाम सुग्रीव सर्वानीकसमावृताः",
+          "sha256": "9d8306e164fcfab14f55b6be6cd36c16a5e5c88ed4c3bf48aa7a7d1580ba9d4a"
+        },
+        {
+          "id": "G17",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.48",
+          "bodies": [
+            "Venus"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Received parallel Uśanas follows Rāma.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "उशना च प्रसन्नार्चिरनु त्वां भार्गवो गतः",
+          "sha256": "0d76c3fd48ce0235f5e892824c5cadf50d2c7f8855379529a0230fbba3f636c9"
+        },
+        {
+          "id": "G18",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.49",
+          "bodies": [],
+          "stars": [
+            "Dhruva",
+            "Sages"
+          ],
+          "kind": "pole",
+          "note": "Received parallel.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "ब्रह्मराशिर्विशुद्धश्च शुद्दाश्च परमर्षयः । अर्चिष्मन्तः प्रकाशन्ते ध्रुवं सर्वे प्रदक्षिणम्",
+          "sha256": "cef3aabe584756a64f2caa9de34b3fd8c00a0d640965b28f5a0f3b5be8bb9389"
+        },
+        {
+          "id": "G19",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.50",
+          "bodies": [],
+          "stars": [
+            "Triśaṅku"
+          ],
+          "kind": "visibility",
+          "note": "Received parallel.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "त्रिशङ्कुर्विमलो भाति राजर्षिस्सपुरोहितः । पितामहाः पुरोऽस्माकमिक्ष्वाकूणां महात्मनाम्",
+          "sha256": "eebbc2ec20dfdcf48f907917aa542b6abb1a590a380373597673455ab978b372"
+        },
+        {
+          "id": "G20",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.51",
+          "bodies": [],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "visibility",
+          "note": "Received parallel.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "विमले च प्रकाशेते विशाखे निरुपप्लुवे । नक्षत्र वरमस्माकमिक्ष्वाकूणां महात्मनाम्",
+          "sha256": "9b4487d8c15b4e45ef7126b94f4ea96549d5a302585f425a285da7de5f82c4ae"
+        },
+        {
+          "id": "G21",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.52",
+          "bodies": [
+            "Dhūmaketu"
+          ],
+          "stars": [
+            "Mūla"
+          ],
+          "kind": "omen",
+          "note": "Received parallel; no node identification.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "नैरृतं नैरृतानां च नक्षत्रमभिपीड्यते । मूलो मूलवता स्पृष्टो धूप्यते धूमकेतुना",
+          "sha256": "45b72e417d538aeca287aaaef5892aff4fb83893e425807d9be96b3b1cf14d8e"
+        },
+        {
+          "id": "G65",
+          "event": "VAL_REC_march",
+          "collection": "val-rec-6",
+          "ref": "6.4.4",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Sun reached middle; local meridian time, not altitude.",
+          "people": "rama_dasharathi;sugriva",
+          "sanskrit": "सीतां हृत्वा तु मे जातु क्वासौ यास्यति यास्यत: । सीता श्रुत्वाभियानं मे अशामेष्यति जीविते । जीवितान्तेऽ मृतं स्पृष्टवा पीत्वा विषमिवातुरः",
+          "sha256": "56c036838eec2d42e3ed589253e44b474f7e898aa083d68377f1827508b6ad81"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_battle",
+      "title": "CE — Rāma–Rāvaṇa battle",
+      "grahas": [
+        "Dhūmaketu",
+        "Mars",
+        "Mercury",
+        "Sun"
+      ],
+      "stars": [
+        "Rohiṇī",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Mercury",
+          "target": "Rohiṇī",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Mars",
+          "target": "Viśākhā",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Sun",
+          "target": "Dhūmaketu",
+          "relation": "associated",
+          "grade": "contact"
+        }
+      ],
+      "unknown_grahas": [
+        "Moon",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G22",
+          "event": "VAL_CE_battle",
+          "collection": "ce-6",
+          "ref": "R_6.090.027",
+          "bodies": [
+            "Mercury"
+          ],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "direct_placement",
+          "note": "Budha stands after encroaching on Rohiṇī. Moon beloved epithet not a Moon placement.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+          "sha256": "9684ae48882487a277277bb0ebcb226dfbd6ecbae9eaf573557d5ef9a8ee52ba"
+        },
+        {
+          "id": "G23",
+          "event": "VAL_CE_battle",
+          "collection": "ce-6",
+          "ref": "R_6.090.029",
+          "bodies": [
+            "Sun",
+            "Dhūmaketu"
+          ],
+          "stars": [],
+          "kind": "contact",
+          "note": "Sun described in association with Dhūmaketu; no exact angular separation or physical identity.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+          "sha256": "474e713fb91bd7f6c10a7a39c3e9011d10904e5731e59337ad595561b1a1e2c4"
+        },
+        {
+          "id": "G24",
+          "event": "VAL_CE_battle",
+          "collection": "ce-6",
+          "ref": "R_6.090.030",
+          "bodies": [
+            "Mars"
+          ],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "direct_placement",
+          "note": "Aṅgāraka encroaches on Viśākhā in sky, deity Indra-Agni named. No pāda or retrograde stated.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+          "sha256": "33d9ccf66510255bd413be802f9defa15a32c35783e94eddc346b22abf3bf342"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_battle",
+      "title": "Received snapshot — battle (truncated)",
+      "grahas": [],
+      "stars": [
+        "Rohiṇī",
+        "Viśākhā"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G25",
+          "event": "VAL_REC_battle",
+          "collection": "val-rec-6",
+          "ref": "6.103.33",
+          "bodies": [],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "incomplete",
+          "note": "Local received extraction truncated; missing Budha action, do not infer from CE. Alternate received locator 6.102.26 independently checked.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "प्राजात्यं च नक्षत्रंरोहिणींकशशिनःप्रियाम्",
+          "sha256": "712e358a02ad7c4b81430e9fbd957989707cbf8b22cd8398acbbaf2fe91c1fd9"
+        },
+        {
+          "id": "G26",
+          "event": "VAL_REC_battle",
+          "collection": "val-rec-6",
+          "ref": "6.103.36",
+          "bodies": [],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "incomplete",
+          "note": "Local received extraction truncated; only Indra-Agni star half-line; no Mars action in this row.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "कोसलानां च नक्षत्रंव्यक्तमिन्द्राग्निदैवतम्",
+          "sha256": "7982de6d8943139883ae03de3539f1fb3e8b3d7ab8a14917fa157a8152f11125"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_return",
+      "title": "CE — return",
+      "grahas": [],
+      "stars": [
+        "Puṣya"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G27",
+          "event": "VAL_CE_return",
+          "collection": "ce-6",
+          "ref": "R_6.114.045",
+          "bodies": [],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "election",
+          "note": "Expected meeting tomorrow in Puṣya yoga; not explicit measured Moon longitude.",
+          "people": "rama_dasharathi;bharata;hanuman",
+          "sanskrit": "taṃ gaṅgāṃ punar āsādya vasantaṃ munisaṃnidhau / avighnaṃ puṣyayogena śvo rāmaṃ draṣṭum arhasi",
+          "sha256": "1ad23dd091dc3f17222f30364930c34449d66df1ae9d45736f7816d5422f4d98"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_hanuman_sky",
+      "title": "CE — Hanumān sky catalogue",
+      "grahas": [
+        "Mars",
+        "Moon",
+        "Sun"
+      ],
+      "stars": [
+        "Airāvata",
+        "Punarvasu",
+        "Svātī",
+        "Tiṣya",
+        "Śravaṇa"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G28",
+          "event": "VAL_CE_hanuman_sky",
+          "collection": "ce-5",
+          "ref": "R_5.055.001",
+          "bodies": [
+            "Moon",
+            "Sun"
+          ],
+          "stars": [
+            "Tiṣya",
+            "Śravaṇa"
+          ],
+          "kind": "poetic",
+          "note": "Sky-as-ocean catalogue; no direction/relative position.",
+          "people": "hanuman",
+          "sanskrit": "sacandrakumudaṃ ramyaṃ sārkakāraṇḍavaṃ śubham / tiṣyaśravaṇakadambam abhraśaivalaśādvalam",
+          "sha256": "0db26a5ac5e0caacbe92470233ac7978830b1008172539a9f82b1158a9b338b8"
+        },
+        {
+          "id": "G29",
+          "event": "VAL_CE_hanuman_sky",
+          "collection": "ce-5",
+          "ref": "R_5.055.002",
+          "bodies": [
+            "Mars"
+          ],
+          "stars": [
+            "Punarvasu",
+            "Svātī",
+            "Airāvata"
+          ],
+          "kind": "poetic",
+          "note": "Sky-as-ocean catalogue; Airāvata identity uncalibrated.",
+          "people": "hanuman",
+          "sanskrit": "punarvasu mahāmīnaṃ lohitāṅgamahāgraham / airāvatamahādvīpaṃ svātīhaṃsaviloḍitam",
+          "sha256": "8eafaff41ec49e7d7d613fadab8fb59ee8eea27b83d4e9826f617ed48e1844b9"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_hanuman_sky",
+      "title": "Received — Hanumān sky catalogue",
+      "grahas": [
+        "Mars",
+        "Moon",
+        "Sun"
+      ],
+      "stars": [
+        "Airāvata",
+        "Punarvasu",
+        "Svātī",
+        "Tiṣya",
+        "Śravaṇa"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G30",
+          "event": "VAL_REC_hanuman_sky",
+          "collection": "val-rec-5",
+          "ref": "5.57.1",
+          "bodies": [
+            "Moon",
+            "Sun"
+          ],
+          "stars": [
+            "Tiṣya",
+            "Śravaṇa"
+          ],
+          "kind": "poetic",
+          "note": "Received poetic catalogue; no coordinate.",
+          "people": "hanuman",
+          "sanskrit": "स चन्द्रकुमुदं रम्यं सार्ककारण्डवं शुभम्। तिष्यश्रवणकादम्बमभ्रशैवालशाद्वलम्",
+          "sha256": "0eb3b0c2c0a92b6bbfd958698e927526c43baa0e96957ebea7b6e8a63626329c"
+        },
+        {
+          "id": "G31",
+          "event": "VAL_REC_hanuman_sky",
+          "collection": "val-rec-5",
+          "ref": "5.57.2",
+          "bodies": [
+            "Mars"
+          ],
+          "stars": [
+            "Punarvasu",
+            "Svātī",
+            "Airāvata"
+          ],
+          "kind": "poetic",
+          "note": "Received poetic catalogue, not conjunction.",
+          "people": "hanuman",
+          "sanskrit": "पुनर्वसुमहामीनं लोहिताङ्गमहाग्रहम्। ऐरावतमहाद्वीपं स्वातिहंसविलोलितम्",
+          "sha256": "0cd1cde686839fd488b0c4f30dece1d42c5762660a4a941cc780e1e65231ffa6"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_sita_simile",
+      "title": "CE — Sītā similes",
+      "grahas": [
+        "Mercury",
+        "Saturn"
+      ],
+      "stars": [
+        "Citrā",
+        "Rohiṇī"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G32",
+          "event": "VAL_CE_sita_simile",
+          "collection": "ce-3",
+          "ref": "R_3.044.009",
+          "bodies": [
+            "Saturn"
+          ],
+          "stars": [
+            "Citrā"
+          ],
+          "kind": "simile",
+          "note": "Rāvaṇa approaches Sītā as Śanaiścara approaches Citrā; not timed planetary observation.",
+          "people": "sita;ravana",
+          "sanskrit": "abhavyo bhavyarūpeṇa bhartāram anuśocatīm / abhyavartata vaidehīṃ citrām iva śanaiścaraḥ",
+          "sha256": "64ea64903ce9c0618a2519d243090dd0b096620339e41b128957f811751de082"
+        },
+        {
+          "id": "G33",
+          "event": "VAL_CE_sita_simile",
+          "collection": "ce-3",
+          "ref": "R_3.047.015",
+          "bodies": [
+            "Mercury"
+          ],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "simile",
+          "note": "Rāvaṇa seizes Sītā as Budha Rohiṇī; distinguish simile from battle placement.",
+          "people": "sita;ravana",
+          "sanskrit": "ity uktvā maithilīṃ vākyaṃ priyārhāṃ priyavādinīm / jagrāha rāvaṇaḥ sītāṃ budhaḥ khe rohiṇīm iva",
+          "sha256": "43b03659260d1d50580b81e4aa3c2f1e61f3ff8f60b50b260533137cdc9a7e92"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_sita_simile",
+      "title": "Received — Sītā simile",
+      "grahas": [
+        "Mars"
+      ],
+      "stars": [
+        "Rohiṇī"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G34",
+          "event": "VAL_REC_sita_simile",
+          "collection": "val-rec-5",
+          "ref": "5.15.22",
+          "bodies": [
+            "Mars"
+          ],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "simile",
+          "note": "Sītā metaphorically afflicted like Rohiṇī by Mars; no actual Mars location.",
+          "people": "sita;hanuman",
+          "sanskrit": "व्रीडितां दुःखसन्तप्तां परिम्लानां तपस्विनीम्। ग्रहेणाङ्गारकेणेव पीडितामिव रोहिणीम्",
+          "sha256": "e2eafb74911feeca211bb559ebf3814d7ef49750ede0c14c672d65486f9b79a5"
+        }
+      ]
+    },
+    {
+      "id": "ADH_birth",
+      "title": "Adhyātma — Rāma birth",
+      "grahas": [
+        "Sun"
+      ],
+      "stars": [
+        "Punarvasu"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Sun": "Meṣa",
+        "birth_star": "Punarvasu",
+        "Karkaṭa": "lagna suggested",
+        "ucca_count": 5
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G35",
+          "event": "ADH_birth",
+          "collection": "adh",
+          "ref": "1.3.14",
+          "bodies": [],
+          "stars": [
+            "Punarvasu"
+          ],
+          "kind": "natal_label",
+          "note": "Bright Navamī, Punarvasu, Karkaṭa, five ucca unnamed; no explicit Moon noun.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+          "sha256": "d28608afc65317edabcede24a340b319a415d72e2c7d2e589f714773a8c361a7"
+        },
+        {
+          "id": "G36",
+          "event": "ADH_birth",
+          "collection": "adh",
+          "ref": "1.3.15",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direct_sign",
+          "note": "Pūṣan enters Meṣa; named sign, not numeric angle.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+          "sha256": "29a08bef7ef2855573d580e923795d08980ed7cdfc30835aed818840980bc30a"
+        }
+      ]
+    },
+    {
+      "id": "AN_sara_hanuman",
+      "title": "Ānanda Sāra — eclipse narrative",
+      "grahas": [
+        "Moon",
+        "Rahu",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G37",
+          "event": "AN_sara_hanuman",
+          "collection": "an_sat",
+          "ref": "1.13.180@1:179",
+          "bodies": [
+            "Rahu"
+          ],
+          "stars": [],
+          "kind": "classification",
+          "note": "Rāhu explicitly eighth graha in this narrative.",
+          "people": "hanuman;agastya",
+          "sanskrit": "अगस्ति रुवाच सुधापानादयं राहुः दैत्योऽभूत् अमरः स्वयम् । ग्रहो‍ऽष्टमोऽभवत्सोऽपि यदाऽवांछदघं सुरान्‍",
+          "sha256": "017b85219ede6e68a5eeb084715581a9806a8919cb6ab44b2e19656d7f1c2133"
+        },
+        {
+          "id": "G38",
+          "event": "AN_sara_hanuman",
+          "collection": "an_sat",
+          "ref": "1.13.181@1:180",
+          "bodies": [
+            "Sun",
+            "Moon",
+            "Rahu"
+          ],
+          "stars": [],
+          "kind": "eclipse_story",
+          "note": "Sun and Soma assigned to Rāhu in eclipse account; not measured timing or node separation.",
+          "people": "hanuman;agastya",
+          "sanskrit": "पीडां कर्तुं तदा देवाः सूर्यं सोमं ददुस्तु वै । ज्ञात्वा धर्मैर्जनाः सर्वे निजकर्मादिहेतवे",
+          "sha256": "111bff83cb43fc8afb0524ff8e14f2f23d45b1b26f57c122ac9a6d172c471c8e"
+        },
+        {
+          "id": "G39",
+          "event": "AN_sara_hanuman",
+          "collection": "an_sat",
+          "ref": "1.13.182@1:181",
+          "bodies": [
+            "Sun",
+            "Moon",
+            "Rahu"
+          ],
+          "stars": [],
+          "kind": "eclipse_story",
+          "note": "Release from Rāhu during uparāga; no angular position.",
+          "people": "hanuman;agastya",
+          "sanskrit": "मोचयिष्यन्ति राहोश्च शशिनं भास्करं प्रति । यदा यदा भवत्यत्रोपरागो जगतीतले",
+          "sha256": "ad5b7f01bcc8d0f999f24a16f7d472b9a18a2660194d5da3628fdf10954e0c4f"
+        }
+      ]
+    },
+    {
+      "id": "AN_pilgrimage",
+      "title": "Ānanda — pilgrimage election",
+      "grahas": [
+        "Jupiter",
+        "Moon",
+        "Rahu"
+      ],
+      "stars": [
+        "Puṣya"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Venus",
+        "Saturn",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G40",
+          "event": "AN_pilgrimage",
+          "collection": "pr-21-40",
+          "ref": "23.6",
+          "bodies": [],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "election",
+          "note": "Early watch travel election in Puṣya; unnamed lunar body in line.",
+          "people": "rama_dasharathi;sita",
+          "sanskrit": "rāma rājīvapatrākṣa muhūrtastvadya vartate | pūrvayāme mahānchreṣṭhaḥ puṣyanakṣatramaṃḍitaḥ",
+          "sha256": "77aab91262de176e1ba01b93d90cb4a1e5dd52e2bb1800b64b379495de945ccb"
+        },
+        {
+          "id": "G41",
+          "event": "AN_pilgrimage",
+          "collection": "pr-21-40",
+          "ref": "23.8",
+          "bodies": [
+            "Moon",
+            "Jupiter",
+            "Rahu"
+          ],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "ritual",
+          "note": "Puṣya election praised despite other factors; no positions for these grahas.",
+          "people": "rama_dasharathi;sita",
+          "sanskrit": "na yogayogaṃ na ca lagnalagnaṃ na tārakācaṃdrabalaṃ gurośca yoginya rāhurna tadaiva kāle sarvāṇi kāryāṇi karoti puṣyaḥ",
+          "sha256": "29d927497477913dccac1e6006627b420c0ea93efcf63cce5418250422d67ffa"
+        },
+        {
+          "id": "G42",
+          "event": "AN_pilgrimage",
+          "collection": "an-2",
+          "ref": "2.4.8@1:8",
+          "bodies": [
+            "Moon",
+            "Jupiter",
+            "Rahu"
+          ],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "ritual",
+          "note": "Satsangdhara parallel source wording; not an actual placement.",
+          "people": "rama_dasharathi;sita",
+          "sanskrit": "न योगयोगं न च लग्नलग्नं न तारकाचंद्रबलं गुरोश्च । योगिन्य राहुर्न तदैव काले सर्वाणि कार्याणि करोति पुष्यः",
+          "sha256": "70bf8bdd23752f14b23707b500a03220fe944bf825cacb2cc4f322e476ed7a3f"
+        }
+      ]
+    },
+    {
+      "id": "AN_royal_day",
+      "title": "Ānanda — royal daily pañcāṅga",
+      "grahas": [
+        "Jupiter",
+        "Ketu",
+        "Mars",
+        "Mercury",
+        "Moon",
+        "Rahu",
+        "Saturn",
+        "Sun",
+        "Venus"
+      ],
+      "stars": [
+        "Puṣya"
+      ],
+      "edges": [
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "same pañcāṅga; Karka sign explicit",
+          "grade": "direct_placement"
+        }
+      ],
+      "unknown_grahas": [],
+      "placements": {
+        "Moon": "Karkaṭa",
+        "tithi": "bright Daśamī",
+        "weekday": "Sunday",
+        "yoga": "Aindra",
+        "karaṇa": "Bava",
+        "month": "Caitra",
+        "season": "Vasanta"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G43",
+          "event": "AN_royal_day",
+          "collection": "pr-93-109",
+          "ref": "98.30",
+          "bodies": [
+            "Sun",
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Rahu",
+            "Ketu"
+          ],
+          "stars": [],
+          "kind": "catalogue",
+          "note": "Nine grahas listed in benediction; not positions.",
+          "people": "rama_dasharathi",
+          "sanskrit": "vighneśvaro brahmaharīśvarāḥ surā bhānuḥ śaśī bhūmisuto budhaḥ śubhaḥ guruśca śukraḥ śanirahuketavaḥ sarve grahā maṃgaladā bhavaṃtu te",
+          "sha256": "25bd35d64e84bf24eea8a4bb3370b226d92dcd80402133de2f44a62db89589e2"
+        },
+        {
+          "id": "G44",
+          "event": "AN_royal_day",
+          "collection": "pr-93-109",
+          "ref": "98.32",
+          "bodies": [],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "calendar",
+          "note": "Bright Daśamī, Sunday, Puṣya today, reported by gaṇaka.",
+          "people": "rama_dasharathi",
+          "sanskrit": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+          "sha256": "4dfca4833a610c6272ba60979c84a64b3a972c0734530cdcdfcb1fc77c3ed065"
+        },
+        {
+          "id": "G45",
+          "event": "AN_royal_day",
+          "collection": "pr-93-109",
+          "ref": "98.33",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "direct_placement",
+          "note": "Moon in Karka; same reported pañcāṅga preceding Puṣya, Aindra yoga and Bava karaṇa; dvitīyas te relative reference unresolved.",
+          "people": "rama_dasharathi",
+          "sanskrit": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+          "sha256": "2ff15a2b9a777efc9ed56a38b7758a7178b8ba197ac9388c8c14f491ea04d793"
+        },
+        {
+          "id": "G46",
+          "event": "AN_royal_day",
+          "collection": "pr-93-109",
+          "ref": "98.34",
+          "bodies": [],
+          "stars": [],
+          "kind": "calendar",
+          "note": "Caitra, Vasanta. Royal daily routine during reign, not birth.",
+          "people": "rama_dasharathi",
+          "sanskrit": "māso'yaṃ caitramāso'sti vasaṃtākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale",
+          "sha256": "085a01866cb2caabfc684e336a55472a68e4b1635914fd5dc8aca33ddffd81d5"
+        }
+      ]
+    },
+    {
+      "id": "AN_deity_catalogue",
+      "title": "Ānanda — deity catalogue",
+      "grahas": [
+        "Jupiter",
+        "Ketu",
+        "Mars",
+        "Mercury",
+        "Moon",
+        "Rahu",
+        "Saturn",
+        "Sun",
+        "Venus"
+      ],
+      "stars": [
+        "Dhruva"
+      ],
+      "edges": [],
+      "unknown_grahas": [],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G47",
+          "event": "AN_deity_catalogue",
+          "collection": "pr-93-109",
+          "ref": "105.40",
+          "bodies": [
+            "Sun",
+            "Moon",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn",
+            "Rahu",
+            "Ketu",
+            "Mars"
+          ],
+          "stars": [
+            "Dhruva"
+          ],
+          "kind": "catalogue",
+          "note": "Named nine grahas and Dhruva in deity list; not sky locations.",
+          "people": "rama_dasharathi",
+          "sanskrit": "vāyuṃ kuberamīśānaṃ raviṃ candraṃ budhaṃ gurum | śukraṃ śanaiścaraṃ rāhuṃ ketuṃ bhūmisutaṃ dhruvam",
+          "sha256": "6cc529e2ff1c7bb371b1fc66df8b7cd67698fa1c435459ba8599aaa491a4fd37"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_battle_full",
+      "title": "Received — battle (complete root supplement)",
+      "grahas": [
+        "Dhūmaketu",
+        "Mars",
+        "Mercury",
+        "Sun"
+      ],
+      "stars": [
+        "Rohiṇī",
+        "Viśākhā"
+      ],
+      "edges": [
+        {
+          "source": "Mercury",
+          "target": "Rohiṇī",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Mars",
+          "target": "Viśākhā",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Sun",
+          "target": "Dhūmaketu",
+          "relation": "associated",
+          "grade": "contact"
+        }
+      ],
+      "unknown_grahas": [
+        "Moon",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G48",
+          "event": "VAL_REC_battle_full",
+          "collection": "val-rec-battle-supp",
+          "ref": "6.103.29",
+          "bodies": [],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "context",
+          "note": "Full received root supplement names Rohiṇī; Rāma/Rāhu metaphor is not a real eclipse.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "रामचन्द्रमसं दृष्ट्वा ग्रस्तं रावणराहुणा । प्राजापत्यं च नक्षत्रं रोहिणीं शशिनः प्रियाम्",
+          "sha256": "58c8c4e76776fdeca8c4ce90d2b11afae163feb31ae954fe6e3ef8aed0a8312c"
+        },
+        {
+          "id": "G49",
+          "event": "VAL_REC_battle_full",
+          "collection": "val-rec-battle-supp",
+          "ref": "6.103.30",
+          "bodies": [
+            "Mercury"
+          ],
+          "stars": [
+            "Rohiṇī"
+          ],
+          "kind": "direct_placement",
+          "note": "Following previous pāda: Budha encroaches and stands; independent received witness.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+          "sha256": "4f4c09d1743ca89b966a70d5f6a586e12c1b7342111edc56bf60a6f3ded8c35c"
+        },
+        {
+          "id": "G50",
+          "event": "VAL_REC_battle_full",
+          "collection": "val-rec-battle-supp",
+          "ref": "6.103.32",
+          "bodies": [
+            "Sun",
+            "Dhūmaketu"
+          ],
+          "stars": [],
+          "kind": "contact",
+          "note": "Sun associated with Dhūmaketu; no physical identity or angle.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+          "sha256": "0cd43365ab0adca35b419b19302fd331b5348761b7199281db93a07c7ae2bfd3"
+        },
+        {
+          "id": "G51",
+          "event": "VAL_REC_battle_full",
+          "collection": "val-rec-battle-supp",
+          "ref": "6.103.33",
+          "bodies": [
+            "Mars"
+          ],
+          "stars": [
+            "Viśākhā"
+          ],
+          "kind": "direct_placement",
+          "note": "Aṅgāraka stands after encroaching on Viśākhā, independently checked received root.",
+          "people": "rama_dasharathi;ravana",
+          "sanskrit": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+          "sha256": "62794f9e97fbac557cc2658755f9eb22a7263f3e13403d93573e345e66d23da8"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_bharata_birth",
+      "title": "Received — Bharata birth",
+      "grahas": [],
+      "stars": [
+        "Puṣya"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Lagna": "Mīna",
+        "birth_star": "Puṣya"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G52",
+          "event": "VAL_REC_bharata_birth",
+          "collection": "val_rec",
+          "ref": "1.18.14",
+          "bodies": [],
+          "stars": [
+            "Puṣya"
+          ],
+          "kind": "natal_label",
+          "note": "Bharata born in Puṣya and Mīna lagna; unnamed planetary positions.",
+          "people": "bharata;kaikeyi",
+          "sanskrit": "पुष्ये जातस्तु भरतो मीनलग्ने प्रसन्नधी:",
+          "sha256": "6d52269de7ffe743cb81cae0e17488ed5e3b96e51287836f527a4c3cd5067d48"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_twins_birth",
+      "title": "Received — Lakṣmaṇa and Śatrughna birth",
+      "grahas": [
+        "Sun"
+      ],
+      "stars": [
+        "Āśleṣā"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Lagna": "Kulīra / Karkaṭa",
+        "birth_star": "Āśleṣā",
+        "Sun": "rising"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G53",
+          "event": "VAL_REC_twins_birth",
+          "collection": "val-rec-twins-supp",
+          "ref": "1.18.15a",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [
+            "Āśleṣā"
+          ],
+          "kind": "natal_label",
+          "note": "Twins born at Sun risen, serpent-deity star mapped to Āśleṣā, Kulīra rāśi/lagna convention; no numerical positions.",
+          "people": "laksmana;satrughna;sumitra",
+          "sanskrit": "सार्पे जातौ च सौमित्री कुलीरेऽभ्युदिते रवौ",
+          "sha256": "1700284c6b01c226524a6ab2b5d8d3a2d0c5a308f40bc65e28c7cc4038847652"
+        }
+      ]
+    },
+    {
+      "id": "AN_sara_birth",
+      "title": "Ānanda Sāra — Rāma birth",
+      "grahas": [
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [],
+      "unknown_grahas": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Sun": "madhage ravau (uncertain)"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G54",
+          "event": "AN_sara_birth",
+          "collection": "an_sat",
+          "ref": "1.2.4@1:4",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "natal_label",
+          "note": "Caitra Navamī, uncertain madhage ravau; no star placement in Sāra.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "अथ विष्णुः चैत्रमासि नवम्यां मधगे रवौ । सूतिकागृहमध्येऽथ कौसल्यायां पुरोऽभवत् । चतुर्भुजः पीतवासा मेघश्यामो महाद्युतिः",
+          "sha256": "42c88d4972d4bd34f87859b7a770ef9bfc9a1641aad5a76f8a7f1a6cfb17e973"
+        }
+      ]
+    },
+    {
+      "id": "AN_manohara_9",
+      "title": "Ānanda Manohara 9 — Rāma birth",
+      "grahas": [
+        "Jupiter",
+        "Sun"
+      ],
+      "stars": [
+        "Punarvasu"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "Sun": "Meṣa",
+        "birth_star": "Punarvasu",
+        "Lagna": "Karkaṭa",
+        "ucca_count": 5,
+        "rising pair": "OCR unresolved"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G55",
+          "event": "AN_manohara_9",
+          "collection": "pr-manohara",
+          "ref": "118.97",
+          "bodies": [
+            "Sun",
+            "Jupiter"
+          ],
+          "stars": [],
+          "kind": "direct_sign",
+          "note": "Meṣa Sun, Karkaṭaka lagna, five ucca; Guru + gaurāṃgyoḥ OCR uncertain, white-rayed body not confirmed.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+          "sha256": "ee01b6c02c3b61004a41838e51730ce4bfc8712b595598e92decc4468d9efa2a"
+        },
+        {
+          "id": "G62",
+          "event": "AN_manohara_9",
+          "collection": "pr-manohara",
+          "ref": "118.96",
+          "bodies": [],
+          "stars": [
+            "Punarvasu"
+          ],
+          "kind": "natal_label",
+          "note": "Caitra Navamī prākpakṣa, daylight, Punarvasu; natal appearance continues 118.97–98.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "prātastu vidhivatsnātvā vājapeyaphalaṃ labhet | caitre navamyāṃ prākpakṣe divā puṇye punarvasau",
+          "sha256": "f1fbd25c84cf8f056b6abfd50c29431295e316d0aa5022d97d3da9af004d6c1c"
+        }
+      ]
+    },
+    {
+      "id": "AN_manohara_12",
+      "title": "Ānanda Manohara 12 / flattened 121 — Rāma birth",
+      "grahas": [],
+      "stars": [
+        "Punarvasu"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "birth_star": "Punarvasu",
+        "time": "midday",
+        "ucca_count": 5
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G56",
+          "event": "AN_manohara_12",
+          "collection": "pr-manohara",
+          "ref": "121.4",
+          "bodies": [],
+          "stars": [
+            "Punarvasu"
+          ],
+          "kind": "natal_label",
+          "note": "Caitra bright Navamī, Punarvasu, five ucca unnamed.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+          "sha256": "5e1ea740f0ece25f0033920a1dd0f2f6ed7e674275de1062f269d09b6c900281"
+        },
+        {
+          "id": "G57",
+          "event": "AN_manohara_12",
+          "collection": "pr-manohara",
+          "ref": "121.5",
+          "bodies": [],
+          "stars": [],
+          "kind": "natal_label",
+          "note": "Midday appearance, no solar longitude.",
+          "people": "rama_dasharathi;kausalya",
+          "sanskrit": "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale",
+          "sha256": "420fca940f423e7acc181861dcc0aa72197edcfec997d6b8421a2466f1acdfea"
+        }
+      ]
+    },
+    {
+      "id": "AN_hanuman_birth_A",
+      "title": "Ānanda — Hanumān birth A",
+      "grahas": [],
+      "stars": [
+        "Maghā"
+      ],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "birth_star": "Maghā",
+        "phase": "bright"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G58",
+          "event": "AN_hanuman_birth_A",
+          "collection": "an_sat",
+          "ref": "1.13.162@1:161",
+          "bodies": [],
+          "stars": [
+            "Maghā"
+          ],
+          "kind": "natal_label",
+          "note": "Caitra bright Hari-day Maghā; independent variant A, not lunar placement explicitly.",
+          "people": "hanuman;anjana",
+          "sanskrit": "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे । नक्षत्रे स समुत्पन्नो हनुमान्‍ रिपुसूदनः",
+          "sha256": "99983a6dc629dd3271eaab623737a19515771332e420cb6fc1cae0699ee71b80"
+        }
+      ]
+    },
+    {
+      "id": "AN_hanuman_birth_B",
+      "title": "Ānanda — Hanumān birth B",
+      "grahas": [
+        "Moon"
+      ],
+      "stars": [],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {
+        "phase": "Mahācaitrī full moon"
+      },
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G59",
+          "event": "AN_hanuman_birth_B",
+          "collection": "an_sat",
+          "ref": "1.13.163@1:162",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "phase",
+          "note": "Mahācaitrī full-moon alternate Kalpabheda variant B; no named star, not combined with A.",
+          "people": "hanuman;anjana",
+          "sanskrit": "महाचैत्रीपूर्णिमायां समुत्पन्नोऽञ्जनीसुतः । वदन्ति कल्पभेदेन बुधा इत्यादि केचन",
+          "sha256": "87337e2bcbb5b62f9a772a1cc33bcb2fea20838ed93401a7d826b61f1aaa2257"
+        }
+      ]
+    },
+    {
+      "id": "AN_hanuman_leap",
+      "title": "Ānanda — Hanumān infant leap",
+      "grahas": [
+        "Rahu",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [
+        {
+          "source": "Rahu",
+          "target": "Sun",
+          "relation": "approaches on Darśa",
+          "grade": "eclipse_story"
+        }
+      ],
+      "unknown_grahas": [
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G60",
+          "event": "AN_hanuman_leap",
+          "collection": "an_sat",
+          "ref": "1.13.164@1:163",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Infant sees rising Sun; separate from birth.",
+          "people": "hanuman",
+          "sanskrit": "बालभावेऽपि यः पूर्वं दृष्ट्वोद्यंतं विभावसुम् । मत्वा पक्वफलं चेति जिघृत्तुर्लीलयोत्प्लुतः",
+          "sha256": "eec7b19b40b10024d7be0230f879997c7721344d4b3274164060421ad8890614"
+        },
+        {
+          "id": "G61",
+          "event": "AN_hanuman_leap",
+          "collection": "an_sat",
+          "ref": "1.13.165@1:164",
+          "bodies": [
+            "Sun",
+            "Rahu"
+          ],
+          "stars": [],
+          "kind": "eclipse_story",
+          "note": "Rāhu approaches Sun on Darśa, separate infant event; no exact degree.",
+          "people": "hanuman;rahu",
+          "sanskrit": "योजनानां पंचशतं वायुवेगेन मारुतिः । राहुस्तस्मिन्दिने दर्शे ययौ सूर्यं रघूत्तम",
+          "sha256": "c35836d54f63427cf375a80b34302e938c2bcc3e52ae910869b18e6d38d02bd6"
+        }
+      ]
+    }
+  ]
+}

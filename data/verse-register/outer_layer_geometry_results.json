@@ -1,0 +1,34 @@
+{
+  "event": "AN_royal_day, Pramāṇa 98.32–34",
+  "status": "conditional comparator only; not proof of historical Jyotiṣa system",
+  "assumptions": [
+    "equal 27 nakṣatra sectors with shared 0",
+    "bright Daśamī elongation 108–120 degrees",
+    "conventional equal-sum yoga with Aindra as 26th",
+    "conventional repeating karaṇa sequence starting in second half of bright Pratipad"
+  ],
+  "moon_pushya_deg": [
+    "280/3",
+    "320/3"
+  ],
+  "sun_envelope_deg": [
+    "1000/3",
+    "1076/3"
+  ],
+  "sun_sign_if_comparator": "Mīna",
+  "sun_moon_sum_deg_mod360": [
+    "200/3",
+    "316/3"
+  ],
+  "aindra_sector_deg": [
+    "1000/3",
+    "1040/3"
+  ],
+  "aindra_intersection": false,
+  "dasami_karanas_if_conventional": [
+    "Taitila",
+    "Gara"
+  ],
+  "bava_matches": false,
+  "note": "Envelopes use limiting bounds, not exact measured coordinates. No Sunday date searched, no constants modified. Whole reported tuple not satisfiable jointly under this comparator; no propagation of conditional Sun as an authenticated placement."
+}

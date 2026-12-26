@@ -288,3 +288,17 @@ Vālmīki received only: under Nārada Saṃhitā ninefold Tārā scheme with B�
 | Ānanda | Dhruvatva and Meru circuit as cosmographic references (Sāra 1.5.22, flattened 13.101) | Makara festival 6.4.45; no solstice identity | Manohara 110.39 and 121.5 natal midday; local meridian only | Unknown |
 
 No numerical direction rays, new exalted planets or cross-work coordinates assigned. All 50 individual natal rows are unchanged. Refer to ledger §30 for the five-clue matrix and geometric inverse proof.
+
+## v1.21 — Graha and stellar direction layers (event-local)
+| Work/event | Middle graha layer | Outer stellar layer | Source |
+|---|---|---|---|
+| Vālmīki received birth | Jupiter with Moon, rising relation qualification; five ucca unnamed | Aditi/Punarvasu | 1.18.9–10 |
+| Vālmīki coronation preparation | Moon | Punarvasu → Puṣya | CE/rec 2.4.21 |
+| Vālmīki battle | Mercury, Mars, Sun with Dhūmaketu | Rohiṇī ← Mercury; Viśākhā ← Mars | CE 6.90.27–30; rec 6.103.29–33 supplement |
+| Adhyātma birth | Sun Meṣa; five ucca unnamed | Punarvasu birth label | 1.3.14–15 |
+| Ānanda Manohara 9 birth | Meṣa Sun; Gurugaurāṃśvoḥ uncertain | Punarvasu (118.96) | flattened 118.96–97 |
+| Ānanda Manohara 12 birth | Midday; no new graha position | Punarvasu | flattened 121.4–5 |
+| Ānanda Sāra birth | madhage ravau ambiguous | Unknown | 1.2.4 |
+| Ānanda later royal day | Moon Karka | Puṣya | flattened 98.32–34 |
+
+No calibrated angles, coordinates, angular speeds or date assumptions; all 50 birth rows unchanged. 30 selectable graphs in atlas distinguish positions from simulations, similes, catalogues and motion.

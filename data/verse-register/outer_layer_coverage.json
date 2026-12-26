@@ -1,0 +1,512 @@
+{
+  "units": 63703,
+  "candidate_units": 8199,
+  "collections": [
+    {
+      "collection": "ce-1",
+      "units": 1941,
+      "candidates": 195,
+      "tags": {
+        "name_only": 167,
+        "phase_graha": 5,
+        "graha_star": 1,
+        "motion_position": 20,
+        "multiple_graha": 3
+      }
+    },
+    {
+      "collection": "ce-2",
+      "units": 3160,
+      "candidates": 360,
+      "tags": {
+        "name_only": 313,
+        "phase_graha": 8,
+        "graha_star": 12,
+        "multiple_graha": 12,
+        "motion_position": 24
+      }
+    },
+    {
+      "collection": "ce-3",
+      "units": 2060,
+      "candidates": 298,
+      "tags": {
+        "phase_graha": 11,
+        "name_only": 240,
+        "graha_star": 16,
+        "multiple_graha": 16,
+        "motion_position": 24
+      }
+    },
+    {
+      "collection": "ce-4",
+      "units": 1987,
+      "candidates": 313,
+      "tags": {
+        "name_only": 256,
+        "graha_star": 9,
+        "motion_position": 28,
+        "multiple_graha": 18,
+        "phase_graha": 7
+      }
+    },
+    {
+      "collection": "ce-5",
+      "units": 2487,
+      "candidates": 329,
+      "tags": {
+        "name_only": 259,
+        "multiple_graha": 15,
+        "motion_position": 27,
+        "phase_graha": 21,
+        "graha_star": 17
+      }
+    },
+    {
+      "collection": "ce-6",
+      "units": 4436,
+      "candidates": 550,
+      "tags": {
+        "multiple_graha": 21,
+        "motion_position": 44,
+        "name_only": 467,
+        "graha_star": 13,
+        "phase_graha": 14
+      }
+    },
+    {
+      "collection": "ce-7",
+      "units": 2690,
+      "candidates": 316,
+      "tags": {
+        "graha_star": 8,
+        "motion_position": 22,
+        "name_only": 266,
+        "multiple_graha": 18,
+        "phase_graha": 8
+      }
+    },
+    {
+      "collection": "val_rec",
+      "units": 2217,
+      "candidates": 217,
+      "tags": {
+        "name_only": 183,
+        "phase_graha": 9,
+        "multiple_graha": 4,
+        "motion_position": 21,
+        "graha_star": 3
+      }
+    },
+    {
+      "collection": "adh",
+      "units": 391,
+      "candidates": 60,
+      "tags": {
+        "name_only": 47,
+        "motion_position": 9,
+        "multiple_graha": 2,
+        "phase_graha": 3
+      }
+    },
+    {
+      "collection": "an_sat",
+      "units": 2540,
+      "candidates": 295,
+      "tags": {
+        "name_only": 244,
+        "motion_position": 24,
+        "multiple_graha": 15,
+        "phase_graha": 10,
+        "graha_star": 7
+      }
+    },
+    {
+      "collection": "adh-2",
+      "units": 729,
+      "candidates": 90,
+      "tags": {
+        "phase_graha": 3,
+        "name_only": 82,
+        "graha_star": 2,
+        "multiple_graha": 2,
+        "motion_position": 1
+      }
+    },
+    {
+      "collection": "adh-3",
+      "units": 516,
+      "candidates": 65,
+      "tags": {
+        "phase_graha": 1,
+        "name_only": 57,
+        "motion_position": 1,
+        "graha_star": 3,
+        "multiple_graha": 3
+      }
+    },
+    {
+      "collection": "adh-4",
+      "units": 560,
+      "candidates": 68,
+      "tags": {
+        "name_only": 57,
+        "motion_position": 6,
+        "graha_star": 2,
+        "phase_graha": 4,
+        "multiple_graha": 1
+      }
+    },
+    {
+      "collection": "adh-5",
+      "units": 327,
+      "candidates": 31,
+      "tags": {
+        "name_only": 30,
+        "motion_position": 1
+      }
+    },
+    {
+      "collection": "adh-6",
+      "units": 1115,
+      "candidates": 164,
+      "tags": {
+        "name_only": 140,
+        "graha_star": 3,
+        "multiple_graha": 10,
+        "motion_position": 12,
+        "phase_graha": 2
+      }
+    },
+    {
+      "collection": "adh-7",
+      "units": 611,
+      "candidates": 84,
+      "tags": {
+        "name_only": 67,
+        "motion_position": 10,
+        "phase_graha": 3,
+        "graha_star": 2,
+        "multiple_graha": 2
+      }
+    },
+    {
+      "collection": "an-janma",
+      "units": 804,
+      "candidates": 104,
+      "tags": {
+        "name_only": 83,
+        "motion_position": 12,
+        "phase_graha": 2,
+        "graha_star": 4,
+        "multiple_graha": 6
+      }
+    },
+    {
+      "collection": "an-vivaha",
+      "units": 579,
+      "candidates": 75,
+      "tags": {
+        "name_only": 60,
+        "motion_position": 11,
+        "multiple_graha": 1,
+        "phase_graha": 1,
+        "graha_star": 2
+      }
+    },
+    {
+      "collection": "pr-manohara",
+      "units": 2294,
+      "candidates": 348,
+      "tags": {
+        "name_only": 291,
+        "multiple_graha": 11,
+        "phase_graha": 5,
+        "motion_position": 34,
+        "graha_star": 18
+      }
+    },
+    {
+      "collection": "pr-janma",
+      "units": 812,
+      "candidates": 80,
+      "tags": {
+        "name_only": 65,
+        "multiple_graha": 5,
+        "motion_position": 9,
+        "graha_star": 2,
+        "phase_graha": 1
+      }
+    },
+    {
+      "collection": "pr-vivaha",
+      "units": 580,
+      "candidates": 66,
+      "tags": {
+        "name_only": 53,
+        "motion_position": 8,
+        "multiple_graha": 1,
+        "phase_graha": 1,
+        "graha_star": 3
+      }
+    },
+    {
+      "collection": "val-rec-2",
+      "units": 4266,
+      "candidates": 598,
+      "tags": {
+        "name_only": 508,
+        "motion_position": 35,
+        "graha_star": 29,
+        "phase_graha": 23,
+        "multiple_graha": 25
+      }
+    },
+    {
+      "collection": "val-rec-3",
+      "units": 2439,
+      "candidates": 324,
+      "tags": {
+        "phase_graha": 16,
+        "name_only": 271,
+        "graha_star": 10,
+        "multiple_graha": 13,
+        "motion_position": 19
+      }
+    },
+    {
+      "collection": "val-rec-4",
+      "units": 2445,
+      "candidates": 372,
+      "tags": {
+        "name_only": 313,
+        "phase_graha": 10,
+        "motion_position": 19,
+        "multiple_graha": 17,
+        "graha_star": 17
+      }
+    },
+    {
+      "collection": "val-rec-5",
+      "units": 2772,
+      "candidates": 362,
+      "tags": {
+        "name_only": 286,
+        "multiple_graha": 17,
+        "motion_position": 31,
+        "phase_graha": 24,
+        "graha_star": 17
+      }
+    },
+    {
+      "collection": "val-rec-6",
+      "units": 5694,
+      "candidates": 738,
+      "tags": {
+        "name_only": 624,
+        "motion_position": 62,
+        "multiple_graha": 24,
+        "graha_star": 24,
+        "phase_graha": 18
+      }
+    },
+    {
+      "collection": "val-rec-7",
+      "units": 3520,
+      "candidates": 511,
+      "tags": {
+        "name_only": 433,
+        "motion_position": 44,
+        "multiple_graha": 16,
+        "phase_graha": 14,
+        "graha_star": 10
+      }
+    },
+    {
+      "collection": "an-2",
+      "units": 735,
+      "candidates": 72,
+      "tags": {
+        "name_only": 53,
+        "motion_position": 13,
+        "multiple_graha": 4,
+        "graha_star": 4,
+        "phase_graha": 2
+      }
+    },
+    {
+      "collection": "an-3",
+      "units": 622,
+      "candidates": 81,
+      "tags": {
+        "motion_position": 13,
+        "name_only": 63,
+        "graha_star": 1,
+        "multiple_graha": 7
+      }
+    },
+    {
+      "collection": "an-4",
+      "units": 668,
+      "candidates": 135,
+      "tags": {
+        "name_only": 114,
+        "multiple_graha": 8,
+        "motion_position": 10,
+        "graha_star": 3
+      }
+    },
+    {
+      "collection": "pr-1-20",
+      "units": 2115,
+      "candidates": 199,
+      "tags": {
+        "name_only": 165,
+        "motion_position": 19,
+        "multiple_graha": 12,
+        "graha_star": 2,
+        "phase_graha": 4
+      }
+    },
+    {
+      "collection": "pr-21-40",
+      "units": 1317,
+      "candidates": 130,
+      "tags": {
+        "name_only": 106,
+        "multiple_graha": 8,
+        "motion_position": 18,
+        "graha_star": 3,
+        "phase_graha": 1
+      }
+    },
+    {
+      "collection": "pr-41-52",
+      "units": 672,
+      "candidates": 126,
+      "tags": {
+        "name_only": 107,
+        "multiple_graha": 8,
+        "graha_star": 4,
+        "motion_position": 8
+      }
+    },
+    {
+      "collection": "pr-76-92",
+      "units": 1542,
+      "candidates": 191,
+      "tags": {
+        "name_only": 161,
+        "motion_position": 19,
+        "graha_star": 7,
+        "multiple_graha": 4,
+        "phase_graha": 2
+      }
+    },
+    {
+      "collection": "pr-93-109",
+      "units": 1322,
+      "candidates": 142,
+      "tags": {
+        "multiple_graha": 7,
+        "name_only": 113,
+        "motion_position": 17,
+        "graha_star": 7,
+        "phase_graha": 3
+      }
+    },
+    {
+      "collection": "pr-132-154",
+      "units": 733,
+      "candidates": 106,
+      "tags": {
+        "name_only": 89,
+        "motion_position": 6,
+        "graha_star": 3,
+        "multiple_graha": 6,
+        "phase_graha": 3
+      }
+    },
+    {
+      "collection": "val-rec-battle-supp",
+      "units": 4,
+      "candidates": 4,
+      "tags": {
+        "graha_star": 1,
+        "multiple_graha": 2,
+        "motion_position": 2,
+        "name_only": 1
+      }
+    },
+    {
+      "collection": "val-rec-twins-supp",
+      "units": 1,
+      "candidates": 0,
+      "tags": {}
+    }
+  ],
+  "parts": [
+    {
+      "file": "outer_layer_candidates_01.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_02.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_03.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_04.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_05.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_06.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_07.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_08.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_09.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_10.tsv.gz",
+      "rows": 800
+    },
+    {
+      "file": "outer_layer_candidates_11.tsv.gz",
+      "rows": 199
+    }
+  ],
+  "patterns": {
+    "Sun": "सूर्य|सूर्य्य|आदित्य|दिवाकर|भास्कर|पूषण|पूषा|पूष्ण|अर्क|रवि|सवित|दिनकर|sūry|ādity|divākar|bhāskar|pūṣa|pūṣṇ|arka|ravi|savit|dinakar",
+    "Moon": "चन्द्र|चंद्र|इन्दु|इंदु|शशाङ्क|शशांक|शशिन|शशी|सोम|निशाकर|हिमांशु|चन्द्रम|cand[r]?a|indu|iṃdu|śaśāṅk|śaśāṃk|śaśin|śaśī|soma|niśākar|himāṃśu",
+    "Mars": "अङ्गारक|अंगारक|भौम|भूमिसुत|भूसुत|मङ्गल|मंगल|लोहिताङ्ग|लोहितांग|कुज|aṅgārak|aṃgārak|bhauma|bhūmisut|bhūsut|maṅgala|maṃgala|lohitāṅg|lohitāṃg|kuja",
+    "Mercury": "बुध|सौम्य|रौहिणेय|budha|saumya|rauhiṇeya",
+    "Jupiter": "बृहस्पति|गुरु|जीव|सुरगुरु|देवगुरु|bṛhaspati|guru|jīva",
+    "Venus": "शुक्र|उशन|भृगुसुत|भार्गव|सितग्रह|śukra|uśan|bhṛgusuta|bhārgava|sitagraha",
+    "Saturn": "शनैश्चर|शनैश्|शनिश्|शनि|मन्दग्रह|सौरि|śanaiścar|śanaiś|śani|mandagraha|sauri",
+    "Rahu": "राहु|rāhu",
+    "Ketu": "केतु|ketu",
+    "graha": "ग्रह|graha",
+    "star": "नक्षत्र|ऋक्ष|तारका|तारागण|तारक|ज्योतिष|भचक्र|nakṣatra|ṛkṣa|tārak|tārāgaṇa|jyotiṣ|bhacakra",
+    "star_name": "अश्विनी|भरणी|कृत्तिका|कृतिक|रोहिणी|मृगशिर|मृगशीर्ष|आर्द्रा|पुनर्वसु|पुष्य|तिष्य|आश्लेष|मघा|फल्गुनी|फाल्गुनी|हस्त|चित्रा|स्वाती|विशाख|अनूराध|ज्येष्ठा|मूल|आषाढ|अभिजित|श्रवण|धनिष्ठा|शतभिष|प्रोष्ठपद|भाद्रपद|रेवती|ध्रुव|सप्तर्षि|अरुन्धती|अगस्त्य|त्रिशङ्कु|aśvinī|bharaṇī|kṛttikā|rohiṇī|mṛgaśir|mṛgaśīrṣ|ārdrā|punarvasu|puṣya|tiṣya|āśleṣ|maghā|phalgunī|phālgunī|hasta|citrā|svātī|viśākh|anūrādh|jyeṣṭhā|mūla|āṣāḍh|abhijit|śravaṇ|dhaniṣṭhā|śatabhiṣ|proṣṭhapad|bhādrapad|revatī|dhruva|saptarṣi|arundhatī|aruṃdhatī|agastya|triśaṅku",
+    "motion": "वक्र|प्रतिवक्र|अतिचार|अनुवक्र|उदय|अस्तम|अस्तंग|अस्तम्|उदित|अभ्युद|प्रदक्षिण|परिक्रम|अतिक्रम|संक्रम|सङ्क्रम|संचर|सञ्चर|संचार|सञ्चार|अनुग|अन्वग|आक्रम|पीड|ग्रस|ग्रहण|संयोग|संयुक्त|समेत|योग|आश्रित|अधिष्ठित|उपगत|उपेत|समीप|तस्थौ|व्यवस्थित|अभ्येत्य|vakra|prativakra|aticār|anuvakra|udaya|astam|astaṃg|udit|abhyud|pradakṣiṇ|parikram|atikram|saṃkram|saṅkram|saṃcar|sañcar|saṃcār|anuga|anvaga|ākrama|pīḍ|gras|grahaṇa|saṃyog|saṃyukt|sameta|yoga|āśrit|adhiṣṭhit|upagata|upeta|samīpa|tasthau|vyavasthit|abhyetya",
+    "position": "उच्च|नीच|राशि|लग्न|मेष|वृषभ|मिथुन|कर्कट|सिंह|कन्या|तुला|वृश्चिक|धनुस्|मकर|कुम्भ|मीन|मध्याह्न|दक्षिण|उत्तर|पूर्व|पश्चिम|ucca|nīca|rāśi|lagna|meṣa|vṛṣabh|mithuna|karkaṭ|siṃha|kanyā|tulā|vṛścik|dhanus|makara|kumbha|mīna|madhyāhn|dakṣiṇ|uttara|pūrva|paścima",
+    "phase": "तिथि|पक्ष|पौर्णम|पूर्णिमा|अमावास|दर्श|नवमी|tithi|pakṣa|paurṇam|pūrṇimā|amāvās|darśa|navamī"
+  },
+  "caution": "Lexical candidates only, homonyms intentionally retained; not adjudicated astronomical facts."
+}
