@@ -27,3 +27,9 @@ Run with Python 3, lxml, original files named as above: `python build_register.p
 ## Apply for later research
 
 Append or correct with stable witness/ref/occurrence, person role (speaker/subject/relative/deity/simile), native term, event anchor, field/value, confidence, source and supersession note. Never convert ordinary adjectives or genealogical deities into physical positions. Keep reported calendar dates separate from derived phases and model hypotheses. An event can link to other events only through an explicit, source-local relation. Continue retrieving and indexing every new verse read; unresolved entities get provisional IDs until authenticated. Retain prior evidence even when a claim changes.
+
+### v1.15 — character-centric register and family/exile clock
+
+`individual_birth_register.tsv` indexes one row per source-local person or natal branch; unknown fields are intentional. It is a materialized index of selected event facts, not a complete character roster. Preserve all other event associations in the existing full verse registers. New evidence A20–A25 is appended rather than rewriting witness readings. AN_1947 denotes the 1947 print-based digital text, not a checked manuscript. `family_clock.py` and `family_clock_results.json` provide exact rational, conditional same-lunation and sibling tests and a 14-year recurrence check. The model has no historical epoch, fixed named lunar month assignment, or changed constants.
+
+Frozen incremental policy: every read verse is indexed with its witness, native reference, character associations (multiple allowed), family/date/phase/duration/astronomical clues and status; unknown remains unknown. New people receive distinct stable IDs, alternative accounts remain separate, and explicit negatives (similes, non-natal events) are retained. Birth charts are refreshed after each substantive result.
