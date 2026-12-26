@@ -1,0 +1,147 @@
+{
+  "scope": "Nine Satsangdhara chapter pages and Pramana flattened paths 66–75 (incl. colophons and summary); not unique verses or full manual adjudication",
+  "counts": {
+    "AN_VIV_SAT": 588,
+    "AN_VIV_PR": 600
+  },
+  "review_totals": {
+    "lexical_candidate": 971,
+    "no_lexical_match": 187,
+    "auxiliary_review": 30
+  },
+  "coverage": [
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 1,
+      "indexed": 66,
+      "source_url": "https://satsangdhara.net/anand/anand-06-01.htm",
+      "html_sha256": "ac8754ad1da6e1604c30554b3a9512c793fc60cb70f744e335b2aa5035ca5560"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 2,
+      "indexed": 96,
+      "source_url": "https://satsangdhara.net/anand/anand-06-02.htm",
+      "html_sha256": "132ab35444af76aebbdfd0814ca4b7722be5f046603c1fac6bae3ca902f57c96"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 3,
+      "indexed": 77,
+      "source_url": "https://satsangdhara.net/anand/anand-06-03.htm",
+      "html_sha256": "ddf604133c4c1f1f633549d07a9a0972eacf3a66449f821a8919e93dfecd38ff"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 4,
+      "indexed": 58,
+      "source_url": "https://satsangdhara.net/anand/anand-06-04.htm",
+      "html_sha256": "f11e51f44bfa42d5f9d1e261ea6819409c2f73bcdc8abf1a31cf8c9a2bbed4bc"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 5,
+      "indexed": 48,
+      "source_url": "https://satsangdhara.net/anand/anand-06-05.htm",
+      "html_sha256": "603124a7b2b5b0867c2e854f9ca3462e0bbe69dfc247e1ceb5a5f2c3be0d5eed"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 6,
+      "indexed": 48,
+      "source_url": "https://satsangdhara.net/anand/anand-06-06.htm",
+      "html_sha256": "99075d290d714f82be220973231c6ef0e1c251fa499c540af85a3fd4cabae7da"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 7,
+      "indexed": 53,
+      "source_url": "https://satsangdhara.net/anand/anand-06-07.htm",
+      "html_sha256": "7aaa75482f960d1ce3c5c429d8004e8690aabac91abd151dc8715235c4ff6f4a"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 8,
+      "indexed": 98,
+      "source_url": "https://satsangdhara.net/anand/anand-06-08.htm",
+      "html_sha256": "97658902b14749848e7959f4348a2de2649b64cd5fd1a162ade753947157b98f"
+    },
+    {
+      "witness": "AN_VIV_SAT",
+      "chapter": 9,
+      "indexed": 44,
+      "source_url": "https://satsangdhara.net/anand/anand-06-09.htm",
+      "html_sha256": "731034d853b2f84373a158daca9de972b8745e7a2e192f17552df8ab94d8ab1f"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 66,
+      "indexed": 69,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.66",
+      "html_sha256": "2624974837f41b4e1c97ad294b5c39a7d781d82b17873ca867d86fb6e44842ed"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 67,
+      "indexed": 99,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.67",
+      "html_sha256": "687924ba310e99ca9621641ce0cbbccd334d5824582a0127cb231e3a9ebc1c06"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 68,
+      "indexed": 83,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.68",
+      "html_sha256": "32d0e77e1ab009268e50cbe3e40b642f4bf8c6c436eb29feea7713c381a834de"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 69,
+      "indexed": 56,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.69",
+      "html_sha256": "1656821fe198ba036e803df23b15892e80680c1bb6ca2e9994be1dff0561a349"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 70,
+      "indexed": 48,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.70",
+      "html_sha256": "311de4a4c249c83f8f42891798c914aac38ee0f18580c92463da0d0a3a94d638"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 71,
+      "indexed": 49,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.71",
+      "html_sha256": "b62ec8ff656bd8c05e73c0152ecbc20e376a3b195b07175056df5dafc0ff48c9"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 72,
+      "indexed": 55,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.72",
+      "html_sha256": "eb1acf45532abdf24bba7f53ad35639bc63771fb34a41abe5e46a3f18c99e1af"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 73,
+      "indexed": 1,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.73",
+      "html_sha256": "9dd882c2c85f6f7fc01271d1f164e3798620003fa5a3fd19809daf344c5d3723"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 74,
+      "indexed": 97,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.74",
+      "html_sha256": "7b4acfd5da4c3a30550b3730550c1b9f3ddcc4e576620a7029799a09888e5908"
+    },
+    {
+      "witness": "AN_VIV_PR",
+      "chapter_path": 75,
+      "indexed": 43,
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.75",
+      "html_sha256": "223a35b76963fd8005cc17a3db12f0552318c95b2df300e21639fc4b45eb181d"
+    }
+  ]
+}
