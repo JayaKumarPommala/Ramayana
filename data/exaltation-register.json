@@ -1,0 +1,84 @@
+{
+  "version": "1.4",
+  "scope": "birth chart only; root verses only in current audit; no date or ephemeris",
+  "valmiki": {
+    "source": "Bala 1.18.8-10 transmitted text",
+    "exalted_graha_group_count": 5,
+    "exalted_graha_identities": null,
+    "exaltation_system": null,
+    "sun_rashi": null,
+    "lagna": "Karkata",
+    "tithi": "Navami",
+    "nakshatra": "Punarvasu via TS 4.4.10.1",
+    "moon_jupiter_relation": "rising together; no numerical separation"
+  },
+  "adhyatma": {
+    "source": "Bala 1.3.14-15",
+    "exalted_graha_group_count": 5,
+    "exalted_graha_identities": null,
+    "sun_rashi": "Mesha",
+    "paksha": "Shukla",
+    "nakshatra": "Punarvasu",
+    "tithi": "Navami",
+    "exaltation_system": null
+  },
+  "ancient_parameters": {
+    "obliquity": null,
+    "ayanamsha": null,
+    "planetary_revolutions": null,
+    "stellar_coordinates": null,
+    "year": null,
+    "epoch": null
+  },
+  "comparison_only": {
+    "apply_to_natal_chart": false,
+    "sources": [
+      "Yavanajataka 1.58-60",
+      "Brihajjataka 1.13",
+      "Saravali 3.35-36",
+      "BPHS 3.49-50"
+    ],
+    "received_hora_table": [
+      {
+        "graha": "Surya",
+        "rashi": "Mesha",
+        "paramocca_degree": 10
+      },
+      {
+        "graha": "Candra",
+        "rashi": "Vrishabha",
+        "paramocca_degree": 3
+      },
+      {
+        "graha": "Mangala",
+        "rashi": "Makara",
+        "paramocca_degree": 28
+      },
+      {
+        "graha": "Budha",
+        "rashi": "Kanya",
+        "paramocca_degree": 15
+      },
+      {
+        "graha": "Guru",
+        "rashi": "Karkata",
+        "paramocca_degree": 5
+      },
+      {
+        "graha": "Sukra",
+        "rashi": "Mina",
+        "paramocca_degree": 27
+      },
+      {
+        "graha": "Sani",
+        "rashi": "Tula",
+        "paramocca_degree": 20
+      }
+    ]
+  },
+  "illustrative_inventory_only": {
+    "assume_seven": false,
+    "if_exactly_five_candidates": 21,
+    "if_at_least_five_candidates": 29
+  }
+}
