@@ -1,8 +1,8 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.11 • 26 December 2026  
+**Version:** 1.12 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
-**Frozen rule (v1.11):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1).  
+**Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
 **Version 1.1 update:** Original Sanskrit commentary checks and an explicit same-treatise chronological synthesis in Rūpa Gosvāmin’s *Laghu-bhāgavatāmṛta* are recorded in §11. The synthesis is stronger than merely combining unrelated Purāṇas, but is not an explicit assertion in Vālmīki’s epic or in a verified direct commentary on it.
@@ -1611,3 +1611,62 @@ No changed field in this pass.
 | Ucca | Five own-ucca (9.97), procca (12.4); 0/5 named |
 
 **Changes:** Pramāṇa OCR 118.97 successfully re-retrieved; grammatical dual analysis; two archival witnesses visually triaged; new Ānanda-local contextual calendar clue. No new sign or exaltation member established. Exact degrees remain unknown for all three works. Next priority: obtain NAK 4/995 A 357/5 Manoharakāṇḍa folio containing 9.96–98, collate glyphs in high resolution against print witnesses, independently authenticate 118.6 in the print, and continue remaining semantic candidates without a birth-year search.
+
+## 22. Three-layer celestial geometry and bidirectional propagation (v1.12)
+
+**Scope:** Implementation and execution against the previously authenticated source register (§§17–21), not a newly performed manuscript collation. No commentary, birth year, ephemeris, changed constants, present-day stellar calibration, coordinate system imposed on ancient texts, or borrowed planetary placements. Each Rāmāyaṇa is isolated; Vālmīki received and CE main-text witnesses are separate solver instances.
+
+### 22.1 Implemented model
+
+- Earth is the common observer-centered reference. A supplied longitude and latitude define a unit direction (cos β cos λ, cos β sin λ, sin β).
+- Middle graha layer holds separate symbolic labels and optional finite numerical candidate sets. The outer layer holds named nakṣatra labels and optional explicitly supplied star directions. Each numerical direction is projected along the same three concentric display spheres, of radii 1, 2, 3 (display units only, not physical distances).
+- Forward/backward equality closure transfers same-field evidence only on explicit local links, retains fact IDs and relation IDs, rejects contradictory values, and keeps non-natal events separate. Chronological closure computes earlier/later reachability without inferring duration, planetary revolution or sky recurrence.
+- The numeric engine accepts a witness-specific explicit scenario only. It screens supplied candidate labels against source-local sign statements, prunes pairwise magnitude/elongation/direction constraints bidirectionally, and backtracks to find globally supported assignments for all supplied candidate domains. Star directions can be endpoints of explicitly supplied angular constraints. A mere named birth star is not an exact Moon–yogatārā coincidence.
+- Adjacency is preceding/succeeding supplied known longitude, and nearest known three-dimensional angular separation including latitude; ties and unresolved bodies are returned. Closest supplied stars are not proof of an actual historical star association. No guessed numeric direction is generated from a rāśi name, nakṣatra name, ucca count, qualitative rising pair or time-of-day claim.
+- Five-ucca count is unenumerated, so no individual ucca membership or exaltation map is instantiated. No assumed planetary universe is used to enumerate candidate five-member sets.
+- Implementation is standard-library Python, finite scenario search, not a continuous sky solution or orbital ephemeris. A search cap reports incomplete scenario coverage rather than a false solution.
+
+Code and generated outputs: [engine.py](three_layer/engine.py), [constraints.json](three_layer/constraints.json), [results.json](three_layer/results.json), [charts.md](three_layer/charts.md), [test_engine.py](three_layer/test_engine.py), [README](three_layer/README.md). All source facts point to original Sanskrit locations documented above. Sign box placement is categorical; Karkaṭaka is displayed as the alias Karkaṭa. No numeric sign boundaries are imposed.
+
+### 22.2 Actual run and provenance
+
+| Independent instance | Newly populated event/field slots | Temporal edges → reachable ordered event pairs | Exact graha rays | Individual ucca identities |
+|---|---:|---:|---:|---:|
+| Vālmīki received | 6 | 8 → 36 | 0/9 | 0/5 |
+| Vālmīki CE main | 0 | 1 → 1 | 0/9 | No natal count stated |
+| Adhyātma | 6 | 3 → 6 | 0/9 | 0/5 |
+| Ānanda | 24 | 3 → 4 | 0/9 | 0/5 |
+
+The 36 populated slots are derived records, not 36 newly discovered Sanskrit clues or physical graha locations. All actual coordinates remain unknown. Numeric planetary adjacency and Sun/Moon-to-star rays therefore remain uncomputed for all actual witnesses. The prior source-only results are preserved.
+
+**Vālmīki:** Bāla 1.18.8–10 natal fields propagate to the birth anchor; Ayodhyā 2.15.3 corroborates Karkaṭa Lagna via a two-way equality of the lagna field only. Puṣya and risen Sun at coronation do not propagate to birth; Bharata's Puṣya/Mīna and twins' Āśleṣā/Karkaṭa are separate birth events. The identification of Āśleṣā is inherited from §17.2. Wedding Maghā → Uttara Phalgunī, coronation eve Punarvasu → predicted Puṣya and march Uttara Phalgunī → predicted Hasta are retained at their own event locations. Daśaratha's star affliction and later Venus following Rāma are stored as independent qualitative relationships, not natal claims. CE 2.13.3 is kept separate; no received lagna or five-ucca constraint propagated into CE.
+
+**Adhyātma:** Bāla 1.3.14–15 transfers six text-local values (Madhu, sita, Navamī, Punarvasu, count five, Sun Meṣa) to the birth anchor. Karkaṭa remains a suggested lagna (no explicit lagna noun); sibling full-Moon-face simile and unnamed wedding election do not pin a graha. Coronation preparation dawn is a later planned event. No Moon–Guru clause imported.
+
+**Ānanda:** Under the §20.3 same-manifestation hypothesis, Sāra 2.4, Manohara 9.96–98 and 12.4–5 propagate through one birth anchor, then back to each passage-level derived view. Ten birth-anchor fields are populated; 14 additional fields are populated across those three derived views. These are complementary, not direct quotations of all fields in each passage. For example, Manohara 12's Madhyāhna propagates to the work-level birth anchor and the derived Sāra/Manohara 9 views; Manohara 9's Sun Meṣa and Lagna Karkaṭaka propagate into derived Sāra/Manohara 12 views. No claim that the Sāra original text states those values. The native prākpakṣa term is retained at Manohara 9 and sita at Manohara 12, with no imposed equivalence as a rule. Gaurāṃśu remains provisional, and contextual Pūrṇimānta remains at ritual-calendar event only. The Sītā land-related solar eclipse and wedding election are separate and not imported into the birth anchor.
+
+### 22.3 Synthetic geometry tests (not actual Rāma sky)
+
+A demonstrative finite input, used solely to validate the method, has Sun candidates 350°/80°, Moon 90°/180°, Mars 110°/250°, an outer-layer test star at 90°, all with latitude zero. Caller explicitly supplies Sun→Moon elongation 95–105°, Moon→Mars elongation 15–25°, and Moon→test-star angular separation exactly zero. The engine back-propagates from the outer layer and forward-propagates through the middle layer to retain Sun 350°, Moon 90°, Mars 110°, one globally consistent input scenario; six other grahas remain unknown. These values are invented validation inputs, not a tithi rule, observed sky, epoch or evidence for any Rāmāyaṇa. A separate cyclic test (three pairwise unequal two-point domains) is arc-consistent but globally impossible; the backtracker rejects it. All 16 automated tests passed, including latitude, seam wrap, source isolation, lagna backlink, CE isolation, contextual clue firewall, contradictory assertion, no implicit mapping, missing endpoints and bounded search.
+
+### 22.4 Independent chart snapshots (generated)
+
+The complete South Indian-style categorical charts, including separate CE main text, are in [charts.md](three_layer/charts.md). All individual graha degrees and latitudes are unknown; no graphics fabricate radial angles.
+
+| Field | Vālmīki received | Adhyātma | Ānanda (same-work reconciliation only) |
+|---|---|---|---|
+| Māsa | Caitra | Madhu | Caitra |
+| Pakṣa | Unknown | Sita | Sita / prākpakṣa native terms |
+| Tithi | Navamī | Navamī | Navamī |
+| Birth star | Aditi-devatā identified as Punarvasu | Punarvasu | Punarvasu |
+| Lagna | Karkaṭa | Karkaṭa suggested | Karkaṭaka |
+| Time | Unknown | Unknown | Madhyāhna |
+| Sun sign | Unknown | Meṣa | Meṣa |
+| Moon and Jupiter | Rising association, signs unknown | Both unknown | Candidate rising pair; signs unknown |
+| Remaining grahas | All unknown | All unknown | All unknown |
+| Five in ucca | 5, own-ucca | 5, elevated | 5, own-ucca in Manohara 9 |
+| Authenticated membership | 0/5 | 0/5 | 0/5 |
+| Angular rays / star adjacency | Not resolved | Not resolved | Not resolved |
+
+**Next gate:** supply authenticated source-local angular inputs or a user-defined, explicitly labeled scenario profile (candidate sets, star directions, numerical relations). Physical temporal back-propagation requires independently justified rates and elapsed intervals; absent those, chronology is qualitative. No year search or constant changes. The manuscript authentication of Manohara 9.97 and 118.6 remains open (§21). Until new evidence arrives, these charts do not gain additional physical graha placements.
+
