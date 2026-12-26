@@ -1,0 +1,196 @@
+{
+  "scope": "27 flattened MC paths, direct Sanskrit p nodes only; auxiliary numbering and OCR; not all verse-level manual review",
+  "units_total": 559,
+  "candidates": 29,
+  "coverage": [
+    {
+      "path": 1,
+      "units": 2,
+      "candidates": 0,
+      "html_sha256": "0715b436b7e4f89748a06af3e01944619699367d5a76c762180c04f4b8a84cc4",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.1"
+    },
+    {
+      "path": 2,
+      "units": 57,
+      "candidates": 2,
+      "html_sha256": "04befe30257aacb45a50f930fb9cb2349534b2a186a4f7013d275119f34146b4",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.2"
+    },
+    {
+      "path": 3,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "a2257a94aada556f1142557c4afd148aa9a26cdef7443cf5c349ff2c14ab4739",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.3"
+    },
+    {
+      "path": 4,
+      "units": 66,
+      "candidates": 1,
+      "html_sha256": "f12459d6e82d8cc5c7df9e7d104ffcec7c7255274a46716cac3163952eb261f0",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.4"
+    },
+    {
+      "path": 5,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "51eb85449699a6f72d8e15f2ebeaa5f764f682e290e8aec0ee511c95d4bcc5e0",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.5"
+    },
+    {
+      "path": 6,
+      "units": 21,
+      "candidates": 1,
+      "html_sha256": "dce97122570aea1b7c22998c8ec54c4f3ff44d9d42fdd781232bb71c144f20a9",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.6"
+    },
+    {
+      "path": 7,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "68b92227c9754825d7b2300d27c1c0167f4360629486f86f3e9102ee46f8ce57",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.7"
+    },
+    {
+      "path": 8,
+      "units": 20,
+      "candidates": 5,
+      "html_sha256": "1f42c43e559a5e218ec8a1f88cc56d0c8eb1e4b0374f7ad298ae2e6792fa18e9",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.8"
+    },
+    {
+      "path": 9,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "464b4447cbf496a1dfe378eb9d6a870cc087e178850836fea8f1647c083b1eaf",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.9"
+    },
+    {
+      "path": 10,
+      "units": 68,
+      "candidates": 7,
+      "html_sha256": "2801c124265d4347a4d4cfe3bf953c59f9106a7f7aa5ef147bb6e8537164ed82",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.10"
+    },
+    {
+      "path": 11,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "83e2ee334915eacf24ce602acd9d1b0728d882ebd9309af34da6b0879b4b05c3",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.11"
+    },
+    {
+      "path": 12,
+      "units": 129,
+      "candidates": 5,
+      "html_sha256": "e4b376de20866637babd27f0fd1ffa541919b97f4020f536859d1950a1604a26",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.12"
+    },
+    {
+      "path": 13,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "9da900e0264e1c4652ce68921d37a91f4273c67402e7e30f138ec8f06b85c59a",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.13"
+    },
+    {
+      "path": 14,
+      "units": 4,
+      "candidates": 1,
+      "html_sha256": "aca13f4953a108f6e8622990151e1215003001393bb04fafa99c2a5bd8d572ea",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.14"
+    },
+    {
+      "path": 15,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "24b26ee73dcdb2339f6b43d9d1be80136d6c3b5c7a64679101585883eb6a07cd",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.15"
+    },
+    {
+      "path": 16,
+      "units": 6,
+      "candidates": 0,
+      "html_sha256": "b2c8bfcc8ca69fad88c94e240e01e47df3de74fd004610e2fb6e653265eb972e",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.16"
+    },
+    {
+      "path": 17,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "4a4c676583207fd30576c0a0cb4171a73c267b82677b74e93b45ce0004b85c93",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.17"
+    },
+    {
+      "path": 18,
+      "units": 4,
+      "candidates": 0,
+      "html_sha256": "46f92a9a1cb76eeed21490448f04cb43b719bd1c4ca05f0142f12eaca988a45f",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.18"
+    },
+    {
+      "path": 19,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "d627bc555e40d5d3bc9fb94d7dc1b3f5323a3d04d509906ae2e7666ee5e6a92c",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.19"
+    },
+    {
+      "path": 20,
+      "units": 5,
+      "candidates": 0,
+      "html_sha256": "6c19c08103ad46a2d8413335c72e7c3803caa11dd8d8039f88aa1c69173d601d",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.20"
+    },
+    {
+      "path": 21,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "b6616437dad18ff3fdb7715501e8e4baff9807119dd5f20f64212ba556b6826a",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.21"
+    },
+    {
+      "path": 22,
+      "units": 118,
+      "candidates": 6,
+      "html_sha256": "c073327690472bc2c445e7b3bd55ac477706dd0f150bbf656370366b02ac66ca",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.22"
+    },
+    {
+      "path": 23,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "da4d5ccdb6c54073253ba61a552b1e06d7e4c3fa852b85a91e159b390b12b027",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.23"
+    },
+    {
+      "path": 24,
+      "units": 32,
+      "candidates": 0,
+      "html_sha256": "c09fa7f5e82d35f3d42785c5a467f6b1eeb2111a279d8e9bc0781872fc94a65a",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.24"
+    },
+    {
+      "path": 25,
+      "units": 1,
+      "candidates": 0,
+      "html_sha256": "b535a38453d1f9a6c7bb6dfe2e76591f23143d9738dcbaf242971db0b8405e95",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.25"
+    },
+    {
+      "path": 26,
+      "units": 8,
+      "candidates": 1,
+      "html_sha256": "90d971b1461060a93d7d1ec9cb1142753a2d823fff8b8a6114feae330202c856",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.26"
+    },
+    {
+      "path": 27,
+      "units": 7,
+      "candidates": 0,
+      "html_sha256": "34ad6a9f34df9a108028ceff83bae164d13d352c3b7d19565f951f65fd7ca40d",
+      "url": "https://indike.org/pramana/in.astro.muhurta.nibandha.muhurtacintamani.27"
+    }
+  ]
+}
