@@ -1,0 +1,35 @@
+{
+  "rates": {
+    "tithi_per_civil_day": "62/61",
+    "nakshatra_per_civil_day": "603/610"
+  },
+  "model": "ordinary months; strict narrative order; no intercalation or date",
+  "amanta": {
+    "phase_starts": [
+      30,
+      45,
+      60,
+      75
+    ],
+    "ordered_discrete_slots": 50625,
+    "total_slots": 50625
+  },
+  "purnimanta": {
+    "phase_starts": [
+      45,
+      30,
+      75,
+      60
+    ],
+    "ordered_discrete_slots": 0,
+    "total_slots": 50625
+  },
+  "mean_month_days": "915/31",
+  "same_month_bright_to_dark_tithi_start_separation_in_civil_days": "915/62",
+  "sixteen_festival_days": 16,
+  "limitations": [
+    "Discrete tithi labels only; no event tithi known",
+    "No physical directions, exact nakshatra or marriage age",
+    "Purnimanta failure is conditional on uninterrupted ordinary named months and forward narrative order"
+  ]
+}
