@@ -163,3 +163,44 @@ Derived event/field fills: 24. Numerical directions: 0/9. Named ucca membership:
 
 Unknown directions cannot yield actual stellar or planetary adjacency.
 
+
+## v1.14 — event clocks and individual chart deltas
+
+**Natal Rāma charts above unchanged**, including independent Vālmīki CE/received, Adhyātma and Ānanda. No new named member of five uccas, physical coordinate, or exact birth time. Separate event anchor charts:
+
+| Witness | Event | Nakṣatra | Tithi | Month / other |
+|---|---|---|---|---|
+| Vālmīki CE | Wedding instruction | Maghā | unknown | day 1 |
+| Vālmīki CE | Wedding election | Uttara Phalgunī | unknown | ordinal day 3; Vijaya muhūrta at wedding |
+| Vālmīki received | Wedding instruction | Maghā | unknown | day 1 |
+| Vālmīki received | Wedding election | Uttara Phalgunī | unknown | ordinal day 3; Vijaya muhūrta at wedding |
+| Adhyātma | Siddhāśrama encounter | unknown | unknown | midday; three-day hospitality then fourth-day departure |
+| Adhyātma | Wedding | unknown | unknown | auspicious day, lagna, muhūrta (unnamed) |
+| Ānanda Sāra | Exile departure | unknown | bright Pañcamī | Māgha; Rāma's eighteenth year (ordinal) |
+| Ānanda Sāra | Reception at Bharadvāja | unknown | bright Caturthī | Māgha; fourteenth exile year fulfilled |
+| Ānanda Sāra | Return meeting | unknown | bright Pañcamī | Māgha; dawn, fifteenth exile year |
+| Ānanda Sāra | Hanumān infancy leap | unknown | Darśa (new-moon observance) | Rising Sun; Rāhu approaches; not birth |
+
+### Ānanda — Hanumān's independent natal branches
+
+| Field | Branch A (Sāra 1.13.162) | Branch B (Sāra 1.13.163) |
+|---|---|---|
+| Māsa | Caitra (raw माति reading in text) | Mahācaitrī terminology |
+| Pakṣa | Sita | Full-moon phase |
+| Tithi | Haridinī (ordinal not stated) | Pūrṇimā |
+| Nakṣatra | Maghā | Unknown |
+| Lagna and all individual graha rāśi/angular values | Unknown | Unknown |
+| Provenance | First stated natal account | Some learned people say this owing to kalpabheda; not named Kalpa |
+
+Do not combine A and B, and do not import infancy Darśa into either natal chart. Rāhu is identified as the eighth graha in 1.13.180, a separate astronomical-system marker, not Hanumān's natal position.
+
+### Other sibling birth fields (each witness independently)
+
+| Witness | Bharata | Lakṣmaṇa | Śatrughna |
+|---|---|---|---|
+| Vālmīki CE | Kaikeyī; natal sky unknown | Sumitrā; natal sky unknown | Sumitrā; natal sky unknown |
+| Vālmīki received | Kaikeyī; Puṣya and Mīna lagna | Sumitrā; Sārpa (=Āśleṣā by devatā comparison), Kulīra and risen Sun; tithi unknown | same shared twin clause; individual interval unknown |
+| Adhyātma | Kaikeyī; natal sky unknown | Sumitrā; natal sky unknown | Sumitrā; natal sky unknown |
+| Ānanda Sāra | Kaikeyī twin; natal sky unknown | Sumitrā; natal sky unknown | Kaikeyī twin; natal sky unknown |
+
+No physical latitude/longitude, five-ucca membership or rate changed. All event IDs and sources in `../../data/verse-register/event_facts.tsv`.
