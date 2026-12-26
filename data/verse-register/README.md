@@ -1,0 +1,29 @@
+# Source-local astronomy and character register — v1.14
+
+This is a reusable index, not a reconstructed historical ephemeris. User's frozen rule: every encountered source unit receives a record; append source-local astronomy and character claims to the reviewed facts register; do not merge works or variants. Future runs extend coverage by kāṇḍa and witness. No commentary, absolute birth year, epoch fitting or altered constants.
+
+## Files
+
+- `valmiki-ce.tsv`, `valmiki-received.tsv`, `adhyatma.tsv`, `ananda-sara.tsv`, `ananda-sara-supplement.tsv`: every extracted opening unit, including no-match rows. Stable key = witness + raw source_ref + occurrence. Normalized Sanskrit SHA-256 identifies the exact extracted text for subsequent retrieval; not a substitute for the Sanskrit source. Astro and character candidate fields are lexical, unadjudicated, may contain false positives (e.g., guru teacher, Rāma namesake, Tara star/person, Aja goat/person), and may miss sandhi, implicit people and unlisted names. No-match means no configured match, not absence.
+- `character_aliases.tsv`: search stems, not a list of 187 authenticated persons. Apply candidate ID only inside the witness and event context.
+- `event_facts.tsv`: manually adjudicated claims with stable IDs, actual Sanskrit lexical keys, source references, explicit event identity, person keys, category, interpretation, status. Rāvaṇa's family, Hanumān's two birth variants, Sītā's land eclipse, dates of brothers, rites, travel, ages, deity versus graha are independent records. Manohara M01/M02 are previously checked print claims, not newly indexed verses. Multiple people in a row are associated with that event, not an assertion that every field applies to every person. Source reference ranges are human-readable; abbreviated AN displayed numbering is retained using @div:ordinal. Negative evidence/similes registered and excluded from inference.
+- `fixed_clock.py`, `fixed_clock_results.json`: rational test of unchanged user-frozen Lagadha mean rates, comparing anonymous lunation phase compatibility, no actual or candidate historical year, no assignments of named months, zodiac degrees or absolute time.
+- `build_register.py`, `manifest.json`: reproducible extraction, hashes and record counts; based on prior `checks/build_concordance.py` with opening-text filter; no commentary or translation fields.
+- Birth charts and clock snapshots: `../../research/three_layer/charts.md` and `../../research/Ramayana_Kalpabheda_Research_Ledger.md`, §24. The prior numerical engine is not modified.
+
+## Sanskrit input locator map
+
+| Witness | Source input | Original root location |
+|---|---|---|
+| VAL_CE | v_ce.xml | https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml |
+| VAL_REC | v_rec_1.json | https://raw.githubusercontent.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/main/data/kandas/01_Bala_Kanda.json ; only shloka_text read; truncated twin verse independently checked at https://heritage.iitk.ac.in/VRAM/1.18.14 |
+| ADH | ad_zip.zip | https://codeload.github.com/stotrasamhita/AdhyatmaRamayanam/zip/refs/heads/master ; TeX/BalaKanda.tex; corroborate root https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html |
+| AN_SAT | an_01_01.html through an_01_13.html | https://satsangdhara.net/anand/anand-01-01.htm through https://satsangdhara.net/anand/anand-01-13.htm ; Sanskrit div.shl only. Sāra is not Bāla; chapters 6–13 are later narrative, retained separately. Some segment numbering malformed; no silent correction. |
+| ANANDA_MANOHARA | prior print p.667 and p.684 (not part of this corpus scan) | https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg and https://archive.org/download/srimad-ananda-ramayana/page/n700.jpg |
+| Conditional clock | Ārca VJ mūla | https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm ; vv.1–7,16–21,25–32. Prior frozen rates; no new historical interpretation. |
+
+Run with Python 3, lxml, original files named as above: `python build_register.py INPUT_DIR OUTPUT_DIR`. `character_aliases.tsv` must be beside the script. Verify hashes in manifest, then `python fixed_clock.py`. The extraction registers lexical clues in all 7,090 records; 61 selected manually adjudicated claim rows (two from prior Manohara collation). Full manual adjudication/all-character ontology, variant manuscript verification and other kāṇḍas remain pending. Existing §18 lexical index and §19 genealogy evidence retained, not overwritten.
+
+## Apply for later research
+
+Append or correct with stable witness/ref/occurrence, person role (speaker/subject/relative/deity/simile), native term, event anchor, field/value, confidence, source and supersession note. Never convert ordinary adjectives or genealogical deities into physical positions. Keep reported calendar dates separate from derived phases and model hypotheses. An event can link to other events only through an explicit, source-local relation. Continue retrieving and indexing every new verse read; unresolved entities get provisional IDs until authenticated. Retain prior evidence even when a claim changes.
