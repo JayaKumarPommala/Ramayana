@@ -44,3 +44,6 @@ Indexed all nine Satsangdhara chapter pages (811 source units incl. auxiliaries)
 
 ### v1.18 — Vivāhakāṇḍa
 Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188 source units including auxiliary items; lexical scan, not complete manual adjudication; digit/punctuation losses and merged verses retained as limitations). Added V01–V10 (101 event facts total), two future birth entries (50 total), 36 character alias candidates. See `ananda-vivaha.tsv`, `ananda-vivaha-coverage.json`, `build_vivaha_index.py`, `vivaha_family.tsv`, `vivaha_clock.py`, `vivaha_clock_results.json`. Separate Ānanda event charts; no named ucca membership newly found.
+
+### v1.19 — comparative bala rules
+`bala_rule_register.tsv`: 11 independently sourced rules/observations, no external rule promoted to natal fact. `bala_source_candidates.tsv` and `bala_source_coverage.json`: all 27 flattened Muhūrtacintāmaṇi paths (559 displayed root units, 29 lexical candidates; not full manual adjudication). `bala_compare.py`, `bala_compare_results.json`: Nārada ninefold Tārā inverse and Bṛhatsaṃhitā lunar relative sign scenario; Vālmīki received four-brother comparison; no year/constants/physical star calibration. No birth or event register changes; all existing source-local natal fields frozen.
