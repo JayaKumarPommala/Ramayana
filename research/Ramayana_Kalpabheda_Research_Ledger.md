@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.6 • 26 December 2026  
+**Version:** 1.7 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
 
@@ -15,6 +15,8 @@
 **Version 1.5 update:** §15 adds two Ānanda Rāmāyaṇa natal passages, individual Purāṇic witnesses, Horāsāra, Vṛddhayavanajātaka and a demonstrable difference in the received Rāhu exaltation scheme. Damaged numerical readings remain unresolved, and no comparative system is assigned to Rāma. No birth-year calculation.
 
 **Version 1.6 update:** §16 presents independent natal chart records by Rāmāyaṇa and textual locus. No cross-text union of constraints is permitted; unknown fields remain unknown. Earlier comparative tables are evidence comparisons only, not composite charts.
+
+**Version 1.7 update:** §17 backtracks and forward-traces each independent Sanskrit witness through conception, sibling births, marriage, coronation and selected later observations. It records additional relative constraints but establishes no new natal exaltation membership. Manohara sarga 12 is localized to printed pages 700–701 of the digitized witness. No commentary, birth-year search or ephemeris used in this pass.
 
 ## 1. Findings and evidence rules
 
@@ -1071,3 +1073,100 @@ Birth passage: no stated month, pakṣa, tithi, Nakṣatra, Lagna, birth time, u
 - For BC04, midday stands on its own, and must not back-fill BC01 or BC02.
 - All comparative Horā and Purāṇic material remains linked but isolated. Further verses can enrich only the corresponding record after source authentication.
 - No composite chart can be called Vālmīki's chart, no year selected, no attempted ephemeris or new constants.
+
+## 17. Independent forward/backward natal evidence audit (v1.7)
+
+### 17.1 Method and boundary
+
+Each BC record is an independent constraint domain. Record **N** = direct natal assertion, **R** = relative chronology or sibling natal assertion, **L** = later sky/election evidence, **X** = metaphor, ritual or non-positional reference. Only N claims enter the Rāma natal vector; R and L may support a future backtracking calculation **if** the same source supplies an adequate linking interval and planet-motion model. No modern or received Siddhānta rates, obliquity, exaltation mapping, commentary, birth year, or cross-text substitution is used here. All verse excerpts below are Sanskrit mūla in named accessible witnesses; English descriptions are literal research observations, not evidence from translations. Targeted passage audit, not a completed concordance of every verse or manuscript. Preserve earlier versions as historical findings.
+
+### 17.2 BC01 — Vālmīki Rāmāyaṇa, received text only
+
+| ID / locus | Sanskrit anchor | What the source supports | Natal membership effect |
+|---|---|---|---|
+| BT01 / Bāla 1.18.8 | ṛtūnāṃ ṣaṭ samatyayuḥ; dvādaśe māse | R: six seasons elapsed after completion of the sacrifice; twelfth month and Caitra are mentioned. No exact conception timestamp or orbital phase. | None |
+| BT02 / Bāla 1.18.9–10 | svoccasaṃstheṣu pañcasu graheṣu; karkaṭe lagne; vākpatāv indunā saha | N: five at their respective ucca, Cancer ascendant, Guru rising with Moon. No named membership. | Count five only |
+| BT03 / Bāla 1.18.15 | puṣye jātas tu bharato mīnalagne; sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau | R: Bharata Puṣya, Pisces lagna; Sumitrā's twins serpent-associated nakṣatra, Cancer lagna, risen/rising Sun. Āśleṣā identification by independent Vedic nakṣatra nomenclature (TS 4.4.10.1, not a commentary). | Does not specify which grahas were exalted for Rāma |
+| BT04 / Bāla 1.18.16 | catvāro jajñire pṛthak | R/X: the four are separately born; comparison with Proṣṭhapadā is a simile, not a fourth nakṣatra placement. | None |
+| BT05 / Bāla 1.20.2 | ūnaṣoḍaśavarṣo me rāmaḥ | R: Rāma under sixteen at Viśvāmitra's request. No exact elapsed interval. | None |
+| BT06 / Bāla 1.71.24 (number varies by edition) | maghā hy adya; tṛtīye divase; phalgunyām uttare | L: wedding selection uses Maghā today and Uttara Phalgunī on the third day. Not a natal observation. | None |
+| BT07 / Ayodhyā 2.3.4; 2.4.17 (number varies) | caitraḥ; adya candro 'bhyupagamat puṣyāt pūrvaṃ punarvasum; śvaḥ puṣyayogam | L: Caitra coronation preparation; Moon Punarvasu on the current day, Puṣya on the next. Same named month and a nakṣatra recurrence as natal episode, but no corresponding tithi or complete lunar-cycle count. | None |
+| BT08 / Ayodhyā 2.4.18 | avaṣṭabdhaṃ ca me rāma nakṣatraṃ; sūryāṅgārakarāhubhiḥ | L: Sun, Mars and Rāhu afflict **Daśaratha's** nakṣatra (me; Rāma is addressed). Neither Rāma's birth nor exact ecliptic coordinates. | None |
+| BT09 / Ayodhyā 2.20.45; Araṇya 3.47.4, 10 (received numbering) | daśa sapta ca varṣāṇi tava jātasya; uṣitvā dvādaśa samāḥ; vayasā pañcaviṃśakaḥ | R: Kauśalyā's seventeen years since birth; Sītā's twelve-year residence and statement of husband's age twenty-five in original narrative context. Age anchors differ; do not reconcile via commentary or change textual values. | No exact natal-to-later elapsed duration established |
+| BT10 / Yuddha 6.4.3–4 (alternate edition numbering) | prāpto madhyaṃ divākaraḥ; uttarā phalgunī hy adya śvas tu hastena yokṣyate | L: midday at the march, Uttara Phalgunī today and Hasta tomorrow. Not birth midday. | None |
+| BT11 / Yuddha 6.4.48–49 and nearby | uśanā ca prasannārcir anu tvāṃ bhārgavo gataḥ; dhruvaṃ sarve pradakṣiṇam | L: bright Uśanas/Bhārgava (Venus) following Rāma; Dhruva and sages described. No exact Venus sign or elongation. | None |
+
+**Sibling birth clue in full (BT03, received reading):**
+
+> पुष्ये जातस्तु भरतो मीनलग्ने प्रसन्नधीः ।
+> सार्पे जातौ तु सौमित्री कुळीरेऽभ्युदिते रवौ ॥
+
+This gives a qualitative Punarvasu → Puṣya → Āśleṣā ordering within the birth narrative, not an authenticated exact number of days or hours. Abhyudite ravau does not name solar Meṣa or an exact clock time; the verse itself does not state the twins' tithi or Bharata's tithi. Avoid importing the explanatory notes printed beside the Sanskrit. A rising association of Guru and Candra cannot alone classify Guru or Candra as exalted. The two later named groups (Sun/Mars/Rāhu at the father's star and Venus at the march) are not the five at birth. They are separate event records.
+
+Root links: [Bāla 1.18](https://www.valmikiramayan.net/utf8/baala/sarga18/balasans18.htm); [Bāla 1.20.2](https://heritage.iitk.ac.in/VRAM/1.20.2); [Bāla 1.71.24](https://heritage.iitk.ac.in/VRAM/1.71.24); [Ayodhyā 2.3.4](https://heritage.iitk.ac.in/VRAM/2.3.4); [2.4.17](https://heritage.iitk.ac.in/VRAM/2.4.17); [2.4.18](https://heritage.iitk.ac.in/VRAM/2.4.18); [2.20.45](https://heritage.iitk.ac.in/VRAM/2.20.45); [Araṇya 3.47](https://www.valmikiramayan.net/utf8/aranya/sarga47/aranyasans47.htm); [Yuddha 6.4](https://www.valmikiramayan.net/utf8/yuddha/sarga4/yuddhasans4.htm); [Yuddha alternate numbering 6.4.3–4](https://www.poorvam.com/pore/corpus/valmiki-ramayana/chapter/6.4). TS lexical identification is already documented in EX02. CE apparatus still outstanding; do not equate received verse with CE main text.
+
+### 17.3 BC02 — Adhyātma Rāmāyaṇa
+
+| ID / passage | Sanskrit anchor | Independent conclusion |
+|---|---|---|
+| BT12 / Bāla 1.3.12–13 | upabhujya caruṃ sarvāḥ striyo garbhasamanvitāḥ; daśame māsi kausalyā suṣuve | R: queens become pregnant after consuming the caru; tenth month for Kauśalyā's delivery. Do not import Vālmīki's six seasons or twelfth month. |
+| BT13 / Bāla 1.3.14–15 | madhu-māse; uccasthe grahapañcake; meṣaṃ pūṣaṇi samprāpte | N: Sun explicitly in Meṣa and five in ucca; no grammatical enumeration connecting Sun to one of the five. |
+| BT14 / Bāla 1.3.38 | kaikeyī cātha bharatam asūta; sumitrāyāṃ yamau jātau pūrṇendusadṛśānanau | R/X: Bharata and twins born to the stated mothers; faces like the full Moon, not a full-Moon tithi. No sibling nakṣatra or lagna stated in this verse. |
+| BT15 / Bāla 1.6.45 (sarga/verse of SanskritDocuments witness) | tataḥ śubhe dine lagne sumuhūrte | L: marriage in auspicious day, lagna and muhūrta, none named. |
+| BT16 / Ayodhyā 2.2.3–9 | abhiṣekṣye śva evāśu; śvaḥ prabhāte | L: planned coronation tomorrow, preparations at dawn. This passage does not supply Vālmīki's Punarvasu/Puṣya or planetary affliction. |
+| BT17 / Yuddha 6.1.37 | nakṣatraiḥ sevitau yadvac candrasūryāv ivāmbare | X: Sun and Moon comparison, not a dated placement. |
+
+[Adhyātma Bāla root](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html); [Ayodhyā root](https://sanskritdocuments.org/doc_raama/adhyaatmaRamAyo.html); [Yuddha root](https://sanskritdocuments.org/doc_raama/adhyaatmaRamYuddha.html). Result: Sun in Meṣa remains a unique direct clue, but Sun's ucca status is not established without an authenticated source-specific mapping. No new member of the five. No Jupiter–Moon clause added.
+
+### 17.4 BC03 — Ānanda Rāmāyaṇa, Sārakāṇḍa
+
+| ID / passage | Sanskrit anchor | Independent conclusion |
+|---|---|---|
+| BT18 / Sāra 1.2.4–7 (kāṇḍa 1, sarga 2) | caitramāsi navamyāṃ madhage ravau | N: retain transmitted madhage ravau without converting to midday, named solar sign or longitude. Five-ucca count absent in this locus. |
+| BT19 / Sāra 1.2.5–10 | tataḥ sumitrāpurataḥ śeṣo 'bhūt bālarūpadhṛk; āvirbhūtau dvau yamalau kaikeyyāḥ; evaṃ te janitā bālāś catvāraḥ samaye śubhe | R: distinct birth/maternity narrative, four children in an auspicious time. Kaikeyī's twins and Śeṣa before Sumitrā cannot be silently replaced with the earlier Rāmāyaṇa's maternity sequence. No exact separation or graha positions. |
+| BT20 / Sāra 1.2.26 ff. | garbhāt saṃvatsare ṣaṣṭhe janmataḥ pañcame same | R: upanayana reckoned in sixth from conception and fifth from birth; approximate calendar relation only, not a timestamp. |
+| BT21 / Sāra 1.3.255–57 (display numbering; collation pending) | sā bhūmiḥ sūryagrahaṇe videhena samarpitā; pratyabdam | L: solar eclipse when land was given by Videha, subsequent repeated yearly search for election. Sītā-related land/ploughing episode, no direct interval to Rāma birth. |
+| BT22 / Sāra 1.3.287, 314 (display numbering; collation pending) | kṛtvā jyotirvidā lagna-divasasya viniścayam | L: wedding day/lagna selected by astrologer; no named zodiacal position supplied by quoted clause. |
+
+[Birth, sibling, upanayana Sanskrit](https://satsangdhara.net/anand/anand-01-02.htm); [Sītā episode and wedding Sanskrit](https://satsangdhara.net/anand/anand-01-03.htm). Do not merge BC03 with BC04: no count five is authenticated in the Sāra natal passage inspected. The solar eclipse clause is a separate narrative event, not a birth-year search input.
+
+### 17.5 BC04 — Ānanda Rāmāyaṇa, Manoharakāṇḍa
+
+**Localization advance:** Sarga 12, vv. 4–5 are attested in digitized pages 700 and 701 (same edition, not independent manuscripts). Page 699 header is sarga 11. This resolves the provisional sarga number at the level of the digitized witness, although OCR collation against original print/manuscript is still needed. The two displayed transcriptions differ in spelling of the Punarvasu compound (punarvasvṛkṣa / punarvasvarkṣa); neither lists the planets.
+
+| ID / passage | Evidence | Independent conclusion |
+|---|---|---|
+| BT23 / Manohara 12.4–5 | proccasthe grahapañcake; madhyāhne prakaṭo jātaḥ | N: five elevated grahas, explicit midday, Caitra bright Navamī and Punarvasu. No names or individual positions. |
+| BT24 / Manohara 12.6–14 | brahmā rudraś ca sūryaś ca... | X: Sun is named among visiting/celebrating deities; this is not a statement about solar rāśi or ucca membership. |
+| BT25 / Manohara 12.17–30 | caitramāse; sūryagrahe kurukṣetre; māsādau prathamaḥ | X: Caitra's sanctity, bathing and merit comparisons including solar eclipse at Kurukṣetra, first month assertion. The eclipse comparison is not an eclipse on Rāma's natal day. |
+
+[Printed witness page 700](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/700); [parallel digitized page 701](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/701); [continuation page 702](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi/702). Festival context and original verse continuation confirm the limits of the birth statement. The five remain unenumerated.
+
+### 17.6 BC05 — former-Kalpa Rāmāyaṇa, Padma Purāṇa 5.116
+
+Birth 36–45 lacks a planetary birth configuration. Continue independently into the wedding: 78–96 supplies a discussion of solar nakṣatra (unnamed), election of lagna, viṣanāḍī / viṣaghaṭikā and afternoon (parāhṇa). Verse 92 calls Ravi grahapati; v.94 reports Sūrya's prescription according to locality. This is election-time/ritual evidence, not an exaltation rule or natal Rāma graha location. BT26 = later election. [Sanskrit transliterated root, Padma 5.116.78–96](https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html). No member or count of the five authenticated for this incarnation.
+
+### 17.7 Separate-chart outcome and inference certificate
+
+| Source | Natal solar sign | Natal Moon/other relation | Five-ucca statement | Named members established |
+|---|---|---|---|---|
+| BC01 Vālmīki received | Unknown | Aditi-associated nakṣatra; Guru rising with Candra | Yes | 0 |
+| BC02 Adhyātma | Meṣa | Punarvasu | Yes | 0 |
+| BC03 Ānanda Sāra | Unknown; madhage ravau retained | Unknown | Not stated | Not applicable |
+| BC04 Ānanda Manohara | Unknown; midday | Punarvasu | Yes | 0 |
+| BC05 Padma former-Kalpa | Unknown | Unknown | Not stated | Not applicable |
+
+Membership is a separate variable E(g) for each source; the three explicit five-group clauses constrain the cardinality of the exalted set to five, not the individual E(g). Even if an investigator hypothetically limits the universe to seven grahas (not authenticated here as the birth verse's universe), there are 21 five-member subsets before any independent membership constraints. For nine there are 126. These are combinatorial illustrations, not astronomical possibilities certified by the texts. No source-specific ucca mapping is supplied by the inspected natal or surrounding verses. A sign, a lagna, a deity, an omen, a simile and ucca membership are distinct data types.
+
+For event propagation, a later position of g would constrain its birth position only when linked by a source-specific displacement: longitude at later event = natal longitude + integrated displacement, modulo a full revolution. The text gives neither the requisite exact interval nor that displacement, and some later clauses give no longitude at all. Relative nakṣatra sequences identify direction in narrative time, not a unique displacement over intervening cycles. No adjustment to constants can remedy this missing textual evidence without adding assumptions.
+
+**Status: 26 evidence entries; three source-local cardinality constraints; zero authenticated new natal membership identifications.** All five natal chart records remain distinct. This is a negative result for identity, not a demonstration that the five-graha statements are false or astronomically impossible.
+
+### 17.8 Outstanding evidence
+
+1. Collate Vālmīki Bāla 1.18.8–16 in regional manuscripts and Baroda CE apparatus, especially ucca, sibling timing, and any additional natal lemma not in the main text.
+2. Complete the original-Sanskrit concordance per work for graha/ucca/svocca/procca, rāśi, lagna, nakṣatra, tithi, muhūrta, named grahas and explicit elapsed intervals; distinguish all similes and divine speakers from positional statements.
+3. Ānanda Sāra madhage ravau and Manohara Punarvasu-compound spellings need printed/manuscript collation. The sarga 12 locator is confirmed at visible digitized page level, not a critical-edition authentication.
+4. Seek independent mūla statements connecting a **named graha** to **its exaltation at Rāma's birth** inside that same source, or source-assigned exaltation definitions. Do not use external systems as defaults.
+5. No birth-year work until explicitly requested; do not use SS or modern ephemerides to back-propagate through changed Yuga/Kalpa constants.
+
