@@ -1,0 +1,2793 @@
+{
+  "schema": "ramayana-three-layer-v1",
+  "models": [
+    {
+      "id": "VAL_REC",
+      "birth": "birth",
+      "events": {
+        "bharata_birth": {
+          "birth_star": {
+            "value": "Puṣya",
+            "direct": [
+              "VAL_REC.F10"
+            ],
+            "provenance": [
+              "VAL_REC.F10"
+            ],
+            "status": "direct"
+          },
+          "lagna": {
+            "value": "Mīna",
+            "direct": [
+              "VAL_REC.F11"
+            ],
+            "provenance": [
+              "VAL_REC.F11"
+            ],
+            "status": "direct"
+          }
+        },
+        "birth": {
+          "Jupiter.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Jupiter.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F05"
+            ],
+            "status": "propagated"
+          },
+          "daylight": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.E02",
+              "VAL_REC.F06",
+              "VAL_REC.F07"
+            ],
+            "status": "propagated"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F01"
+            ],
+            "status": "propagated"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F04"
+            ],
+            "status": "propagated"
+          },
+          "paksha": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "time": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F02"
+            ],
+            "status": "propagated"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F03"
+            ],
+            "status": "propagated"
+          }
+        },
+        "birth_locus": {
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [
+              "VAL_REC.F05"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F05"
+            ],
+            "status": "direct"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [
+              "VAL_REC.F06"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.E02",
+              "VAL_REC.F06",
+              "VAL_REC.F07"
+            ],
+            "status": "direct"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [
+              "VAL_REC.F01"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F01"
+            ],
+            "status": "direct"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [
+              "VAL_REC.F04"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F04"
+            ],
+            "status": "direct"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [
+              "VAL_REC.F02"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F02"
+            ],
+            "status": "direct"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [
+              "VAL_REC.F03"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.F03"
+            ],
+            "status": "direct"
+          }
+        },
+        "coronation": {
+          "event_star": {
+            "value": "Puṣya",
+            "direct": [
+              "VAL_REC.F08"
+            ],
+            "provenance": [
+              "VAL_REC.F08"
+            ],
+            "status": "direct"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [
+              "VAL_REC.F07"
+            ],
+            "provenance": [
+              "VAL_REC.E01",
+              "VAL_REC.E02",
+              "VAL_REC.F06",
+              "VAL_REC.F07"
+            ],
+            "status": "direct"
+          },
+          "time": {
+            "value": "Sun risen",
+            "direct": [
+              "VAL_REC.F09"
+            ],
+            "provenance": [
+              "VAL_REC.F09"
+            ],
+            "status": "direct"
+          }
+        },
+        "coronation_eve": {
+          "Moon.nakshatra": {
+            "value": "Punarvasu",
+            "direct": [
+              "VAL_REC.F18"
+            ],
+            "provenance": [
+              "VAL_REC.F18"
+            ],
+            "status": "direct"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [
+              "VAL_REC.F17"
+            ],
+            "provenance": [
+              "VAL_REC.F17"
+            ],
+            "status": "direct"
+          }
+        },
+        "dasaratha_omen": {
+          "event_star": {
+            "value": "Daśaratha's unnamed star",
+            "direct": [
+              "VAL_REC.F19"
+            ],
+            "provenance": [
+              "VAL_REC.F19"
+            ],
+            "status": "direct"
+          }
+        },
+        "march": {
+          "event_star": {
+            "value": "Uttara Phalgunī",
+            "direct": [
+              "VAL_REC.F21"
+            ],
+            "provenance": [
+              "VAL_REC.F21"
+            ],
+            "status": "direct"
+          },
+          "time": {
+            "value": "Madhyāhna",
+            "direct": [
+              "VAL_REC.F20"
+            ],
+            "provenance": [
+              "VAL_REC.F20"
+            ],
+            "status": "direct"
+          }
+        },
+        "march_tomorrow": {
+          "event_star": {
+            "value": "Hasta",
+            "direct": [
+              "VAL_REC.F22"
+            ],
+            "provenance": [
+              "VAL_REC.F22"
+            ],
+            "status": "direct"
+          }
+        },
+        "twins_birth": {
+          "birth_star": {
+            "value": "Āśleṣā",
+            "direct": [
+              "VAL_REC.F12"
+            ],
+            "provenance": [
+              "VAL_REC.F12"
+            ],
+            "status": "direct"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [
+              "VAL_REC.F13"
+            ],
+            "provenance": [
+              "VAL_REC.F13"
+            ],
+            "status": "direct"
+          },
+          "time": {
+            "value": "Sun rising/risen",
+            "direct": [
+              "VAL_REC.F14"
+            ],
+            "provenance": [
+              "VAL_REC.F14"
+            ],
+            "status": "direct"
+          }
+        },
+        "wedding": {
+          "event_star": {
+            "value": "Uttara Phalgunī",
+            "direct": [
+              "VAL_REC.F16"
+            ],
+            "provenance": [
+              "VAL_REC.F16"
+            ],
+            "status": "direct"
+          }
+        },
+        "wedding_selection": {
+          "event_star": {
+            "value": "Maghā",
+            "direct": [
+              "VAL_REC.F15"
+            ],
+            "provenance": [
+              "VAL_REC.F15"
+            ],
+            "status": "direct"
+          }
+        }
+      },
+      "hypotheses": [],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "bharata_birth",
+          "source": "narrative ordering Bāla 1.18; no measured interval"
+        },
+        {
+          "before": "bharata_birth",
+          "after": "twins_birth",
+          "source": "narrative ordering Bāla 1.18; no measured interval"
+        },
+        {
+          "before": "twins_birth",
+          "after": "wedding_selection",
+          "source": "narrative order"
+        },
+        {
+          "before": "wedding_selection",
+          "after": "wedding",
+          "source": "Bāla 1.71.24 election sequence"
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_eve",
+          "source": "narrative order"
+        },
+        {
+          "before": "coronation_eve",
+          "after": "coronation",
+          "source": "Ayodhyā 2.4.17, 2.15.3"
+        },
+        {
+          "before": "coronation",
+          "after": "march",
+          "source": "narrative order"
+        },
+        {
+          "before": "march",
+          "after": "march_tomorrow",
+          "source": "Yuddha 6.4.3–4 prediction"
+        }
+      ],
+      "chronology_reachability": [
+        {
+          "before": "birth",
+          "after": "bharata_birth",
+          "path": [
+            "birth",
+            "bharata_birth"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "twins_birth",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "wedding_selection",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "wedding",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "coronation_eve",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "coronation",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "march",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "march_tomorrow",
+          "path": [
+            "birth",
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "twins_birth",
+          "path": [
+            "bharata_birth",
+            "twins_birth"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "wedding_selection",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "wedding",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "coronation_eve",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "coronation",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "march",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "bharata_birth",
+          "after": "march_tomorrow",
+          "path": [
+            "bharata_birth",
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "wedding_selection",
+          "path": [
+            "twins_birth",
+            "wedding_selection"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "wedding",
+          "path": [
+            "twins_birth",
+            "wedding_selection",
+            "wedding"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "coronation_eve",
+          "path": [
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "coronation",
+          "path": [
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "march",
+          "path": [
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "twins_birth",
+          "after": "march_tomorrow",
+          "path": [
+            "twins_birth",
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "wedding_selection",
+          "after": "wedding",
+          "path": [
+            "wedding_selection",
+            "wedding"
+          ]
+        },
+        {
+          "before": "wedding_selection",
+          "after": "coronation_eve",
+          "path": [
+            "wedding_selection",
+            "wedding",
+            "coronation_eve"
+          ]
+        },
+        {
+          "before": "wedding_selection",
+          "after": "coronation",
+          "path": [
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "wedding_selection",
+          "after": "march",
+          "path": [
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "wedding_selection",
+          "after": "march_tomorrow",
+          "path": [
+            "wedding_selection",
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_eve",
+          "path": [
+            "wedding",
+            "coronation_eve"
+          ]
+        },
+        {
+          "before": "wedding",
+          "after": "coronation",
+          "path": [
+            "wedding",
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "wedding",
+          "after": "march",
+          "path": [
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "wedding",
+          "after": "march_tomorrow",
+          "path": [
+            "wedding",
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "coronation_eve",
+          "after": "coronation",
+          "path": [
+            "coronation_eve",
+            "coronation"
+          ]
+        },
+        {
+          "before": "coronation_eve",
+          "after": "march",
+          "path": [
+            "coronation_eve",
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "coronation_eve",
+          "after": "march_tomorrow",
+          "path": [
+            "coronation_eve",
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "coronation",
+          "after": "march",
+          "path": [
+            "coronation",
+            "march"
+          ]
+        },
+        {
+          "before": "coronation",
+          "after": "march_tomorrow",
+          "path": [
+            "coronation",
+            "march",
+            "march_tomorrow"
+          ]
+        },
+        {
+          "before": "march",
+          "after": "march_tomorrow",
+          "path": [
+            "march",
+            "march_tomorrow"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "description": "Guru rising with Indu; no sign, angular distance or mathematical co-direction asserted.",
+          "source": "Bāla 1.18.9–10",
+          "natal": true,
+          "grade": "explicit"
+        },
+        {
+          "description": "Sun, Mars, Rāhu afflict Daśaratha's star; not Rāma's natal placement.",
+          "source": "Ayodhyā 2.4.18",
+          "natal": false,
+          "grade": "explicit"
+        },
+        {
+          "description": "Venus described following Rāma at march; no specific angle or rāśi.",
+          "source": "Yuddha 6.4.48–49",
+          "natal": false,
+          "grade": "explicit"
+        }
+      ],
+      "propagation": [
+        {
+          "from": [
+            "birth_locus",
+            "month"
+          ],
+          "to": [
+            "birth",
+            "month"
+          ],
+          "value": "Caitra",
+          "link": "VAL_REC.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "tithi"
+          ],
+          "to": [
+            "birth",
+            "tithi"
+          ],
+          "value": "Navamī",
+          "link": "VAL_REC.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "birth_star"
+          ],
+          "to": [
+            "birth",
+            "birth_star"
+          ],
+          "value": "Punarvasu",
+          "link": "VAL_REC.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "lagna"
+          ],
+          "to": [
+            "birth",
+            "lagna"
+          ],
+          "value": "Karkaṭa",
+          "link": "VAL_REC.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "ucca_count"
+          ],
+          "to": [
+            "birth",
+            "ucca_count"
+          ],
+          "value": 5,
+          "link": "VAL_REC.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "own_ucca"
+          ],
+          "to": [
+            "birth",
+            "own_ucca"
+          ],
+          "value": true,
+          "link": "VAL_REC.E01"
+        }
+      ],
+      "rounds": 3,
+      "new_fields": 6,
+      "geometry": {
+        "domains": {
+          "Sun": null,
+          "Moon": null,
+          "Mars": null,
+          "Mercury": null,
+          "Jupiter": null,
+          "Venus": null,
+          "Saturn": null,
+          "Rahu": null,
+          "Ketu": null
+        },
+        "stellar_directions": [],
+        "fixed": {},
+        "unresolved": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn",
+          "Rahu",
+          "Ketu"
+        ],
+        "adjacency": {},
+        "pending_rules": [],
+        "pruning": [],
+        "arc_rounds": 1,
+        "scenario_solutions": null,
+        "search_limited": false,
+        "search_nodes": 0,
+        "scope": "symbolic only; no numerical directions"
+      }
+    },
+    {
+      "id": "VAL_CE",
+      "birth": "birth",
+      "events": {
+        "birth": {
+          "Jupiter.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Jupiter.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "birth_star": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "daylight": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "lagna": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "month": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "own_ucca": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "paksha": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "time": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "tithi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "ucca_count": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          }
+        },
+        "coronation": {
+          "event_star": {
+            "value": "Puṣya",
+            "direct": [
+              "VAL_CE.F01"
+            ],
+            "provenance": [
+              "VAL_CE.F01"
+            ],
+            "status": "direct"
+          },
+          "time": {
+            "value": "Sun risen",
+            "direct": [
+              "VAL_CE.F02"
+            ],
+            "provenance": [
+              "VAL_CE.F02"
+            ],
+            "status": "direct"
+          }
+        }
+      },
+      "hypotheses": [],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "coronation",
+          "source": "narrative order; no natal lagna clause in CE"
+        }
+      ],
+      "chronology_reachability": [
+        {
+          "before": "birth",
+          "after": "coronation",
+          "path": [
+            "birth",
+            "coronation"
+          ]
+        }
+      ],
+      "relations": [],
+      "propagation": [],
+      "rounds": 1,
+      "new_fields": 0,
+      "geometry": {
+        "domains": {
+          "Sun": null,
+          "Moon": null,
+          "Mars": null,
+          "Mercury": null,
+          "Jupiter": null,
+          "Venus": null,
+          "Saturn": null,
+          "Rahu": null,
+          "Ketu": null
+        },
+        "stellar_directions": [],
+        "fixed": {},
+        "unresolved": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn",
+          "Rahu",
+          "Ketu"
+        ],
+        "adjacency": {},
+        "pending_rules": [],
+        "pruning": [],
+        "arc_rounds": 1,
+        "scenario_solutions": null,
+        "search_limited": false,
+        "search_nodes": 0,
+        "scope": "symbolic only; no numerical directions"
+      }
+    },
+    {
+      "id": "ADH",
+      "birth": "birth",
+      "events": {
+        "birth": {
+          "Jupiter.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Jupiter.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F06"
+            ],
+            "status": "propagated"
+          },
+          "Venus.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F04"
+            ],
+            "status": "propagated"
+          },
+          "daylight": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "lagna": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "month": {
+            "value": "Madhu",
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F01"
+            ],
+            "status": "propagated"
+          },
+          "own_ucca": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F02"
+            ],
+            "status": "propagated"
+          },
+          "time": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F03"
+            ],
+            "status": "propagated"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F05"
+            ],
+            "status": "propagated"
+          }
+        },
+        "birth_locus": {
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [
+              "ADH.F06"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F06"
+            ],
+            "status": "direct"
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [
+              "ADH.F04"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F04"
+            ],
+            "status": "direct"
+          },
+          "month": {
+            "value": "Madhu",
+            "direct": [
+              "ADH.F01"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F01"
+            ],
+            "status": "direct"
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [
+              "ADH.F02"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F02"
+            ],
+            "status": "direct"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [
+              "ADH.F03"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F03"
+            ],
+            "status": "direct"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [
+              "ADH.F05"
+            ],
+            "provenance": [
+              "ADH.E01",
+              "ADH.F05"
+            ],
+            "status": "direct"
+          }
+        },
+        "coronation_preparation": {
+          "time": {
+            "value": "Dawn planned next day",
+            "direct": [
+              "ADH.F10"
+            ],
+            "provenance": [
+              "ADH.F10"
+            ],
+            "status": "direct"
+          }
+        }
+      },
+      "hypotheses": [
+        {
+          "id": "ADH.F07",
+          "event": "birth",
+          "field": "lagna",
+          "value": "Karkaṭa suggested; lagna noun absent",
+          "source": "Bāla 1.3.14",
+          "grade": "provisional",
+          "natal": true,
+          "display_rasi": "Karkaṭa"
+        },
+        {
+          "id": "ADH.F08",
+          "event": "siblings",
+          "field": "event_note",
+          "value": "No named natal star or lagna; full-Moon face simile",
+          "source": "Bāla 1.3.38",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "ADH.F09",
+          "event": "wedding",
+          "field": "event_note",
+          "value": "Auspicious lagna/muhūrta, unnamed",
+          "source": "Bāla 1.6.45",
+          "grade": "context",
+          "natal": false
+        }
+      ],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "source": "narrative ordering; no measured angular interval"
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "source": "narrative ordering; no measured angular interval"
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_preparation",
+          "source": "narrative ordering; no measured angular interval"
+        }
+      ],
+      "chronology_reachability": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "path": [
+            "birth",
+            "siblings"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "wedding",
+          "path": [
+            "birth",
+            "siblings",
+            "wedding"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "coronation_preparation",
+          "path": [
+            "birth",
+            "siblings",
+            "wedding",
+            "coronation_preparation"
+          ]
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "path": [
+            "siblings",
+            "wedding"
+          ]
+        },
+        {
+          "before": "siblings",
+          "after": "coronation_preparation",
+          "path": [
+            "siblings",
+            "wedding",
+            "coronation_preparation"
+          ]
+        },
+        {
+          "before": "wedding",
+          "after": "coronation_preparation",
+          "path": [
+            "wedding",
+            "coronation_preparation"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "description": "No Guru–Candra rising statement in natal lemma.",
+          "source": "Bāla 1.3.14–15",
+          "natal": true,
+          "grade": "explicit"
+        }
+      ],
+      "propagation": [
+        {
+          "from": [
+            "birth_locus",
+            "month"
+          ],
+          "to": [
+            "birth",
+            "month"
+          ],
+          "value": "Madhu",
+          "link": "ADH.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "paksha"
+          ],
+          "to": [
+            "birth",
+            "paksha"
+          ],
+          "value": "Sita",
+          "link": "ADH.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "tithi"
+          ],
+          "to": [
+            "birth",
+            "tithi"
+          ],
+          "value": "Navamī",
+          "link": "ADH.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "birth_star"
+          ],
+          "to": [
+            "birth",
+            "birth_star"
+          ],
+          "value": "Punarvasu",
+          "link": "ADH.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "ucca_count"
+          ],
+          "to": [
+            "birth",
+            "ucca_count"
+          ],
+          "value": 5,
+          "link": "ADH.E01"
+        },
+        {
+          "from": [
+            "birth_locus",
+            "Sun.rasi"
+          ],
+          "to": [
+            "birth",
+            "Sun.rasi"
+          ],
+          "value": "Meṣa",
+          "link": "ADH.E01"
+        }
+      ],
+      "rounds": 2,
+      "new_fields": 6,
+      "geometry": {
+        "domains": {
+          "Sun": null,
+          "Moon": null,
+          "Mars": null,
+          "Mercury": null,
+          "Jupiter": null,
+          "Venus": null,
+          "Saturn": null,
+          "Rahu": null,
+          "Ketu": null
+        },
+        "stellar_directions": [],
+        "fixed": {},
+        "unresolved": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn",
+          "Rahu",
+          "Ketu"
+        ],
+        "adjacency": {},
+        "pending_rules": [],
+        "pruning": [],
+        "arc_rounds": 1,
+        "scenario_solutions": null,
+        "search_limited": false,
+        "search_nodes": 0,
+        "scope": "symbolic only; no numerical directions"
+      }
+    },
+    {
+      "id": "AN",
+      "birth": "birth",
+      "events": {
+        "birth": {
+          "Jupiter.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Jupiter.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Ketu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mars.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Mercury.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Moon.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Rahu.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Saturn.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F11"
+            ],
+            "status": "propagated"
+          },
+          "Venus.nakshatra": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "Venus.rasi": {
+            "value": null,
+            "status": "unknown",
+            "direct": [],
+            "provenance": []
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F06",
+              "AN.F16"
+            ],
+            "status": "propagated"
+          },
+          "daylight": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F08"
+            ],
+            "status": "propagated"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F07"
+            ],
+            "status": "propagated"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F01",
+              "AN.F04",
+              "AN.F13"
+            ],
+            "status": "propagated"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F10"
+            ],
+            "status": "propagated"
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F14"
+            ],
+            "status": "propagated"
+          },
+          "time": {
+            "value": "Madhyāhna",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F18"
+            ],
+            "status": "propagated"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F02",
+              "AN.F05",
+              "AN.F15"
+            ],
+            "status": "propagated"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F09",
+              "AN.F17"
+            ],
+            "status": "propagated"
+          }
+        },
+        "manohara_12": {
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F11"
+            ],
+            "status": "propagated"
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [
+              "AN.F16"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F06",
+              "AN.F16"
+            ],
+            "status": "direct"
+          },
+          "daylight": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F08"
+            ],
+            "status": "propagated"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F07"
+            ],
+            "status": "propagated"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [
+              "AN.F13"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F01",
+              "AN.F04",
+              "AN.F13"
+            ],
+            "status": "direct"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F10"
+            ],
+            "status": "propagated"
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [
+              "AN.F14"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F14"
+            ],
+            "status": "direct"
+          },
+          "time": {
+            "value": "Madhyāhna",
+            "direct": [
+              "AN.F18"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F18"
+            ],
+            "status": "direct"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [
+              "AN.F15"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F02",
+              "AN.F05",
+              "AN.F15"
+            ],
+            "status": "direct"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [
+              "AN.F17"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F09",
+              "AN.F17"
+            ],
+            "status": "direct"
+          }
+        },
+        "manohara_9": {
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [
+              "AN.F11"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F11"
+            ],
+            "status": "direct"
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [
+              "AN.F06"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F06",
+              "AN.F16"
+            ],
+            "status": "direct"
+          },
+          "daylight": {
+            "value": true,
+            "direct": [
+              "AN.F08"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F08"
+            ],
+            "status": "direct"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [
+              "AN.F07"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F07"
+            ],
+            "status": "direct"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [
+              "AN.F04"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F01",
+              "AN.F04",
+              "AN.F13"
+            ],
+            "status": "direct"
+          },
+          "native_paksha": {
+            "value": "prākpakṣa",
+            "direct": [
+              "AN.F12"
+            ],
+            "provenance": [
+              "AN.F12"
+            ],
+            "status": "direct"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [
+              "AN.F10"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F10"
+            ],
+            "status": "direct"
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F14"
+            ],
+            "status": "propagated"
+          },
+          "time": {
+            "value": "Madhyāhna",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F18"
+            ],
+            "status": "propagated"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [
+              "AN.F05"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F02",
+              "AN.F05",
+              "AN.F15"
+            ],
+            "status": "direct"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [
+              "AN.F09"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F09",
+              "AN.F17"
+            ],
+            "status": "direct"
+          }
+        },
+        "sara_2": {
+          "Sun.rasi": {
+            "value": "Meṣa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F11"
+            ],
+            "status": "propagated"
+          },
+          "birth_star": {
+            "value": "Punarvasu",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F06",
+              "AN.F16"
+            ],
+            "status": "propagated"
+          },
+          "daylight": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F08"
+            ],
+            "status": "propagated"
+          },
+          "lagna": {
+            "value": "Karkaṭa",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F07"
+            ],
+            "status": "propagated"
+          },
+          "month": {
+            "value": "Caitra",
+            "direct": [
+              "AN.F01"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F01",
+              "AN.F04",
+              "AN.F13"
+            ],
+            "status": "direct"
+          },
+          "own_ucca": {
+            "value": true,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F10"
+            ],
+            "status": "propagated"
+          },
+          "paksha": {
+            "value": "Sita",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F14"
+            ],
+            "status": "propagated"
+          },
+          "time": {
+            "value": "Madhyāhna",
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F18"
+            ],
+            "status": "propagated"
+          },
+          "tithi": {
+            "value": "Navamī",
+            "direct": [
+              "AN.F02"
+            ],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F02",
+              "AN.F05",
+              "AN.F15"
+            ],
+            "status": "direct"
+          },
+          "ucca_count": {
+            "value": 5,
+            "direct": [],
+            "provenance": [
+              "AN.E01",
+              "AN.E02",
+              "AN.E03",
+              "AN.F09",
+              "AN.F17"
+            ],
+            "status": "propagated"
+          }
+        }
+      },
+      "hypotheses": [
+        {
+          "id": "AN.F03",
+          "event": "sara_2",
+          "field": "solar_course",
+          "value": "madhyage/madhage; qualitative",
+          "source": "Sāra 2.4; §20.2",
+          "grade": "provisional",
+          "natal": true
+        },
+        {
+          "id": "AN.F19",
+          "event": "manohara_9",
+          "field": "rising_pair",
+          "value": "Guru + gaurāṃśu (possibly Moon)",
+          "source": "Manohara 9.97; §21.3",
+          "grade": "provisional",
+          "natal": true
+        },
+        {
+          "id": "AN.F20",
+          "event": "ritual_calendar",
+          "field": "month_convention",
+          "value": "Pūrṇimānta (contextual OCR lead)",
+          "source": "Pramāṇa flattened 118.6; §21.4",
+          "grade": "provisional",
+          "natal": false
+        },
+        {
+          "id": "AN.F21",
+          "event": "siblings",
+          "field": "event_note",
+          "value": "Separate maternity; no exact separation or positions",
+          "source": "Sāra 2.5–10",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "AN.F22",
+          "event": "sita_land_eclipse",
+          "field": "event_note",
+          "value": "Solar eclipse in Sītā-related land episode; not birth eclipse",
+          "source": "Sāra 1.3.255–57; numbering pending",
+          "grade": "context",
+          "natal": false
+        },
+        {
+          "id": "AN.F23",
+          "event": "wedding",
+          "field": "event_note",
+          "value": "Astrologer selected wedding lagna and day, no named sign",
+          "source": "Sāra 1.3.287,314; §17.4",
+          "grade": "context",
+          "natal": false
+        }
+      ],
+      "chronology": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "source": "Sāra 2.4–10 narrative order"
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "source": "narrative order"
+        },
+        {
+          "before": "sita_land_eclipse",
+          "after": "wedding",
+          "source": "Sāra 1.3.255–57, 287,314; narrative order"
+        }
+      ],
+      "chronology_reachability": [
+        {
+          "before": "birth",
+          "after": "siblings",
+          "path": [
+            "birth",
+            "siblings"
+          ]
+        },
+        {
+          "before": "birth",
+          "after": "wedding",
+          "path": [
+            "birth",
+            "siblings",
+            "wedding"
+          ]
+        },
+        {
+          "before": "siblings",
+          "after": "wedding",
+          "path": [
+            "siblings",
+            "wedding"
+          ]
+        },
+        {
+          "before": "sita_land_eclipse",
+          "after": "wedding",
+          "path": [
+            "sita_land_eclipse",
+            "wedding"
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "description": "Candidate rising pair; not a quantitative same-direction constraint and not a named ucca membership.",
+          "source": "Manohara 9.97; §21.3",
+          "natal": true,
+          "grade": "provisional"
+        }
+      ],
+      "propagation": [
+        {
+          "from": [
+            "sara_2",
+            "month"
+          ],
+          "to": [
+            "birth",
+            "month"
+          ],
+          "value": "Caitra",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "sara_2",
+            "tithi"
+          ],
+          "to": [
+            "birth",
+            "tithi"
+          ],
+          "value": "Navamī",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "birth_star"
+          ],
+          "to": [
+            "birth",
+            "birth_star"
+          ],
+          "value": "Punarvasu",
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "lagna"
+          ],
+          "to": [
+            "birth",
+            "lagna"
+          ],
+          "value": "Karkaṭa",
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "daylight"
+          ],
+          "to": [
+            "birth",
+            "daylight"
+          ],
+          "value": true,
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "ucca_count"
+          ],
+          "to": [
+            "birth",
+            "ucca_count"
+          ],
+          "value": 5,
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "own_ucca"
+          ],
+          "to": [
+            "birth",
+            "own_ucca"
+          ],
+          "value": true,
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_9",
+            "Sun.rasi"
+          ],
+          "to": [
+            "birth",
+            "Sun.rasi"
+          ],
+          "value": "Meṣa",
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "manohara_12",
+            "paksha"
+          ],
+          "to": [
+            "birth",
+            "paksha"
+          ],
+          "value": "Sita",
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "birth",
+            "lagna"
+          ],
+          "to": [
+            "manohara_12",
+            "lagna"
+          ],
+          "value": "Karkaṭa",
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "manohara_12",
+            "time"
+          ],
+          "to": [
+            "birth",
+            "time"
+          ],
+          "value": "Madhyāhna",
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "birth",
+            "daylight"
+          ],
+          "to": [
+            "manohara_12",
+            "daylight"
+          ],
+          "value": true,
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "birth",
+            "own_ucca"
+          ],
+          "to": [
+            "manohara_12",
+            "own_ucca"
+          ],
+          "value": true,
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "birth",
+            "Sun.rasi"
+          ],
+          "to": [
+            "manohara_12",
+            "Sun.rasi"
+          ],
+          "value": "Meṣa",
+          "link": "AN.E03"
+        },
+        {
+          "from": [
+            "birth",
+            "paksha"
+          ],
+          "to": [
+            "sara_2",
+            "paksha"
+          ],
+          "value": "Sita",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "birth_star"
+          ],
+          "to": [
+            "sara_2",
+            "birth_star"
+          ],
+          "value": "Punarvasu",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "lagna"
+          ],
+          "to": [
+            "sara_2",
+            "lagna"
+          ],
+          "value": "Karkaṭa",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "time"
+          ],
+          "to": [
+            "sara_2",
+            "time"
+          ],
+          "value": "Madhyāhna",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "daylight"
+          ],
+          "to": [
+            "sara_2",
+            "daylight"
+          ],
+          "value": true,
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "ucca_count"
+          ],
+          "to": [
+            "sara_2",
+            "ucca_count"
+          ],
+          "value": 5,
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "own_ucca"
+          ],
+          "to": [
+            "sara_2",
+            "own_ucca"
+          ],
+          "value": true,
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "Sun.rasi"
+          ],
+          "to": [
+            "sara_2",
+            "Sun.rasi"
+          ],
+          "value": "Meṣa",
+          "link": "AN.E01"
+        },
+        {
+          "from": [
+            "birth",
+            "paksha"
+          ],
+          "to": [
+            "manohara_9",
+            "paksha"
+          ],
+          "value": "Sita",
+          "link": "AN.E02"
+        },
+        {
+          "from": [
+            "birth",
+            "time"
+          ],
+          "to": [
+            "manohara_9",
+            "time"
+          ],
+          "value": "Madhyāhna",
+          "link": "AN.E02"
+        }
+      ],
+      "rounds": 5,
+      "new_fields": 24,
+      "geometry": {
+        "domains": {
+          "Sun": null,
+          "Moon": null,
+          "Mars": null,
+          "Mercury": null,
+          "Jupiter": null,
+          "Venus": null,
+          "Saturn": null,
+          "Rahu": null,
+          "Ketu": null
+        },
+        "stellar_directions": [],
+        "fixed": {},
+        "unresolved": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn",
+          "Rahu",
+          "Ketu"
+        ],
+        "adjacency": {},
+        "pending_rules": [],
+        "pruning": [],
+        "arc_rounds": 1,
+        "scenario_solutions": null,
+        "search_limited": false,
+        "search_nodes": 0,
+        "scope": "symbolic only; no numerical directions"
+      }
+    }
+  ],
+  "policy": "No birth year, no orbital constants, no inferred star grid, no cross-work transfer."
+}
