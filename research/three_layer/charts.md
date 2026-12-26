@@ -242,3 +242,20 @@ No natal graha field changed in any work (including either Hanumān branch). The
 Kavaca directional protections are ritual directions, not graha longitudes. Manohara 118.3–6 explicitly uses Pūrṇimānta month names, supported by two independent interval comparisons within that locus. Ritual annual beginning at Caitra bright Pratipad remains a distinct rule. 118.93–100 and 114.1–3 distinguish preferred ritual timing and Sunday/Wednesday associations from birth weekday. Pramāṇa 121 native heading/colophon say sarga 11; earlier print-based 12.4–5 locator kept witness-locally, not silently changed. No independent sibling birth festival/tithi/nakṣatra located in the examined sections; incomplete source coverage is recorded.
 
 Three work-level Rāma charts: Vālmīki received/Critical Edition separate as above; Adhyātma unchanged; Ānanda Caitra bright Navamī, Punarvasu, Meṣa Sun, Karkaṭaka Lagna, midday and five unnamed grahas in ucca, under same-work reconciliation only. Birth weekday remains unknown. Hanumān A and B continue separate. No numerically calibrated star or planet direction.
+
+## v1.17 — Ānanda Janmakāṇḍa next generation
+
+All earlier natal Rāma, four-brother and Hanumān A/B charts unchanged. Separate Ānanda-only Janma source-local chart:
+
+| Person | Parents/origin | Birth month | Pakṣa/tithi | Nakṣatra | Weekday/time | Constraint |
+|---|---|---|---|---|---|---|
+| Kuśa | Sītā, Rāma | Unknown | Unknown | Unknown | Night; weekday unknown | Elder; Sītā spends two months in hermitage before birth; naming ordinal day 11 |
+| Lava | Vālmīki creates; Sītā accepts | Āśvina | Unknown | Unknown | Sunday in creation episode; no exact hour | Younger after Kuśa naming in narrated sequence |
+| Aṅgada | Ūrmilā, Lakṣmaṇa | Unknown | Unknown | Unknown | Unknown | Elder son, not Vāli's son |
+| Citraketu | Ūrmilā, Lakṣmaṇa | Unknown | Unknown | Unknown | Unknown | Younger, later birth |
+| Puṣkara | Māṇḍavī, Bharata | Unknown | Unknown | Unknown | Unknown | Elder, exact text Puṣkara |
+| Takṣa | Māṇḍavī, Bharata | Unknown | Unknown | Unknown | Unknown | Younger, later birth |
+| Subāhu | Śrutakīrti, Śatrughna | Unknown | Unknown | Unknown | Unknown | Twin, listed first |
+| Yūpaketu | Śrutakīrti, Śatrughna | Unknown | Unknown | Unknown | Unknown | Twin, listed second |
+
+No lagna or individual graha direction for any of these eight. Janma 9.71–77 uses gaṇakas, pañcāṅga, Guru/Śukra strength and fifteenth-day election, not natal positions. Kuśa fifth year and Lava slightly less at consultation; distinct subsequent upanayana rites. Āśvina Sunday is contextually the creation event, not a quantified calendar instant; all seven origin weekdays remain possible in fixed anonymous clock, 1830-day cycle shifts weekday by 3. No birth year, rates or cross-work identity transfer.
