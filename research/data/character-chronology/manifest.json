@@ -1,0 +1,100 @@
+{
+  "scope": [
+    "1",
+    "3",
+    "7"
+  ],
+  "qualification": "Lexical candidate flags, not manual semantic adjudication. Nonmatches are not proof of absence. Group fallback not counted as individually numbered verses.",
+  "rules": {
+    "conception_birth": [
+      "garbh|pras[ūu]|prasav|janm|janay|janit[āṛ]|jajñ|jajñe|ajāyat|vyajāy|jāt[āaoei]|sūt[āa]|suṣuv|apatya|yoni|dauhṛd|pāyas|antarvat|āpannasattv",
+      "गर्भ|प्रसू|प्रसव|जन्म|जनय|जनित|जज्ञ|जाय|जात|सूत|सुषुव|अपत्य|योनि|दौहृद|पायस|अन्तर्वत|आपन्नसत्त्व"
+    ],
+    "genealogy": [
+      "putr|suta|sut[āai]|ātmaj|tanay|duhit|dauhitr|pit[ṛāu]|māt[ṛāu]|bhrāt|bhagin|svas[ṛā]|vaṃś|kul[aeo]|bhāry|patn|vivāh|vaivāh|kany|jāmāt|pautr",
+      "पुत्र|सुत|आत्मज|तनय|दुहित|दौहित्र|पित|मात|भ्रात|भगिन|स्वस|वंश|कुल|भार्य|पत्नी|विवाह|वैवाह|कन्य|जामात|पौत्र"
+    ],
+    "age_elapsed": [
+      "vayas|vayo|varṣ|saṃvatsar|samā[ḥṃs ]|mās|ahorātr|rātr|din[aeo]|pakṣ|yauvan|bāly|jarā|vṛddh|ṣoḍaś|pañcaviṃś|aṣṭādaś|daśāh|ekādaśāh",
+      "वयस|वयो|वर्ष|संवत्सर|समा|मास|अहोरात्र|रात्र|दिन|पक्ष|यौवन|बाल्य|जरा|वृद्ध|षोडश|पञ्चविंश|अष्टादश|दशाह|एकादशाह"
+    ],
+    "sky_calendar": [
+      "nakṣatr|tithi|muhūrt|grah|sūry|ravi[ṃḥm ]|bhāskar|dinakar|arka[ṃḥm ]|candr|śaś[āi]|soma[ṃḥm ]|indu|rāhu|svarbhān|ketu|ulk|tār[āak]|pūrṇim|paurṇam|amāvāsy|saṃkrānt|ayan|ṛtu|vasant|hemant|śarad|caitr|śrāvaṇ|phālgun|maghā|puṣy|punarvas|parvakāl|ap arva|aparva|uday|astaṃ|lagna|ucca",
+      "नक्षत्र|तिथि|मुहूर्त|ग्रह|सूर्य|रवि|भास्कर|दिनकर|अर्क|चन्द्र|शशि|शशाङ्क|सोम|इन्दु|राहु|स्वर्भानु|केतु|उल्का|तारा|तारक|पूर्णिमा|पौर्णम|अमावास्य|संक्रान्त|अयन|ऋतु|वसन्त|हेमन्त|शरद|चैत्र|श्रावण|फाल्गुन|मघा|पुष्य|पुनर्वसु|पर्वकाल|अपर्व|उदय|अस्तं|लग्न|उच्च"
+    ],
+    "yuga": [
+      "kṛtayug|tretā|dvāpar|kaliyug|kalp|manvantar",
+      "कृतयुग|त्रेता|द्वापर|कलियुग|कल्प|मन्वन्तर"
+    ]
+  },
+  "witnesses": {
+    "VAL_CE": {
+      "units_by_kanda": {
+        "1": 1941,
+        "3": 2060,
+        "7": 2690
+      },
+      "candidate_units_by_kanda": {
+        "1": 783,
+        "3": 638,
+        "7": 915
+      },
+      "flag_counts": {
+        "conception_birth": 248,
+        "genealogy": 1227,
+        "sky_calendar": 712,
+        "age_elapsed": 488,
+        "yuga": 52
+      },
+      "duplicate_reference_units": 0,
+      "sources": [
+        "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+      ],
+      "index_sha256": "35987737f918c9333a68089c35f4ad3191d1920ba26c8b646c549bfac69017fc"
+    },
+    "VAL_REC": {
+      "units_by_kanda": {
+        "1": 2217,
+        "3": 2439,
+        "7": 3463
+      },
+      "candidate_units_by_kanda": {
+        "1": 993,
+        "3": 755,
+        "7": 1486
+      },
+      "flag_counts": {
+        "conception_birth": 338,
+        "genealogy": 1707,
+        "age_elapsed": 1219,
+        "sky_calendar": 557,
+        "yuga": 54
+      },
+      "duplicate_reference_units": 0,
+      "sources": [
+        "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+      ],
+      "index_sha256": "a70ef9c901ae837dfceef41fdf10030c8542a7caa0cbf43a892af44b8e7d316f"
+    },
+    "VAL_REC_SUPPLEMENT": {
+      "units_by_kanda": {
+        "7": 57
+      },
+      "candidate_units_by_kanda": {
+        "7": 29
+      },
+      "flag_counts": {
+        "genealogy": 20,
+        "conception_birth": 10,
+        "age_elapsed": 9,
+        "sky_calendar": 2,
+        "yuga": 1
+      },
+      "duplicate_reference_units": 0,
+      "sources": [
+        "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+      ],
+      "index_sha256": "c6976cc497174a8991fc100733fc6f77912d47149a74143c17b7eecb22c28371"
+    }
+  }
+}
