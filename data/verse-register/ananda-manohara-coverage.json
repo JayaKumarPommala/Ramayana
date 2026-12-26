@@ -1,0 +1,262 @@
+{
+  "scope": "visible sections of flattened 110–131 (including adjacent summary fragments); not a complete edition nor complete semantic adjudication",
+  "witness": "AN_MAN_PR",
+  "index_rows": 2343,
+  "single_passage_aggregate_checks": [
+    "114.241",
+    "121.289",
+    "121.290",
+    "121.291",
+    "121.292",
+    "121.293",
+    "121.295"
+  ],
+  "review_totals": {
+    "lexical_candidate": 1804,
+    "no_lexical_match": 538,
+    "excluded_non_sanskrit_candidate": 1
+  },
+  "coverage": [
+    {
+      "chapter_path": 110,
+      "indexed": 200,
+      "site_advertised_or_visible": 248,
+      "truncated": true,
+      "review_counts": {
+        "lexical_candidate": 166,
+        "no_lexical_match": 34
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110"
+    },
+    {
+      "chapter_path": 111,
+      "indexed": 200,
+      "site_advertised_or_visible": 306,
+      "truncated": true,
+      "review_counts": {
+        "lexical_candidate": 144,
+        "no_lexical_match": 56
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.111"
+    },
+    {
+      "chapter_path": 112,
+      "indexed": 200,
+      "site_advertised_or_visible": 372,
+      "truncated": true,
+      "review_counts": {
+        "lexical_candidate": 144,
+        "no_lexical_match": 56
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.112"
+    },
+    {
+      "chapter_path": 113,
+      "indexed": 88,
+      "site_advertised_or_visible": 88,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 63,
+        "no_lexical_match": 25
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.113"
+    },
+    {
+      "chapter_path": 114,
+      "indexed": 200,
+      "site_advertised_or_visible": 240,
+      "truncated": true,
+      "review_counts": {
+        "lexical_candidate": 150,
+        "no_lexical_match": 50
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.114"
+    },
+    {
+      "chapter_path": 115,
+      "indexed": 132,
+      "site_advertised_or_visible": 132,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 103,
+        "no_lexical_match": 29
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.115"
+    },
+    {
+      "chapter_path": 116,
+      "indexed": 127,
+      "site_advertised_or_visible": 127,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 67,
+        "no_lexical_match": 60
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.116"
+    },
+    {
+      "chapter_path": 117,
+      "indexed": 1,
+      "site_advertised_or_visible": 1,
+      "truncated": false,
+      "review_counts": {
+        "no_lexical_match": 1
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.117"
+    },
+    {
+      "chapter_path": 118,
+      "indexed": 192,
+      "site_advertised_or_visible": 192,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 162,
+        "no_lexical_match": 30
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.118"
+    },
+    {
+      "chapter_path": 119,
+      "indexed": 3,
+      "site_advertised_or_visible": 3,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 2,
+        "excluded_non_sanskrit_candidate": 1
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.119"
+    },
+    {
+      "chapter_path": 120,
+      "indexed": 165,
+      "site_advertised_or_visible": 165,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 124,
+        "no_lexical_match": 41
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.120"
+    },
+    {
+      "chapter_path": 121,
+      "indexed": 200,
+      "site_advertised_or_visible": 293,
+      "truncated": true,
+      "review_counts": {
+        "lexical_candidate": 154,
+        "no_lexical_match": 46
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.121"
+    },
+    {
+      "chapter_path": 122,
+      "indexed": 109,
+      "site_advertised_or_visible": 109,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 88,
+        "no_lexical_match": 21
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.122"
+    },
+    {
+      "chapter_path": 123,
+      "indexed": 14,
+      "site_advertised_or_visible": 14,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 13,
+        "no_lexical_match": 1
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.123"
+    },
+    {
+      "chapter_path": 124,
+      "indexed": 5,
+      "site_advertised_or_visible": 5,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 4,
+        "no_lexical_match": 1
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.124"
+    },
+    {
+      "chapter_path": 125,
+      "indexed": 87,
+      "site_advertised_or_visible": 87,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 78,
+        "no_lexical_match": 9
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.125"
+    },
+    {
+      "chapter_path": 126,
+      "indexed": 104,
+      "site_advertised_or_visible": 104,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 79,
+        "no_lexical_match": 25
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.126"
+    },
+    {
+      "chapter_path": 127,
+      "indexed": 184,
+      "site_advertised_or_visible": 184,
+      "truncated": false,
+      "review_counts": {
+        "no_lexical_match": 26,
+        "lexical_candidate": 158
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.127"
+    },
+    {
+      "chapter_path": 128,
+      "indexed": 66,
+      "site_advertised_or_visible": 66,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 48,
+        "no_lexical_match": 18
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.128"
+    },
+    {
+      "chapter_path": 129,
+      "indexed": 22,
+      "site_advertised_or_visible": 22,
+      "truncated": false,
+      "review_counts": {
+        "no_lexical_match": 3,
+        "lexical_candidate": 19
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.129"
+    },
+    {
+      "chapter_path": 130,
+      "indexed": 33,
+      "site_advertised_or_visible": 33,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 29,
+        "no_lexical_match": 4
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.130"
+    },
+    {
+      "chapter_path": 131,
+      "indexed": 4,
+      "site_advertised_or_visible": 4,
+      "truncated": false,
+      "review_counts": {
+        "lexical_candidate": 3,
+        "no_lexical_match": 1
+      },
+      "source_url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.131"
+    }
+  ]
+}
