@@ -69,3 +69,5 @@ The HTML hub is rebuilt from the canonical registers and complete ledger automat
 v1.26: `obliquity_identifiability.py` reauthenticates existing SF adjudications against the indexed original roots and writes independent witness/passage inverse charts. No additional event or birth row was established; no cross-work transfer. The conditional phase bounds do not measure tilt. See ledger §36.
 
 v1.27: `stellar_sequence.py` indexes 43 stellar lexical label families across all 39 source collections; compressed candidate rows are not confirmed observations. Reviewed TSV and results JSON preserve source-specific Sanskrit, partial temporal graphs, conditional departure phase bounds and six-stage reconstruction status. Twelve additional event rows; natal records unchanged.
+
+v1.28: `stellar_frame_context.py` classifies every hit in the five selected stellar label families (30) and contextualizes with 30 further Sanskrit passages. Twelve additional context records, all natal records unchanged; no metric celestial inputs. See §38 and Four-lead frame geometry.

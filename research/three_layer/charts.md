@@ -367,3 +367,14 @@ The conditional exact southern-solstice phase offset within the prior hypothetic
 | Ānanda Manohara 9 / 12 | Separate Punarvasu natal passages; no new position | None |
 
 Two conditional Ānanda departure scenarios (SAT and print) reuse the existing sector/tithi comparator: lunar Śravaṇa [280°,293°20′), Sun limiting envelope 160°00′–185°20′; not a physical observed position or natal constraint. Metric celestial frame, tilt and absolute longitudes remain unknown. See §37 and Stellar sequence & motion.
+
+## v1.28 — four-lead context delta
+
+| Work/witness | Contextual result | Natal delta |
+|---|---|---|
+| Vālmīki CE | Abhijit-facing southward search; Svātīpatha elongated bridge analogy; paired/interior imagery; possible Dhruva pole wording | None |
+| Vālmīki received | Independent southern itinerary, bridge 10:1 terrestrial aspect ratio, Aṅgada between Viśākhās simile; Dhruva wording | None |
+| Adhyātma | Punarvasu natal only for focus; nivedayasvātibalasya false Svātī segmentation | None |
+| Ānanda SAT / print | Focused SAT zero label hits (indexed scope); print preference, ritual condition, deity homonym and own natal Punarvasu | None |
+
+No new stellar azimuth, celestial angular separation, pole vector or obliquity value. Terrestrial ratio and conditional pair/pole geometry are not natal or astronomical measurements. See §38.

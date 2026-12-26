@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.27 • 26 December 2026  
+**Version:** 1.28 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2551,3 +2551,47 @@ Represent each actual sky constraint as a source/event-local node/edge, not a li
 | 6 Independent birth charts | 50 rows unchanged | Source-local natal constraints only |
 
 Artifacts: `stellar_sequence.py`, `stellar_sequence_candidates.tsv.gz`, `stellar_sequence_reviewed.tsv`, `stellar_sequence_results.json`; dedicated website **Astronomical research → Stellar sequence & motion**. 55 selected reviews, 12 new event records (now 394), zero new metric angles, no birth row changed. This run is a source-local lexical sweep and selected semantic audit, not a complete adjudication of every remaining candidate. Next prioritize rare star name context and interval pairs rather than imposing a received 27-sector sequence.
+
+## 38. Four-lead stellar-frame context and identifiability audit (v1.28)
+
+### 38.1 Scope and authentication
+
+All 30 existing lexical hits carrying Svātī, Abhijit, Punarvasu, Viśākhā or Brahmarāśi labels in §37 screened and semantically classified; 30 additional adjacent/context-bearing mūla units (including Dhruva contextual parallels) retained. The 60 selected root rows preserve source identity and SHA-256. No claim of adjudicating every Dhruva homonym or every stellar candidate in the 63,704 indexed units. Twelve additional context records entered the event register (406 total), no new quantified celestial observation or natal row. Primary locators below are independently attested CE/received or work-specific, not a merged chronology. No translation, commentary, modern star identification, astronomical constants, epoch or birth-year search supplies a constraint.
+
+### 38.2 Abhijit: southward terrestrial itinerary, no proven celestial azimuth
+
+CE 4.62.15 **abhijidabhimukhāṃ diśaṃ yayur janakasutā parimārgaṇonmukhāḥ** (received 4.63.15 similar). New contextual closure:
+
+| CE locator | Received locator | Source-local relation |
+|---|---|---|
+| 4.40.1 | 4.41.1 | dakṣiṇāṃ preṣayām āsa: Sugrīva sends selected vānaras south |
+| 4.57.23 | 4.58.25 | āsādya dakṣiṇaṃ kūlam / दक्षिणं तीरम्: Sampāti instructs them to reach the southern shore |
+| 4.63.4 | 4.64.4 | dakṣiṇasya samudrasya ... uttarāṃ diśam: party encamps on northern shore of southern ocean, not necessarily travelling north |
+
+Conclusion: independently corroborated southward **search itinerary** makes Abhijit-facing expression geographically contextualized. It does not resolve whether Abhijit is a star, an auspicious/victory expression, or a directional name. The verse does not say exactly due south, star culmination or its altitude. Do not identify Abhijit with a modern star and force an apparent southern direction. Sacrificial Abhijit in CE 1.13.35 and received 1.14.40 is a separate homonym. [CE 4.62.15 Sanskrit](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.4.62.15).
+
+Conditional geometry only: if an identified star were observed exactly south at its upper transit above the horizon, local meridian geometry gives δ<φ and h=90°−|φ−δ| (latitude φ, declination δ, altitude h). Nothing in the mūla establishes those observational conditions; even in that hypothetical model, unknown φ and h leave δ undetermined. No stellar azimuth or declination derived.
+
+### 38.3 Svātīpatha: separate visual analogy from terrestrial measurements
+
+CE 6.15.20 **daśayojanavistīrṇaṃ śatayojanam āyatam** gives bridge width 10 and length 100 yojanas, followed by 6.15.22 **svātīpatha ivāmbare**. Received 6.22.72 independently compares bridge to path and 6.22.74 gives same dimensions. CE 6.15.26 and received 6.22.78 supply a second analogy, **sīmanta iva sāgare** (parting/line in the ocean). The numerical ratio 100/10=10 is a terrestrial bridge aspect ratio, not a measured angular length/width of the sky path. Both similes support visible elongated form; neither specifies a great circle, ecliptic, equator, a stellar direction or scale. CE 5.55.2/received 5.57.2 Svātī as swan in a figurative sky-ocean cannot supply directional order. Adhyātma 7.8.10 **nivedayasvātibalasya** is nivedayasva + atibalasya, not Svātī. [Received 6.22.72 mūla](https://heritage.iitk.ac.in/VRAM/6.22.72). No new angular metric.
+
+### 38.4 Punarvasu and Viśākhā: relative morphology, not lunar observations
+
+CE 6.59.22–26 and received 6.71.23–27 establish a chain of similes in Rāma and Vibhīṣaṇa’s dialogue; the rākṣasa whose face is likened to a full Moon within Punarvasu is identified in the adjacent answer as Daśagrīva Rāvaṇa. Not Rāma’s natal Moon, not a contemporaneous astronomical sighting. Received 1.29.25 likewise compares Viśvāmitra with a clear Moon associated with Punarvasu; no measured angle. Received 7.98.5 **punar vasudhātalāt** is a false segmentation, not Punarvasu.
+
+CE 6.4.45 and received 6.4.51 explicitly use dual forms (viśākhe/prakāśete/vimale) for clear Viśākhās. Received 6.76.14 **viśākhayor madhyagataḥ pūrṇacandra iva** compares Aṅgada between opponents to full Moon between Viśākhās; adjacent 6.76.13,15 anchor battlefield simile. CE 2.36.11 / received 2.41.12 smoky Viśākhā appearance at exile departure and later clear pair are separate omen contexts, not a measured change in their physical angular locations. Mars–Viśākhā in CE 6.90.30 and received supplemented 6.103.33 remains qualitative. Ānanda print 118.136 Viśākha among deities worshipped on tithis does not identify a stellar pair.
+
+A *conditional* geometrical bound would exist if an entire Moon disk lay between two stellar point positions on their common shortest great-circle arc: with angular lunar radius ρ, stellar separation σ≥2ρ (each distance to center at least ρ, and the arc sum equal to separation). This is an illustration of what a literal calibrated observation could constrain. The descriptions are similes; they do not even assert both points lie outside the disk on a common arc, actual ρ, or observed time. Therefore no physical separation, lunar radius, position, epoch or obliquity follows. Adhyātma 1.3.14 and Ānanda Manohara 121.4 remain independent natal Punarvasu labels; the latter’s 114.3, 118.95, 118.99 are preference/ritual/conditional observance rather than new natal observations. Ānanda SAT has no matching five-label lexical row in this focused index; not proof of textual absence.
+
+### 38.5 Dhruva, Brahmarāśi and the equatorial pole
+
+CE 6.4.40 / received 6.4.46 introduce Lakṣmaṇa's **nimittāni divi bhūmau** (sky/earth omens). CE 6.4.43 and received 6.4.49: **brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ / arciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam**. The finite verb **prakāśante** means shine/appear radiant, not explicitly go round. **pradakṣiṇam** has rightward/circumambulatory sense, but **dhruvam** can be nominal (named fixed reference) or adverbial (steadily, certainly). paramarṣayaḥ does not explicitly count seven; Brahmarāśi is not identified as a known modern constellation. Adjacent Triśaṅku with priest (CE 6.4.44 / received 6.4.50), Viśākhā pair, Mūla/Dhūmaketu are an omen catalogue; no angular track, specific repeated observation or pole elevation. CE 1.59.27/received 1.60.28 **dhruvāṇi** agrees with plural nakṣatrāṇi; grammatically permanence, not singular pole star. CE 4.64.15/received 4.65.15 ritual pradakṣiṇīkṛtaḥ is a distinct circumambulation context. [CE 6.4.43 Sanskrit](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.6.4.43).
+
+**Exact conditional reconstruction algorithm:** if three measured noncollinear directions u₀,u₁,u₂ of the SAME star around a stable diurnal circle were available in a common coordinate basis, the unknown pole vector P obeys P·uᵢ=constant, hence P·(u₁−u₀)=P·(u₂−u₀)=0. The normal P is parallel to (u₁−u₀)×(u₂−u₀), sign resolved from rotation orientation or pole identification. The equator satisfies P·x=0. No such metric directions are in the investigated text. Synthetic vector test preserves all pairwise dot products under rotation while yielding different pole-axis vectors, confirming rotational non-identifiability. The sample vectors are computational illustrations only, never astronomical data. Actual obliquity needs an independently calibrated solar-plane normal E, with ε=acos(|P·E|) for the acute plane angle. No numerical epsilon follows.
+
+### 38.6 Consequences and frozen priorities
+
+Four contextual leads now have explicit evidence grades and missing metric conditions. Zero new metric celestial inputs. The terrestrial bridge dimensions are not new celestial measurements; prior 50 birth entries unchanged. The strongest new constraints are a confirmed southward search context and an independently stated elongated bridge/parting analogy, plus explicit distinction of dual stellar morphology vs similes. These do not solve celestial equator, solar plane, equinoctial zero or obliquity. Next search the remaining motion/time candidates for **actual** measured repeated directions, signed shadow ratios, or day/night durations paired with a seasonal anchor, rather than assigning a stellar identity or birth year.
+
+Artifacts: `stellar_frame_context.py`, `stellar_frame_context_reviewed.tsv`, `stellar_frame_context_results.json`; website Astronomical research → Four-lead frame geometry, original Sanskrit contexts and mathematical identifiability chart. All 39 collections preserved; focused five-label scan 30 matches and 30 added context rows, not a new full semantically adjudicated corpus.
