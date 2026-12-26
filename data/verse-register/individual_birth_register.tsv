@@ -34,3 +34,8 @@ AN_SAT	kumbhinasi	kaikasi;visravas	unknown	unknown	unknown	unknown	unknown	unkno
 AN_SAT	kubera	visravas	unknown	unknown	unknown	unknown	unknown	unknown	elder half brother	A12	direct
 AN_SAT	vali	indra progenitor	unknown	unknown	unknown	unknown	unknown	unknown	same narrative episode as Sugriva	A13	direct
 AN_SAT	sugriva	surya progenitor	unknown	unknown	unknown	unknown	unknown	unknown	same narrative episode as Vali	A13	direct
+AN_MAN_PR_KAVACA	laksmana	sumitra	unknown	unknown	unknown	unknown	unknown	unknown	Rama younger; Shesha identification not graha	M03	direct
+AN_MAN_PR_KAVACA	bharata	kaikeyi	unknown	unknown	unknown	unknown	unknown	unknown	Rama younger; conch identification not graha	M04	direct
+AN_MAN_PR_KAVACA	satrughna	kaikeyi;dasharatha	unknown	unknown	unknown	unknown	unknown	unknown	Bharata younger; Shrutakirti spouse; Sudarshana identification	M05	direct
+AN_MAN_PR_KAVACA	rama_dasharathi	kausalya	unknown	unknown	unknown	unknown	unknown	unknown	mantra only; no new natal chart fields	M11	direct
+AN_MAN_PR_CAITRA_STORY	ramadasa	antecedent needs complete context	unknown	unknown	unknown	unknown	unknown	unknown	birth attributed to Caitra bathing; not natal month proof	M12	direct_limited
