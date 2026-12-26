@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.21 • 26 December 2026  
+**Version:** 1.22 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -2296,3 +2296,34 @@ Conditional inverse only: apply §29 equal 27/30 sector and shared zero comparat
 
 ### 31.6 Implementation and limitations
 Source catalogue extended by five target units; full scan split into 11 reproducible compressed TSV parts (800 rows each except last) with native Sanskrit/hashes. `outer_layer_coverage.json`, `outer_layer_evidence.tsv`, `outer_layers.json`, `outer_layer_scan.py`, `build_outer_layers.py`, `outer_layer_geometry.py`, `outer_layer_geometry_results.json`. Atlas Research → Graha & stellar layers lets the reader select an event, view labelled concentric layers and source-explicit links, and view original Sanskrit rows. Unknown coordinates are not plotted as measured angles. 65 reviewed row additions, 199 register facts; 50 birth entries unchanged. Neither physical retrograde nor numerical speed/distance identified in reviewed passages; remaining candidates and incomplete manuscript witnesses must be adjudicated. No actual astronomical year, fixed nakṣatra coordinates, ayanāṃśa, obliquity or ephemeris assigned. 
+
+## 32. Adjacent stellar-sector propagation and Suvela phase anchor (v1.22)
+
+### 32.1 New original-text phase anchor, independent editions
+CE 6.29.17: tato 'stam agamat sūryaḥ saṃdhyayā pratirañjitaḥ / pūrṇacandrapradīpā ca kṣapā samabhivartate. At Suvela, the Sun sets and night arrives illuminated by the full Moon. 6.29.18 locates the rest at Suvela; 6.30.1 says they spent that night there. [CE Sanskrit root](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.6.29.17). Independently, [Gita Press received Sanskrit 6.38.19](https://indike.org/pramana/in.lit.ramayana.valmiki%2Agitapress.6.38) has tato'stamagamat sūryaḥ saṃdhyayā pratirañjitaḥ / pūrṇacandrapradīptā ca kṣapā samativartata. Local received snapshot 6.38.18–19 truncates the full-Moon pāda; complete root added as separate one-unit source supplement, numbering preserved. Neither observation supplies exact Pūrṇimā tithi, angular tolerance, horizon azimuth or actual date. Approximate opposition only; exact 180° is a separate mathematical scenario, not a direct reading. No transfer to battle or Hanumān arrival.
+
+Hanumān arrival: CE 5.2.46–47 (wait for sunset, pradoṣa entry), 5.2.54–55 (Moon rising amidst stars, seen by Hanumān), 5.4.5 (paripūrṇaśṛṅga Moon, full/filled horns); received 5.2.49–50,57–58,5.5.5 parallel. This is qualitative horizon/time/phase structure, no named star or measured moonrise interval, no identification with the later Suvela full Moon. No exact 180° assigned at arrival. 
+CE 6.14.1 gives three nights at sea shore; CE 6.15.20 bridge dimensions only, no five-day construction series in CE passage. Received 6.21.10 three nights; 6.22.66–70 first through fifth construction days (14+20+21+22+23=100 yojanas). Ordinal days, not five exact 24h intervals. The march → shore → construction → Suvela ordered events are not an exact elapsed interval. Do not import the five-day series into CE or back-propagate from Suvela using assumed orbital rates.
+
+### 32.2 Exact conditional angular envelopes
+Use §29's equal-sector, shared-zero geometry only as a test: 27 sectors of 40/3°, 12 signs 30°, 30 tithis of 12°. No Sūrya Siddhānta revolution constants, ayanāṃśa, obliquity, dates, or physical stellar catalogue used. A lunar sector [m0,m1) and tithi elongation [d0,d1) imply a limiting solar envelope (m0−d1,m1−d0) modulo 360. Endpoints are limiting, not precise possible measured coordinates. Inverse propagation does not assign a Sun slot outside the envelope. If an explicit solar sign has no intersection, reject the conditional model subset, not the text. Moon birth-star identification is separately an assumption where no explicit Moon noun.
+
+| Independent source/event | Moon / phase conditional | Sun envelope | Possible solar signs | Possible stellar sectors | Result |
+|---|---|---|---|---|---|
+| Vālmīki received 1.18.8–10 Rāma | Punarvasu, bright Navamī branch | 332°–357°20′ | Mīna | Pūrva Bhādrapadā, Uttara Bhādrapadā, Revatī | Compatible subset |
+| Vālmīki received 1.18.8–10 Rāma | Punarvasu, dark Navamī branch | 152°–177°20′ | Kanyā | Uttara Phalgunī, Hasta, Citrā | Compatible subset |
+| Adhyātma 1.3.14–15 | Punarvasu, bright Navamī | 332°–357°20′ | Mīna required by comparator | Same three | Direct Meṣa; no intersection |
+| Ānanda Manohara 9, flattened 118.96–98 | Punarvasu, prākpakṣa tentatively bright | 332°–357°20′ | Mīna required | Same three | Direct Meṣa; conditional conflict |
+| Ānanda Manohara 12, flattened 121.4–5 | Punarvasu, bright Navamī | 332°–357°20′ | Mīna | Same three | Compatible passage subset only; no direct Sun sign |
+| Ānanda Hanumān A 1.13.162 | Maghā, bright Hari-day assumed Ekādaśī | 348°–360° and 0°–13°20′ | Mīna, Meṣa | Revatī, Aśvinī | Conditional lexical interpretation |
+| Ānanda royal routine 98.32–34 | Puṣya, bright Daśamī | 333°20′–358°40′ | Mīna | Uttara Bhādrapadā, Revatī | Sun–Moon subset only; Aindra/Bava full tuple fails §31 |
+
+Vālmīki received birth pakṣa not explicit; both branches retained, neither promoted. No Moon longitude assigned to Bharata, twins or Sītā beyond earlier birth-star labels; their tithi or Solar longitude unknown. Adhyātma direct Meṣa preserved despite comparator failure; no common birth-time chart. Ānanda Sāra 1.2.4 has no named star, no solar envelope; Manohara 9 and 12 remain separate source graphs; same-work reconciliation not a license to force matching sectors. Hanumān B full moon remains separate Kalpabheda alternative, no star name transferred from A. No named five-ucca member inferred.
+
+### 32.3 Opposite sector theorem and battle separation
+An exact 180° relative ecliptic-opposition hypothesis maps any one equal nakṣatra sector to two possible opposite sectors, indices i+13 and i+14 modulo 27 (because half-circle is 13.5 sectors). 27×2=54 ordered pairs; if no sector anchored, all 27 Sun and Moon sectors individually remain possible. This is how Suvela opposition or Hanumān B can constrain the middle/outer layers relatively, **not absolutely**. Full-Moon appearance does not identify exact tithi or angles. Relative offset invariant under a common rotation, but sector zero and physical stellar positions still not calibrated. No inferred obliquity.
+
+Battle Mercury/Rohiṇī [40°,53°20′) and Mars/Viśākhā [200°,213°20′) under same grid yield eastward separation limiting 146°40′–173°20′. Independently both CE and full received root support the textual pair. No contemporary Moon or Sun longitude from this pair; Dhūmaketu association names no stellar sector. Venus/Jupiter/Saturn/Rāhu/Ketu remain unconstrained. Neither exact opposition nor retrograde claimed, and Sun–Moon constraints from Suvela are not combined with battle Mercury/Mars.
+
+### 32.4 Published artifacts
+24 newly reviewed source rows G66–G89, 36 event-local graphs and 40 semantic links; 223 total reviewed facts, 50 natal rows unchanged. Source catalogue now 39 collections / 63,704 display units (prior 63,703-unit lexical scan not rerun; one targeted supplement manually checked). `outer_layer_propagation.py`, `outer_layer_propagation_results.json`, and revised graph/evidence files. Seven exact interval scenarios, 54 perfect-opposition ordered pairs, battle gap exact rational assertions passed. The website has selectable angular **scenario** arcs distinctly labelled conditional, plus source-local graph view and original Sanskrit register. Remaining candidates and manuscripts not fully adjudicated. No year, rates or constants fitted.

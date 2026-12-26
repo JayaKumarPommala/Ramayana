@@ -1910,5 +1910,16 @@
     "chapters": [
       "1.18"
     ]
+  },
+  {
+    "id": "val-rec-suvela-supp",
+    "title": "Vālmīki received · Suvela full moon (Gita Press)",
+    "count": 1,
+    "file": "val-rec-suvela-supp.json.gz",
+    "source": "https://indike.org/pramana/in.lit.ramayana.valmiki%2Agitapress.6.38",
+    "scope": "Targeted Sanskrit mūla supplement; full-moon pāda omitted from local received extraction.",
+    "chapters": [
+      "6.38"
+    ]
   }
 ]

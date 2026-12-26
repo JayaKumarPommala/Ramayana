@@ -302,3 +302,15 @@ No numerical direction rays, new exalted planets or cross-work coordinates assig
 | Ānanda later royal day | Moon Karka | Puṣya | flattened 98.32–34 |
 
 No calibrated angles, coordinates, angular speeds or date assumptions; all 50 birth rows unchanged. 30 selectable graphs in atlas distinguish positions from simulations, similes, catalogues and motion.
+
+## v1.22 — independent birth-chart angular scenario deltas
+| Work | Source constraint | Conditional solar-sector result | Actual chart change |
+|---|---|---|---|
+| Vālmīki received | Punarvasu + Navamī (half not named) | Bright → Mīna, dark → Kanyā | None: pakṣa and longitude unknown |
+| Adhyātma | Punarvasu + bright Navamī + Meṣa Sun | Mīna envelope disjoint from Meṣa | None: retain direct Meṣa |
+| Ānanda Sāra | Caitra/Navamī, no named star | Unconstrained | None |
+| Ānanda Manohara 9 | Punarvasu + prākpakṣa; Meṣa Sun | Bright hypothesis conflicts | None |
+| Ānanda Manohara 12 | Punarvasu + bright Navamī | Mīna only in conditional subset | None: not explicitly Sun sign |
+| Ānanda Hanumān A/B | Maghā Hari-day / full moon alternative | Mīna/Meṣa if Ekādaśī / opposition only | None; alternatives separate |
+
+Later Suvela full-Moon event is independently attested in CE and received; no date or sector identity; exact-opposition scenario gives two opposing sectors per known lunar sector, 54 possible ordered pairs with no anchor. 

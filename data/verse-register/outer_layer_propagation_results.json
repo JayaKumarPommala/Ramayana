@@ -1,0 +1,523 @@
+{
+  "schema": "outer_layer_propagation_v1",
+  "scope": "Exact rational limiting envelopes, not actual coordinates; 27 equal sectors, 12 signs, 30 tithi divisions, shared zero conditional from prior comparator. No physical obliquity or constants assigned.",
+  "scenarios": [
+    {
+      "id": "VAL_REC_bright",
+      "title": "Vālmīki received Rāma — bright branch",
+      "ref": "1.18.8–10",
+      "moons": [
+        [
+          "80",
+          "280/3"
+        ]
+      ],
+      "moon_star": "Punarvasu",
+      "elongation": [
+        [
+          "96",
+          "108"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "solar_signs": [
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Pūrva Bhādrapadā",
+        "Uttara Bhādrapadā",
+        "Revatī"
+      ],
+      "explicit_sun": null,
+      "compatible": true,
+      "feasible_solar": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "qualification": "Pakṣa unspecified; bright is test branch, Aditi star and lunar convention conditional."
+    },
+    {
+      "id": "VAL_REC_dark",
+      "title": "Vālmīki received Rāma — dark branch",
+      "ref": "1.18.8–10",
+      "moons": [
+        [
+          "80",
+          "280/3"
+        ]
+      ],
+      "moon_star": "Punarvasu",
+      "elongation": [
+        [
+          "276",
+          "288"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "152",
+          "532/3"
+        ]
+      ],
+      "solar_signs": [
+        "Kanyā"
+      ],
+      "solar_stars": [
+        "Uttara Phalgunī",
+        "Hasta",
+        "Citrā"
+      ],
+      "explicit_sun": null,
+      "compatible": true,
+      "feasible_solar": [
+        [
+          "152",
+          "532/3"
+        ]
+      ],
+      "qualification": "Pakṣa unspecified; dark is test branch, not preferred by text."
+    },
+    {
+      "id": "ADH_birth",
+      "title": "Adhyātma Rāma",
+      "ref": "1.3.14–15",
+      "moons": [
+        [
+          "80",
+          "280/3"
+        ]
+      ],
+      "moon_star": "Punarvasu",
+      "elongation": [
+        [
+          "96",
+          "108"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "solar_signs": [
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Pūrva Bhādrapadā",
+        "Uttara Bhādrapadā",
+        "Revatī"
+      ],
+      "explicit_sun": "Meṣa",
+      "compatible": false,
+      "feasible_solar": [],
+      "qualification": "Direct Meṣa Sun; no solution under shared equal sectors and lunar-birth-star interpretation."
+    },
+    {
+      "id": "AN_manohara_9",
+      "title": "Ānanda Manohara 9",
+      "ref": "118.96–98",
+      "moons": [
+        [
+          "80",
+          "280/3"
+        ]
+      ],
+      "moon_star": "Punarvasu",
+      "elongation": [
+        [
+          "96",
+          "108"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "solar_signs": [
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Pūrva Bhādrapadā",
+        "Uttara Bhādrapadā",
+        "Revatī"
+      ],
+      "explicit_sun": "Meṣa",
+      "compatible": false,
+      "feasible_solar": [],
+      "qualification": "Prākpakṣa interpreted as bright only for this test."
+    },
+    {
+      "id": "AN_manohara_12",
+      "title": "Ānanda Manohara 12",
+      "ref": "121.4–5",
+      "moons": [
+        [
+          "80",
+          "280/3"
+        ]
+      ],
+      "moon_star": "Punarvasu",
+      "elongation": [
+        [
+          "96",
+          "108"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "solar_signs": [
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Pūrva Bhādrapadā",
+        "Uttara Bhādrapadā",
+        "Revatī"
+      ],
+      "explicit_sun": null,
+      "compatible": true,
+      "feasible_solar": [
+        [
+          "332",
+          "1072/3"
+        ]
+      ],
+      "qualification": "Independent passage; no direct Meṣa Sun; do not import 118.97."
+    },
+    {
+      "id": "AN_hanuman_A",
+      "title": "Ānanda Hanumān A — Ekādaśī hypothesis",
+      "ref": "1.13.162",
+      "moons": [
+        [
+          "120",
+          "400/3"
+        ]
+      ],
+      "moon_star": "Maghā",
+      "elongation": [
+        [
+          "120",
+          "132"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "348",
+          "360"
+        ],
+        [
+          "0",
+          "40/3"
+        ]
+      ],
+      "solar_signs": [
+        "Meṣa",
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Aśvinī",
+        "Revatī"
+      ],
+      "explicit_sun": null,
+      "compatible": true,
+      "feasible_solar": [
+        [
+          "348",
+          "360"
+        ],
+        [
+          "0",
+          "40/3"
+        ]
+      ],
+      "qualification": "Haridini = Ekādaśī conditional; alternative B remains separate."
+    },
+    {
+      "id": "AN_royal_day",
+      "title": "Ānanda royal daily pañcāṅga — subset only",
+      "ref": "98.32–34",
+      "moons": [
+        [
+          "280/3",
+          "320/3"
+        ]
+      ],
+      "moon_star": "Puṣya",
+      "elongation": [
+        [
+          "108",
+          "120"
+        ]
+      ],
+      "solar_envelope": [
+        [
+          "1000/3",
+          "1076/3"
+        ]
+      ],
+      "solar_signs": [
+        "Mīna"
+      ],
+      "solar_stars": [
+        "Uttara Bhādrapadā",
+        "Revatī"
+      ],
+      "explicit_sun": null,
+      "compatible": true,
+      "feasible_solar": [
+        [
+          "1000/3",
+          "1076/3"
+        ]
+      ],
+      "qualification": "Aindra/Bava fail prior conditional comparator; this is Sun–Moon subset only, not a solved pañcāṅga."
+    }
+  ],
+  "opposition": {
+    "title": "Exact opposition as idealization, not a measured full-moon degree",
+    "events": [
+      "VAL_CE_suvela",
+      "VAL_REC_suvela",
+      "AN_hanuman_birth_B"
+    ],
+    "pairs": [
+      {
+        "moon": "Aśvinī",
+        "sun": [
+          "Citrā",
+          "Svātī"
+        ]
+      },
+      {
+        "moon": "Bharaṇī",
+        "sun": [
+          "Svātī",
+          "Viśākhā"
+        ]
+      },
+      {
+        "moon": "Kṛttikā",
+        "sun": [
+          "Viśākhā",
+          "Anurādhā"
+        ]
+      },
+      {
+        "moon": "Rohiṇī",
+        "sun": [
+          "Anurādhā",
+          "Jyeṣṭhā"
+        ]
+      },
+      {
+        "moon": "Mṛgaśiras",
+        "sun": [
+          "Jyeṣṭhā",
+          "Mūla"
+        ]
+      },
+      {
+        "moon": "Ārdrā",
+        "sun": [
+          "Mūla",
+          "Pūrva Āṣāḍhā"
+        ]
+      },
+      {
+        "moon": "Punarvasu",
+        "sun": [
+          "Pūrva Āṣāḍhā",
+          "Uttara Āṣāḍhā"
+        ]
+      },
+      {
+        "moon": "Puṣya",
+        "sun": [
+          "Uttara Āṣāḍhā",
+          "Śravaṇa"
+        ]
+      },
+      {
+        "moon": "Āśleṣā",
+        "sun": [
+          "Śravaṇa",
+          "Dhaniṣṭhā"
+        ]
+      },
+      {
+        "moon": "Maghā",
+        "sun": [
+          "Dhaniṣṭhā",
+          "Śatabhiṣaj"
+        ]
+      },
+      {
+        "moon": "Pūrva Phalgunī",
+        "sun": [
+          "Śatabhiṣaj",
+          "Pūrva Bhādrapadā"
+        ]
+      },
+      {
+        "moon": "Uttara Phalgunī",
+        "sun": [
+          "Pūrva Bhādrapadā",
+          "Uttara Bhādrapadā"
+        ]
+      },
+      {
+        "moon": "Hasta",
+        "sun": [
+          "Uttara Bhādrapadā",
+          "Revatī"
+        ]
+      },
+      {
+        "moon": "Citrā",
+        "sun": [
+          "Aśvinī",
+          "Revatī"
+        ]
+      },
+      {
+        "moon": "Svātī",
+        "sun": [
+          "Aśvinī",
+          "Bharaṇī"
+        ]
+      },
+      {
+        "moon": "Viśākhā",
+        "sun": [
+          "Bharaṇī",
+          "Kṛttikā"
+        ]
+      },
+      {
+        "moon": "Anurādhā",
+        "sun": [
+          "Kṛttikā",
+          "Rohiṇī"
+        ]
+      },
+      {
+        "moon": "Jyeṣṭhā",
+        "sun": [
+          "Rohiṇī",
+          "Mṛgaśiras"
+        ]
+      },
+      {
+        "moon": "Mūla",
+        "sun": [
+          "Mṛgaśiras",
+          "Ārdrā"
+        ]
+      },
+      {
+        "moon": "Pūrva Āṣāḍhā",
+        "sun": [
+          "Ārdrā",
+          "Punarvasu"
+        ]
+      },
+      {
+        "moon": "Uttara Āṣāḍhā",
+        "sun": [
+          "Punarvasu",
+          "Puṣya"
+        ]
+      },
+      {
+        "moon": "Śravaṇa",
+        "sun": [
+          "Puṣya",
+          "Āśleṣā"
+        ]
+      },
+      {
+        "moon": "Dhaniṣṭhā",
+        "sun": [
+          "Āśleṣā",
+          "Maghā"
+        ]
+      },
+      {
+        "moon": "Śatabhiṣaj",
+        "sun": [
+          "Maghā",
+          "Pūrva Phalgunī"
+        ]
+      },
+      {
+        "moon": "Pūrva Bhādrapadā",
+        "sun": [
+          "Pūrva Phalgunī",
+          "Uttara Phalgunī"
+        ]
+      },
+      {
+        "moon": "Uttara Bhādrapadā",
+        "sun": [
+          "Uttara Phalgunī",
+          "Hasta"
+        ]
+      },
+      {
+        "moon": "Revatī",
+        "sun": [
+          "Hasta",
+          "Citrā"
+        ]
+      }
+    ],
+    "pair_count": 54,
+    "unanchored_sun_sectors": 27,
+    "unanchored_moon_sectors": 27
+  },
+  "battle": {
+    "Mercury": [
+      [
+        "40",
+        "160/3"
+      ]
+    ],
+    "Mars": [
+      [
+        "200",
+        "640/3"
+      ]
+    ],
+    "eastward_gap_limits_deg": [
+      [
+        "440/3",
+        "520/3"
+      ]
+    ],
+    "unknown": [
+      "Sun",
+      "Moon",
+      "Jupiter",
+      "Venus",
+      "Saturn",
+      "Rahu",
+      "Ketu"
+    ],
+    "caution": "Two independent named-sector placements at battle event; Dhūmaketu contact gives no Sun longitude; no transfer to Suvela or birth."
+  },
+  "tests": "All seven scenario assertions, opposition pair count, battle gap exact."
+}

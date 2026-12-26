@@ -2117,6 +2117,506 @@
           "sha256": "c35836d54f63427cf375a80b34302e938c2bcc3e52ae910869b18e6d38d02bd6"
         }
       ]
+    },
+    {
+      "id": "VAL_CE_suvela",
+      "title": "CE — Suvela full Moon",
+      "grahas": [
+        "Moon",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Moon",
+          "relation": "sunset, full-moon-lit night; approximate opposition",
+          "grade": "phase_qualitative"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G66",
+          "event": "VAL_CE_suvela",
+          "collection": "ce-6",
+          "ref": "R_6.029.017",
+          "bodies": [
+            "Sun",
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "phase",
+          "note": "Sun sets, twilight, night illumined by full Moon; visual phase not exact measured 180 degrees or named nakṣatra.",
+          "people": "rama_dasharathi;laksmana;sugriva;vibhisana",
+          "sanskrit": "tato 'stam agamat sūryaḥ saṃdhyayā pratirañjitaḥ / pūrṇacandrapradīpā ca kṣapā samabhivartate",
+          "sha256": "3d9993036d13de2234716e717ff125b215521db906f32a6c1091d88ab27c3e20"
+        },
+        {
+          "id": "G67",
+          "event": "VAL_CE_suvela",
+          "collection": "ce-6",
+          "ref": "R_6.029.018",
+          "bodies": [],
+          "stars": [],
+          "kind": "context",
+          "note": "Rāma and company rest on Suvela; fixes phase report to this event.",
+          "people": "rama_dasharathi;laksmana;sugriva;vibhisana",
+          "sanskrit": "tataḥ sa rāmo harivāhinīpatir vibhīṣaṇena pratinandya satkṛtaḥ / salakṣmaṇo yūthapayūthasaṃvṛtaḥ suvela pṛṣṭhe nyavasad yathāsukham",
+          "sha256": "01b4317173dc3de0a696ba15054abbb3809bc7b5a7955fa4458ce7278ce0d301"
+        },
+        {
+          "id": "G68",
+          "event": "VAL_CE_suvela",
+          "collection": "ce-6",
+          "ref": "R_6.030.001",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "After that night on Suvela, see Laṅkā; next narrative dawn, not numbered war day.",
+          "people": "rama_dasharathi;laksmana",
+          "sanskrit": "tāṃ rātrim uṣitās tatra suvele haripuṃgavāḥ / laṅkāyāṃ dadṛśur vīrā vanāny upavanāni ca",
+          "sha256": "c2a74cc3bafb55506dbfa9d8138bcb4f046dd9ca60eb776b0550071be868b37b"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_suvela",
+      "title": "Received — Suvela full Moon",
+      "grahas": [
+        "Moon",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Moon",
+          "relation": "sunset, full-moon-lit night; approximate opposition",
+          "grade": "phase_qualitative"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G69",
+          "event": "VAL_REC_suvela",
+          "collection": "val-rec-suvela-supp",
+          "ref": "6.38.19",
+          "bodies": [
+            "Sun",
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "phase",
+          "note": "Gita Press complete mūla: sunset and full-moon-lit night; different numbering from truncated local dataset.",
+          "people": "rama_dasharathi;laksmana;sugriva;vibhisana",
+          "sanskrit": "tato'stamagamat sūryaḥ saṃdhyayā pratirañjitaḥ / pūrṇacandrapradīptā ca kṣapā samativartata",
+          "sha256": "7b5fd2a5e14a6f54bc6a1ebd0acacfa5fa499f2a9223e4eeb4679ad3cdbc129d"
+        },
+        {
+          "id": "G70",
+          "event": "VAL_REC_suvela",
+          "collection": "val-rec-6",
+          "ref": "6.38.18",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "incomplete",
+          "note": "Truncated sunset pāda, printed pūryaḥ typo; full Moon omitted in snapshot.",
+          "people": "rama_dasharathi",
+          "sanskrit": "ततोऽस्तमगमत्पूर्यःसन्ध्ययाप्रतिरञ्जितः",
+          "sha256": "cb25265e33f70a823f47db0b71d4e748a09a49a0d915a62ed24e4ff3636dc282"
+        },
+        {
+          "id": "G71",
+          "event": "VAL_REC_suvela",
+          "collection": "val-rec-6",
+          "ref": "6.38.19",
+          "bodies": [],
+          "stars": [],
+          "kind": "context",
+          "note": "Rest at Suvela in local received extraction, different verse number from Gita Press supplement.",
+          "people": "rama_dasharathi;laksmana;vibhisana",
+          "sanskrit": "ततस्सरामोहरिवाहिनीपतिर्विभीषणेनप्रतिनन्द्यसत्कृतः । सलक्ष्मणोयूथपयूथसम्वृतस्सुवेलपृष्ठेन्यवसद्यथासुखम्",
+          "sha256": "637ade6033741fe61fd7352d09d46be8e8fc805a2ddd61df32763273b5cedcb2"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_lanka_arrival",
+      "title": "CE — Hanumān arrival at Laṅkā",
+      "grahas": [
+        "Moon",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Moon",
+          "relation": "sunset then moonrise in narrative; no measured time gap",
+          "grade": "phase_qualitative"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G72",
+          "event": "VAL_CE_lanka_arrival",
+          "collection": "ce-5",
+          "ref": "R_5.002.046",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Hanumān waits for sunset; no measured azimuth.",
+          "people": "hanuman",
+          "sanskrit": "iti saṃcintya hanumān sūryasyāstamayaṃ kapiḥ / ācakāṅkṣe tadā vīrā vaidehyā darśanotsukaḥ / pṛṣadaṃśakamātraḥ san babhūvādbhutadarśanaḥ",
+          "sha256": "e9cd17230ee5b49415305e7694648eac0d4409c97b7b1eb9eb3307a99da07f72"
+        },
+        {
+          "id": "G73",
+          "event": "VAL_CE_lanka_arrival",
+          "collection": "ce-5",
+          "ref": "R_5.002.047",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Pradoṣa entry to city; no quantified elapsed duration.",
+          "people": "hanuman",
+          "sanskrit": "pradoṣakāle hanumāṃs tūrṇam utpatya vīryavān / praviveśa purīṃ ramyāṃ suvibhaktamahāpatham",
+          "sha256": "38df4869505b41c43361399d02a8ea81b16c9c6e783c2b6e3d8bc981f277c096"
+        },
+        {
+          "id": "G74",
+          "event": "VAL_CE_lanka_arrival",
+          "collection": "ce-5",
+          "ref": "R_5.002.054",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Moon rises amid stars, no particular stellar group or measured azimuth.",
+          "people": "hanuman",
+          "sanskrit": "candro 'pi sācivyam ivāsya kurvaṃs tārāgaṇair madhyagato virājan / jyotsnāvitānena vitatya lokam uttiṣṭhate naikasahasraraśmiḥ",
+          "sha256": "205f5c010ccee1f17bad92f638708bef84ba6f12b1e9113d79a016df8e338370"
+        },
+        {
+          "id": "G75",
+          "event": "VAL_CE_lanka_arrival",
+          "collection": "ce-5",
+          "ref": "R_5.002.055",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Hanumān sees rising Moon, not stated full-moon tithi.",
+          "people": "hanuman",
+          "sanskrit": "śaṅkhaprabhaṃ kṣīramṛṇālavarṇam udgacchamānaṃ vyavabhāsamānam / dadarśa candraṃ sa kapipravīraḥ poplūyamānaṃ sarasīva haṃsaṃ",
+          "sha256": "f63810b079aaa04b5ad8fb6fb12d601a2fe60d30a9779175366d0c137b668291"
+        },
+        {
+          "id": "G76",
+          "event": "VAL_CE_lanka_arrival",
+          "collection": "ce-5",
+          "ref": "R_5.004.005",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "phase_qualitative",
+          "note": "Paripūrṇaśṛṅga describes Moon whose horns are filled/complete; near-full candidate not a numerical tithi.",
+          "people": "hanuman",
+          "sanskrit": "sthitaḥ kakudmān iva tīkṣṇaśṛṅgo mahācalaḥ śveta ivoccaśṛṅgaḥ / hastīva jāmbūnadabaddhaśṛṅgo vibhāti candraḥ paripūrṇaśṛṅgaḥ",
+          "sha256": "5ff77d2e4459419ec9038daeaf5c7fc3ff55081d69d23c6db2c127d2dcbeefa8"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_lanka_arrival",
+      "title": "Received — Hanumān arrival at Laṅkā",
+      "grahas": [
+        "Moon",
+        "Sun"
+      ],
+      "stars": [],
+      "edges": [
+        {
+          "source": "Sun",
+          "target": "Moon",
+          "relation": "sunset then moonrise in narrative; no measured time gap",
+          "grade": "phase_qualitative"
+        }
+      ],
+      "unknown_grahas": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G77",
+          "event": "VAL_REC_lanka_arrival",
+          "collection": "val-rec-5",
+          "ref": "5.2.49",
+          "bodies": [
+            "Sun"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Sun has set, Hanumān shrinks body; night.",
+          "people": "hanuman",
+          "sanskrit": "सूर्ये चास्तं गते रात्रौ देहं सङ्क्षिप्य मारुतिः। पृषदंशकमात्रः सन् बभूवाद्भुतदर्शनः",
+          "sha256": "634bacb149ed495136941d2f9949610cca7221de14a0f3e706f860022183d928"
+        },
+        {
+          "id": "G78",
+          "event": "VAL_REC_lanka_arrival",
+          "collection": "val-rec-5",
+          "ref": "5.2.50",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Pradoṣa city entry.",
+          "people": "hanuman",
+          "sanskrit": "प्रदोषकाले हनुमांस्तूर्णमुत्प्लुत्य वीर्यवान्। प्रविवेश पुरीं रम्यां सुविभक्तमहापथाम्",
+          "sha256": "0619e2ac34a23064406b91af82356c168b073bffb9c2097546eb51a1b7bcee27"
+        },
+        {
+          "id": "G79",
+          "event": "VAL_REC_lanka_arrival",
+          "collection": "val-rec-5",
+          "ref": "5.2.57",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Moon rises among stars.",
+          "people": "hanuman",
+          "sanskrit": "चन्द्रोऽपि साचिव्यमिवास्य कुर्वंस्तारागणैर्मध्यगतो विराजन्। ज्योत्स्नावितानेन वितत्य लोक मुत्तिष्ठते नैकसहस्ररश्मि:",
+          "sha256": "ed4151c68d085a84f7308e3ba3c867858595141179e132ed4330b8732d3d8f26"
+        },
+        {
+          "id": "G80",
+          "event": "VAL_REC_lanka_arrival",
+          "collection": "val-rec-5",
+          "ref": "5.2.58",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "direction",
+          "note": "Rising Moon actually seen by Hanumān.",
+          "people": "hanuman",
+          "sanskrit": "शङ्खप्रभं क्षीरमृणालवर्ण मुद्गच्छमानं व्यवभासमानम्। ददर्श चन्द्रं स हरिप्रवीरः पोप्लूयमानं सरसीव हंसम्",
+          "sha256": "6f9dab2e7123d45bd98b4f74c99066a61b0373296aaa8a9c9fd3f5e54b9e8b1d"
+        },
+        {
+          "id": "G81",
+          "event": "VAL_REC_lanka_arrival",
+          "collection": "val-rec-5",
+          "ref": "5.5.5",
+          "bodies": [
+            "Moon"
+          ],
+          "stars": [],
+          "kind": "phase_qualitative",
+          "note": "Paripūrṇaśṛṅga parallel; no named star or exact elongation.",
+          "people": "hanuman",
+          "sanskrit": "स्थितः ककुद्मानिव तीक्ष्णशृङ्गो महाचलः श्वेत इवोच्चशृङ्गः। हस्तीव जाम्बूनदबद्धशृङ्गो रराज चन्द्रः परिपूर्णशृङ्गः",
+          "sha256": "7b3a73ba110e82fc6c7828b7190b82d31ca0aeefc19126c30b43eced399015c0"
+        }
+      ]
+    },
+    {
+      "id": "VAL_CE_bridge_sequence",
+      "title": "CE — shore and bridge sequence",
+      "grahas": [],
+      "stars": [],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G82",
+          "event": "VAL_CE_bridge_sequence",
+          "collection": "ce-6",
+          "ref": "R_6.014.001",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Three nights elapsed at shore with Rāma observing vow.",
+          "people": "rama_dasharathi",
+          "sanskrit": "tasya rāmasya suptasya kuśāstīrṇe mahītale / niyamād apramattasya niśās tisro 'ticakramuḥ",
+          "sha256": "8962c362a6380cb39d3f3ddedc809ca363ea6dc5482d700c7aa3653d39f79d05"
+        },
+        {
+          "id": "G83",
+          "event": "VAL_CE_bridge_sequence",
+          "collection": "ce-6",
+          "ref": "R_6.015.020",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration_limit",
+          "note": "Bridge dimensions only; CE passage supplies no five-day construction duration.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "daśayojanavistīrṇaṃ śatayojanam āyatam / nalaś cakre mahāsetuṃ madhye nadanadīpateḥ",
+          "sha256": "98cc42c88f7381f23492d3613d1fdfe631b7399d93c6fe32e073f8b447ee8f06"
+        }
+      ]
+    },
+    {
+      "id": "VAL_REC_bridge_sequence",
+      "title": "Received — shore and bridge sequence",
+      "grahas": [],
+      "stars": [],
+      "edges": [],
+      "unknown_grahas": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu",
+        "Ketu"
+      ],
+      "placements": {},
+      "coordinates": "unknown; label geometry only",
+      "records": [
+        {
+          "id": "G84",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.21.10",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Three nights passed at shore.",
+          "people": "rama_dasharathi",
+          "sanskrit": "तस्यरामस्यसुप्तस्यकुशास्तीर्णेमहीतले । नियमादप्रमत्तस्यनिशास्तिस्रोऽतिचक्रमुः",
+          "sha256": "40650d8bc4e34ab2ec37107352d56e8c34cab39c0ca294a26387510fe83cce7a"
+        },
+        {
+          "id": "G85",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.22.66",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "First construction day, fourteen yojanas.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "कृतानिप्रथमेनाह्नायोजनानिचतुर्दश । प्रहृष्टैर्गजसङ्काश्चैस्त्वरमाणैःप्लवङ्गमैः",
+          "sha256": "daca4dd76c4c3537bb7a9536eae32652d5413fae5bff80c9ad110d38bf3f87b5"
+        },
+        {
+          "id": "G86",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.22.67",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Second construction day, twenty yojanas.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "द्वितीयेनतथैचाह्नायोजनानितुविंशतिः । कृतानिप्लवगैस्तूर्णंभीमकायैर्महाबलैः",
+          "sha256": "091d552153f6a51d465b3f3d4a8e4bfdf61cf185b80e7f3f1bb290713a6556f8"
+        },
+        {
+          "id": "G87",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.22.68",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Third construction day, 21 yojanas.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "अह्नातृतयेनतथायोजनानिकृतानिच । त्वरमाणैर्महाकायैरेकविंशतिरेवच",
+          "sha256": "cfb63e909fae06189d4f3ded0b4f1fbe3807e50de070960c5789336fee0d6487"
+        },
+        {
+          "id": "G88",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.22.69",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Fourth construction day, 22 yojanas.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "चतुर्थेनतथाचाह्नाद्वाविंशतिरथासिवा । योजनानिमहावेगैःकृतानित्वरितस्तुतैः",
+          "sha256": "e40f70e67d87e23df9c4391d08b400003bf05789b72d7aa8a547a23abfa930cb"
+        },
+        {
+          "id": "G89",
+          "event": "VAL_REC_bridge_sequence",
+          "collection": "val-rec-6",
+          "ref": "6.22.70",
+          "bodies": [],
+          "stars": [],
+          "kind": "duration",
+          "note": "Fifth construction day, 23 yojanas; narrative day count not 5 exact 24h intervals.",
+          "people": "rama_dasharathi;nala",
+          "sanskrit": "पञ्चमेनतथाचाह्नाप्लवगैःक्षिप्रकारिभिः । योजनानित्रयोविंशत्सुवेलमधिकृत्यवै",
+          "sha256": "f87ba0461ecfb8f4d3502e971d381c34162b4c2c937fd9c477cd415514dcd510"
+        }
+      ]
     }
   ]
 }

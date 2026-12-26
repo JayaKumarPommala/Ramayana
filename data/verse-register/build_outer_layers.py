@@ -71,6 +71,31 @@ spec=[
 ('VAL_CE_march','ce-6','R_6.004.004','Moon','Uttara Phalgunī;Hasta','conditional_motion','Today Uttara Phalgunī, tomorrow Hasta; conditional Moon agent, no angular rate.','rama_dasharathi;sugriva'),
 ('VAL_REC_march','val-rec-6','6.4.4','Sun','','direction','Sun reached middle; local meridian time, not altitude.','rama_dasharathi;sugriva'),
 
+('VAL_CE_suvela','ce-6','R_6.029.017','Sun;Moon','','phase','Sun sets, twilight, night illumined by full Moon; visual phase not exact measured 180 degrees or named nakṣatra.','rama_dasharathi;laksmana;sugriva;vibhisana'),
+('VAL_CE_suvela','ce-6','R_6.029.018','','','context','Rāma and company rest on Suvela; fixes phase report to this event.','rama_dasharathi;laksmana;sugriva;vibhisana'),
+('VAL_CE_suvela','ce-6','R_6.030.001','','','duration','After that night on Suvela, see Laṅkā; next narrative dawn, not numbered war day.','rama_dasharathi;laksmana'),
+('VAL_REC_suvela','val-rec-suvela-supp','6.38.19','Sun;Moon','','phase','Gita Press complete mūla: sunset and full-moon-lit night; different numbering from truncated local dataset.','rama_dasharathi;laksmana;sugriva;vibhisana'),
+('VAL_REC_suvela','val-rec-6','6.38.18','Sun','','incomplete','Truncated sunset pāda, printed pūryaḥ typo; full Moon omitted in snapshot.','rama_dasharathi'),
+('VAL_REC_suvela','val-rec-6','6.38.19','','','context','Rest at Suvela in local received extraction, different verse number from Gita Press supplement.','rama_dasharathi;laksmana;vibhisana'),
+('VAL_CE_lanka_arrival','ce-5','R_5.002.046','Sun','','direction','Hanumān waits for sunset; no measured azimuth.','hanuman'),
+('VAL_CE_lanka_arrival','ce-5','R_5.002.047','','','duration','Pradoṣa entry to city; no quantified elapsed duration.','hanuman'),
+('VAL_CE_lanka_arrival','ce-5','R_5.002.054','Moon','','direction','Moon rises amid stars, no particular stellar group or measured azimuth.','hanuman'),
+('VAL_CE_lanka_arrival','ce-5','R_5.002.055','Moon','','direction','Hanumān sees rising Moon, not stated full-moon tithi.','hanuman'),
+('VAL_CE_lanka_arrival','ce-5','R_5.004.005','Moon','','phase_qualitative','Paripūrṇaśṛṅga describes Moon whose horns are filled/complete; near-full candidate not a numerical tithi.','hanuman'),
+('VAL_REC_lanka_arrival','val-rec-5','5.2.49','Sun','','direction','Sun has set, Hanumān shrinks body; night.','hanuman'),
+('VAL_REC_lanka_arrival','val-rec-5','5.2.50','','','duration','Pradoṣa city entry.','hanuman'),
+('VAL_REC_lanka_arrival','val-rec-5','5.2.57','Moon','','direction','Moon rises among stars.','hanuman'),
+('VAL_REC_lanka_arrival','val-rec-5','5.2.58','Moon','','direction','Rising Moon actually seen by Hanumān.','hanuman'),
+('VAL_REC_lanka_arrival','val-rec-5','5.5.5','Moon','','phase_qualitative','Paripūrṇaśṛṅga parallel; no named star or exact elongation.','hanuman'),
+('VAL_CE_bridge_sequence','ce-6','R_6.014.001','','','duration','Three nights elapsed at shore with Rāma observing vow.','rama_dasharathi'),
+('VAL_CE_bridge_sequence','ce-6','R_6.015.020','','','duration_limit','Bridge dimensions only; CE passage supplies no five-day construction duration.','rama_dasharathi;nala'),
+('VAL_REC_bridge_sequence','val-rec-6','6.21.10','','','duration','Three nights passed at shore.','rama_dasharathi'),
+('VAL_REC_bridge_sequence','val-rec-6','6.22.66','','','duration','First construction day, fourteen yojanas.','rama_dasharathi;nala'),
+('VAL_REC_bridge_sequence','val-rec-6','6.22.67','','','duration','Second construction day, twenty yojanas.','rama_dasharathi;nala'),
+('VAL_REC_bridge_sequence','val-rec-6','6.22.68','','','duration','Third construction day, 21 yojanas.','rama_dasharathi;nala'),
+('VAL_REC_bridge_sequence','val-rec-6','6.22.69','','','duration','Fourth construction day, 22 yojanas.','rama_dasharathi;nala'),
+('VAL_REC_bridge_sequence','val-rec-6','6.22.70','','','duration','Fifth construction day, 23 yojanas; narrative day count not 5 exact 24h intervals.','rama_dasharathi;nala'),
+
 ]
 # Resolve rows exactly, retain full Sanskrit and hash.
 cache={}; records=[]
@@ -81,6 +106,7 @@ for i,(event,coll,ref,bodies,stars,kind,note,people) in enumerate(spec,1):
 # Graph groups are time-local. Slots indicate label layout, never angular coordinates.
 titles={'VAL_REC_birth':'Received — Rāma birth','VAL_CE_coronation':'CE — coronation preparation','VAL_REC_coronation':'Received — coronation preparation','VAL_CE_dasaratha_omen':'CE — Daśaratha omen','VAL_REC_dasaratha_omen':'Received — Daśaratha omen','VAL_CE_exile':'CE — exile departure','VAL_REC_exile':'Received — exile departure','VAL_CE_march':'CE — march south','VAL_REC_march':'Received — march south','VAL_CE_battle':'CE — Rāma–Rāvaṇa battle','VAL_REC_battle':'Received snapshot — battle (truncated)','VAL_CE_return':'CE — return','VAL_CE_hanuman_sky':'CE — Hanumān sky catalogue','VAL_REC_hanuman_sky':'Received — Hanumān sky catalogue','VAL_CE_sita_simile':'CE — Sītā similes','VAL_REC_sita_simile':'Received — Sītā simile','ADH_birth':'Adhyātma — Rāma birth','AN_sara_hanuman':'Ānanda Sāra — eclipse narrative','AN_pilgrimage':'Ānanda — pilgrimage election','AN_royal_day':'Ānanda — royal daily pañcāṅga','AN_deity_catalogue':'Ānanda — deity catalogue'}
 titles.update({'VAL_REC_battle_full':'Received — battle (complete root supplement)','VAL_REC_bharata_birth':'Received — Bharata birth','VAL_REC_twins_birth':'Received — Lakṣmaṇa and Śatrughna birth','AN_sara_birth':'Ānanda Sāra — Rāma birth','AN_manohara_9':'Ānanda Manohara 9 — Rāma birth','AN_manohara_12':'Ānanda Manohara 12 / flattened 121 — Rāma birth','AN_hanuman_birth_A':'Ānanda — Hanumān birth A','AN_hanuman_birth_B':'Ānanda — Hanumān birth B','AN_hanuman_leap':'Ānanda — Hanumān infant leap'})
+titles.update({'VAL_CE_suvela':'CE — Suvela full Moon','VAL_REC_suvela':'Received — Suvela full Moon','VAL_CE_lanka_arrival':'CE — Hanumān arrival at Laṅkā','VAL_REC_lanka_arrival':'Received — Hanumān arrival at Laṅkā','VAL_CE_bridge_sequence':'CE — shore and bridge sequence','VAL_REC_bridge_sequence':'Received — shore and bridge sequence'})
 # No Cartesian product of body and star names: explicit semantic edges only.
 edge_specs={
 'VAL_REC_birth':[('Jupiter','Moon','rising with','conditional'),('Moon','Punarvasu','birth-star convention','conditional')],
@@ -95,6 +121,10 @@ edge_specs={
 'VAL_CE_battle':[('Mercury','Rohiṇī','encroaches/stands','direct_placement'),('Mars','Viśākhā','encroaches/stands','direct_placement'),('Sun','Dhūmaketu','associated','contact')],
 'VAL_REC_battle_full':[('Mercury','Rohiṇī','encroaches/stands','direct_placement'),('Mars','Viśākhā','encroaches/stands','direct_placement'),('Sun','Dhūmaketu','associated','contact')],
 'AN_hanuman_leap':[('Rahu','Sun','approaches on Darśa','eclipse_story')],
+'VAL_CE_suvela':[('Sun','Moon','sunset, full-moon-lit night; approximate opposition','phase_qualitative')],
+'VAL_REC_suvela':[('Sun','Moon','sunset, full-moon-lit night; approximate opposition','phase_qualitative')],
+'VAL_CE_lanka_arrival':[('Sun','Moon','sunset then moonrise in narrative; no measured time gap','phase_qualitative')],
+'VAL_REC_lanka_arrival':[('Sun','Moon','sunset then moonrise in narrative; no measured time gap','phase_qualitative')],
 'AN_royal_day':[('Moon','Puṣya','same pañcāṅga; Karka sign explicit','direct_placement')],
 }
 placements={'VAL_REC_birth':{'Lagna':'Karkaṭa','ucca_count':5},'VAL_REC_bharata_birth':{'Lagna':'Mīna','birth_star':'Puṣya'},'VAL_REC_twins_birth':{'Lagna':'Kulīra / Karkaṭa','birth_star':'Āśleṣā','Sun':'rising'},'ADH_birth':{'Sun':'Meṣa','birth_star':'Punarvasu','Karkaṭa':'lagna suggested','ucca_count':5},'AN_sara_birth':{'Sun':'madhage ravau (uncertain)'},'AN_manohara_9':{'Sun':'Meṣa','birth_star':'Punarvasu','Lagna':'Karkaṭa','ucca_count':5,'rising pair':'OCR unresolved'},'AN_manohara_12':{'birth_star':'Punarvasu','time':'midday','ucca_count':5},'AN_royal_day':{'Moon':'Karkaṭa','tithi':'bright Daśamī','weekday':'Sunday','yoga':'Aindra','karaṇa':'Bava','month':'Caitra','season':'Vasanta'},'AN_hanuman_birth_A':{'birth_star':'Maghā','phase':'bright'},'AN_hanuman_birth_B':{'phase':'Mahācaitrī full moon'}}

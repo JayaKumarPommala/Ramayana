@@ -53,3 +53,6 @@ Nine Satsangdhara chapter pages and Pramāṇa 66–75 indexed separately (1,188
 
 ### v1.21 — graha/star layer concordance
 38 source collections (63,703 numbered/display units incl. 5 targeted Sanskrit root supplements), 8,199 lexical matches split into eleven compressed TSV parts. 65 reviewed source rows G01–G65 with original Sanskrit and SHA-256, 30 event-specific graphs, 36 semantic links, 199 reviewed event facts total, no natal changes. `outer_layer_geometry.py` conditional equal-sector comparator, not a physical ephemeris; no new constants. No full semantic adjudication or manuscript completion claimed.
+
+### v1.22 — phase anchors and exact conditional interval propagation
+24 new reviewed source rows G66–G89, now 89 outer-layer evidence rows, 36 graphs, 40 semantic links; 223 event facts overall, natal 50 unchanged. One targeted Sanskrit received Suvela supplement; prior lexical screen preserved as prior scope. `outer_layer_propagation.py` and results: seven source-local equal-sector scenarios, 54 ideal opposition pairs, categorical Mercury/Mars battle separation. No rates/epoch/physical frame fitted.
