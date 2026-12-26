@@ -1,0 +1,36 @@
+{
+  "fixed_rates": {
+    "tithi_per_civil_day": "62/61",
+    "naksatra_per_civil_day": "603/610"
+  },
+  "lunar_month_days": "915/31",
+  "gestation_conditional_half_open_days": [
+    "8235/31",
+    "9150/31"
+  ],
+  "departure_to_birth_equal_phase_days": "1830/31",
+  "birth_to_return_if_exact_five_years_after_departure_days": "54900/31",
+  "birth_to_return_in_366_day_years": "150/31",
+  "first_to_hundredth_navami_if_unbroken_days": "90585/62",
+  "remaining_days_before_first_or_after_last_if_same_five_year_span": "19215/62",
+  "weekdays": {
+    "cycle_shift_days_mod_7": 3,
+    "unknown_origin_weekday_all_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "conclusion": "Ashvina Sunday alone cannot fix tithi, nakshatra or unique anonymous slot without a weekday origin and month rule."
+  },
+  "limitations": [
+    "months interpreted as mean lunar months only in this scenario, not proven gestational unit",
+    "five year promise treated as exact 1830 days only in this scenario",
+    "99 intervals assumes every fortnight Navami from first to hundredth, no gaps; start/end phase, gaps and preparatory time unknown",
+    "do not convert narrative five-year ages to exact birthdays",
+    "separate Ashvina Sunday creation episode from natural birth and astronomical chart"
+  ]
+}
