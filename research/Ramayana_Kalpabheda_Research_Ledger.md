@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.14 • 26 December 2026  
+**Version:** 1.15 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Scope:** Sanskrit epic, Purāṇic and commentarial witnesses; Awadhi and scholarly witnesses are explicitly separated. No epoch fitting or adjustment of astronomical constants has been performed.
@@ -1909,3 +1909,61 @@ No specific named Caitra/Madhu month assignment, Sun Meṣa, lagna or physical d
 | Five ucca identities | 0/5 | 0/5 | 0/5 |
 
 CE main remains no natal chart. Sibling, Sītā, Rāvaṇa and Hanumān records kept separate. New Hanumān chart: Branch A Caitra, Sita, Haridinī, Maghā; Branch B Mahācaitrī Pūrṇimā, nakṣatra not stated; no sign, hour, exact angular coordinates or named Kalpa in either. Infancy Darśa is a distinct event. All graha coordinates and latitudes remain unknown. The three-layer numerical engine and its prior valid outputs are not modified; chart markdown reflects event-clock data and additional individual birth branches only. 
+
+## 25. Family birth-pattern clock and Ānanda's fourteen-year exile — v1.15
+
+**26 December 2026.** Mūla Sanskrit only; an original Sanskrit lexicon serves only as an explicitly external lexical comparator. No commentary used, no historical birth year, no ephemeris, no change to any constants. Independent work and recension charts remain frozen; charts refreshed in `research/three_layer/charts.md`. The new `data/verse-register/individual_birth_register.tsv` provides separately keyed birth records for brothers, Sītā, Hanumān, Vāli, Sugrīva, Rāvaṇa's family and others already encountered. It is a selected register, not exhaustive character coverage. All existing verse and event indexes retained.
+
+### 25.1 Ānanda — both Hanumān births, not combined
+
+| Source-local witness | Sanskrit reading | Classification |
+|---|---|---|
+| Sāra 13.162, Satsangdhara (raw) | चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे | Caitra, bright, Hari-day, Maghā; OCR anomalies retained |
+| 1947 Cīladakere Sūryanārāyaṇaśāstrī edition, Pramāṇa 178-3 v.162 | caitrē māsi sitē pakṣē haridinē makhābhidē / nakṣatrē sa samutpannō hanūmānripusūdanaḥ | independent printed-edition digital witness supports māsi and haridine; spelling makhā recorded; no manuscript glyph verification |
+| Sāra 13.163 | महाचैत्रीपूर्णिमायां; वदन्ति कल्पभेदेन बुधा इत्यादि केचन | alternative full-moon birth; unnamed Kalpa |
+| Sāra 13.164–165 | बालभावेऽपि; राहुस्तस्मिन्दिने दर्शे ययौ सूर्यं | separate childhood leap, new-moon observance, rising Sun, Rāhu; not any natal tithi |
+
+Source: [Sāra 13](https://satsangdhara.net/anand/anand-01-13.htm); [1947 edition, digital passage 178-3](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda*suryanarayanasastri1947.178-3). The latter supports Sanskrit locative haridine ('on Hari's day'). [Śabdakalpadruma, ekādaśī](https://sa.wikisource.org/wiki/शब्दकल्पद्रुमः/ए) gives the original Sanskrit lexical equivalents हरिवासरम्; हरिदिनम्. This is external lexical corroboration, not an Ānanda commentary or a direct numeral in the epic. Keep Haridina in the chart, with Ekādaśī as supported interpretation; festival day observance vs instantaneous astronomical phase remains a separate caveat.
+
+Sāra 1 final renumbered block 3–5 (retain native labels) links queen Kaikeyī's payasa, the cursed apsaras Suvarcalā and Añjana mountain; Sāra 13.155–161 links the same pāyasa to Añjanā, Vāyu and Hanumān, and a separate birth of Ghargharasvana from Mārjārāsyā/Nirṛti. Sāra 13.140–152 and 1947 digital passage also describe Vāli and Sugrīva within one narrative episode; neither Sun/Indra parentage nor narrative immediacy establishes measured sky position. [Sāra 1](https://satsangdhara.net/anand/anand-01-01.htm). The shared pāyasa allows testing a common natal lunation but does not prove gestation equality or birth spacing; no other Rāmāyaṇa is involved.
+
+### 25.2 Fixed relative-clock tests
+
+Frozen comparison rates N=603/610 nakṣatras/day and T=62/61 tithis/day; N/T=603/620. Equal sectors, Śraviṣṭhā zero, conjunction at anonymous cycle origin as in §24. Tithi j in lunation m is the interval [(30m+j−1)/T,(30m+j)/T). Nakṣatra n is [ (27c+n)/N,(27c+n+1)/N) with integer c. Intersect ranges, no fitting. The 62 lunations repeat the five-year comparator, not an assigned age, epoch or named-month schedule.
+
+Ānanda reconciled Rāma: Navamī/Punarvasu permits slots 14, 26, 39, 51. Hanumān A: Ekādaśī/Maghā conditional permits slots 2, 14, 27, 39, 52. Intersection **14, 39**, provided both belong to the same Caitra lunation and account A uses astronomical Ekādaśī. Both have an elapsed time open interval (1220/603,183/62) civil days, approximately (2.023217,2.951613). This constrains late Punarvasu/early Maghā relative geometry, not an identified birth instant. Punarvasu→Puṣya→Āśleṣā→Maghā is an ordered sector chain. The endpoint of full moon in both common slots lies in Citrā in this assumed equal-sector clock; during Pūrṇimā tithi the possible sectors are Hasta or Citrā. This is a promising month-naming prediction, not a proof of Caitra assignment. Pāṇini's original sūtras 4.2.3 नक्षत्रेण युक्तः कालः and 4.2.21 सास्मिन् पौर्णमासीति संज्ञायाम् support the linguistic association of time and full-moon names, not a numerical epoch or exact full-moon stellar coordinate ([mūla](https://sa.wikisource.org/wiki/अष्टाध्यायी/चतुर्थः_अध्यायः)).
+
+Alternative B independently permits four slots 14,26,39,51 without a natal nakṣatra restriction. Slots 14/39 predict Hasta or Citrā; 26/51 predict Uttara Phalgunī or Hasta during Pūrṇimā. These predictions are not textually stated natal stars. Darśa leap remains independent; no birth-to-leap duration known.
+
+### 25.3 Brothers — independent work-level charts
+
+| Witness | Rāma | Bharata | Lakṣmaṇa | Śatrughna |
+|---|---|---|---|---|
+| Vālmīki CE 1.17.6–13 | Kauśalyā; sky unknown | Kaikeyī; sky unknown | Sumitrā; sky unknown | Sumitrā; sky unknown |
+| Vālmīki received 1.18.8–15 | Caitra Navamī, Punarvasu, Karkaṭa; pakṣa unspecified | Kaikeyī; Puṣya, Mīna lagna | Sumitrā; Sārpa, Kulīra, risen Sun | Sumitrā; same shared twin clause |
+| Adhyātma 1.3.14–15,38–42 | Madhu bright Navamī, Punarvasu, Meṣa Sun, five elevated | Kaikeyī; sky unknown | Sumitrā; twin; sky unknown | Sumitrā; twin; sky unknown |
+| Ānanda Sāra 2.4–10 with separately attributed Manohara 9/12 only for Rāma | Caitra bright Navamī, Punarvasu, Karkaṭaka, Meṣa Sun, midday, five elevated | Kaikeyī; twin; sky unknown | Sumitrā; sky unknown | Kaikeyī; twin; sky unknown |
+
+Sāra 2.6–10 explicitly makes Bharata and Śatrughna Kaikeyī's twins. Do not transfer Puṣya/Āśleṣā or Mīna/Kulīra into Ānanda or Adhyātma. Vālmīki REC twin clause uses Kulīra in association with risen Sun; don't convert this to a precise solar position or automatically assert separate lagna instants. Under a *hypothetical* consecutive single lunar passage through Punarvasu–Puṣya–Āśleṣā, the bright Navamī comparator predicts Bharata tithi ordinal 9–11 and twins 10–12; dark Navamī comparator predicts Bharata 24–26 and twins 25–27 (ordinal 24=dark Navamī). These are model bounds only, not established birth tithis. The individual per-slot output in family_clock_results.json retains the correlation between them; the unions above cannot be independently combined.
+
+### 25.4 Ānanda's Māgha exile clock
+
+| Event | Root locus | Explicit chronology |
+|---|---|---|
+| Departure | Sāra 6.72–73 | Māgha bright Pañcamī, eighteenth year ordinal |
+| Travel | 6.75–77 | Tamasa night, Guha next night, dawn crossing |
+| Bharata vow | 6.7–8 in later repeated-number block @1:103–104 | वर्षाणि च चतुर्दश; पूर्णे गुप्ते रवौ; fourteen years, sunset boundary in conditional vow |
+| Bharadvāja return reception | 12.61–65 | Māgha bright Caturthī, fourteenth year fulfilled |
+| Meeting Bharata | 12.83–84 | Māgha bright Pañcamī, dawn in fifteenth year |
+
+Root [Sāra 6](https://satsangdhara.net/anand/anand-01-06.htm), [Sāra 12](https://satsangdhara.net/anand/anand-01-12.htm). Departure and return use the same named lunar tithi. Narrative sequence Caturthī→Pañcamī is compatible with one tithi transition, not a measured 24-hour interval. If fourteen years meant exactly 14×366 fixed civil days, 5124T = 5208 tithis; residue 18 (mod 30). This excludes that particular interpretation: same tithi cannot recur with residue 18 regardless of intra-tithi offset. It does not exclude the lunisolar five-year calendar.
+
+For a hypothetical two-intercalary-months-per-five-year cycle with 12 or 13 months in each named year, fourteen years span 2 complete five-year cycles plus 4 years, i.e. 173 or 174 lunations (assuming two distinct intercalary years in each five-year period). Equal within-tithi phase recurs after 158295/31 = 5106.290323 or 159210/31 = 5135.806452 civil days. Open same-tithi duration bounds: 5105.306452–5107.274194 or 5134.822581–5136.790323. Model nakṣatra changes modulo 27 at equal tithi phase are 1593/62 or 27/31 sectors. No departure/return star stated, neither solution selected, no leap-month placement established. This is a genuinely discriminating lunar vs fixed civil interval test, not identification of the underlying Jyotiṣa school.
+
+### 25.5 Adjudication and next evidence gates
+
+- Ānanda shows a lunisolar month/tithi clock, nakṣatra election and Horā vocabulary (rāśi, lagna, ucca, graha; earlier Rāhu eighth-graha locus). Fixed Lagadha mean arithmetic fits the conditional same-lunation pattern but cannot supply the Horā natal layer. No exclusive Jyotiṣa school demonstrated; a compatible layered tradition is a hypothesis, not a historical inference.
+- No change to any natal Rāma chart from the other works, no named individual ucca newly proven, no planetary/stellar absolute latitude or longitude computed. No epoch search.
+- Continue source-local search for precise brother natal intervals, independent elapsed gestations, departure/return nakṣatras, numbered intercalations and names of individual elevated grahas. Resolve original printed glyphs/manuscripts before stronger claims.
+- Frozen character tracking: index every verse read with witness, native verse ID, character aliases and event type; preserve all linked individuals, including non-natal events, chronology, genealogies, astronomy, pregnancy, similes/exclusions. Add separate person records as evidence appears, never pretend unknown natal data are known. Do not transfer facts across Rāmāyaṇas. Refresh chart after substantive updates.
+- Reproducible exact arithmetic: `data/verse-register/family_clock.py`, `family_clock_results.json`; register A20–A25 and individual_birth_register.tsv. Archive digital witness is not manuscript authentication.
