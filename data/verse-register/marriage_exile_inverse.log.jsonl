@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "VERIFIED", "detail": "36 indexed contexts"}
+{"stage": "inverse", "level": "INFO", "event": "PASS", "detail": "Exact fractional interval and branch assertions"}
+{"stage": "gate", "level": "INFO", "event": "EXPECTED_UNRESOLVED", "detail": "No actual tithi, longitude, age, offset or natal fields adopted"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "Source local and conditional only"}

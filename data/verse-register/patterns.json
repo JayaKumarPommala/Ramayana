@@ -2861,5 +2861,165 @@
       "59"
     ],
     "formula": ""
+  },
+  {
+    "id": "P169",
+    "category": "observed",
+    "topic": "Marriage and exile inverse",
+    "title": "Vālmīki wedding and coronation anchors",
+    "claim": "Maghā today, Uttarā Phalgunī third day; Caitra Puṣya coronation.",
+    "limit": "Marriage month and tithi absent; separate CE/received readings.",
+    "refs": [
+      "ME01",
+      "ME02",
+      "ME03",
+      "ME06",
+      "ME07",
+      "ME08",
+      "ME10",
+      "ME11",
+      "ME15",
+      "ME16",
+      "ME17"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P170",
+    "category": "variants",
+    "topic": "Marriage and exile inverse",
+    "title": "Residence variants",
+    "claim": "CE one year, received twelve years then thirteenth.",
+    "limit": "Residence ≠ exact wedding-to-exile duration. Age reference unresolved.",
+    "refs": [
+      "ME04",
+      "ME05",
+      "ME12",
+      "ME13",
+      "ME14"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P171",
+    "category": "conditional",
+    "topic": "Marriage and exile inverse",
+    "title": "Caitra Puṣya phase inverse",
+    "claim": "Citrā full Moon permits bright Aṣṭamī–Daśamī; Svātī permits bright Saptamī–Navamī; dark alternatives fail.",
+    "limit": "Frozen Lagadha and conditional month full-Moon association, not a textual tithi.",
+    "refs": [
+      "ME06",
+      "ME07",
+      "ME08",
+      "ME15",
+      "ME16",
+      "ME17"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": "E=180−(F−M)/(67/62)"
+  },
+  {
+    "id": "P172",
+    "category": "conditional",
+    "topic": "Marriage and exile inverse",
+    "title": "Received same-Caitra age test",
+    "claim": "298 or 310 anonymous lunations survive 24/25 named-year model; 297 fails.",
+    "limit": "No actual age instant or calendar established. 296 only wider sensitivity.",
+    "refs": [
+      "ME14",
+      "ME15",
+      "ME16",
+      "ME17"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": "F₂=F₁+(67/62)360k mod 360"
+  },
+  {
+    "id": "P173",
+    "category": "conditional",
+    "topic": "Marriage and exile inverse",
+    "title": "Received fixed-offset branch gate",
+    "claim": "Exact geometric sunrise plus Karka lagna + fixed relative zero excludes two bright branches by marginal offset.",
+    "limit": "Risen Sun not exact horizon; offset intersection necessary only. No exaltation identities confirmed.",
+    "refs": [
+      "ME15",
+      "ME17"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": "d∈(15470/201°,26660/201°)"
+  },
+  {
+    "id": "P174",
+    "category": "conditional",
+    "topic": "Marriage and exile inverse",
+    "title": "Wedding same-month counterfactual",
+    "claim": "If marriage in Caitra and integer named-year residence equal elapsed interval, CE 12/13 and received 148/149 survive, 150 rejected.",
+    "limit": "Wedding month not textual. Do not freeze dates.",
+    "refs": [
+      "ME01",
+      "ME04",
+      "ME10",
+      "ME12"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P175",
+    "category": "observed",
+    "topic": "Marriage and exile inverse",
+    "title": "Ānanda marriage and exile independence",
+    "claim": "Sāra wedding day elected; lagna and strengths unnamed; later Āśvina visit, Māgha bright Pañcamī departure.",
+    "limit": "Āśvina is post-wedding visit; twelve years and yuga scaling not exact wedding interval.",
+    "refs": [
+      "ME23",
+      "ME24",
+      "ME25",
+      "ME26",
+      "ME27",
+      "ME28",
+      "ME31",
+      "ME32",
+      "ME33",
+      "ME34",
+      "ME35",
+      "ME36"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P176",
+    "category": "observed",
+    "topic": "Marriage and exile inverse",
+    "title": "Adhyātma no named wedding or exile star",
+    "claim": "Auspicious lagna/muhūrta and dawn sequence; no named star at these events.",
+    "limit": "No Vālmīki or Ānanda fields imported.",
+    "refs": [
+      "ME19",
+      "ME20",
+      "ME21",
+      "ME22"
+    ],
+    "sections": [
+      "60"
+    ],
+    "formula": ""
   }
 ]

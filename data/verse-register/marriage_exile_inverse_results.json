@@ -1,0 +1,571 @@
+{
+  "version": "1.50",
+  "rows": [
+    {
+      "id": "ME01",
+      "source": "ce-1",
+      "ref": "R_1.070.024",
+      "witness": "VAL_CE",
+      "event": "wedding_election",
+      "people": "rama_dasharathi;laksmana",
+      "sanskrit": "maghā hy adya mahābāho tṛtīye divase prabho / phalgunyām uttare rājaṃs tasmin vaivāhikaṃ kuru / rāmalakṣmaṇayor arthe dānaṃ kāryaṃ sukhodayam",
+      "meaning": "Maghā today, Uttarā Phalgunī third ordinal day"
+    },
+    {
+      "id": "ME02",
+      "source": "ce-1",
+      "ref": "R_1.071.011",
+      "witness": "VAL_CE",
+      "event": "wedding",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna;sita",
+      "sanskrit": "ekāhnā rājaputrīṇāṃ catasṛṇāṃ mahāmune / pāṇīn gṛhṇantu catvāro rājaputrā mahābalāḥ",
+      "meaning": "Four couples same day"
+    },
+    {
+      "id": "ME03",
+      "source": "ce-1",
+      "ref": "R_1.072.008",
+      "witness": "VAL_CE",
+      "event": "wedding",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna",
+      "sanskrit": "yukte muhūrte vijaye sarvābharaṇabhūṣitaiḥ / bhrātṛbhiḥ sahito rāmaḥ kṛtakautukamaṅgalaḥ / vasiṣṭhaṃ purataḥ kṛtvā maharṣīn aparān api",
+      "meaning": "Vijaya muhūrta"
+    },
+    {
+      "id": "ME04",
+      "source": "ce-3",
+      "ref": "R_3.045.004",
+      "witness": "VAL_CE",
+      "event": "residence",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "saṃvatsaraṃ cādhyuṣitā rāghavasya niveśane / bhuñjānā mānuṣān bhogān sarvakāmasamṛddhinī",
+      "meaning": "One year residence, not exact wedding elapsed time"
+    },
+    {
+      "id": "ME05",
+      "source": "ce-3",
+      "ref": "R_3.045.005",
+      "witness": "VAL_CE",
+      "event": "residence",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "tataḥ saṃvatsarād ūrdhvaṃ samamanyata me patim / abhiṣecayituṃ rāmaṃ sameto rājamantribhiḥ",
+      "meaning": "After a year coronation proposal"
+    },
+    {
+      "id": "ME06",
+      "source": "ce-2",
+      "ref": "R_2.003.004",
+      "witness": "VAL_CE",
+      "event": "coronation",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "caitraḥ śrīmān ayaṃ māsaḥ puṇyaḥ puṣpitakānanaḥ / yauvarājyāya rāmasya sarvam evopakalpyatām",
+      "meaning": "Caitra preparation"
+    },
+    {
+      "id": "ME07",
+      "source": "ce-2",
+      "ref": "R_2.004.021",
+      "witness": "VAL_CE",
+      "event": "coronation_eve",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "meaning": "Moon Punarvasu, Puṣya tomorrow"
+    },
+    {
+      "id": "ME08",
+      "source": "ce-2",
+      "ref": "R_2.013.003",
+      "witness": "VAL_CE",
+      "event": "coronation_dawn",
+      "people": "rama_dasharathi",
+      "sanskrit": "udite vimale sūrye puṣye cābhyāgate 'hani / abhiṣekāya rāmasya dvijendrair upakalpitam",
+      "meaning": "Puṣya and risen Sun"
+    },
+    {
+      "id": "ME09",
+      "source": "ce-2",
+      "ref": "R_2.041.002",
+      "witness": "VAL_CE",
+      "event": "exile",
+      "people": "rama_dasharathi;laksmana;sita",
+      "sanskrit": "iyam adya niśā pūrvā saumitre prasthitā vanam / vanavāsasya bhadraṃ te sa notkaṇṭhitum arhasi",
+      "meaning": "First exile night"
+    },
+    {
+      "id": "ME10",
+      "source": "val_rec",
+      "ref": "1.71.24",
+      "witness": "VAL_REC",
+      "event": "wedding_election",
+      "people": "rama_dasharathi;laksmana",
+      "sanskrit": "मखा ह्यद्य महाबाहो तृतीये दिवसे प्रभो। फल्गुन्यामुत्तरे राजंस्तस्मिन्वैवाहिकं कुरु",
+      "meaning": "Maghā today, Uttarā Phalgunī third day"
+    },
+    {
+      "id": "ME11",
+      "source": "val_rec",
+      "ref": "1.72.12",
+      "witness": "VAL_REC",
+      "event": "wedding",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna;sita",
+      "sanskrit": "एकाह्ना राजपुत्रीणां चतसृणां महामुने। पाणीन् गृह्णन्तु चत्वारो राजपुत्रा महाबला:",
+      "meaning": "Four couples same day"
+    },
+    {
+      "id": "ME12",
+      "source": "val-rec-3",
+      "ref": "3.47.4",
+      "witness": "VAL_REC",
+      "event": "residence",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "उषित्वा द्वादश समा इक्ष्वाकुणां निवेशने। भुञ्जाना मानुषान्भोगान्सर्वकामसमृद्धिनी",
+      "meaning": "Twelve years residence"
+    },
+    {
+      "id": "ME13",
+      "source": "val-rec-3",
+      "ref": "3.47.5",
+      "witness": "VAL_REC",
+      "event": "residence",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "ततस्त्रयोदशे वर्षे राजामन्त्रयत प्रभुः। अभिषेचयितुं रामं समेतो राजमन्त्रिभिः",
+      "meaning": "Thirteenth year coronation"
+    },
+    {
+      "id": "ME14",
+      "source": "val-rec-3",
+      "ref": "3.47.10",
+      "witness": "VAL_REC",
+      "event": "age",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "मम भर्तामहातेजा वयसा पञ्चविंशकः",
+      "meaning": "Age twenty-five report; moment ambiguous"
+    },
+    {
+      "id": "ME15",
+      "source": "val-rec-2",
+      "ref": "2.3.4",
+      "witness": "VAL_REC",
+      "event": "coronation",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "चैत्रश्श्रीमानयं मासः पुण्यः पुष्पितकाननः। यौवराज्याय रामस्य सर्वमेवोपकल्प्यताम्",
+      "meaning": "Caitra"
+    },
+    {
+      "id": "ME16",
+      "source": "val-rec-2",
+      "ref": "2.4.21",
+      "witness": "VAL_REC",
+      "event": "coronation_eve",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "meaning": "Punarvasu to Puṣya prediction"
+    },
+    {
+      "id": "ME17",
+      "source": "val-rec-2",
+      "ref": "2.15.3",
+      "witness": "VAL_REC",
+      "event": "coronation_dawn",
+      "people": "rama_dasharathi",
+      "sanskrit": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते",
+      "meaning": "Risen Sun, Puṣya and Karka lagna; not exact sunrise measurement"
+    },
+    {
+      "id": "ME18",
+      "source": "val-rec-2",
+      "ref": "2.46.2",
+      "witness": "VAL_REC",
+      "event": "exile",
+      "people": "rama_dasharathi;laksmana;sita",
+      "sanskrit": "इयमद्य निशा पूर्वा सौमित्रे प्रहिता वनम्। वनवासस्य भद्रं ते स नोत्कण्ठितुमर्हसि",
+      "meaning": "First exile night"
+    },
+    {
+      "id": "ME19",
+      "source": "adh",
+      "ref": "1.6.45",
+      "witness": "ADH",
+      "event": "wedding",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna",
+      "sanskrit": "ततः शुभे दिने लग्ने सुमुहूर्ते रघूत्तमम् आनयामास धर्मज्ञो रामं सभ्रातृकं तदा",
+      "meaning": "Auspicious day, lagna, muhūrta unnamed"
+    },
+    {
+      "id": "ME20",
+      "source": "adh",
+      "ref": "1.6.53",
+      "witness": "ADH",
+      "event": "wedding",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "रामाय प्रददौ प्रीत्या पाणिग्रहविधानतः सीता कमलपत्राक्षी स्वर्णमुक्तादिभूषिता",
+      "meaning": "Pāṇigrahaṇa"
+    },
+    {
+      "id": "ME21",
+      "source": "adh-2",
+      "ref": "2.3.34",
+      "witness": "ADH",
+      "event": "coronation_dawn",
+      "people": "dasharatha;kaikeyi",
+      "sanskrit": "एवं रात्रिर्गता तस्य दुःखात् संवत्सरोपमा अरुणोदयकाले तु वन्दिनो गायका जगुः",
+      "meaning": "Night passed; dawn"
+    },
+    {
+      "id": "ME22",
+      "source": "adh-2",
+      "ref": "2.5.45",
+      "witness": "ADH",
+      "event": "exile",
+      "people": "rama_dasharathi;sita;laksmana",
+      "sanskrit": "गृहीत्वा रथमारुह्य नोदयामास सारथिम् तिष्ठ तिष्ठ सुमन्त्रेति राजा दशरथोऽब्रवीत्",
+      "meaning": "Ratha departure, no lunar anchor"
+    },
+    {
+      "id": "ME23",
+      "source": "an_sat",
+      "ref": "1.3.87@1:283",
+      "witness": "AN_SAT",
+      "event": "wedding_election",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna",
+      "sanskrit": "कृत्वा ज्योतिर्विदा लग्न - दिवसस्य विनिश्चयम् । मंडपांश्च तोरणानि पताकाश्च ध्वजान् तथा",
+      "meaning": "Jyotirvid determines lagna and day"
+    },
+    {
+      "id": "ME24",
+      "source": "an_sat",
+      "ref": "1.3.14@1:308",
+      "witness": "AN_SAT",
+      "event": "wedding",
+      "people": "rama_dasharathi;laksmana;bharata;shatrughna",
+      "sanskrit": "ततो लग्नमुहूर्तो तान् वधूभिश्च पृथग्वरान् । वेदिकासु स्थितान् कृत्त्वा दम्पत्योरंतरे पटान्",
+      "meaning": "Lagna muhūrta, unnamed"
+    },
+    {
+      "id": "ME25",
+      "source": "an_sat",
+      "ref": "1.3.17@1:311",
+      "witness": "AN_SAT",
+      "event": "wedding",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "तदेव लग्नं सुदिनं तदेव ताराबलं चम्द्रबलं तदेव । विद्याबलं दैवबलं तदेव काशीपतेर्यत् स्मरणं विधेयम्",
+      "meaning": "Tārābala and candrabala benediction, no measured positions"
+    },
+    {
+      "id": "ME26",
+      "source": "an_sat",
+      "ref": "1.3.19@1:313",
+      "witness": "AN_SAT",
+      "event": "wedding",
+      "people": "rama_dasharathi;sita;laksmana;bharata;shatrughna",
+      "sanskrit": "तासां ते पाणिग्रहण विधानं विधिपूर्वकम् । लाजाहोमादिकं सर्वं चक्रुः मंगलपूर्वकम्",
+      "meaning": "Wedding rites for couples"
+    },
+    {
+      "id": "ME27",
+      "source": "pr-1-20",
+      "ref": "4.2",
+      "witness": "AN_PR",
+      "event": "post_marriage_visit",
+      "people": "rama_dasharathi;sita;janaka",
+      "sanskrit": "śaratkālāśvine māsi janakena svamantriṇaḥ | āhvanāya ca rājānaṃ preṣitāstvaritaṃ yayuḥ",
+      "meaning": "Āśvina autumn invitation, after marriage; not marriage month"
+    },
+    {
+      "id": "ME28",
+      "source": "pr-1-20",
+      "ref": "4.15",
+      "witness": "AN_PR",
+      "event": "post_marriage_visit",
+      "people": "rama_dasharathi;sita;janaka",
+      "sanskrit": "maṇiratnādidīpaiśca muhurnīrājanairapi | janakaḥ pūjayāmāsa dīpāvalyāṃ mahādine",
+      "meaning": "Dīpāvalī celebrations, married sons-in-law"
+    },
+    {
+      "id": "ME29",
+      "source": "pr-1-20",
+      "ref": "5.54",
+      "witness": "AN_PR",
+      "event": "marriage_interval",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "māsaiḥ ṣaḍbhirjana kajā laghvī śrīrāghavacchubhā | lagnāccaikādaśe varṣe rajodhuktā babhūva ha",
+      "meaning": "Eleventh year from lagna; six months clause difficult, no date"
+    },
+    {
+      "id": "ME30",
+      "source": "an_sat",
+      "ref": "1.5.54@1:54",
+      "witness": "AN_SAT",
+      "event": "marriage_interval",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "मासैः षड्भिः जनकजा लघ्वी श्रीराघवान् शुभा । लग्नात्त्वेकादशे वर्षे रजोयुक्ता बभूव ह",
+      "meaning": "Independent OCR witness of eleventh-year wording"
+    },
+    {
+      "id": "ME31",
+      "source": "pr-1-20",
+      "ref": "5.131",
+      "witness": "AN_PR",
+      "event": "marriage_interval",
+      "people": "sita;rama_dasharathi",
+      "sanskrit": "tattaccakāra sā sādhvī hāsyakrīḍāsanādikam | vivāhānantaraṃ rāmaḥ samā dvādaśa sītayā",
+      "meaning": "Twelve years after marriage"
+    },
+    {
+      "id": "ME32",
+      "source": "pr-1-20",
+      "ref": "5.133",
+      "witness": "AN_PR",
+      "event": "marriage_interval",
+      "people": "rama_dasharathi",
+      "sanskrit": "śatavarṣañca tretāyāṃ dvāpare daśavarṣajam | kalermānena boddhavyaṃ śūnyahāsāttrivikramāt",
+      "meaning": "Yuga scaling wording, not adopted"
+    },
+    {
+      "id": "ME33",
+      "source": "pr-1-20",
+      "ref": "7.72",
+      "witness": "AN_PR",
+      "event": "exile",
+      "people": "rama_dasharathi;sita;laksmana",
+      "sanskrit": "samāśvāsya janān rāmastamasātīramāyayau | māghamāse site pakṣe paṃcamyāṃ parame'hani",
+      "meaning": "Māgha bright Pañcamī"
+    },
+    {
+      "id": "ME34",
+      "source": "pr-1-20",
+      "ref": "7.73",
+      "witness": "AN_PR",
+      "event": "exile",
+      "people": "rama_dasharathi",
+      "sanskrit": "prāpte hyaṣṭādaśe varṣe rāghavāya mahātmane | āsīnnahūnaprayāṇaṃ hi svapuryāstamasāvaṭam",
+      "meaning": "Eighteenth year reached"
+    },
+    {
+      "id": "ME35",
+      "source": "an_sat",
+      "ref": "1.6.72@1:71",
+      "witness": "AN_SAT",
+      "event": "exile",
+      "people": "rama_dasharathi;sita;laksmana",
+      "sanskrit": "समाश्वास्य जनान् रामः तमसा तीरमाययौ । माघमासे सिते पक्षे पंचम्यां परमेऽहनि",
+      "meaning": "Māgha bright Pañcamī"
+    },
+    {
+      "id": "ME36",
+      "source": "an_sat",
+      "ref": "1.6.73@1:72",
+      "witness": "AN_SAT",
+      "event": "exile",
+      "people": "rama_dasharathi",
+      "sanskrit": "प्राप्ते ह्यष्टादशे वर्षे राघवाय महात्मने । आसीनत् वनप्रयाणं हि स्वपुर्याः तमसातटम्",
+      "meaning": "Eighteenth year reached"
+    }
+  ],
+  "rate": "67/62",
+  "caitra_pusya": [
+    {
+      "full_star": "Citra",
+      "elongation": [
+        "18820/201",
+        "23780/201"
+      ],
+      "sun_signed": [
+        "-2540/201",
+        "140/201"
+      ],
+      "tithis": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "full_star": "Svati",
+      "elongation": [
+        "16340/201",
+        "7100/67"
+      ],
+      "sun_signed": [
+        "-20/67",
+        "2620/201"
+      ],
+      "tithis": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "dark": [
+    {
+      "reference": 180,
+      "full": [
+        "-9410/93",
+        "320/3"
+      ],
+      "overlap": []
+    },
+    {
+      "reference": 540,
+      "full": [
+        "26770/93",
+        "46100/93"
+      ],
+      "overlap": []
+    }
+  ],
+  "received_birth_full": [
+    "520/3",
+    "17122/93"
+  ],
+  "birth_dark_full_overlap": [
+    [],
+    []
+  ],
+  "age_tests": [
+    {
+      "lunations": 296,
+      "shift": "-1440/31",
+      "full_exit": null
+    },
+    {
+      "lunations": 297,
+      "shift": "-540/31",
+      "full_exit": null
+    },
+    {
+      "lunations": 298,
+      "shift": "360/31",
+      "full_exit": [
+        "17200/93",
+        "18202/93"
+      ]
+    },
+    {
+      "lunations": 310,
+      "shift": "0",
+      "full_exit": [
+        "520/3",
+        "17122/93"
+      ]
+    }
+  ],
+  "exact_sunrise_offset": [
+    "15470/201",
+    "26660/201"
+  ],
+  "prior_bright_branches": [
+    {
+      "members": [
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "prior": [
+        [
+          "8/3",
+          "58"
+        ]
+      ],
+      "intersection": []
+    },
+    {
+      "members": [
+        "Moon",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "prior": [
+        [
+          "890/3",
+          "340"
+        ]
+      ],
+      "intersection": []
+    },
+    {
+      "members": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "prior": [
+        [
+          "188/3",
+          "118"
+        ],
+        [
+          "728/3",
+          "298"
+        ]
+      ],
+      "intersection": [
+        [
+          "15470/201",
+          "118"
+        ]
+      ]
+    }
+  ],
+  "marriage_if_caitra_phase": [
+    "26260/201",
+    "33700/201"
+  ],
+  "marriage_tests": [
+    {
+      "witness": "VAL_CE",
+      "lunations": 12,
+      "shift": "-360/31",
+      "full_exit": [
+        "520/3",
+        "5840/31"
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "lunations": 13,
+      "shift": "540/31",
+      "full_exit": [
+        "17740/93",
+        "200"
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "lunations": 148,
+      "shift": "-720/31",
+      "full_exit": [
+        "520/3",
+        "5480/31"
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "lunations": 149,
+      "shift": "180/31",
+      "full_exit": [
+        "16660/93",
+        "200"
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "lunations": 150,
+      "shift": "1080/31",
+      "full_exit": null
+    }
+  ],
+  "ananda_departure_phase": [
+    "48",
+    "60"
+  ],
+  "changed": 0,
+  "errors": 0
+}

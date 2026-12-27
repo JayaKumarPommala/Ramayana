@@ -103,3 +103,9 @@ elem('chronAge').value='1';elem('chronAge').onchange();assert(elem('chronResult'
 elem('chronPhase').value='dark';elem('chronPhase').onchange();assert(elem('chronResult').innerHTML.includes('Not applicable'));
 elem('chronWitness').value='ADH';elem('chronWitness').onchange();assert(elem('chronRows').innerHTML.includes('CI13')&&!elem('chronRows').innerHTML.includes('CI14'));
 assert(JSON.parse(D.audits['chronology_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Joint chronological inverse, age/phase sensitivities, chart, full event domains and independent witness filter passed');
+call("research('marriage-exile')");
+const me=JSON.parse(D.audits['marriage_exile_inverse_results.json']);
+assert.equal(me.rows.length,36);assert.equal(me.changed,0);assert.deepEqual(me.age_tests.filter(x=>x.full_exit).map(x=>x.lunations),[298,310]);
+assert(content().includes('Marriage &amp; exile inverse')&&content().includes('93.6318')&&content().includes('76.9652')&&elem('mePlot').innerHTML.includes('<svg'));
+elem('meWitness').value='AN_SAT';elem('meWitness').onchange();assert(elem('meRows').innerHTML.includes('ME23')&&!elem('meRows').innerHTML.includes('ME01'));
+assert(JSON.parse(D.audits['marriage_exile_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Marriage/exile source local phase, age and offset sensitivities passed');

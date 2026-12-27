@@ -617,3 +617,12 @@ All 50 birth records, Rāhu/Ketu and obliquity unchanged. §58.
 | Four-layer geometry | Conditional Sun/Moon stellar rays; no latitude, fixed stellar zero, node orientation or obliquity | None |
 
 See §59 and exact JSON. The 172-lunation exile case corrects prior boundary-aligned comparator, under anonymous intercalation schedule only.
+
+### v1.50 — marriage/exile diagnostic chart delta
+| Witness | Wedding evidence | Exile/preceding coronation | Natal delta |
+|---|---|---|---|
+| CE | Maghā → Uttarā Phalgunī, four couples, Vijaya | Caitra Puṣya; conditional bright 7–10 | None |
+| Received | Maghā → Uttarā Phalgunī, four couples | Caitra Puṣya, Karka lagna, conditional bright 7–10 | Same-Caitra conditional 298/310; offset sensitivity, no natal adoption |
+| Adhyātma | Unnamed auspicious lagna/muhūrta | Dawn then departure; tithi/star unknown | None |
+| Ānanda | Sāra election and unnamed lagna; Āśvina later visit | Māgha Śukla Pañcamī, eighteenth year reached | None |
+Full conditional longitude/tithi and offset ranges in §60; all 50 actual natal rows frozen.
