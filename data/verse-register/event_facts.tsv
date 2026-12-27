@@ -540,3 +540,5 @@ BA03	VAL_CE_APP	514* pp125–126; l19	rama_birth	rama_dasharathi	critical appara
 UC01	VAL_CE	R_5.007.021	hanuman_palace	hanuman	lexical exclusion	samair ṛjubhir atyuccaiḥ ... stambhaiḥ	Atyuccaiḥ modifies pillars, not planetary maximum	direct non-astronomical
 UC02	AN_PR	98.62	AN_royal_day	rama_dasharathi	lexical exclusion	pārśvayoste rāghavasya proccasthāne munīśvarāḥ	Elevated places for sages, not a graha position	direct non-astronomical
 UC03	AN_PR	11.81	lanka_battle	rama_dasharathi;laksmana	lexical exclusion	tathā yāsyatyuccairvipadamanujenātra	Uccair intensifier, no natal dignity	contextual exclusion
+CR01	VAL_REC	1.18.9–10	rama_birth	rama_dasharathi;kausalya	rising lexical review	वाक्पताविन्दुना सह । प्रोद्यमाने	Togetherness at rising; no express equality of longitude or exact horizon timing	root reviewed; geometry conditional
+CR02	ANANDA_MANOHARA	9.97; 118.97 e-text	rama_birth	rama_dasharathi;kausalya	rising lexical review	udaye gurugaurāṃgyoḥ; उदये गुरुगौरांश्वोः	E-text differs from prior printed reading; dual interpretation conditional; no exact angle	previous collation; no new manuscript

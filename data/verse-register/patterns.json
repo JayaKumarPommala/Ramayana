@@ -1846,5 +1846,67 @@
       "50"
     ],
     "formula": ""
+  },
+  {
+    "id": "P111",
+    "category": "observed",
+    "topic": "Co-rising geometry",
+    "title": "Rising is not explicit longitude equality",
+    "claim": "Received Vākpati with Indu rising; Manohara dual reading provisional.",
+    "limit": "No transfer to Adhyātma or CE; no explicit center crossing.",
+    "refs": [
+      "CR01",
+      "CR02"
+    ],
+    "sections": [
+      "51"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P112",
+    "category": "derived",
+    "topic": "Co-rising geometry",
+    "title": "Shared horizon, distinct longitude",
+    "claim": "Nonzero ecliptic latitude allows two different longitudes on the same rising horizon. Two zero-latitude simultaneous rising directions coincide in longitude, except degenerate horizon.",
+    "limit": "Requires actual simultaneous geometric rising, not inferred directly from verse.",
+    "refs": [
+      "CR01"
+    ],
+    "sections": [
+      "51"
+    ],
+    "formula": "a cosβ sin(λ−L)+b sinβ=0"
+  },
+  {
+    "id": "P113",
+    "category": "conditional",
+    "topic": "Co-rising geometry",
+    "title": "Navamī requires latitude-dependent horizon geometry",
+    "claim": "Exact point comparator requires Moon 11°–23° ahead of Jupiter; zero-latitude Jupiter gives lunar latitude depending on horizon inclination.",
+    "limit": "Neither point comparator nor native maximum latitude established.",
+    "refs": [
+      "CR01",
+      "CR02"
+    ],
+    "sections": [
+      "51"
+    ],
+    "formula": "|β_M|=atan(tan i·sinΔλ)"
+  },
+  {
+    "id": "P114",
+    "category": "unresolved",
+    "topic": "Co-rising geometry",
+    "title": "Obliquity not uniquely recoverable",
+    "claim": "Known local latitude and maximum graha latitude would bound obliquity under special case.",
+    "limit": "No native values for these quantities; synthetic fixture is not Ayodhyā.",
+    "refs": [
+      "CR01"
+    ],
+    "sections": [
+      "51"
+    ],
+    "formula": "|φ|+ε≥90°−atan(tan B/sinΔλ)"
   }
 ]

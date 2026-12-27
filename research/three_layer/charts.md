@@ -506,3 +506,16 @@ All 50 natal rows unchanged. Do not add a CE apparatus-derived horoscope to the 
 | Ānanda Manohara 12 | Procca not explicit numerical maximum | None |
 
 No adopted constants or year. All 50 birth rows unchanged. See §50.
+
+## v1.41 — Co-rising geometry
+
+| Independent chart | Constraint update | Natal delta |
+|---|---|---|
+| Vālmīki CE | 506* apparatus only, no transfer | None |
+| Vālmīki received | Rising relation is not longitude equality; if both zero latitude and strictly simultaneous geometric rising, equality follows conditionally | None |
+| Adhyātma | No co-rising pair in root natal passage | None |
+| Ānanda Sāra | No rising pair | None |
+| Ānanda Manohara 9 | Provisional dual rising expression; no exact equality | None |
+| Ānanda Manohara 12 | Midday without named pair | None |
+
+All 50 birth rows unchanged. See §51 for latitude sensitivity and test-only fixture. No actual obliquity, site latitude or stellar zero inferred.

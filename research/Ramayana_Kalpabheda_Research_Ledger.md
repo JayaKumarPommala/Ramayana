@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.40 • 26 December 2026  
+**Version:** 1.41 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3181,3 +3181,53 @@ Under the prior Sārāvalī/Horāsāra point comparator, Sun = 10° Meṣa = 10�
 ### 50.5 Chart consequences
 
 Vālmīki CE main none and apparatus 506* separate. Received sign/equality assumptions now have stronger conditional exclusion; no natal member assigned. Adhyātma explicit Meṣa, generic ucca; no lunar Karka or rising pair established. Ānanda Sāra no count; Manohara 9 own-ucca and Meṣa remain, provisional rising pair not upgraded; Manohara 12 procca does not specify point, sign or individual. All 50 natal rows unchanged. Four new patterns P107–110 and three source-local lexical records UC01–03; reproducible script and exact JSON. Next seek source-local named exaltation or ucca/nīca definition, independent specific rising geometry; no epoch fitting.
+
+## 51. Guru–Candra co-rising: horizon, latitude and lagna discrimination — v1.41
+
+**Scope:** Sanskrit mūla only, no epoch, fitted constants, adopted obliquity, or cross-work propagation. Separately retain actual natal evidence and a mathematical comparator from §50. This resolves a logical implication, not the real natal sky.
+
+### 51.1 Sanskrit evidence and reference vocabulary
+
+- Received Vālmīki 1.18.9–10: वाक्पताविन्दुना सह । प्रोद्यमाने — the locative singular participle agrees with Vākpati; Indu is instrumental with saha. Togetherness at rising, not an express statement of identical longitude, latitude, occultation or even simultaneous geometric center crossing. [Root](https://heritage.iitk.ac.in/VRAM/1.18.9). CE apparatus 506* variant प्रोच्यमानं in G1 (§49); constituted CE 1.17.6 lacks this cluster.
+- Adhyātma 1.3.14–15: पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके; मेषं पूषणि — no Jupiter–Moon co-rising clause. [Root](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html).
+- Ānanda Manohara 9.97 (118.97 e-text): udaye gurugaurāṃgyoḥ (e-text); उदये गुरुगौरांश्वोः (print p667, §20). Dual rising reading conditional on unresolved compound (no new manuscript image). No exact angular equality. Ānanda Sāra 2.4 and Manohara 12.4–5 have midday framing, not an explicit Guru–Moon co-rising statement. Preserve three independent works and passage provenance.
+- Sūrya Siddhānta mūla [Sanskrit text](https://sanskritdocuments.org/~sanskrit/doc_trial/fortransfer/Narayana/sUryasiddhAnta_sa.html), 2.57–58: विक्षेपस्त्रिज्यया विधोः; विक्षेपापक्रमैकत्वे क्रान्तिर्विक्षेपसंयुता — vikṣepa distinct from krānti; direction matters. 3.44–48: स्वदेशचरखण्डोना; तल्लग्नं क्षितिजे तदा — rising times local and lagna explicitly on horizon. 7.1, 6–12 distinguishes samāgama with Moon, equality of ecliptic arcs and latitude corrections (समालिप्तौ; विक्षेपलिप्तिकाः; ग्रहान्तरम्). 7.11: नक्षत्रग्रहयोगेषु ग्रहास्तोदयसाधने — sight correction has separate applications. 9.2–5 planetary visibility relative to Sun, not the same as two bodies crossing local geometric horizon. These are conceptual comparators only, not proof of native Rāmāyaṇa model; no SS numeric constants imported. No authenticated epic technical definition of sahodaya or udayamāna from this pass.
+- Targeted scan of 63,704 units in 39 collections: 15 hits (2 natal, 13 excluded ordinary movement/tossing, weight or metaphysical terms). No additional technical stellar latitude, co-rising rule or obliquity. Explicitly narrow pattern scan rather than exhaustive synonyms; preserve all context in JSON.
+
+### 51.2 Three-layer reverse geometry
+
+Earth observer at center of angular model; planets and stellar reference rays projected to unit celestial sphere. Let ecliptic longitude λ and latitude β give direction u=(cosβ cosλ, cosβ sinλ, sinβ). Let L denote ascending ecliptic point, n the local zenith unit vector, so n·u(L,0)=0. Then n=a(−sinL,cosL,0)+b(0,0,1), a²+b²=1. Horizon crossing satisfies:
+
+a cosβ sin(λ−L)+b sinβ=0.
+
+For b≠0 away from the ecliptic poles: tanβ=k sin(λ−L), k=−a/b. Two bodies at the same geometric horizon share k; hence tanβ_J sin(λ_M−L)=tanβ_M sin(λ_J−L), necessary, with original individual equations needed for degeneracies. If both β=0, noncoincident horizon/ecliptic planes intersect at two antipodal points. Under instantaneous diurnal motion the antipodes have opposite altitude derivatives, so **two rising zero-latitude bodies must share longitude**. If nonzero latitude is allowed, different longitudes can rise together. Cases b=0 and a=0 handled by original dot equation: former restricts nonpolar directions to same/opposite longitude; latter has horizon coincident with ecliptic and no unique lagna. Merely sharing n·u=0 is not enough: n rotates about equatorial pole p; rising requires (p×n)·u>0 for each body (fixed directions, instantaneous diurnal derivative). No refraction, apparent disk limb or topocentric lunar parallax assumed; applying to observed rather than ideal co-rising would require their native rules.
+
+### 51.3 Quantified conditional result (NOT an independent natal chart)
+
+§50 exact point comparator: Sun=10°, Jupiter=95°. Bright Navamī requires Moon [106°,118°), hence Δλ relative to Jupiter [11°,23°). If Jupiter is further assumed β_J=0 and rising (L=95°), let i be acute angle between horizon and ecliptic planes. Then |β_M|=atan(tan i·sinΔλ). Upper endpoint below is a limit, not included.
+
+| i (test grid only) | Required absolute β_M at Δ=11° | Limit at Δ=23° |
+|---:|---:|---:|
+| 5° | 0.9564° | 1.9579° |
+| 10° | 1.9270° | 3.9412° |
+| 15° | 2.9268° | 5.9769° |
+| 30° | 6.2866° | 12.7125° |
+| 45° | 10.8027° | 21.3421° |
+| 60° | 18.2882° | 34.0888° |
+
+If native maximum absolute lunar latitude B were known, a necessary condition is i ≤ atan(tan B / sinΔλ). With absolute geographic latitude |φ| and obliquity ε (acute convention), angular triangle inequality on plane normals gives i ≥ max(0,90°−|φ|−ε). Thus |φ|+ε ≥ 90°−atan(tan B/sinΔλ). For purely illustrative B=5° (not assumed for Tretā), at Δ=11° the sum must be ≥65.3679°; at the 23° limiting separation ≥77.3791°. This obstructs many geometries; no actual φ, ε or B established. When Jupiter β is not zero, retain both equations; these special-case bounds cannot be used unchanged.
+
+Constructive purely mathematical test, not an Ayodhyā model: L=95°, i=10°, Δ=17°, Moon=112°, β_M=2.9511578696°, β_J=0°, arbitrary test ε=5°, equinoctial zero coincident with comparator zero in this test fixture only. Implied test geographic latitude 79.228186994°, both horizon dot products below 3×10⁻¹⁷ absolute; rising derivatives/rotation radian +0.16550667, +0.13232259. Sun=10° yields elongation 102°, bright Navamī. This is an existence proof of the purely geometric distinction, NOT an admissible native natal solution, and its extreme fixture latitude illustrates why a source-specific local-horizon audit is needed. The earlier stellar-grid contradiction still stands under its assumptions; this does not locate Punarvasu or resolve exalted planets. Symbolically the ecliptic pole/equatorial pole angle ε remains free; one co-rising relation without observed directions or known β cannot determine it.
+
+### 51.4 Independent chart adjudication and next gate
+
+| Witness | Co-rising evidence | Natal delta |
+|---|---|---|
+| Vālmīki CE main | absent; 506* apparatus retained separately only | none |
+| Vālmīki received | Vākpati with Indu rising; exact horizon/equal longitude not asserted | none |
+| Adhyātma | no rising pair; Meṣa and bright Navamī independent | none |
+| Ānanda Sāra | no pair in birth locus | none |
+| Ānanda Manohara 9 | conditional dual expression; manuscript reading unresolved | none |
+| Ānanda Manohara 12 | midday; no pair in birth locus | none |
+
+All 50 natal records unchanged, no new individual exaltation authenticated, no obliquity derived. Patterns P111–114; source review CR01–02. Reproducible corising_geometry.py and JSON include all 15 lexical candidates, numerical fixture, bounds and sensitivity grid. Next seek source-local rising azimuth, known star latitude, horizon direction, elapsed rise interval or geographic latitude and graha latitude; only then can this constraint reduce the actual celestial frame. Do not fit a modern epoch or use SS revolutions.
