@@ -519,3 +519,15 @@ No adopted constants or year. All 50 birth rows unchanged. See §50.
 | Ānanda Manohara 12 | Midday without named pair | None |
 
 All 50 birth rows unchanged. See §51 for latitude sensitivity and test-only fixture. No actual obliquity, site latitude or stellar zero inferred.
+
+## v1.42 — Five stellar horizon clues / inverse ray matching
+| Chart | New evidence/constraint | Natal delta |
+|---|---|---|
+| Vālmīki CE | Rāvaṇa's Narmadā Sun at sky middle; no actual solar altitude; battle named contacts retained | None |
+| Vālmīki received | Half-sky / middle-sky alternate reading; no second lunar ray; birth-star and rising relation unchanged | None |
+| Adhyātma | Sage Śukra is not Venus in 6.10.4–5; Agastya arrival at noon not altitude | None |
+| Ānanda Sāra | Rising Sun and Rāhu/Darśa belong to Hanumān infant event, not Rāma birth | None |
+| Ānanda Manohara 9 | Meṣa, Punarvasu and conditional co-rising; festival noon not another birth datum | None |
+| Ānanda Manohara 12 | Explicit midday not measured zenith distance | None |
+
+In the three-layer model angular direction alone may project to the stellar shell, but no actual exact paired planet/star vectors or common frame recovered. All 50 natal rows remain unchanged; §52.

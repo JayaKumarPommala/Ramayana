@@ -1,0 +1,1417 @@
+{
+  "scope": "39 indexed root snapshots; five lexical families + selected contextual reviews; no new manuscript collation, no year or adopted constants",
+  "units": 63704,
+  "source_count": 39,
+  "candidates": 51,
+  "counts": {
+    "CE": [
+      2,
+      14,
+      0,
+      1,
+      1
+    ],
+    "REC": [
+      0,
+      12,
+      0,
+      1,
+      1
+    ],
+    "ADH": [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "AN_SAT": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "AN_PR": [
+      1,
+      10,
+      0,
+      0,
+      3
+    ]
+  },
+  "reviewed": [
+    {
+      "witness": "CE",
+      "collection": "ce-4",
+      "ref": "R_4.062.015",
+      "category": 1,
+      "assessment": "Abhijit direction ambiguous; southern search, not star rising azimuth",
+      "fact": "ST06",
+      "sanskrit": "atha pavanasamānavikramāḥ plavagavarāḥ pratilabdha pauruṣāḥ\nabhijidabhimukhāṃ diśaṃ yayur janakasutā parimārgaṇonmukhāḥ",
+      "sha256": "7e92c9d2c4e1cbe6ea425831da84cc9aef86995c50dabf92b7436e2d1896e16a",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-6",
+      "ref": "R_6.004.043",
+      "category": 2,
+      "assessment": "Circumambulatory radiance, no measured north/polar altitude",
+      "fact": "SF10",
+      "sanskrit": "brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ\narciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam",
+      "sha256": "a608a93c372cff5496bb54351b78a52ac7a2896b237837ec99eb9cc077b809f6",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-6",
+      "ref": "R_6.090.027",
+      "category": 3,
+      "assessment": "Budha/Rohiṇī association, not exact contact angle or Moon placement",
+      "fact": "G22",
+      "sanskrit": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām\nsamākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "sha256": "9684ae48882487a277277bb0ebcb226dfbd6ecbae9eaf573557d5ef9a8ee52ba",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-6",
+      "ref": "R_6.090.030",
+      "category": 3,
+      "assessment": "Mars/Viśākhā association, no measured β or exact angular gap",
+      "fact": "G24",
+      "sanskrit": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam\nākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "sha256": "33d9ccf66510255bd413be802f9defa15a32c35783e94eddc346b22abf3bf342",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-2",
+      "ref": "R_2.004.021",
+      "category": 4,
+      "assessment": "Today/tomorrow Moon sector progression; no rising interval",
+      "fact": "G03",
+      "sanskrit": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum\nśvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "sha256": "fc5dcc4b7ff4915fdc677c3437ac428de8b6674675ab50bc344b4d207d9c4725",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-6",
+      "ref": "R_6.022.017",
+      "category": 1,
+      "assessment": "Rāma at southern sea shore as Sun sets; south modifies shore, not solar bearing",
+      "fact": "SH12",
+      "sanskrit": "saṃniviṣṭaḥ samudrasya tīram āsādya dakṣiṇam\nbalena mahatā rāmo vrajaty astaṃ divākare",
+      "sha256": "959e949e9fdb4b94ab49a7df1c6cf2b4edc12665a9cd5c705023c9b18493d706",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-7",
+      "ref": "R_7.031.025",
+      "category": 5,
+      "assessment": "Narmadā episode: Sun at middle of sky; no observed altitude",
+      "fact": "SH01",
+      "sanskrit": "eṣa raśmisahasreṇa jagat kṛtveva kāñcanam\ntīkṣṇatāpakaraḥ sūryo nabhaso madhyam āsthitaḥ\nmām āsīnaṃ viditveha candrāyāti divākaraḥ",
+      "sha256": "b19189ccf2209462f71650de12a68e8684be77161a88529add0b0872b05844d6",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "CE",
+      "collection": "ce-3",
+      "ref": "R_3.015.008",
+      "category": 2,
+      "assessment": "Hemanta solar southward qualitative, not extremum",
+      "fact": "O02",
+      "sanskrit": "sevamāne dṛḍhaṃ sūrye diśam antakasevitām\nvihīnatilakeva strī nottarā dik prakāśate",
+      "sha256": "c5b2d414a41bd409b88b2650420ce6ef30bf57e261a4d0e0cf2ffca87c850bb5",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-4",
+      "ref": "4.40.41",
+      "category": 1,
+      "assessment": "Daily sunrise in Mandeha cosmography, no azimuth",
+      "fact": "SH04",
+      "sanskrit": "ते पतन्ति जले नित्यं सूर्यस्योदयनं प्रति। निहता ब्रह्मतेजोभिरहन्यहनि राक्षसाः",
+      "sha256": "4a8edfe7726b3bdf8d721816478ab3b9228fd0243f57565fe711a8b6b890b582",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-6",
+      "ref": "6.4.49",
+      "category": 2,
+      "assessment": "Dhruva/circumambulatory wording, no measured declination",
+      "fact": "SH05",
+      "sanskrit": "ब्रह्मराशिर्विशुद्धश्च शुद्दाश्च परमर्षयः । अर्चिष्मन्तः प्रकाशन्ते ध्रुवं सर्वे प्रदक्षिणम्",
+      "sha256": "cef3aabe584756a64f2caa9de34b3fd8c00a0d640965b28f5a0f3b5be8bb9389",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-battle-supp",
+      "ref": "6.103.30",
+      "category": 3,
+      "assessment": "Mercury encroaches; read with preceding Rohiṇī; no latitude",
+      "fact": "G49",
+      "sanskrit": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "sha256": "4f4c09d1743ca89b966a70d5f6a586e12c1b7342111edc56bf60a6f3ded8c35c",
+      "source": "https://nithinpalal.com/granthalaya/ramayana/valmiki/6/103"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-battle-supp",
+      "ref": "6.103.33",
+      "category": 3,
+      "assessment": "Mars encroaches Viśākhā; no latitude",
+      "fact": "G51",
+      "sanskrit": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "sha256": "62794f9e97fbac557cc2658755f9eb22a7263f3e13403d93573e345e66d23da8",
+      "source": "https://nithinpalal.com/granthalaya/ramayana/valmiki/6/103"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-6",
+      "ref": "6.4.51",
+      "category": 2,
+      "assessment": "Viśākhā dual bright; no orientation or angular measurement",
+      "fact": "SH06",
+      "sanskrit": "विमले च प्रकाशेते विशाखे निरुपप्लुवे । नक्षत्र वरमस्माकमिक्ष्वाकूणां महात्मनाम्",
+      "sha256": "9b4487d8c15b4e45ef7126b94f4ea96549d5a302585f425a285da7de5f82c4ae",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-2",
+      "ref": "2.4.21",
+      "category": 4,
+      "assessment": "Today/tomorrow Moon prediction not measured rise interval",
+      "fact": "G04",
+      "sanskrit": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "sha256": "6b139de238f109423cc87c3caf3fa3f44ad212fd9c6e765b56644fdba81a0d4d",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-7",
+      "ref": "7.31.27",
+      "category": 5,
+      "assessment": "Sun middle/half of sky, local received variant; noon-like only",
+      "fact": "SH02",
+      "sanskrit": "एष रश्मिसहस्रेण जगत्कृत्वैव काञ्चनम् । तीक्ष्णतापकरः सूर्यो नभसो ऽर्धं समाश्रितः",
+      "sha256": "ba491bf97c55a1b5624ee2dba8fddd4c62026f666695644495606185b296498e",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "REC",
+      "collection": "val-rec-7",
+      "ref": "7.31.28",
+      "category": 5,
+      "assessment": "Candrāyati with divākara as subject; not a separate lunar direction",
+      "fact": "SH03",
+      "sanskrit": "मामासीनं विदित्वैव चन्द्रायति दिवाकरः",
+      "sha256": "5b1292ac123461292040a77226e7f6221dfe33cb4c1ff0167649669b89a24d24",
+      "source": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-3",
+      "ref": "3.3.1",
+      "category": 5,
+      "assessment": "Arrival at Agastya brother site at midday, not measured meridian altitude",
+      "fact": "O21",
+      "sanskrit": "अथ रामः सुतीक्ष्णेन जानक्या लक्ष्मणेन च अगस्त्यस्यानुजस्थानं मध्याह्ने समपद्यत",
+      "sha256": "90fd1aa29db4b566c92020c4a5ebcbfc72d7b93d9e1165368f30f4e1a9900a1d",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AranyaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-3",
+      "ref": "3.3.2",
+      "category": 4,
+      "assessment": "Next morning departure; human travel, no time difference between celestial risings",
+      "fact": "SH07",
+      "sanskrit": "तेन सम्पूजितः सम्यग् भुक्त्वा मूलफलादिकम् परेद्युः प्रातरुत्थाय जग्मुस्तेऽगस्त्यमण्डलम्",
+      "sha256": "01dc3eb6ccd76233cf3bcf26b1fa71881a71d9be6f077b279e436967cac60df6",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AranyaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-6",
+      "ref": "6.10.4",
+      "category": 3,
+      "assessment": "Śukra approached by Rāvaṇa; next verse establishes personal teacher, not Venus direction",
+      "fact": "SH08",
+      "sanskrit": "दृष्ट्वा रामस्य बहुशः पौरुषं चाप्यमानुषम् रावणो मारुतेश्चैव शीघ्रं शुक्रान्तिकं ययौ",
+      "sha256": "76ee5d04de1564162526c0de1ce8dbea4414a6122badfbb33526e1d134e8e9c6",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-6",
+      "ref": "6.10.5",
+      "category": 3,
+      "assessment": "Rāvaṇa addresses Śukra as Bhagavan; confirms personal referent",
+      "fact": "SH09",
+      "sanskrit": "नमस्कृत्य दशग्रीवः शुक्रं प्राञ्जलिरब्रवीत् भगवन् राघवेणैवं लङ्का राक्षसयूथपैः",
+      "sha256": "de2af7c7574229024e574763aadaf2ca92b235f2816667c93f92b0b06f087829",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh",
+      "ref": "1.3.14",
+      "category": 3,
+      "assessment": "Punarvasu natal label, no Moon noun or measured ray",
+      "fact": "G35",
+      "sanskrit": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "sha256": "d28608afc65317edabcede24a340b319a415d72e2c7d2e589f714773a8c361a7",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh",
+      "ref": "1.3.15",
+      "category": 1,
+      "assessment": "Pūṣan in Meṣa, sign not horizon azimuth",
+      "fact": "G36",
+      "sanskrit": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+      "sha256": "29a08bef7ef2855573d580e923795d08980ed7cdfc30835aed818840980bc30a",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-5",
+      "ref": "5.2.1",
+      "category": 4,
+      "assessment": "Hanumān nocturnal entry, not a measured graha rising interval",
+      "fact": "HM34",
+      "sanskrit": "ततो जगाम हनुमान् लङ्कां परमशोभनाम् रात्रौ सूक्ष्मतनुर्भूत्वा बभ्राम परितः पुरीम्",
+      "sha256": "c236a2713e769451d78ca356d52cbbdc6fa5d339b34a3313b76da173fecb2143",
+      "source": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "ref": "1.10.15@1:114",
+      "category": 2,
+      "assessment": "Agastya travels south, not a named star southern declination",
+      "fact": "SH10",
+      "sanskrit": "इत्युक्त्वा दक्षिणामाशां अगस्तिः स ययौ तदा । वेपमानो गिरिः प्राह पुनर्जन्माद्य मेऽभवत्",
+      "sha256": "d11c674abcdc8af97cebf121329c0d79104a7765e5c823aa95e31f457c895c4e",
+      "source": "https://satsangdhara.net/anand/anand-01-01.htm"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "ref": "1.13.164@1:163",
+      "category": 1,
+      "assessment": "Infant Hanumān sees rising Sun, direction not quantified",
+      "fact": "G60",
+      "sanskrit": "बालभावेऽपि यः पूर्वं दृष्ट्वोद्यंतं विभावसुम् । मत्वा पक्वफलं चेति जिघृत्तुर्लीलयोत्प्लुतः",
+      "sha256": "eec7b19b40b10024d7be0230f879997c7721344d4b3274164060421ad8890614",
+      "source": "https://satsangdhara.net/anand/anand-01-01.htm"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "ref": "1.13.165@1:164",
+      "category": 3,
+      "assessment": "Rāhu approaches Sun on Darśa, no measured β or impact angle",
+      "fact": "G61",
+      "sanskrit": "योजनानां पंचशतं वायुवेगेन मारुतिः । राहुस्तस्मिन्दिने दर्शे ययौ सूर्यं रघूत्तम",
+      "sha256": "c35836d54f63427cf375a80b34302e938c2bcc3e52ae910869b18e6d38d02bd6",
+      "source": "https://satsangdhara.net/anand/anand-01-01.htm"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an-vivaha",
+      "ref": "6.4.45@1:44",
+      "category": 2,
+      "assessment": "Makara saṅkrānti in festive list; no explicit solstitial azimuth",
+      "fact": "O27",
+      "sanskrit": "सक्रान्तिमकराख्यो तु तथा च रथसप्तमी । हुताशनी चैत्रशुक्ल प्रतिपच्चापि पुण्यदा",
+      "sha256": "1f9988a276e01162d94962aa2f22e4fed71ba3d788236476c7ec8f5633fb98d6",
+      "source": "https://satsangdhara.net/anand/anand-06-01.htm"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-21-40",
+      "ref": "23.6",
+      "category": 4,
+      "assessment": "Puṣya and earlier watch in Rāma journey election, no rising-time difference",
+      "fact": "G40",
+      "sanskrit": "rāma rājīvapatrākṣa muhūrtastvadya vartate | pūrvayāme mahānchreṣṭhaḥ puṣyanakṣatramaṃḍitaḥ",
+      "sha256": "77aab91262de176e1ba01b93d90cb4a1e5dd52e2bb1800b64b379495de945ccb",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.21"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.32",
+      "category": 3,
+      "assessment": "Puṣya and bright Daśamī at royal day (not birth)",
+      "fact": "G44",
+      "sanskrit": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "sha256": "4dfca4833a610c6272ba60979c84a64b3a972c0734530cdcdfcb1fc77c3ed065",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.93"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.33",
+      "category": 3,
+      "assessment": "Moon in Karka same royal day, not stellar yogatārā alignment",
+      "fact": "G45",
+      "sanskrit": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+      "sha256": "2ff15a2b9a777efc9ed56a38b7758a7178b8ba197ac9388c8c14f491ea04d793",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.93"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-manohara",
+      "ref": "118.97",
+      "category": 1,
+      "assessment": "Manohara 9 rising expression uncertain; Sun Meṣa, no azimuth",
+      "fact": "G55",
+      "sanskrit": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "sha256": "ee01b6c02c3b61004a41838e51730ce4bfc8712b595598e92decc4468d9efa2a",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-manohara",
+      "ref": "118.100",
+      "category": 5,
+      "assessment": "Festival rule madhyāhnayogena, not an additional natal noon",
+      "fact": "SH11",
+      "sanskrit": "saiva madhyāhnayogena mahāpuṇyatamā bhavet | kevalāpi sadopoṣyā navamīśabdasaṃgrahāt",
+      "sha256": "c6371852660282120be4d8e8ca0f0507df55f9524b52295e5bfbe47101b18083",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-manohara",
+      "ref": "121.5",
+      "category": 5,
+      "assessment": "Manohara 12 natal midday; no Sun meridian height",
+      "fact": "G57",
+      "sanskrit": "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale",
+      "sha256": "420fca940f423e7acc181861dcc0aa72197edcfec997d6b8421a2466f1acdfea",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.110"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "ref": "13.194",
+      "category": 2,
+      "assessment": "Agastya named at temple in southeast direction; context is shrine geography, not sky",
+      "fact": "SH13",
+      "sanskrit": "setau rāmeśvarasyaiva devi devālaye śubhe | diśyāgneyyāmagastī śamīśānyāṃ gaṃdhamādanam",
+      "sha256": "8ac8533dd48b4f88eec4475f2bbc0d65791fc95124b05d8b876d4f076ccad061",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-vivaha",
+      "ref": "69.45",
+      "category": 2,
+      "assessment": "Print OCR saṃkrānti markarākhyā; ritual date label",
+      "fact": "O28",
+      "sanskrit": "saṃkrāntimarkarākhyā tu tathā ca rathasaptamī | hutāśanī caitraśuklapratipaccāpi puṇyadā",
+      "sha256": "2502e5c29ed2d4698249dbe52e873c7ba9056df7b730005708fed1ced7367463",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.66"
+    }
+  ],
+  "candidate_reviews": [
+    {
+      "collection": "ce-1",
+      "ref": "R_1.059.021",
+      "families": [
+        2
+      ],
+      "sanskrit": "nakṣatramālām aparām asṛjat krodhamūrchitaḥ\ndakṣiṇāṃ diśam āsthāya munimadhye mahāyaśāḥ",
+      "adjudication": "southern mythical star creation"
+    },
+    {
+      "collection": "ce-2",
+      "ref": "R_2.043.008",
+      "families": [
+        2
+      ],
+      "sanskrit": "tato vedaśrutiṃ nāma śivavārivahāṃ nadīm\nuttīryābhimukhaḥ prāyād agastyādhyuṣitāṃ diśam",
+      "adjudication": "sage geography"
+    },
+    {
+      "collection": "ce-2",
+      "ref": "R_2.083.009",
+      "families": [
+        4
+      ],
+      "sanskrit": "uttiṣṭhata prabudhyadhvaṃ bhadram astu hi vaḥ sadā\nnāvaḥ samanukarṣadhvaṃ tārayiṣyāma vāhinīm",
+      "adjudication": "human awakening and river crossing"
+    },
+    {
+      "collection": "ce-3",
+      "ref": "R_3.010.036",
+      "families": [
+        2
+      ],
+      "sanskrit": "yojanāny āśramāt tāta yāhi catvāri vai tataḥ\ndakṣiṇena mahāñ śrīmān agastyabhrātur āśramaḥ",
+      "adjudication": "sage geography"
+    },
+    {
+      "collection": "ce-3",
+      "ref": "R_3.046.020",
+      "families": [
+        2
+      ],
+      "sanskrit": "kathaṃ vaiśravaṇaṃ devaṃ sarvabhūtanamaskṛtam\nbhrātaraṃ vyapadiśya tvam aśubhaṃ kartum icchasi",
+      "adjudication": "non-astral brother speech"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.016.009",
+      "families": [
+        2
+      ],
+      "sanskrit": "taṃ tu tārā pariṣvajya vālinaṃ priyavādinī\ncakāra rudatī mandaṃ dakṣiṇā sā pradakṣiṇam",
+      "adjudication": "Tārā person"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.021.012",
+      "families": [
+        2
+      ],
+      "sanskrit": "sā tasya vacanaṃ śrutvā bhartṛvyasanapīḍitā\nabravīd uttaraṃ tārā hanūmantam avasthitam",
+      "adjudication": "Tārā person"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.031.014",
+      "families": [
+        2
+      ],
+      "sanskrit": "nirmala grahanakṣatrā dyauḥ pranaṣṭabalāhakā\nprasannāś ca diśaḥ sarvāḥ saritaś ca sarāṃsi ca",
+      "adjudication": "clear sky and directions, not individual bearing"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.041.040",
+      "families": [
+        1
+      ],
+      "sanskrit": "antarā merum astaṃ ca tālo daśaśirā mahān\njātarūpamayaḥ śrīmān bhrājate citravedikaḥ",
+      "adjudication": "western cosmography and tree, no star"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.044.005",
+      "families": [
+        2
+      ],
+      "sanskrit": "tārāṅgadādi sahitaḥ plavagaḥ pavanātmajaḥ\nagastyacaritām āśāṃ dakṣiṇāṃ hariyūthapaḥ",
+      "adjudication": "sage geography / personal Tārā"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.051.007",
+      "families": [
+        2
+      ],
+      "sanskrit": "agastyacaritām āśāṃ dakṣiṇāṃ yamarakṣitām\nsahaibhir vānarair mukhyair aṅgadapramukhair vayam",
+      "adjudication": "sage geography"
+    },
+    {
+      "collection": "ce-4",
+      "ref": "R_4.062.015",
+      "families": [
+        2
+      ],
+      "sanskrit": "atha pavanasamānavikramāḥ plavagavarāḥ pratilabdha pauruṣāḥ\nabhijidabhimukhāṃ diśaṃ yayur janakasutā parimārgaṇonmukhāḥ",
+      "adjudication": "ambiguous Abhijit direction"
+    },
+    {
+      "collection": "ce-6",
+      "ref": "R_6.004.043",
+      "families": [
+        2
+      ],
+      "sanskrit": "brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ\narciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam",
+      "adjudication": "polar wording no measured altitude"
+    },
+    {
+      "collection": "ce-6",
+      "ref": "R_6.022.017",
+      "families": [
+        1
+      ],
+      "sanskrit": "saṃniviṣṭaḥ samudrasya tīram āsādya dakṣiṇam\nbalena mahatā rāmo vrajaty astaṃ divākare",
+      "adjudication": "southern shore at sunset, no solar bearing"
+    },
+    {
+      "collection": "ce-6",
+      "ref": "R_6.032.019",
+      "families": [
+        2
+      ],
+      "sanskrit": "suṣeṇaḥ paścimadvāraṃ gatas tārā pitā hariḥ\nāvṛtya balavāṃs tasthau ṣaṣṭi koṭibhir āvṛtaḥ",
+      "adjudication": "Tārā personal relationship / gate direction"
+    },
+    {
+      "collection": "ce-6",
+      "ref": "R_6.078.038",
+      "families": [
+        2
+      ],
+      "sanskrit": "patitaṃ samabhijñāya rākṣasī sā mahācamūḥ\nvadhyamānā diśo bheje haribhir jitakāśibhiḥ",
+      "adjudication": "flight / direction homonym"
+    },
+    {
+      "collection": "ce-6",
+      "ref": "R_6.103.014",
+      "families": [
+        2
+      ],
+      "sanskrit": "nirjitā jīvalokasya tapasā bhāvitātmanā\nagastyena durādharṣā muninā dakṣiṇeva dik",
+      "adjudication": "sage simile"
+    },
+    {
+      "collection": "ce-7",
+      "ref": "R_7.031.025",
+      "families": [
+        5
+      ],
+      "sanskrit": "eṣa raśmisahasreṇa jagat kṛtveva kāñcanam\ntīkṣṇatāpakaraḥ sūryo nabhaso madhyam āsthitaḥ\nmām āsīnaṃ viditveha candrāyāti divākaraḥ",
+      "adjudication": "Sun at middle of sky, no altitude"
+    },
+    {
+      "collection": "val_rec",
+      "ref": "1.60.21",
+      "families": [
+        2
+      ],
+      "sanskrit": "सृजन् दक्षिणमार्गस्थान् सप्तर्षीनपरान् पुन:। नक्षत्रमालामपरामसृजत्क्रोधमूर्च्छित:",
+      "adjudication": "southern mythical star creation"
+    },
+    {
+      "collection": "an_sat",
+      "ref": "1.10.15@1:114",
+      "families": [
+        2
+      ],
+      "sanskrit": "इत्युक्त्वा दक्षिणामाशां अगस्तिः स ययौ तदा । वेपमानो गिरिः प्राह पुनर्जन्माद्य मेऽभवत्",
+      "adjudication": "sage travels south"
+    },
+    {
+      "collection": "adh-3",
+      "ref": "3.3.1",
+      "families": [
+        5
+      ],
+      "sanskrit": "अथ रामः सुतीक्ष्णेन जानक्या लक्ष्मणेन च अगस्त्यस्यानुजस्थानं मध्याह्ने समपद्यत",
+      "adjudication": "human arrival at noon"
+    },
+    {
+      "collection": "adh-6",
+      "ref": "6.10.4",
+      "families": [
+        3
+      ],
+      "sanskrit": "दृष्ट्वा रामस्य बहुशः पौरुषं चाप्यमानुषम् रावणो मारुतेश्चैव शीघ्रं शुक्रान्तिकं ययौ",
+      "adjudication": "Śukra teacher in next verse"
+    },
+    {
+      "collection": "an-janma",
+      "ref": "5.8.72@1:72",
+      "families": [
+        2
+      ],
+      "sanskrit": "तारा निपेतुर्धरणीं बभूवुः सरजा दिशः । चकम्पे धरणी सापि त्राहीति वदती मुहुः",
+      "adjudication": "falling stars omen and dusty directions"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.5.36@1:36",
+      "families": [
+        2
+      ],
+      "sanskrit": "ववौ घोरतरो वायू रजोव्याप्ता दिशोऽभवन् । तारा निपेतुर्धरणीं दुद्रुवुर्वनचारिणः",
+      "adjudication": "falling stars omen and dusty directions"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "111.80",
+      "families": [
+        2
+      ],
+      "sanskrit": "vāgādikarmendriyeṣu kriyā prāṇāśrayā matā | śravaṇaṃ nayanaṃ ghrāṇaṃ tvagrasanendriyaṃ tathā",
+      "adjudication": "śravaṇa hearing, non-astronomical"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "114.48",
+      "families": [
+        5
+      ],
+      "sanskrit": "madhyāhne rāmacandrasya pūjanaṃ brāhmaṇeṣu hi | kāryaṃ tasya vidhānaṃ te vadāmyadya śṛṇuṣva tat",
+      "adjudication": "noon ritual worship of Rāmacandra"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.100",
+      "families": [
+        5
+      ],
+      "sanskrit": "saiva madhyāhnayogena mahāpuṇyatamā bhavet | kevalāpi sadopoṣyā navamīśabdasaṃgrahāt",
+      "adjudication": "festival midday rule"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "120.34",
+      "families": [
+        2
+      ],
+      "sanskrit": "caitramāso hi sakalaḥ sītārāghavadaivataḥ | yadyatkarma hi tatsarvaṃ tamuddiśya carennaraḥ",
+      "adjudication": "Sītā-Rāghava devotional month"
+    },
+    {
+      "collection": "pr-janma",
+      "ref": "62.12",
+      "families": [
+        1
+      ],
+      "sanskrit": "iti tadvacanaṃ śrutvā lakṣmaṇādyā mahīṃ gatāḥ rāmasya hṛdgataṃ sarvaṃ jñātvā vālmīkirabravīt yuṣmābhiḥ kathanīyaṃ yadvākyaṃ śrīrāghavaṃ prati yoṣitāṃ paramo devaḥ patireko na cāparaḥ lakṣmaṇādyāstataḥ sarve rāmamāgatya te punaḥ vālmīkervacanaṃ harṣācchrutvā raghunāyakam sumaṃtraṃ bharataṃ vāyuputraṃ vānaranāyakaḥ sītayā pālitāḥ sarve vayaṃ lavajitāstviti dvitīye divase kṛtvā sabhāṃ śreṣṭhāṃ manoramām munayaḥ pārthivāḥ sarve śṛṇuta svasthamānasāḥ ityuktā rāghaveṇātha lokāḥ sītādidṛkṣavaḥ savānarāḥ samājagmustaddivyaṃ draṣṭumudyatāḥ agratastaṃ muniṃ kṛtvā yāṃtī kiñcidavāṅmukhī dṛṣṭvā lakṣmīmivāyāṃtīṃ śrīviṣṇoranuyāyinīm tadā madhye janaughasya praviśya munipuṅgavaḥ iyaṃ dāśarathe sītā suvṛttā dharmacāriṇī lokāpavādabhītena yamunādakṣiṇe taṭe imau tu sītātanayau kuśastvatto lavo mayā ūcuryathoktaṃ rāmeṇa vālmīkiṃ lakṣmaṇādikāḥ",
+      "adjudication": "non-astral dialogue, substring contamination"
+    },
+    {
+      "collection": "pr-janma",
+      "ref": "62.72",
+      "families": [
+        2
+      ],
+      "sanskrit": "tārā nipeturdharaṇīṃ babhūvuḥ sarajā diśaḥ | cakampe dharaṇī sāpi trāhīti vadatī muhuḥ",
+      "adjudication": "falling stars omen and dusty directions"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "70.36",
+      "families": [
+        2
+      ],
+      "sanskrit": "vavau ghorataro vāyu rajovyāptā diśo'bhavan | tārā nipeturdharaṇīṃ dudruvurvanacāriṇaḥ",
+      "adjudication": "falling stars omen and dusty directions"
+    },
+    {
+      "collection": "val-rec-2",
+      "ref": "2.41.14",
+      "families": [
+        2
+      ],
+      "sanskrit": "दिशः पर्याकुलास्सर्वा स्तिमिरेणेव संवृताः। न ग्रहो नापि नक्षत्रं प्रचकाशे नकिञ्चन",
+      "adjudication": "darkness/absence of grahas and stars, no bearings"
+    },
+    {
+      "collection": "val-rec-2",
+      "ref": "2.89.9",
+      "families": [
+        4
+      ],
+      "sanskrit": "उत्तिष्ठत प्रबुध्यध्वं भद्रमस्तु च वस्सदा। नाव स्समनुकर्षध्वं तारयिष्याम वाहिनीम्",
+      "adjudication": "human awakening and river crossing"
+    },
+    {
+      "collection": "val-rec-3",
+      "ref": "3.48.21",
+      "families": [
+        2
+      ],
+      "sanskrit": "कथं वैश्रवणं देवं सर्वभूतनमस्कृतम्। भ्रातरं व्यपदिश्य त्वमशुभं कर्तुमिच्छसि",
+      "adjudication": "non-astral brother speech"
+    },
+    {
+      "collection": "val-rec-4",
+      "ref": "4.16.11",
+      "families": [
+        2
+      ],
+      "sanskrit": "तं तु तारा परिष्वज्य वालिनं प्रियवादिनी। चकार रुदती मन्दं दक्षिणा सा प्रदक्षिणम्",
+      "adjudication": "Tārā person"
+    },
+    {
+      "collection": "val-rec-4",
+      "ref": "4.32.14",
+      "families": [
+        2
+      ],
+      "sanskrit": "निर्मलग्रहनक्षत्रा द्यौः प्रनष्टवलाहका। प्रसन्नाश्च दिशस्सर्वास्सरितश्च सरांसि च",
+      "adjudication": "clear sky and directions, no measured bearing"
+    },
+    {
+      "collection": "val-rec-4",
+      "ref": "4.45.6",
+      "families": [
+        2
+      ],
+      "sanskrit": "ताराङ्गदादिसहितः प्लवङ्गो मारुतात्मजः। अगत्याचरितामाशां दक्षिणां हरियूथपः",
+      "adjudication": "sage geography / Tārā person"
+    },
+    {
+      "collection": "val-rec-4",
+      "ref": "4.52.7",
+      "families": [
+        2
+      ],
+      "sanskrit": "अगस्त्यचरितामाशां दक्षिणां यमरक्षिताम्। सहैभिर्वानरैर्घोरैरङ्गदप्रमुखैर्वयम्",
+      "adjudication": "sage geography"
+    },
+    {
+      "collection": "val-rec-4",
+      "ref": "4.63.15",
+      "families": [
+        2
+      ],
+      "sanskrit": "अथ पवनसमानविक्रमाः प्लवगवराः प्रतिलब्धपौरुषाः। अभिजिदभिमुखा दिशं ययु र्जनकसुतापरिमार्गणोन्मुखाः",
+      "adjudication": "ambiguous Abhijit direction"
+    },
+    {
+      "collection": "val-rec-6",
+      "ref": "6.4.49",
+      "families": [
+        2
+      ],
+      "sanskrit": "ब्रह्मराशिर्विशुद्धश्च शुद्दाश्च परमर्षयः । अर्चिष्मन्तः प्रकाशन्ते ध्रुवं सर्वे प्रदक्षिणम्",
+      "adjudication": "polar wording no measured altitude"
+    },
+    {
+      "collection": "val-rec-6",
+      "ref": "6.42.26",
+      "families": [
+        2
+      ],
+      "sanskrit": "सुषेणःपश्चिमद्वारंगतस्तारापिताहरिः । आवृत्यबलवांस्तस्थौषष्टिकोटिभिरावृतः",
+      "adjudication": "Tārā personal relationship / gate direction"
+    },
+    {
+      "collection": "val-rec-6",
+      "ref": "6.91.81",
+      "families": [
+        2
+      ],
+      "sanskrit": "दुद्रुवुर्भहुधाभीताराक्षसाश्शतशोदिशः । त्यक्त्वाप्रहरणान्सर्वेपट्टसासिपरश्वधान्",
+      "adjudication": "weapons/flight homonym"
+    },
+    {
+      "collection": "val-rec-6",
+      "ref": "6.118.14",
+      "families": [
+        2
+      ],
+      "sanskrit": "निर्जिताजीवलोकस्यतपसाभावितात्मना । अगस्त्येनदुराधर्षामुनिनादक्षिणेवधिक्",
+      "adjudication": "sage simile"
+    },
+    {
+      "collection": "val-rec-7",
+      "ref": "7.31.27",
+      "families": [
+        5
+      ],
+      "sanskrit": "एष रश्मिसहस्रेण जगत्कृत्वैव काञ्चनम् । तीक्ष्णतापकरः सूर्यो नभसो ऽर्धं समाश्रितः",
+      "adjudication": "Sun at half of sky, no altitude"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "1.1",
+      "families": [
+        2
+      ],
+      "sanskrit": "śrīvālmīkiruvāca vāme bhūmisutā purastu hanumān pṛṣṭhe sumitrāsutaḥ śatrughno bharataśca pārśvadalayorvāyvādikoṇeṣu ca sugrīvaśca vibhīṣaṇaśca yuvarāṭ tārāsuto jāmbavān madhye nīlasarojakomalaruciṃ rāmaṃ bhaje śyāmalam",
+      "adjudication": "devotional icon directions / Tārā son"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "3.128",
+      "families": [
+        2
+      ],
+      "sanskrit": "cukṣubhuḥ sāgarāḥ sarve ninedustā diśo daśa | tārā nipeturdharaṇīṃ śiraḥ śeṣo'pyacālayat",
+      "adjudication": "falling stars omen"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "13.115",
+      "families": [
+        2
+      ],
+      "sanskrit": "ityuktvā dakṣiṇāmāśā magastiḥ sa yayau tadā | vepamāno giriḥ prāha punarjanmādya me'bhavat",
+      "adjudication": "sage geography"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "13.194",
+      "families": [
+        2
+      ],
+      "sanskrit": "setau rāmeśvarasyaiva devi devālaye śubhe | diśyāgneyyāmagastī śamīśānyāṃ gaṃdhamādanam",
+      "adjudication": "temple shrine geography"
+    },
+    {
+      "collection": "pr-76-92",
+      "ref": "87.57",
+      "families": [
+        2
+      ],
+      "sanskrit": "smara vṛttaṃ śravaṇasya hetoryajjanmakāya te | jātaṃ śāpādikaṃ pūrvaṃ tadvadatrāpi te bhavet",
+      "adjudication": "Śravaṇa narrative person"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "100.100",
+      "families": [
+        2
+      ],
+      "sanskrit": "mayopadiśatā cetthaṃ janānsugrīvarākṣasau | rakṣitau nihatau bāliśravaṇāvitare hatāḥ",
+      "adjudication": "Bāli/Śravaṇa narrative persons"
+    },
+    {
+      "collection": "pr-132-154",
+      "ref": "153.28",
+      "families": [
+        5
+      ],
+      "sanskrit": "madhyāhne brāhmaṇaṃ pūjya nānāśāstraviśāradam | tasmai deyaṃ pustakaṃ tadvāyuputrasamanvitam",
+      "adjudication": "midday worship of Brahmin"
+    }
+  ],
+  "events": [
+    {
+      "id": "VAL_REC_birth",
+      "title": "Received — Rāma birth",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "birth-star convention",
+          "grade": "conditional"
+        }
+      ],
+      "placements": {
+        "Lagna": "Karkaṭa",
+        "ucca_count": 5
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_coronation",
+      "title": "CE — coronation preparation",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "today",
+          "grade": "direct_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "tomorrow predicted",
+          "grade": "direct_motion"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_coronation",
+      "title": "Received — coronation preparation",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Punarvasu",
+          "relation": "today",
+          "grade": "direct_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "tomorrow predicted",
+          "grade": "direct_motion"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_dasaratha_omen",
+      "title": "CE — Daśaratha omen",
+      "links": [
+        {
+          "source": "Sun",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Mars",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Rahu",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_dasaratha_omen",
+      "title": "Received — Daśaratha omen",
+      "links": [
+        {
+          "source": "Sun",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Mars",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        },
+        {
+          "source": "Rahu",
+          "target": "Unnamed Daśaratha star",
+          "relation": "afflicts",
+          "grade": "omen"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_exile",
+      "title": "CE — exile departure",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_exile",
+      "title": "Received — exile departure",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_march",
+      "title": "CE — march south",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Uttara Phalgunī",
+          "relation": "today (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Hasta",
+          "relation": "tomorrow (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Dhūmaketu",
+          "target": "Mūla",
+          "relation": "touches/afflicts",
+          "grade": "omen"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_march",
+      "title": "Received — march south",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Uttara Phalgunī",
+          "relation": "today (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Moon",
+          "target": "Hasta",
+          "relation": "tomorrow (conditional agent)",
+          "grade": "conditional_motion"
+        },
+        {
+          "source": "Dhūmaketu",
+          "target": "Mūla",
+          "relation": "touches/afflicts",
+          "grade": "omen"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_battle",
+      "title": "CE — Rāma–Rāvaṇa battle",
+      "links": [
+        {
+          "source": "Mercury",
+          "target": "Rohiṇī",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Mars",
+          "target": "Viśākhā",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_battle",
+      "title": "Received snapshot — battle (truncated)",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_return",
+      "title": "CE — return",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_hanuman_sky",
+      "title": "CE — Hanumān sky catalogue",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_hanuman_sky",
+      "title": "Received — Hanumān sky catalogue",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_sita_simile",
+      "title": "CE — Sītā similes",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_sita_simile",
+      "title": "Received — Sītā simile",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "ADH_birth",
+      "title": "Adhyātma — Rāma birth",
+      "links": [],
+      "placements": {
+        "Sun": "Meṣa",
+        "birth_star": "Punarvasu",
+        "Karkaṭa": "lagna suggested",
+        "ucca_count": 5
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_sara_hanuman",
+      "title": "Ānanda Sāra — eclipse narrative",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_pilgrimage",
+      "title": "Ānanda — pilgrimage election",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_royal_day",
+      "title": "Ānanda — royal daily pañcāṅga",
+      "links": [
+        {
+          "source": "Moon",
+          "target": "Puṣya",
+          "relation": "same pañcāṅga; Karka sign explicit",
+          "grade": "direct_placement"
+        }
+      ],
+      "placements": {
+        "Moon": "Karkaṭa",
+        "tithi": "bright Daśamī",
+        "weekday": "Sunday",
+        "yoga": "Aindra",
+        "karaṇa": "Bava",
+        "month": "Caitra",
+        "season": "Vasanta"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_deity_catalogue",
+      "title": "Ānanda — deity catalogue",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_battle_full",
+      "title": "Received — battle (complete root supplement)",
+      "links": [
+        {
+          "source": "Mercury",
+          "target": "Rohiṇī",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        },
+        {
+          "source": "Mars",
+          "target": "Viśākhā",
+          "relation": "encroaches/stands",
+          "grade": "direct_placement"
+        }
+      ],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_bharata_birth",
+      "title": "Received — Bharata birth",
+      "links": [],
+      "placements": {
+        "Lagna": "Mīna",
+        "birth_star": "Puṣya"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_twins_birth",
+      "title": "Received — Lakṣmaṇa and Śatrughna birth",
+      "links": [],
+      "placements": {
+        "Lagna": "Kulīra / Karkaṭa",
+        "birth_star": "Āśleṣā",
+        "Sun": "rising"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_sara_birth",
+      "title": "Ānanda Sāra — Rāma birth",
+      "links": [],
+      "placements": {
+        "Sun": "madhage ravau (uncertain)"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_manohara_9",
+      "title": "Ānanda Manohara 9 — Rāma birth",
+      "links": [],
+      "placements": {
+        "Sun": "Meṣa",
+        "birth_star": "Punarvasu",
+        "Lagna": "Karkaṭa",
+        "ucca_count": 5,
+        "rising pair": "OCR unresolved"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_manohara_12",
+      "title": "Ānanda Manohara 12 / flattened 121 — Rāma birth",
+      "links": [],
+      "placements": {
+        "birth_star": "Punarvasu",
+        "time": "midday",
+        "ucca_count": 5
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_hanuman_birth_A",
+      "title": "Ānanda — Hanumān birth A",
+      "links": [],
+      "placements": {
+        "birth_star": "Maghā",
+        "phase": "bright"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_hanuman_birth_B",
+      "title": "Ānanda — Hanumān birth B",
+      "links": [],
+      "placements": {
+        "phase": "Mahācaitrī full moon"
+      },
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "AN_hanuman_leap",
+      "title": "Ānanda — Hanumān infant leap",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_suvela",
+      "title": "CE — Suvela full Moon",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_suvela",
+      "title": "Received — Suvela full Moon",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_lanka_arrival",
+      "title": "CE — Hanumān arrival at Laṅkā",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_lanka_arrival",
+      "title": "Received — Hanumān arrival at Laṅkā",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_CE_bridge_sequence",
+      "title": "CE — shore and bridge sequence",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    },
+    {
+      "id": "VAL_REC_bridge_sequence",
+      "title": "Received — shore and bridge sequence",
+      "links": [],
+      "placements": {},
+      "exact_ray_matches": 0,
+      "reason": "No numeric common-frame planetary vector and named stellar point coincidence established by these records. Labels/contact/predictions retained."
+    }
+  ],
+  "fixture": {
+    "planet_pair_angle": 85.10953111022293,
+    "matched_star_pair_angle": 85.10953111022293,
+    "wrong_pair_residual": 18.381430126516705,
+    "exact_two_pair_rotation_residual": 5.788696897479999e-15,
+    "three_track_pole_error": 3.6893478067190514e-14,
+    "sun_moon_examples": [
+      {
+        "longitude_difference": 96,
+        "lunar_latitude_fixture": 0,
+        "sky_separation": 96.00000000000001
+      },
+      {
+        "longitude_difference": 96,
+        "lunar_latitude_fixture": 3,
+        "sky_separation": 95.99174708086875
+      },
+      {
+        "longitude_difference": 96,
+        "lunar_latitude_fixture": 10,
+        "sky_separation": 95.90851948365302
+      },
+      {
+        "longitude_difference": 102,
+        "lunar_latitude_fixture": 0,
+        "sky_separation": 102.0
+      },
+      {
+        "longitude_difference": 102,
+        "lunar_latitude_fixture": 3,
+        "sky_separation": 101.98331017678193
+      },
+      {
+        "longitude_difference": 102,
+        "lunar_latitude_fixture": 10,
+        "sky_separation": 101.81504292704834
+      },
+      {
+        "longitude_difference": 108,
+        "lunar_latitude_fixture": 0,
+        "sky_separation": 108.0
+      },
+      {
+        "longitude_difference": 108,
+        "lunar_latitude_fixture": 3,
+        "sky_separation": 107.97448854095117
+      },
+      {
+        "longitude_difference": 108,
+        "lunar_latitude_fixture": 10,
+        "sky_separation": 107.71739842340811
+      }
+    ]
+  }
+}

@@ -1908,5 +1908,128 @@
       "51"
     ],
     "formula": "|φ|+ε≥90°−atan(tan B/sinΔλ)"
+  },
+  {
+    "id": "P115",
+    "category": "observed",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Solar middle and half-sky readings",
+    "claim": "CE 7.31.25 and received local 7.31.27–28 report midday-like Sun at Narmadā; candrāyati predicates the Sun.",
+    "limit": "No observed solar altitude or second lunar ray; alternate received root reads madhyam.",
+    "refs": [
+      "SH01",
+      "SH02",
+      "SH03"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P116",
+    "category": "excluded",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Cardinal direction can describe the observer or shrine",
+    "claim": "CE south shore at sunset; Ānanda Agastya temple direction; Adhyātma Śukra is a teacher.",
+    "limit": "Not a solar azimuth, stellar declination or Venus position.",
+    "refs": [
+      "SH12",
+      "SH13",
+      "SH08",
+      "SH09"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P117",
+    "category": "derived",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Two exact non-collinear ray pairs register frames",
+    "claim": "One ray leaves roll unconstrained. Two exact pairs determine proper rotation if pair dot products agree.",
+    "limit": "No epic pair has two actual common-frame vectors; do not infer exact ray from a nakṣatra label.",
+    "refs": [
+      "G22",
+      "G24",
+      "G49",
+      "G51"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": "u1·u2=s1·s2"
+  },
+  {
+    "id": "P118",
+    "category": "derived",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Three measured directions on one fixed-star diurnal arc determine pole axis",
+    "claim": "Cross product of two independent direction differences is normal to the diurnal plane; time order determines orientation.",
+    "limit": "Existing texts have no such measured track; local geographic frame must stay fixed.",
+    "refs": [
+      "SF10",
+      "SH05"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": "P ∥ (u2−u1)×(u3−u1)"
+  },
+  {
+    "id": "P119",
+    "category": "conditional",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Rising interval depends on declination and site latitude",
+    "claim": "A timed difference of rising events constrains right ascensions only with appropriate horizon geometry and rotation phase.",
+    "limit": "Today/tomorrow election and early watch are not elapsed rising intervals.",
+    "refs": [
+      "G03",
+      "G04",
+      "G40",
+      "SH07"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": "θ_r=α−acos(−tanφ tanδ)"
+  },
+  {
+    "id": "P120",
+    "category": "unresolved",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Graha-star graph does not determine obliquity",
+    "claim": "36 event-local graphs preserve known bodies, labels and associations; zero exact ray correspondences authenticated.",
+    "limit": "Sun and Moon provide relative directions only; equator pole and ecliptic normal both needed.",
+    "refs": [
+      "R03",
+      "D02",
+      "M01",
+      "G44",
+      "G45"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": "ε=acos(P·E)"
+  },
+  {
+    "id": "P121",
+    "category": "derived",
+    "topic": "Stellar horizon inverse and ray matching",
+    "title": "Tithi longitude separation differs from sky angle",
+    "claim": "When solar latitude is zero, cosγ=cosβ_M cosΔλ; different lunar latitudes can share tithi.",
+    "limit": "No physical β_M selected. Sky-angle ray match cannot replace longitude-based tithi.",
+    "refs": [
+      "R03",
+      "D02",
+      "M01"
+    ],
+    "sections": [
+      "52"
+    ],
+    "formula": "cosγ=cosβ_M cosΔλ"
   }
 ]

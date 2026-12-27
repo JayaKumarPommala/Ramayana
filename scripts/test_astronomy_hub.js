@@ -57,3 +57,11 @@ call("research('five-grahas')");assert(content().includes('सोच्च-')&&c
 call("research('ucca-semantics')");assert(content().includes('85')&&content().includes('63,704')&&content().includes('Received dark shared grid'));assert.deepEqual(JSON.parse(D.audits['ucca_semantic_audit_results.json']).cases.map(c=>c.upper_bound),[4,4,5]);console.log('Ucca semantics and conditional five-member bounds passed.');
 
 call("research('co-rising')");assert(content().includes('Guru–Candra co-rising')&&content().includes('63,704')&&content().includes('79.2282'));const co=JSON.parse(D.audits['corising_geometry_results.json']);assert(co.synthetic.rising_derivatives_per_radian.every(x=>x>0)&&co.synthetic.tithi===9&&co.hits.length===15);console.log('Co-rising geometry fixture and source-local audit passed');
+
+call("research('stellar-horizon')");assert(content().includes('63,704')&&content().includes('35 selected')&&content().includes('36 event graphs'));const sh=JSON.parse(D.audits['stellar_horizon_inverse_results.json']);assert(sh.candidate_reviews.length===51&&sh.events.every(e=>e.exact_ray_matches===0)&&sh.fixture.exact_two_pair_rotation_residual<1e-10&&sh.fixture.three_track_pole_error<1e-10);
+console.log('Stellar horizon five clues, exact-ray admission and inverse fixture passed');
+for(const [k,v] of Object.entries({g1l:'0',g1b:'0',s1l:'10',s1b:'0',g2l:'90',g2b:'0',s2l:'100',s2b:'0'}))elem('ray_'+k).value=v;
+call('rayMatchCompute()');assert(elem('rayResult').innerHTML.includes('Pair separations agree')&&elem('rayResult').innerHTML.includes('10.00000000°'));
+elem('ray_s2l').value='110';call('rayMatchCompute()');assert(elem('rayResult').innerHTML.includes('Exact rotation cannot'));
+elem('ray_s2b').value='91';call('rayMatchCompute()');assert(elem('rayResult').textContent.includes('Latitude must'));
+console.log('Ray comparator input, exact pair, mismatch and latitude validation passed');
