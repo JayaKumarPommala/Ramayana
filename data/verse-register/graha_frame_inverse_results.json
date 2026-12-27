@@ -1,0 +1,2398 @@
+{
+  "scope": "Existing Sanskrit source-local records, conditional seven-body sign table, equal sectors, interior orbits and no numerical orbit ratios. All interval endpoints are limiting envelopes, not exact actual positions or full joint solutions.",
+  "cases": [
+    {
+      "id": "adh_bright_mesha",
+      "title": "Adhyātma Rāma",
+      "refs": [
+        "G35",
+        "G36"
+      ],
+      "loose": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        }
+      ],
+      "exclusive": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        }
+      ],
+      "union": {
+        "Sun": [
+          [
+            "0",
+            "30"
+          ]
+        ],
+        "Moon": [
+          [
+            "96",
+            "138"
+          ]
+        ],
+        "Mars": [
+          [
+            "270",
+            "300"
+          ]
+        ],
+        "Mercury": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "270",
+            "360"
+          ]
+        ],
+        "Jupiter": [
+          [
+            "90",
+            "120"
+          ]
+        ],
+        "Venus": [
+          [
+            "330",
+            "360"
+          ]
+        ],
+        "Saturn": [
+          [
+            "180",
+            "210"
+          ]
+        ]
+      },
+      "historical_coordinates": null
+    },
+    {
+      "id": "an_manohara9_bright_mesha",
+      "title": "Ānanda Manohara 9 (bright conditional)",
+      "refs": [
+        "G55"
+      ],
+      "loose": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        }
+      ],
+      "exclusive": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        }
+      ],
+      "union": {
+        "Sun": [
+          [
+            "0",
+            "30"
+          ]
+        ],
+        "Moon": [
+          [
+            "96",
+            "138"
+          ]
+        ],
+        "Mars": [
+          [
+            "270",
+            "300"
+          ]
+        ],
+        "Mercury": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "270",
+            "360"
+          ]
+        ],
+        "Jupiter": [
+          [
+            "90",
+            "120"
+          ]
+        ],
+        "Venus": [
+          [
+            "330",
+            "360"
+          ]
+        ],
+        "Saturn": [
+          [
+            "180",
+            "210"
+          ]
+        ]
+      },
+      "historical_coordinates": null
+    },
+    {
+      "id": "received_bright_free_offset",
+      "title": "Vālmīki received bright, free offset",
+      "refs": [
+        "R03"
+      ],
+      "loose": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "282",
+                "324"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "54"
+              ],
+              [
+                "192",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "exclusive": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "282",
+                "324"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "54"
+              ],
+              [
+                "192",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "union": {
+        "Sun": [
+          [
+            "0",
+            "30"
+          ],
+          [
+            "60",
+            "90"
+          ],
+          [
+            "240",
+            "270"
+          ],
+          [
+            "282",
+            "324"
+          ]
+        ],
+        "Moon": [
+          [
+            "0",
+            "18"
+          ],
+          [
+            "30",
+            "60"
+          ],
+          [
+            "96",
+            "138"
+          ],
+          [
+            "156",
+            "198"
+          ],
+          [
+            "336",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "270",
+            "300"
+          ]
+        ],
+        "Mercury": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "150",
+            "180"
+          ],
+          [
+            "192",
+            "360"
+          ]
+        ],
+        "Jupiter": [
+          [
+            "90",
+            "120"
+          ]
+        ],
+        "Venus": [
+          [
+            "330",
+            "360"
+          ]
+        ],
+        "Saturn": [
+          [
+            "180",
+            "210"
+          ]
+        ]
+      },
+      "historical_coordinates": null
+    },
+    {
+      "id": "received_dark_free_offset",
+      "title": "Vālmīki received dark, free offset",
+      "refs": [
+        "R03"
+      ],
+      "loose": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "276",
+                "318"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "102",
+                "144"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "12",
+                "234"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 1
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "exclusive": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "276",
+                "318"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "102",
+                "144"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "12",
+                "234"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 1
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "union": {
+        "Sun": [
+          [
+            "0",
+            "30"
+          ],
+          [
+            "60",
+            "90"
+          ],
+          [
+            "102",
+            "144"
+          ],
+          [
+            "240",
+            "270"
+          ]
+        ],
+        "Moon": [
+          [
+            "0",
+            "18"
+          ],
+          [
+            "30",
+            "60"
+          ],
+          [
+            "156",
+            "198"
+          ],
+          [
+            "276",
+            "318"
+          ],
+          [
+            "336",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "270",
+            "300"
+          ]
+        ],
+        "Mercury": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "150",
+            "180"
+          ],
+          [
+            "270",
+            "360"
+          ]
+        ],
+        "Jupiter": [
+          [
+            "90",
+            "120"
+          ]
+        ],
+        "Venus": [
+          [
+            "12",
+            "234"
+          ],
+          [
+            "330",
+            "360"
+          ]
+        ],
+        "Saturn": [
+          [
+            "180",
+            "210"
+          ]
+        ]
+      },
+      "historical_coordinates": null
+    },
+    {
+      "id": "manohara12_bright_free_offset",
+      "title": "Ānanda Manohara 12 bright, free offset",
+      "refs": [
+        "G56",
+        "G57"
+      ],
+      "loose": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "282",
+                "324"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "54"
+              ],
+              [
+                "192",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "exclusive": [
+        {
+          "members": [
+            "Sun",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "0",
+                "30"
+              ]
+            ],
+            "Moon": [
+              [
+                "96",
+                "138"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "120"
+              ],
+              [
+                "270",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "282",
+                "324"
+              ]
+            ],
+            "Moon": [
+              [
+                "30",
+                "60"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "0",
+                "54"
+              ],
+              [
+                "192",
+                "360"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 2
+        },
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "domains": {
+            "Sun": [
+              [
+                "60",
+                "90"
+              ],
+              [
+                "240",
+                "270"
+              ]
+            ],
+            "Moon": [
+              [
+                "0",
+                "18"
+              ],
+              [
+                "156",
+                "198"
+              ],
+              [
+                "336",
+                "360"
+              ]
+            ],
+            "Mars": [
+              [
+                "270",
+                "300"
+              ]
+            ],
+            "Mercury": [
+              [
+                "150",
+                "180"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "90",
+                "120"
+              ]
+            ],
+            "Venus": [
+              [
+                "330",
+                "360"
+              ]
+            ],
+            "Saturn": [
+              [
+                "180",
+                "210"
+              ]
+            ]
+          },
+          "cells": 3
+        }
+      ],
+      "union": {
+        "Sun": [
+          [
+            "0",
+            "30"
+          ],
+          [
+            "60",
+            "90"
+          ],
+          [
+            "240",
+            "270"
+          ],
+          [
+            "282",
+            "324"
+          ]
+        ],
+        "Moon": [
+          [
+            "0",
+            "18"
+          ],
+          [
+            "30",
+            "60"
+          ],
+          [
+            "96",
+            "138"
+          ],
+          [
+            "156",
+            "198"
+          ],
+          [
+            "336",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "270",
+            "300"
+          ]
+        ],
+        "Mercury": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "150",
+            "180"
+          ],
+          [
+            "192",
+            "360"
+          ]
+        ],
+        "Jupiter": [
+          [
+            "90",
+            "120"
+          ]
+        ],
+        "Venus": [
+          [
+            "330",
+            "360"
+          ]
+        ],
+        "Saturn": [
+          [
+            "180",
+            "210"
+          ]
+        ]
+      },
+      "historical_coordinates": null
+    },
+    {
+      "id": "received_bright_shared_grid",
+      "title": "Vālmīki received bright, extra Moon-Karka shared grid",
+      "refs": [
+        "R03"
+      ],
+      "loose": [],
+      "exclusive": [],
+      "union": {},
+      "historical_coordinates": null
+    },
+    {
+      "id": "received_dark_shared_grid",
+      "title": "Vālmīki received dark, extra Moon-Karka shared grid",
+      "refs": [
+        "R03"
+      ],
+      "loose": [],
+      "exclusive": [],
+      "union": {},
+      "historical_coordinates": null
+    }
+  ],
+  "invariants": {
+    "adh_bright_mesha": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Sun",
+      "Venus"
+    ],
+    "an_manohara9_bright_mesha": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Sun",
+      "Venus"
+    ],
+    "received_bright_free_offset": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Venus"
+    ],
+    "received_dark_free_offset": [
+      "Jupiter",
+      "Mars",
+      "Saturn"
+    ],
+    "manohara12_bright_free_offset": [
+      "Jupiter",
+      "Mars",
+      "Saturn",
+      "Venus"
+    ],
+    "received_bright_shared_grid": [],
+    "received_dark_shared_grid": []
+  },
+  "received_both_fortnights": [
+    "Jupiter",
+    "Mars",
+    "Saturn"
+  ],
+  "pairs": [
+    {
+      "body": "Moon",
+      "longitude": "96–108° directed",
+      "sky": "90° < γ ≤ 108°"
+    },
+    {
+      "body": "Mercury",
+      "longitude": "shortest <90°",
+      "sky": "γ <90°"
+    },
+    {
+      "body": "Venus",
+      "longitude": "shortest <60°",
+      "sky": "γ <90° (interior premise)"
+    },
+    {
+      "body": "Mars",
+      "longitude": "60° < Δ <120°",
+      "sky": "γ >60°"
+    },
+    {
+      "body": "Jupiter",
+      "longitude": "60° < Δ <120°",
+      "sky": "γ >60°"
+    },
+    {
+      "body": "Saturn",
+      "longitude": "150° < Δ ≤180°",
+      "sky": "γ >90° (nonpolar)"
+    }
+  ],
+  "battle": [
+    {
+      "witness": "Vālmīki CE",
+      "refs": [
+        "G22",
+        "G23",
+        "G24"
+      ],
+      "mercury": [
+        "40",
+        "160/3"
+      ],
+      "mars": [
+        "200",
+        "640/3"
+      ],
+      "sun": [
+        [
+          "0",
+          "430/3"
+        ],
+        [
+          "310",
+          "360"
+        ]
+      ],
+      "sun_mars_spherical_lower": "170/3",
+      "actual_latitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "refs": [
+        "G49",
+        "G50",
+        "G51"
+      ],
+      "mercury": [
+        "40",
+        "160/3"
+      ],
+      "mars": [
+        "200",
+        "640/3"
+      ],
+      "sun": [
+        [
+          "0",
+          "430/3"
+        ],
+        [
+          "310",
+          "360"
+        ]
+      ],
+      "sun_mars_spherical_lower": "170/3",
+      "actual_latitudes": null
+    }
+  ],
+  "frame": [
+    {
+      "witness": "Vālmīki received co-rising (conditional comparator)",
+      "fixtures": [
+        {
+          "epsilon": 1,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 12.003197882032069,
+          "horizon_residual": 5.551115123125783e-17,
+          "rising_derivative": 0.9998607152660992,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 15,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 12.732947210416926,
+          "horizon_residual": 1.1102230246251565e-16,
+          "rising_derivative": 0.9688853685748702,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 30,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 15.111552881872704,
+          "horizon_residual": 0.0,
+          "rising_derivative": 0.8782768945102791,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 60,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 28.93940588793673,
+          "horizon_residual": 2.7755575615628914e-17,
+          "rising_derivative": 0.5604559842591204,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 89,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 86.645374987359,
+          "horizon_residual": -3.469446951953614e-17,
+          "rising_derivative": 0.2928476801855257,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        }
+      ],
+      "identified_epsilon": null,
+      "rank": 0,
+      "limitation": "Synthetic free site/phase; not a recovered historical location, stellar offset, or tilt."
+    },
+    {
+      "witness": "Adhyātma Karka lagna (provisional)",
+      "fixtures": [
+        {
+          "epsilon": 1,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 12.003197882032069,
+          "horizon_residual": 5.551115123125783e-17,
+          "rising_derivative": 0.9998607152660992,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 15,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 12.732947210416926,
+          "horizon_residual": 1.1102230246251565e-16,
+          "rising_derivative": 0.9688853685748702,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 30,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 15.111552881872704,
+          "horizon_residual": 0.0,
+          "rising_derivative": 0.8782768945102791,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 60,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 28.93940588793673,
+          "horizon_residual": 2.7755575615628914e-17,
+          "rising_derivative": 0.5604559842591204,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 89,
+          "site_latitude": 0.0,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 86.645374987359,
+          "horizon_residual": -3.469446951953614e-17,
+          "rising_derivative": 0.2928476801855257,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        }
+      ],
+      "identified_epsilon": null,
+      "rank": 0,
+      "limitation": "Synthetic free site/phase; not a recovered historical location, stellar offset, or tilt."
+    },
+    {
+      "witness": "Ānanda Manohara 9 + 12 internal reconciliation (conditional noon and co-rise)",
+      "fixtures": [
+        {
+          "epsilon": 1,
+          "site_latitude": 85.41106602703128,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 0,
+          "horizon_residual": -8.673617379884035e-19,
+          "rising_derivative": 0.07824624584946131,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 15,
+          "site_latitude": 40.787322514982996,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 0,
+          "horizon_residual": 4.85722573273506e-17,
+          "rising_derivative": 0.7155412320545177,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 30,
+          "site_latitude": 25.587702690957766,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 0,
+          "horizon_residual": 2.7755575615628914e-17,
+          "rising_derivative": 0.7647479639765239,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 60,
+          "site_latitude": 18.13147001137817,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 0,
+          "horizon_residual": -1.1449174941446927e-16,
+          "rising_derivative": 0.4661184717242815,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        },
+        {
+          "epsilon": 89,
+          "site_latitude": 17.001025058912237,
+          "sun_longitude": 5,
+          "lagna_longitude": 107,
+          "moon_longitude": 107,
+          "jupiter_longitude": 107,
+          "solar_hour_angle": 0,
+          "horizon_residual": -2.1752144898669334e-16,
+          "rising_derivative": 0.016387357199706323,
+          "stellar_offset": 20,
+          "stellar_moon": 87
+        }
+      ],
+      "identified_epsilon": null,
+      "rank": 0,
+      "limitation": "Synthetic free site/phase; not a recovered historical location, stellar offset, or tilt."
+    }
+  ],
+  "unconstrained": [
+    "Vālmīki CE main natal",
+    "Ānanda Sāra natal",
+    "Rāhu",
+    "Ketu",
+    "All physical graha latitudes",
+    "All physical obliquities"
+  ],
+  "sources": [
+    {
+      "fact_id": "R03",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.8–10",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya;dasharatha",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये; कर्कटे लग्ने",
+      "interpretation": "month Caitra, Navami, paksha unspecified; Aditi star Punarvasu by Vedic mapping; Karkata, count five; Guru-Moon rising relation",
+      "status": "direct_plus_mapping"
+    },
+    {
+      "fact_id": "R04",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.12–15",
+      "event_id": "bharata_birth",
+      "characters": "bharata;kaikeyi",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "पुष्ये जातस्तु भरतो मीनलग्ने",
+      "interpretation": "Pushya, Mina lagna; tithi and precise interval unknown",
+      "status": "direct"
+    },
+    {
+      "fact_id": "R05",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.14 IITK;1.18.15 other received edition (§18/19)",
+      "event_id": "twins_birth",
+      "characters": "laksmana;satrughna;sumitra",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau",
+      "interpretation": "serpent-star = Ashlesha by Vedic comparison; Cancer and risen Sun; partial dataset omission retained",
+      "status": "mapped_root_parallel"
+    },
+    {
+      "fact_id": "G35",
+      "witness": "ADH",
+      "native_ref": "1.3.14",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "interpretation": "Bright Navamī, Punarvasu, Karkaṭa, five ucca unnamed; no explicit Moon noun.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G36",
+      "witness": "ADH",
+      "native_ref": "1.3.15",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+      "interpretation": "Pūṣan enters Meṣa; named sign, not numeric angle.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "A01",
+      "witness": "AN_SAT",
+      "native_ref": "1.2.4@1:4",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रमासि नवम्यां मधगे रवौ",
+      "interpretation": "Caitra Navami; solar expression uncertain alone, see Manohara midday; no paksha or star directly in Sara",
+      "status": "direct"
+    },
+    {
+      "fact_id": "G55",
+      "witness": "AN_PR",
+      "native_ref": "118.97",
+      "event_id": "AN_manohara_9",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "interpretation": "Meṣa Sun, Karkaṭaka lagna, five ucca; Guru + gaurāṃgyoḥ OCR uncertain, white-rayed body not confirmed.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "G56",
+      "witness": "AN_PR",
+      "native_ref": "121.4",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "interpretation": "Caitra bright Navamī, Punarvasu, five ucca unnamed.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G57",
+      "witness": "AN_PR",
+      "native_ref": "121.5",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale",
+      "interpretation": "Midday appearance, no solar longitude.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "A15",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.162@1:161",
+      "event_id": "hanuman_birth_variant_a",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे",
+      "interpretation": "Caitra bright fortnight, Haridini, Magha; Hari-day ordinal not explicit; raw māti typo retained",
+      "status": "alternate_A"
+    },
+    {
+      "fact_id": "A16",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.163@1:162",
+      "event_id": "hanuman_birth_variant_b",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "महाचैत्रीपूर्णिमायां; कल्पभेदेन",
+      "interpretation": "Caitri great full moon, no star stated; other learned people say this due to Kalpabheda; do not merge A/B",
+      "status": "alternate_B"
+    },
+    {
+      "fact_id": "G44",
+      "witness": "AN_PR",
+      "native_ref": "98.32",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_calendar",
+      "original_sanskrit_key": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "interpretation": "Bright Daśamī, Sunday, Puṣya today, reported by gaṇaka.",
+      "status": "calendar"
+    },
+    {
+      "fact_id": "G45",
+      "witness": "AN_PR",
+      "native_ref": "98.33",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+      "interpretation": "Moon in Karka; same reported pañcāṅga preceding Puṣya, Aindra yoga and Bava karaṇa; dvitīyas te relative reference unresolved.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G22",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.027",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "interpretation": "Budha stands after encroaching on Rohiṇī. Moon beloved epithet not a Moon placement.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G23",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.029",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+      "interpretation": "Sun described in association with Dhūmaketu; no exact angular separation or physical identity.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G24",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.030",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "interpretation": "Aṅgāraka encroaches on Viśākhā in sky, deity Indra-Agni named. No pāda or retrograde stated.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G49",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.30",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "interpretation": "Following previous pāda: Budha encroaches and stands; independent received witness.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G50",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.32",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+      "interpretation": "Sun associated with Dhūmaketu; no physical identity or angle.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G51",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.33",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "interpretation": "Aṅgāraka stands after encroaching on Viśākhā, independently checked received root.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G03",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.004.021",
+      "event_id": "VAL_CE_coronation",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_direct_motion",
+      "original_sanskrit_key": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "interpretation": "Today Moon reaches Punarvasu, before Puṣya; tomorrow Puṣya yoga predicted; two ordered named locations, not a measured angular rate.",
+      "status": "direct_motion"
+    },
+    {
+      "fact_id": "G04",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.21",
+      "event_id": "VAL_REC_coronation",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_direct_motion",
+      "original_sanskrit_key": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "interpretation": "Received parallel: today Punarvasu, tomorrow Puṣya yoga.",
+      "status": "direct_motion"
+    }
+  ],
+  "checks": [
+    "Source references present",
+    "adh_bright_mesha prior subset parity",
+    "adh_bright_mesha exact-five subset monotonicity",
+    "adh_bright_mesha nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn",
+    "an_manohara9_bright_mesha prior subset parity",
+    "an_manohara9_bright_mesha exact-five subset monotonicity",
+    "an_manohara9_bright_mesha nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn",
+    "received_bright_free_offset prior subset parity",
+    "received_bright_free_offset exact-five subset monotonicity",
+    "received_bright_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn",
+    "received_bright_free_offset nonempty graha envelopes Moon,Mars,Jupiter,Venus,Saturn",
+    "received_bright_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn",
+    "received_dark_free_offset prior subset parity",
+    "received_dark_free_offset exact-five subset monotonicity",
+    "received_dark_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn",
+    "received_dark_free_offset nonempty graha envelopes Moon,Mars,Mercury,Jupiter,Saturn",
+    "received_dark_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn",
+    "manohara12_bright_free_offset prior subset parity",
+    "manohara12_bright_free_offset exact-five subset monotonicity",
+    "manohara12_bright_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn",
+    "manohara12_bright_free_offset nonempty graha envelopes Moon,Mars,Jupiter,Venus,Saturn",
+    "manohara12_bright_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn",
+    "received_bright_shared_grid prior subset parity",
+    "received_bright_shared_grid exact-five subset monotonicity",
+    "received_dark_shared_grid prior subset parity",
+    "received_dark_shared_grid exact-five subset monotonicity",
+    "Mercury envelope unique comparator",
+    "Moon envelope unique comparator",
+    "Identical conditional inputs, independently evaluated",
+    "Received common memberships across both fortnight branches",
+    "Manohara 12 common memberships",
+    "Horizon fixture epsilon=1 noon=False",
+    "Horizon fixture epsilon=15 noon=False",
+    "Horizon fixture epsilon=30 noon=False",
+    "Horizon fixture epsilon=60 noon=False",
+    "Horizon fixture epsilon=89 noon=False",
+    "Vālmīki received co-rising (conditional comparator) phase and stellar sector fixtures",
+    "Horizon fixture epsilon=1 noon=False",
+    "Horizon fixture epsilon=15 noon=False",
+    "Horizon fixture epsilon=30 noon=False",
+    "Horizon fixture epsilon=60 noon=False",
+    "Horizon fixture epsilon=89 noon=False",
+    "Adhyātma Karka lagna (provisional) phase and stellar sector fixtures",
+    "Horizon fixture epsilon=1 noon=True",
+    "Horizon fixture epsilon=15 noon=True",
+    "Horizon fixture epsilon=30 noon=True",
+    "Horizon fixture epsilon=60 noon=True",
+    "Horizon fixture epsilon=89 noon=True",
+    "Ānanda Manohara 9 + 12 internal reconciliation (conditional noon and co-rise) phase and stellar sector fixtures",
+    "Baseline 50 natal records and source hashes preserved"
+  ],
+  "baseline_hashes": {
+    "event_facts.tsv": "9d2e5f8cef866493469c0cac9afd7e001733b9bfd585c8b7adbdab76dd22436c",
+    "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd",
+    "p0_p6_inverse_results.json": "b57869447c96e6a23aa35a4615604ccef69976bd9bea66d43a774b279b2bd219",
+    "stellar_horizon_inverse_results.json": "4d69383c595a9da25d7502f4633bb1f383d343c2ab7beaa4d3837b36fd690196"
+  },
+  "birth_rows": 50,
+  "changed": 0,
+  "errors": 0
+}

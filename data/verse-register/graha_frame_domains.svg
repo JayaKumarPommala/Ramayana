@@ -1,0 +1,599 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" role="img" aria-label="Five independent conditional graha domain charts">
+<rect width="760" height="920" rx="12" fill="#f6f3ea"/>
+<text x="20" y="27" font-size="16" font-weight="bold" fill="#264234">Conditional sign-longitude envelopes · not measured placements</text>
+<text x="20" y="47" font-weight="bold" font-size="13" fill="#264234">Adhyātma Rāma</text>
+<text x="20" y="69" font-size="11" fill="#264234">Sun</text><rect x="103" y="58" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 58v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="59" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="88" font-size="11" fill="#264234">Moon</text><rect x="103" y="77" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 77v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="271.0" y="78" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="107" font-size="11" fill="#264234">Mars</text><rect x="103" y="96" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 96v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="575.5" y="97" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="126" font-size="11" fill="#264234">Mercury</text><rect x="103" y="115" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 115v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="116" width="210.0" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="575.5" y="116" width="157.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="145" font-size="11" fill="#264234">Jupiter</text><rect x="103" y="134" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 134v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="260.5" y="135" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="164" font-size="11" fill="#264234">Venus</text><rect x="103" y="153" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 153v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="680.5" y="154" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="183" font-size="11" fill="#264234">Saturn</text><rect x="103" y="172" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 172v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="418.0" y="173" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="103.0" y="202" font-size="10" fill="#264234" text-anchor="middle">0°</text>
+<text x="208.0" y="202" font-size="10" fill="#264234" text-anchor="middle">60°</text>
+<text x="313.0" y="202" font-size="10" fill="#264234" text-anchor="middle">120°</text>
+<text x="418.0" y="202" font-size="10" fill="#264234" text-anchor="middle">180°</text>
+<text x="523.0" y="202" font-size="10" fill="#264234" text-anchor="middle">240°</text>
+<text x="628.0" y="202" font-size="10" fill="#264234" text-anchor="middle">300°</text>
+<text x="733.0" y="202" font-size="10" fill="#264234" text-anchor="middle">360°</text>
+<text x="20" y="220" font-weight="bold" font-size="13" fill="#264234">Ānanda Manohara 9 (bright conditional)</text>
+<text x="20" y="242" font-size="11" fill="#264234">Sun</text><rect x="103" y="231" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 231v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="232" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="261" font-size="11" fill="#264234">Moon</text><rect x="103" y="250" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 250v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="271.0" y="251" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="280" font-size="11" fill="#264234">Mars</text><rect x="103" y="269" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 269v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="575.5" y="270" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="299" font-size="11" fill="#264234">Mercury</text><rect x="103" y="288" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 288v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="289" width="210.0" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="575.5" y="289" width="157.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="318" font-size="11" fill="#264234">Jupiter</text><rect x="103" y="307" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 307v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="260.5" y="308" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="337" font-size="11" fill="#264234">Venus</text><rect x="103" y="326" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 326v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="680.5" y="327" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="356" font-size="11" fill="#264234">Saturn</text><rect x="103" y="345" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 345v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="418.0" y="346" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="103.0" y="375" font-size="10" fill="#264234" text-anchor="middle">0°</text>
+<text x="208.0" y="375" font-size="10" fill="#264234" text-anchor="middle">60°</text>
+<text x="313.0" y="375" font-size="10" fill="#264234" text-anchor="middle">120°</text>
+<text x="418.0" y="375" font-size="10" fill="#264234" text-anchor="middle">180°</text>
+<text x="523.0" y="375" font-size="10" fill="#264234" text-anchor="middle">240°</text>
+<text x="628.0" y="375" font-size="10" fill="#264234" text-anchor="middle">300°</text>
+<text x="733.0" y="375" font-size="10" fill="#264234" text-anchor="middle">360°</text>
+<text x="20" y="393" font-weight="bold" font-size="13" fill="#264234">Vālmīki received bright, free offset</text>
+<text x="20" y="415" font-size="11" fill="#264234">Sun</text><rect x="103" y="404" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 404v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="405" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="208.0" y="405" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="523.0" y="405" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="596.5" y="405" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="434" font-size="11" fill="#264234">Moon</text><rect x="103" y="423" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 423v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="424" width="31.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="155.5" y="424" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="271.0" y="424" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="376.0" y="424" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="691.0" y="424" width="42.0" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="453" font-size="11" fill="#264234">Mars</text><rect x="103" y="442" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 442v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="575.5" y="443" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="472" font-size="11" fill="#264234">Mercury</text><rect x="103" y="461" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 461v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="462" width="210.0" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="365.5" y="462" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="439.0" y="462" width="294.0" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="491" font-size="11" fill="#264234">Jupiter</text><rect x="103" y="480" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 480v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="260.5" y="481" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="510" font-size="11" fill="#264234">Venus</text><rect x="103" y="499" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 499v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="680.5" y="500" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="529" font-size="11" fill="#264234">Saturn</text><rect x="103" y="518" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 518v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="418.0" y="519" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="103.0" y="548" font-size="10" fill="#264234" text-anchor="middle">0°</text>
+<text x="208.0" y="548" font-size="10" fill="#264234" text-anchor="middle">60°</text>
+<text x="313.0" y="548" font-size="10" fill="#264234" text-anchor="middle">120°</text>
+<text x="418.0" y="548" font-size="10" fill="#264234" text-anchor="middle">180°</text>
+<text x="523.0" y="548" font-size="10" fill="#264234" text-anchor="middle">240°</text>
+<text x="628.0" y="548" font-size="10" fill="#264234" text-anchor="middle">300°</text>
+<text x="733.0" y="548" font-size="10" fill="#264234" text-anchor="middle">360°</text>
+<text x="20" y="566" font-weight="bold" font-size="13" fill="#264234">Vālmīki received dark, free offset</text>
+<text x="20" y="588" font-size="11" fill="#264234">Sun</text><rect x="103" y="577" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 577v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="578" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="208.0" y="578" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="281.5" y="578" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="523.0" y="578" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="607" font-size="11" fill="#264234">Moon</text><rect x="103" y="596" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 596v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="597" width="31.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="155.5" y="597" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="376.0" y="597" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="586.0" y="597" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="691.0" y="597" width="42.0" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="626" font-size="11" fill="#264234">Mars</text><rect x="103" y="615" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 615v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="575.5" y="616" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="645" font-size="11" fill="#264234">Mercury</text><rect x="103" y="634" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 634v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="635" width="210.0" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="365.5" y="635" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="575.5" y="635" width="157.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="664" font-size="11" fill="#264234">Jupiter</text><rect x="103" y="653" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 653v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="260.5" y="654" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="683" font-size="11" fill="#264234">Venus</text><rect x="103" y="672" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 672v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="124.0" y="673" width="388.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="680.5" y="673" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="702" font-size="11" fill="#264234">Saturn</text><rect x="103" y="691" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 691v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="418.0" y="692" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="103.0" y="721" font-size="10" fill="#264234" text-anchor="middle">0°</text>
+<text x="208.0" y="721" font-size="10" fill="#264234" text-anchor="middle">60°</text>
+<text x="313.0" y="721" font-size="10" fill="#264234" text-anchor="middle">120°</text>
+<text x="418.0" y="721" font-size="10" fill="#264234" text-anchor="middle">180°</text>
+<text x="523.0" y="721" font-size="10" fill="#264234" text-anchor="middle">240°</text>
+<text x="628.0" y="721" font-size="10" fill="#264234" text-anchor="middle">300°</text>
+<text x="733.0" y="721" font-size="10" fill="#264234" text-anchor="middle">360°</text>
+<text x="20" y="739" font-weight="bold" font-size="13" fill="#264234">Ānanda Manohara 12 bright, free offset</text>
+<text x="20" y="761" font-size="11" fill="#264234">Sun</text><rect x="103" y="750" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 750v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="751" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="208.0" y="751" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="523.0" y="751" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="596.5" y="751" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="780" font-size="11" fill="#264234">Moon</text><rect x="103" y="769" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 769v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="770" width="31.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="155.5" y="770" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="271.0" y="770" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="376.0" y="770" width="73.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="691.0" y="770" width="42.0" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="799" font-size="11" fill="#264234">Mars</text><rect x="103" y="788" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 788v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="575.5" y="789" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="818" font-size="11" fill="#264234">Mercury</text><rect x="103" y="807" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 807v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="103.0" y="808" width="210.0" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="365.5" y="808" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<rect x="439.0" y="808" width="294.0" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="837" font-size="11" fill="#264234">Jupiter</text><rect x="103" y="826" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 826v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="260.5" y="827" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="856" font-size="11" fill="#264234">Venus</text><rect x="103" y="845" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 845v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="680.5" y="846" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="20" y="875" font-size="11" fill="#264234">Saturn</text><rect x="103" y="864" width="630" height="13" rx="2" fill="#e5e4da"/>
+<path d="M103.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M155.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M208.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M260.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M313.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M365.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M418.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M470.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M523.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M575.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M628.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M680.5 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<path d="M733.0 864v13" stroke="#acb0a7" stroke-width=".5"/>
+<rect x="418.0" y="865" width="52.5" height="11" fill="#b67b39" opacity=".85"/>
+<text x="103.0" y="894" font-size="10" fill="#264234" text-anchor="middle">0°</text>
+<text x="208.0" y="894" font-size="10" fill="#264234" text-anchor="middle">60°</text>
+<text x="313.0" y="894" font-size="10" fill="#264234" text-anchor="middle">120°</text>
+<text x="418.0" y="894" font-size="10" fill="#264234" text-anchor="middle">180°</text>
+<text x="523.0" y="894" font-size="10" fill="#264234" text-anchor="middle">240°</text>
+<text x="628.0" y="894" font-size="10" fill="#264234" text-anchor="middle">300°</text>
+<text x="733.0" y="894" font-size="10" fill="#264234" text-anchor="middle">360°</text>
+</svg>

@@ -555,3 +555,15 @@ All 50 natal records unchanged. §53 and diagram are conditional battle constrai
 | Ānanda Manohara 12 | Three comparative sets under bright/free-offset hypothesis | None |
 
 Royal pañcāṅga belongs to a separate later event. No numerical stellar frame, physical obliquity, birth year or asserted five identities. All 50 rows and baseline input hashes preserved. §54.
+
+## v1.45 — Graha domains and horizon–obliquity inverse
+| Independent chart | Conditional domain delta | Actual natal delta |
+|---|---|---|
+| Vālmīki CE | No natal comparator; separate battle Mercury/Rohiṇī Mars/Viśākhā | None |
+| Vālmīki received | All free-offset bright/dark exact-five sets contain Mars Makara, Jupiter Karka, Saturn Tulā; bright Venus Mīna invariant | None |
+| Adhyātma | Mercury 270° through 0° to 120°; Moon 96–138°; unique comparison sign domains | None |
+| Ānanda Sāra | No five-graha evidence directly supplied, no transfer | None |
+| Ānanda Manohara 9 | Same conditional sign-coordinate envelope as Adhyātma, independently derived; bright premise conditional | None |
+| Ānanda Manohara 12 | Mars/Jupiter/Venus/Saturn invariant in bright free-offset comparison | None |
+
+All 50 natal rows preserved; no Rāhu/Ketu, actual longitude, latitude, historical site or tilt recovered. Conditional Manohara 9+12 noon/lagna relation constrains φ and ε jointly, not separately. See §55 for all branches, interval image, source-local horizon fixtures and logs.

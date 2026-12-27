@@ -2243,5 +2243,109 @@
       "54"
     ],
     "formula": "Δ rows = 0"
+  },
+  {
+    "id": "P134",
+    "category": "conditional",
+    "topic": "Graha domains and obliquity",
+    "title": "Received invariant graha trio",
+    "claim": "Every surviving bright/dark free-offset exact-five comparator contains Mars, Jupiter and Saturn.",
+    "limit": "Conventional sign dignity and interior orbit assumptions; not native identity.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "intersection over feasible subsets"
+  },
+  {
+    "id": "P135",
+    "category": "conditional",
+    "topic": "Graha domains and obliquity",
+    "title": "Bright branch fourth invariant",
+    "claim": "All received bright and Manohara 12 bright comparator subsets contain Venus as well as Mars, Jupiter and Saturn.",
+    "limit": "Independent passages, no source-local exact sign attestation.",
+    "refs": [
+      "R03",
+      "G56",
+      "G57"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "intersection of bright subsets"
+  },
+  {
+    "id": "P136",
+    "category": "conditional",
+    "topic": "Graha domains and obliquity",
+    "title": "Mercury conditional longitude envelope",
+    "claim": "Explicit Meṣa Sun and interior Mercury limit Mercury to 270° through zero to 120°; Moon 96–138°.",
+    "limit": "Diagnostic sign grid, no physical zero or actual position.",
+    "refs": [
+      "G35",
+      "G36",
+      "G55"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "|Δλ_Mercury|<90°"
+  },
+  {
+    "id": "P137",
+    "category": "conditional",
+    "topic": "Graha domains and obliquity",
+    "title": "Spherical natal bounds",
+    "claim": "Mars/Jupiter >60°, Saturn >90°, Moon >90° and ≤108° under unique-five sign comparison.",
+    "limit": "Solar latitude zero, nonpolar planets where strict obtuse bound; no actual latitudes.",
+    "refs": [
+      "G35",
+      "G36",
+      "G55"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "cos γ=cos β cos Δλ"
+  },
+  {
+    "id": "P138",
+    "category": "unresolved",
+    "topic": "Graha domains and obliquity",
+    "title": "Noon and rising latitude–tilt tradeoff",
+    "claim": "Arbitrary acute tilt can preserve synthetic internal Manohara 9+12 noon/rising subset by solving site latitude.",
+    "limit": "Conditional reconciliation, not a physical birthplace or full historical solution.",
+    "refs": [
+      "G55",
+      "G56",
+      "G57"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "tan φ=−cot δ_L cos(α_S−α_L)"
+  },
+  {
+    "id": "P139",
+    "category": "derived",
+    "topic": "Graha domains and obliquity",
+    "title": "Independent exact-five domain audit",
+    "claim": "50 natal rows unchanged; branch-specific conditional longitude domains retained.",
+    "limit": "No authenticated exact graha or obliquity added.",
+    "refs": [
+      "R03",
+      "G35",
+      "G36",
+      "A01",
+      "G55",
+      "G56",
+      "G57"
+    ],
+    "sections": [
+      "55"
+    ],
+    "formula": "Δ actual chart fields = 0"
   }
 ]

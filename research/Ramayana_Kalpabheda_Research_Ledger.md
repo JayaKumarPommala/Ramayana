@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.44 • 27 December 2026  
+**Version:** 1.45 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3363,3 +3363,56 @@ Three measured same-frame star directions at distinct points on a diurnal arc wo
 ### 54.5 Audit artifacts and chart disposition
 
 Exact rational engine p0_p6_inverse.py, p0_p6_inverse_results.json, machine-readable p0_p6_inverse.log.jsonl (stage/level/event/detail), and status diagram p0_p6_status.svg. Separate injected-error fixture verifies exception logging and nonzero process exit; production log excludes the intentional error. All 21 assertions passed, 49 spherical fixtures, 147 membership case tests, 32 royal subsets and five tilt fixtures. 559 existing evidence records and all 50 independent natal rows preserved; no corpus re-scan. P127–P133 index the seven gates. The atlas includes the full results, source excerpts, chart dispositions, downloadable execution log and bounded browser session runtime logger. Unknown native astronomical system, physical pole, solar reference, obliquity, actual graha coordinates and five identities remain unresolved. Audit complete, historical inverse not identifiable from these data.
+
+## 55. Remaining graha domains and horizon–obliquity inversion — v1.45
+
+Reuse the original Sanskrit root register; no new repetitive corpus search, commentary, birth year, changed constants, modern ephemeris, or actual stellar calibration. Inputs R03/R04/R05, G35–36, A01, G55–57, A15–16, G44–45, G22–24, G49–51 and G03–04 retain source passages and independent event provenance. The following is a stronger diagnostic model than §54: seven classical grahas, the existing conventional **sign** dignity comparator, exactly five members (not merely at least five), equal sectors where explicitly tested, and Mercury/Venus interior-orbit hypotheses (no numerical distance ratios). The source's actual interpretation of ucca remains unknown; these are not authentic natal placements.
+
+### 55.1 Exact-five projection: intervals rather than a single chart
+
+Enumerate 21 possible five-member subsets per prior seven scenarios. For Sun x and phase y, a candidate's Sun/Moon allowed arcs are intersected exactly as rational half-planes in (x,y), Moon=x+y modulo 360. For each interior planet with allowed sign band B, Sun must lie in the periodic union B±90°. For nonmembers, subtract their own-ucca sign from their allowed domain. Project each surviving polygon independently onto x, x+y, and interior-planet angular domains; retain branch-specific marginals and union. Outer grahas have no orbital rate/epoch synchronization. Positive-area solutions only; domain endpoints below are limiting envelopes (not universal inclusion assertions). Joint correlations remain in the membership branches, so arbitrary combinations of per-graha marginal intervals need not fit. Independent source coordinates are never overwritten.
+
+| Natal scenario | Exact-five surviving sets | Members common to every set |
+|---|---:|---|
+| Vālmīki received bright, free offset | 3 | Mars, Jupiter, Venus, Saturn |
+| Vālmīki received dark, free offset | 3 | Mars, Jupiter, Saturn |
+| Adhyātma bright Meṣa | 1 | Sun, Mars, Jupiter, Venus, Saturn |
+| Ānanda Manohara 9 bright Meṣa (bright conditional) | 1 | Sun, Mars, Jupiter, Venus, Saturn |
+| Ānanda Manohara 12 bright, free offset | 3 | Mars, Jupiter, Venus, Saturn |
+| Vālmīki received bright/dark with additional shared-zero Moon Karka/Punarvasu premise | 0 each | Rejected comparison |
+
+Thus **Mars Makara [270,300], Jupiter Karka [90,120], Saturn Tulā [180,210]** remain common to every surviving received-text alternative under this explicit comparator, even without selecting a pakṣa; Venus Mīna belongs to every bright branch only. Adhyātma and Manohara 9 have the same input structure, evaluated independently, with new conditional Mercury envelope 270° through 0° to 120° (limiting open outer endpoints), Moon [96°,138°), and remaining domains Sun [0,30), Mars [270,300), Jupiter [90,120), Venus [330,360), Saturn [180,210). These sign-coordinate ranges are not physically registered stellar coordinates. Rāhu and Ketu remain unknown. Vālmīki CE natal main and Ānanda Sāra have insufficient fields for this five-member comparator, and remain separate.
+
+| Received bright / Manohara 12 bright case membership | Sun limiting arcs | Moon limiting arcs |
+|---|---|---|
+| Sun, Mars, Jupiter, Venus, Saturn | 0–30 | 96–138 |
+| Moon, Mars, Jupiter, Venus, Saturn | 282–324 | 30–60 |
+| Mars, Mercury, Jupiter, Venus, Saturn | 60–90 or 240–270 | 0–18, 156–198, 336–360 |
+
+Received dark cases: first set Sun 0–30, Moon 276–318; Moon/Mars/Mercury/Jupiter/Saturn set Sun 102–144, Moon 30–60; third set Sun 60–90 or 240–270, Moon 0–18 or 156–198 or 336–360. All exact branch domains (including Mercury/Venus and nonmembers) in graha_frame_inverse_results.json and plotted in graha_frame_domains.svg. Free offset and no Moon-Karka restriction in these branches; no assumption of exact guru–Candra longitude equality. The new domains are conditional marginals, not a physically realized full chart.
+
+### 55.2 Relative angular bounds — independent natal and battle geometries
+
+For Adhyātma and conditionally Manohara 9 unique comparator, if Sun has zero ecliptic latitude, cos γ=cos β cos Δλ. Nonpolar Moon phase 96–108° yields 90°<γ≤108°; inner Mercury γ<90°; Venus longitude separation <60° and γ<90° by interior premise; Mars and Jupiter shortest longitude separation strictly between 60 and 120° implies γ>60°; Saturn shortest longitude separation >150° but only γ>90° guaranteed without a latitude constraint. No planetary latitude numerical value or sign supplied. 180 synthetic spherical checks. Exact angle bounds must not be confused with longitude bounds.
+
+Vālmīki CE battle G22–24 and received battle G49–51 independently constrain Mercury into Rohiṇī [40,160/3), Mars into Viśākhā [200,640/3), Sun in wrapped limiting range 310°–143°20′ on the diagnostic stellar sector grid; conditional Sun–Mars spherical angle >56°40′. These remain later distinct events; no natal back-propagation without authenticated rates or interval. The quoted associations do not provide exact star–planet point directions. Adhyātma and Ānanda do not inherit this battle evidence. Royal G44–45 Puṣya/Karka remains a separate inconsistent conventional calendar comparison. No physical obliquity from any of these relative angular relations.
+
+### 55.3 Stronger horizon counterexample: noon plus co-rising still does not identify tilt
+
+For oriented equator/ecliptic obliquity ε, ecliptic ray (cos λ,sin λ,0) rotated about x gives (cos λ,cos ε sin λ,sin ε sin λ); right ascension α=atan2(cos ε sin λ,cos λ), declination δ=asin(sin ε sin λ). At apparent solar noon θ=α_S. Rising lagna λ_L obeys 0=sin φ sin δ_L+cos φ cos δ_L cos(α_S−α_L), or **tan φ=−cot δ_L cos(α_S−α_L)** when δ_L≠0. Require positive altitude derivative and rising hour-angle branch. Longitude-only observations do not independently determine φ. Without noon, θ is also free.
+
+Synthetic witness test (not a candidate historical birth): choose arbitrary Sun 5°, Moon/Guru/lagna 107°, relative stellar offset 20° giving stellar Moon 87° within Punarvasu, bright Navamī separation 102°. In Vālmīki received co-rising comparison and Adhyātma provisional lagna test without noon, choose φ=0 and θ=α_L−90°; positive rising derivative for every tested ε. For **only the hypothetical internal reconciliation** of Manohara 9 lagna/Meṣa, unresolved rising pair treated as Moon/Guru, and Manohara 12 midday at true local noon, use the formula above.
+
+| Test-only ε | Site latitude solving conditional noon and rising |
+|---:|---:|
+| 1° | 85.4111° |
+| 15° | 40.7873° |
+| 30° | 25.5877° |
+| 60° | 18.1315° |
+| 89° | 17.0010° |
+
+For this fixture each 0<ε<90 gives δ_L>0, H=α_S−α_L in (−180°,0), and a finite φ from the formula; the continuous family is a geometric non-identifiability certificate for this subset. Test-only positions and site latitudes are not Ayodhyā, native constants, assumed historical stellar offsets or adopted obliquities. This construction does not model all narrative clues, planetary dynamics, calendar rules or physically distinct angular proximity constraints. No historical horizon latitude or signed altitude supplied. A true numeric site latitude paired with independent solar noon and rising direction, or numerical same-frame celestial-pole/solar directions, would improve the inverse. Source-specific meter/qualitative horizon descriptions are not such measurements. Vālmīki CE main natal and Ānanda Sāra lack the relevant joint constraints; Manohara 12 alone has midday without lagna.
+
+### 55.4 Publication and integrity
+
+50 assertions including 15 horizon fixtures, prior subset parity, exact-five monotonicity and positive-domain checks; 180 spherical fixtures. 147 combinations in each comparison mode (at-least-five and exactly-five, 294 total), two expected rejected scenarios. Stable original input hashes, 50 independent natal rows unchanged. Machine-readable execution logs, exact projected interval charts, and no actual positions/obliquity promoted. Patterns P134–P139 and dedicated Astronomical research → Graha domains & obliquity. No new Sanskrit source facts asserted, no new birth year or changed constant. Existing verse/character register maintained; only diagnostic data added. Unresolved physical coordinates, native planetary model and tilt remain honest unknowns.

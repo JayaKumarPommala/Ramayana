@@ -1,0 +1,63 @@
+{"level": "INFO", "stage": "RUN", "event": "START", "detail": {"inputs": {"event_facts.tsv": "9d2e5f8cef866493469c0cac9afd7e001733b9bfd585c8b7adbdab76dd22436c", "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd", "p0_p6_inverse_results.json": "b57869447c96e6a23aa35a4615604ccef69976bd9bea66d43a774b279b2bd219", "stellar_horizon_inverse_results.json": "4d69383c595a9da25d7502f4633bb1f383d343c2ab7beaa4d3837b36fd690196"}}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Source references present"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "adh_bright_mesha prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "adh_bright_mesha exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "adh_bright_mesha nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "GRAHA", "event": "PROJECTED", "detail": {"case": "adh_bright_mesha", "at_least_five": 1, "exact_five": 1}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "an_manohara9_bright_mesha prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "an_manohara9_bright_mesha exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "an_manohara9_bright_mesha nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "GRAHA", "event": "PROJECTED", "detail": {"case": "an_manohara9_bright_mesha", "at_least_five": 1, "exact_five": 1}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_free_offset prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_free_offset exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_free_offset nonempty graha envelopes Moon,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "GRAHA", "event": "PROJECTED", "detail": {"case": "received_bright_free_offset", "at_least_five": 3, "exact_five": 3}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_free_offset prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_free_offset exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_free_offset nonempty graha envelopes Moon,Mars,Mercury,Jupiter,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "GRAHA", "event": "PROJECTED", "detail": {"case": "received_dark_free_offset", "at_least_five": 3, "exact_five": 3}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "manohara12_bright_free_offset prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "manohara12_bright_free_offset exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "manohara12_bright_free_offset nonempty graha envelopes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "manohara12_bright_free_offset nonempty graha envelopes Moon,Mars,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "manohara12_bright_free_offset nonempty graha envelopes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"level": "INFO", "stage": "GRAHA", "event": "PROJECTED", "detail": {"case": "manohara12_bright_free_offset", "at_least_five": 3, "exact_five": 3}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_shared_grid prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_bright_shared_grid exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "GRAHA", "event": "EXPECTED_REJECTION", "detail": {"case": "received_bright_shared_grid", "at_least_five": 0, "exact_five": 0}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_shared_grid prior subset parity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "received_dark_shared_grid exact-five subset monotonicity"}}
+{"level": "INFO", "stage": "GRAHA", "event": "EXPECTED_REJECTION", "detail": {"case": "received_dark_shared_grid", "at_least_five": 0, "exact_five": 0}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Mercury envelope unique comparator"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Moon envelope unique comparator"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Identical conditional inputs, independently evaluated"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Received common memberships across both fortnight branches"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Manohara 12 common memberships"}}
+{"level": "INFO", "stage": "GEOMETRY", "event": "PASS", "detail": {"fixtures": 180}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=1 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=15 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=30 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=60 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=89 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Vālmīki received co-rising (conditional comparator) phase and stellar sector fixtures"}}
+{"level": "INFO", "stage": "FRAME", "event": "UNDERDETERMINED", "detail": {"witness": "Vālmīki received co-rising (conditional comparator)", "fixtures": 5}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=1 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=15 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=30 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=60 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=89 noon=False"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Adhyātma Karka lagna (provisional) phase and stellar sector fixtures"}}
+{"level": "INFO", "stage": "FRAME", "event": "UNDERDETERMINED", "detail": {"witness": "Adhyātma Karka lagna (provisional)", "fixtures": 5}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=1 noon=True"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=15 noon=True"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=30 noon=True"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=60 noon=True"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Horizon fixture epsilon=89 noon=True"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Ānanda Manohara 9 + 12 internal reconciliation (conditional noon and co-rise) phase and stellar sector fixtures"}}
+{"level": "INFO", "stage": "FRAME", "event": "UNDERDETERMINED", "detail": {"witness": "Ānanda Manohara 9 + 12 internal reconciliation (conditional noon and co-rise)", "fixtures": 5}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Baseline 50 natal records and source hashes preserved"}}
+{"level": "INFO", "stage": "RUN", "event": "COMPLETE", "detail": {"checks": 50, "errors": 0, "expected_rejections": 2}}
