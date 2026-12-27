@@ -3094,5 +3094,99 @@
       "61"
     ],
     "formula": ""
+  },
+  {
+    "id": "P181",
+    "category": "conditional",
+    "topic": "Natal backtrack",
+    "title": "Shared birth-wedding-coronation calendar",
+    "claim": "24 completed scenario all 12 months; 25 completed excludes Śrāvaṇa and Pauṣa.",
+    "limit": "Age and nominal residence assumptions; no month selected.",
+    "refs": [
+      "R03",
+      "ME10",
+      "ME12",
+      "ME14",
+      "ME15",
+      "ME16"
+    ],
+    "sections": [
+      "62"
+    ],
+    "formula": "F_c=F_b+360rk_b; F_w=F_c−360rk_w"
+  },
+  {
+    "id": "P182",
+    "category": "conditional",
+    "topic": "Natal backtrack",
+    "title": "Received sibling phase tightening",
+    "claim": "Bharata bright 9–10, twins bright 10–11 under common Caitra full Moon and consecutive passage.",
+    "limit": "No authenticated tithi or delivery times.",
+    "refs": [
+      "R03",
+      "R04",
+      "R05"
+    ],
+    "sections": [
+      "62"
+    ],
+    "formula": "E=180+(M−F)/r"
+  },
+  {
+    "id": "P183",
+    "category": "conditional",
+    "topic": "Natal backtrack",
+    "title": "Correlated exact-sunrise dignity gate",
+    "claim": "Birth Sun sign 77.4547–90° (298), 88.2009–90° (310), only Mercury/Mars/Guru/Venus/Saturn comparator set.",
+    "limit": "Exact sunrise, fixed reference and dignity extra premises, not actual grahas.",
+    "refs": [
+      "R03",
+      "ME14",
+      "ME15",
+      "ME16",
+      "ME17"
+    ],
+    "sections": [
+      "62"
+    ],
+    "formula": "S=(1−1/r)M+F/r−180"
+  },
+  {
+    "id": "P184",
+    "category": "conditional",
+    "topic": "Natal backtrack",
+    "title": "Birth-to-battle planetary endpoint displacement",
+    "claim": "Conditional Mercury and Mars endpoint longitude differences in §62; not motion or period.",
+    "limit": "No winding, retrograde, velocity or actual birth coordinate inferred.",
+    "refs": [
+      "R03",
+      "G49",
+      "G50",
+      "G51"
+    ],
+    "sections": [
+      "62"
+    ],
+    "formula": "Δλ=λ_battle−λ_birth mod 360"
+  },
+  {
+    "id": "P185",
+    "category": "unresolved",
+    "topic": "Natal backtrack",
+    "title": "Independent backtrack admission",
+    "claim": "CE birth anchor absent; Adhyātma lacks dated planet bridge; Ānanda own earlier lunar clock only.",
+    "limit": "Do not propagate received observations.",
+    "refs": [
+      "G22",
+      "G24",
+      "G35",
+      "G36",
+      "CI20",
+      "CI28"
+    ],
+    "sections": [
+      "62"
+    ],
+    "formula": ""
   }
 ]

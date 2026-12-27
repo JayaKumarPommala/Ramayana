@@ -635,3 +635,12 @@ Full conditional longitude/tithi and offset ranges in §60; all 50 actual natal 
 | Adhyātma | No own named wedding star; inverse unavailable | None |
 | Ānanda | No own named wedding star; inverse unavailable | None |
 See §61 for all phase families, exact interval chart and assumptions. No physical stellar zero, obliquity or node established; no birth year or constant changes.
+
+### v1.52 — joint birth backtrack and conditional planetary envelopes
+| Witness | New result | Authenticated change |
+|---|---|---|
+| Vālmīki CE | No natal anchor in constituted text | None |
+| Vālmīki received | Shared calendar 298/310; 25-completed branch excludes Śrāvaṇa/Pauṣa; sibling bright tithi bounds Navamī–Daśamī and Daśamī–Ekādaśī | None |
+| Adhyātma | No timed later graha/star bridge | None |
+| Ānanda | Sāra §59 conditional lunar branch; Manohara separate | None |
+Exact-sunrise + dignity comparator yields §62 separate 298/310 stellar graha envelopes; no physically observed ray, rate, node axis, obliquity or actual natal positions.

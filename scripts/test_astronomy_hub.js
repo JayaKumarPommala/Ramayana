@@ -115,3 +115,10 @@ assert.equal(wm.rows.length,24);assert(wm.rows.every(r=>r.tests.some(t=>t.branch
 assert(wm.margasirsa_pancami.every(r=>!r.compatible));assert(content().includes('<svg')&&elem('wmRows').innerHTML.includes('Margasirsa'));
 elem('wmW').value='VAL_REC';elem('wmW').onchange();assert(elem('wmRows').innerHTML.includes('153'));
 assert(JSON.parse(D.audits['wedding_month_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Wedding-month phase matrix, witness selector, rejection and chart passed');
+call("research('natal-backtrack')");
+const nb=JSON.parse(D.audits['natal_backtrack_results.json']);
+assert.equal(nb.rows.length,24);assert.deepEqual(nb.rows.filter(r=>!r.branches.length).map(r=>r.month),['Sravana','Pausa']);
+assert.deepEqual(nb.brothers[1].tithis,[9,10]);assert.deepEqual(nb.brothers[2].tithis,[10,11]);
+assert(elem('nbPlot').innerHTML.includes('80.9254')&&elem('nbPlot').innerHTML.includes('<svg'));
+elem('nbK').value='310';elem('nbK').onchange();assert(elem('nbPlot').innerHTML.includes('91.6716'));
+assert(JSON.parse(D.audits['natal_backtrack.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Natal backtrack joint calendars, sibling ranges and graha selector passed');

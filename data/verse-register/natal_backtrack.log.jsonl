@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "REUSED", "detail": "26 reviewed source contexts; no invented observations"}
+{"stage": "inverse", "level": "INFO", "event": "PASS", "detail": "24 joint age/month scenarios; 1440 common schedules each; rational lunar/solar projection"}
+{"stage": "graha", "level": "INFO", "event": "EXPECTED_UNRESOLVED", "detail": "Endpoint displacement modulo only, unknown planetary rate and winding; no natal solution"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "No changed natal fields or constants"}

@@ -1,0 +1,3578 @@
+{
+  "version": "1.52",
+  "ratio": "67/62",
+  "moon_rate": "804/61",
+  "birth_base_full": [
+    "520/3",
+    "17122/93"
+  ],
+  "rows": [
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Caitra",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 149,
+          "schedules": 576,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-220/67",
+              "1544/201"
+            ],
+            "phase": [
+              "28136/201",
+              "32620/201"
+            ],
+            "tithis": [
+              12,
+              13,
+              14
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 149,
+          "schedules": 576,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "5680/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-700/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "13960/93",
+              "160"
+            ],
+            "sun_signed": [
+              "-2780/93",
+              "-20"
+            ],
+            "phase": [
+              "180",
+              "38020/201"
+            ],
+            "tithis": [
+              16
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1660/201"
+            ],
+            "phase": [
+              "17300/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Vaisakha",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 161,
+          "schedules": 408,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "5660/31",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2846/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-130/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "19580/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "3220/201",
+              "3704/201"
+            ],
+            "phase": [
+              "25976/201",
+              "9580/67"
+            ],
+            "tithis": [
+              11,
+              12
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "20/3",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "19900/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Jyestha",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 160,
+          "schedules": 384,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16760/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8318/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-610/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20020/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "8180/201",
+              "9104/201"
+            ],
+            "phase": [
+              "20576/201",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "300/67",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "6780/67"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Asadha",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 158,
+          "schedules": 468,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5440/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-2140/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "5900/67",
+              "6100/67"
+            ],
+            "phase": [
+              "11380/201",
+              "14260/201"
+            ],
+            "tithis": [
+              5,
+              6
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "220/201"
+            ],
+            "phase": [
+              "18740/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 159,
+          "schedules": 360,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16540/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8098/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-830/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "6820/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "4380/67",
+              "14504/201"
+            ],
+            "phase": [
+              "15176/201",
+              "18820/201"
+            ],
+            "tithis": [
+              7,
+              8
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "460/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "20780/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Sravana",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 158,
+          "schedules": 336,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "5440/31",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2626/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-350/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20900/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "18100/201",
+              "19904/201"
+            ],
+            "phase": [
+              "9776/201",
+              "4620/67"
+            ],
+            "tithis": [
+              5,
+              6
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "20/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21220/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Bhadrapada",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 156,
+          "schedules": 492,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17120/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-180/67"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "9500/67",
+              "30700/201"
+            ],
+            "phase": [
+              "0",
+              "3460/201"
+            ],
+            "tithis": [
+              1,
+              2
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1820/201"
+            ],
+            "phase": [
+              "17140/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 156,
+          "schedules": 492,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": -1,
+          "birth_full": [
+            "520/3",
+            "17120/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-180/67"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-12820/67",
+              "-36260/201"
+            ],
+            "phase": [
+              "21980/67",
+              "70420/201"
+            ],
+            "tithis": [
+              28,
+              29,
+              30
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1820/201"
+            ],
+            "phase": [
+              "17140/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 156,
+          "schedules": 492,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16610/93",
+            "17120/93"
+          ],
+          "birth": {
+            "moon": [
+              "8168/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-760/93",
+              "-180/67"
+            ],
+            "phase": [
+              "96",
+              "20320/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "14150/93"
+            ],
+            "sun_signed": [
+              "-640/3",
+              "-19330/93"
+            ],
+            "phase": [
+              "23780/67",
+              "360"
+            ],
+            "tithis": [
+              30
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "200/67",
+              "1820/201"
+            ],
+            "phase": [
+              "17140/201",
+              "6880/67"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Asvina",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 155,
+          "schedules": 504,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "16900/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-980/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-11020/67",
+              "-31300/201"
+            ],
+            "phase": [
+              "60980/201",
+              "65020/201"
+            ],
+            "tithis": [
+              26,
+              27
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "460/67"
+            ],
+            "phase": [
+              "5860/67",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 155,
+          "schedules": 504,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "16900/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-980/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-12820/67",
+              "-36700/201"
+            ],
+            "phase": [
+              "66380/201",
+              "70420/201"
+            ],
+            "tithis": [
+              28,
+              29,
+              30
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "460/67"
+            ],
+            "phase": [
+              "5860/67",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Karttika",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 154,
+          "schedules": 516,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5560/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-1420/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-9220/67",
+              "-8780/67"
+            ],
+            "phase": [
+              "56020/201",
+              "59620/201"
+            ],
+            "tithis": [
+              24,
+              25
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "940/201"
+            ],
+            "phase": [
+              "18020/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 154,
+          "schedules": 516,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "5560/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-1420/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-11020/67",
+              "-10580/67"
+            ],
+            "phase": [
+              "61420/201",
+              "65020/201"
+            ],
+            "tithis": [
+              26,
+              27
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "940/201"
+            ],
+            "phase": [
+              "18020/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Margasirsa",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 153,
+          "schedules": 528,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "16460/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-620/67"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-7420/67",
+              "-21380/201"
+            ],
+            "phase": [
+              "17020/67",
+              "54220/201"
+            ],
+            "tithis": [
+              22,
+              23
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "500/201"
+            ],
+            "phase": [
+              "18460/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 153,
+          "schedules": 528,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "16460/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-620/67"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-9220/67",
+              "-26780/201"
+            ],
+            "phase": [
+              "18820/67",
+              "59620/201"
+            ],
+            "tithis": [
+              24,
+              25
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "500/201"
+            ],
+            "phase": [
+              "18460/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Pausa",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 152,
+          "schedules": 540,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16240/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7798/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1130/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7020/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-5540/67",
+              "-14656/201"
+            ],
+            "phase": [
+              "44336/201",
+              "48580/201"
+            ],
+            "tithis": [
+              19,
+              20,
+              21
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-140/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21380/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 152,
+          "schedules": 540,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "16240/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7798/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1130/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7020/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-7340/67",
+              "-20056/201"
+            ],
+            "phase": [
+              "49736/201",
+              "53980/201"
+            ],
+            "tithis": [
+              21,
+              22,
+              23
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-140/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21380/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Magha",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 151,
+          "schedules": 552,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-3820/67",
+              "-9256/201"
+            ],
+            "phase": [
+              "38936/201",
+              "43420/201"
+            ],
+            "tithis": [
+              17,
+              18,
+              19
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 151,
+          "schedules": 552,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-5620/67",
+              "-14656/201"
+            ],
+            "phase": [
+              "44336/201",
+              "48820/201"
+            ],
+            "tithis": [
+              19,
+              20,
+              21
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "608/67"
+            ],
+            "phase": [
+              "5712/67",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 24,
+      "month": "Phalguna",
+      "branches": [
+        {
+          "k_birth": 298,
+          "k_wedding": 150,
+          "schedules": 564,
+          "shift_birth": "360/31",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5680/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-700/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-2020/67",
+              "-20"
+            ],
+            "phase": [
+              "33700/201",
+              "180"
+            ],
+            "tithis": [
+              14,
+              15
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1660/201"
+            ],
+            "phase": [
+              "17300/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 150,
+          "schedules": 564,
+          "shift_birth": "360/31",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5680/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-700/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "13960/93",
+              "160"
+            ],
+            "sun_signed": [
+              "-2780/93",
+              "-20"
+            ],
+            "phase": [
+              "180",
+              "38020/201"
+            ],
+            "tithis": [
+              16
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1660/201"
+            ],
+            "phase": [
+              "17300/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "k_birth": 298,
+          "k_wedding": 150,
+          "schedules": 564,
+          "shift_birth": "360/31",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "5680/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-700/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-3820/67",
+              "-3140/67"
+            ],
+            "phase": [
+              "39100/201",
+              "43420/201"
+            ],
+            "tithis": [
+              17,
+              18,
+              19
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-380/201",
+              "1660/201"
+            ],
+            "phase": [
+              "17300/201",
+              "21620/201"
+            ],
+            "tithis": [
+              8,
+              9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Caitra",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 148,
+          "schedules": 432,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5480/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-1900/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "860/67",
+              "1140/67"
+            ],
+            "phase": [
+              "26260/201",
+              "29380/201"
+            ],
+            "tithis": [
+              11,
+              12,
+              13
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-1700/201"
+            ],
+            "phase": [
+              "20660/201",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 149,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16660/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8218/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-710/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "6740/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-580/67",
+              "-616/201"
+            ],
+            "phase": [
+              "30296/201",
+              "33700/201"
+            ],
+            "tithis": [
+              13,
+              14
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-1460/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "22700/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 149,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "16660/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8218/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-710/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "6740/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-2380/67",
+              "-6016/201"
+            ],
+            "phase": [
+              "180",
+              "39100/201"
+            ],
+            "tithis": [
+              16,
+              17
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-1460/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "22700/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Vaisakha",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 160,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "16600/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-1580/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "1580/67",
+              "5900/201"
+            ],
+            "phase": [
+              "23780/201",
+              "27220/201"
+            ],
+            "tithis": [
+              10,
+              11,
+              12
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-460/67"
+            ],
+            "phase": [
+              "6780/67",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Jyestha",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 159,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "5460/31"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-2020/201"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "3380/67",
+              "3620/67"
+            ],
+            "phase": [
+              "18820/201",
+              "21820/201"
+            ],
+            "tithis": [
+              8,
+              9,
+              10
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-1820/201"
+            ],
+            "phase": [
+              "20780/201",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Asadha",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 158,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "5180/67",
+              "17744/201"
+            ],
+            "phase": [
+              "11936/201",
+              "16420/201"
+            ],
+            "tithis": [
+              5,
+              6,
+              7
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Sravana",
+      "branches": []
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Bhadrapada",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 156,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "8780/67",
+              "28544/201"
+            ],
+            "phase": [
+              "1136/201",
+              "5620/201"
+            ],
+            "tithis": [
+              1,
+              2,
+              3
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 156,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": -1,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-13540/67",
+              "-38416/201"
+            ],
+            "phase": [
+              "68096/201",
+              "360"
+            ],
+            "tithis": [
+              29,
+              30
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Asvina",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 155,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "180",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2766/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-210/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20060/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-33980/201",
+              "-33016/201"
+            ],
+            "phase": [
+              "62696/201",
+              "21980/67"
+            ],
+            "tithis": [
+              26,
+              27,
+              28
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-1300/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "22540/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 155,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "180",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2766/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-210/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20060/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-39380/201",
+              "-38416/201"
+            ],
+            "phase": [
+              "68096/201",
+              "23780/67"
+            ],
+            "tithis": [
+              29,
+              30
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-1300/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "22540/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Karttika",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 154,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16520/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8078/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-850/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20500/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-29020/201",
+              "-27616/201"
+            ],
+            "phase": [
+              "57296/201",
+              "60980/201"
+            ],
+            "tithis": [
+              24,
+              25,
+              26
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-580/67",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "7660/67"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 154,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "16520/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8078/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-850/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "20500/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-34420/201",
+              "-33016/201"
+            ],
+            "phase": [
+              "62696/201",
+              "66380/201"
+            ],
+            "tithis": [
+              26,
+              27,
+              28
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-580/67",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "7660/67"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Margasirsa",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 153,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16300/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7858/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1070/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "6980/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-8020/67",
+              "-22216/201"
+            ],
+            "phase": [
+              "51896/201",
+              "56020/201"
+            ],
+            "tithis": [
+              22,
+              23,
+              24
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2180/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23420/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 153,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "16300/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7858/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1070/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "6980/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-9820/67",
+              "-27616/201"
+            ],
+            "phase": [
+              "57296/201",
+              "61420/201"
+            ],
+            "tithis": [
+              24,
+              25,
+              26
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2180/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23420/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Pausa",
+      "branches": []
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Magha",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 151,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "5700/31",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2886/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-90/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "19340/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-11660/201",
+              "-11416/201"
+            ],
+            "phase": [
+              "41096/201",
+              "14540/67"
+            ],
+            "tithis": [
+              18,
+              19
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-580/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "21820/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 151,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "5700/31",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "2886/31",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-90/31",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "19340/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-17060/201",
+              "-16816/201"
+            ],
+            "phase": [
+              "46496/201",
+              "16340/67"
+            ],
+            "tithis": [
+              20,
+              21
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-580/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "21820/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "age_completed_hypothesis": 25,
+      "month": "Phalguna",
+      "branches": [
+        {
+          "k_birth": 310,
+          "k_wedding": 150,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "bright",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "16880/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8438/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-490/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "19780/201"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "13882/93"
+            ],
+            "sun_signed": [
+              "-100/3",
+              "-2858/93"
+            ],
+            "phase": [
+              "35696/201",
+              "180"
+            ],
+            "tithis": [
+              15
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-340/67",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "7420/67"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 150,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_amanta",
+          "wedding_full_winding": 0,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-2740/67",
+              "-6016/201"
+            ],
+            "phase": [
+              "180",
+              "40180/201"
+            ],
+            "tithis": [
+              16,
+              17
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        },
+        {
+          "k_birth": 310,
+          "k_wedding": 150,
+          "schedules": 864,
+          "shift_birth": "0",
+          "fortnight": "dark_purnimanta",
+          "wedding_full_winding": 1,
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "7678/93",
+              "280/3"
+            ],
+            "sun_signed": [
+              "-1250/93",
+              "-8/3"
+            ],
+            "phase": [
+              "96",
+              "7100/67"
+            ],
+            "tithis": [
+              9
+            ]
+          },
+          "wedding": {
+            "moon": [
+              "440/3",
+              "160"
+            ],
+            "sun_signed": [
+              "-4540/67",
+              "-11416/201"
+            ],
+            "phase": [
+              "41096/201",
+              "45580/201"
+            ],
+            "tithis": [
+              18,
+              19
+            ]
+          },
+          "coronation": {
+            "moon": [
+              "280/3",
+              "320/3"
+            ],
+            "sun_signed": [
+              "-2540/201",
+              "-112/67"
+            ],
+            "phase": [
+              "96",
+              "23780/201"
+            ],
+            "tithis": [
+              9,
+              10
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "brothers": [
+    {
+      "moon": [
+        "7678/93",
+        "280/3"
+      ],
+      "sun_signed": [
+        "-1250/93",
+        "-8/3"
+      ],
+      "phase": [
+        "96",
+        "7100/67"
+      ],
+      "tithis": [
+        9
+      ],
+      "name": "Rama",
+      "days_from_rama": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "moon": [
+        "280/3",
+        "320/3"
+      ],
+      "sun_signed": [
+        "-2540/201",
+        "-112/67"
+      ],
+      "phase": [
+        "96",
+        "23780/201"
+      ],
+      "tithis": [
+        9,
+        10
+      ],
+      "name": "Bharata",
+      "days_from_rama": [
+        "0",
+        "1220/603"
+      ]
+    },
+    {
+      "moon": [
+        "320/3",
+        "120"
+      ],
+      "sun_signed": [
+        "-780/67",
+        "-136/201"
+      ],
+      "phase": [
+        "21776/201",
+        "26260/201"
+      ],
+      "tithis": [
+        10,
+        11
+      ],
+      "name": "Laksmana",
+      "days_from_rama": [
+        "610/603",
+        "610/201"
+      ]
+    },
+    {
+      "moon": [
+        "320/3",
+        "120"
+      ],
+      "sun_signed": [
+        "-780/67",
+        "-136/201"
+      ],
+      "phase": [
+        "21776/201",
+        "26260/201"
+      ],
+      "tithis": [
+        10,
+        11
+      ],
+      "name": "Satrughna",
+      "days_from_rama": [
+        "610/603",
+        "610/201"
+      ]
+    }
+  ],
+  "planet_endpoint_delta": [
+    {
+      "members": [
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "endpoint_displacements_mod360": {
+        "Mercury": [
+          [
+            "0",
+            "604/3"
+          ],
+          [
+            "848/3",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "0",
+            "4/3"
+          ],
+          [
+            "788/3",
+            "360"
+          ]
+        ]
+      }
+    },
+    {
+      "members": [
+        "Moon",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "endpoint_displacements_mod360": {
+        "Mercury": [
+          [
+            "0",
+            "604/3"
+          ],
+          [
+            "848/3",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "590/3",
+            "850/3"
+          ]
+        ]
+      }
+    },
+    {
+      "members": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "endpoint_displacements_mod360": {
+        "Mercury": [
+          [
+            "0",
+            "64/3"
+          ],
+          [
+            "308/3",
+            "604/3"
+          ],
+          [
+            "848/3",
+            "360"
+          ]
+        ],
+        "Mars": [
+          [
+            "0",
+            "184/3"
+          ],
+          [
+            "428/3",
+            "724/3"
+          ],
+          [
+            "968/3",
+            "360"
+          ]
+        ]
+      }
+    }
+  ],
+  "sunrise_joint": [
+    {
+      "k_birth": 298,
+      "branches": [
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "offset": [
+            "5422/67",
+            "9620/93"
+          ],
+          "sun_sign": [
+            "482620/6231",
+            "90"
+          ],
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "mars_stellar": [
+            [
+              "15490/93",
+              "14678/67"
+            ]
+          ],
+          "mercury_stellar": [
+            [
+              "4330/93",
+              "6638/67"
+            ]
+          ],
+          "stellar_graha_domains": {
+            "Mars": [
+              [
+                "15490/93",
+                "14678/67"
+              ]
+            ],
+            "Mercury": [
+              [
+                "4330/93",
+                "6638/67"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "0",
+                "2618/67"
+              ],
+              [
+                "32230/93",
+                "360"
+              ]
+            ],
+            "Venus": [
+              [
+                "21070/93",
+                "18698/67"
+              ]
+            ],
+            "Saturn": [
+              [
+                "7120/93",
+                "8648/67"
+              ]
+            ],
+            "Moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "Sun": [
+              [
+                "32230/93",
+                "1072/3"
+              ]
+            ]
+          },
+          "battle_endpoint_delta_signed": {
+            "Mercury": [
+              "-3958/67",
+              "210/31"
+            ],
+            "Mars": [
+              "-1278/67",
+              "1450/31"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "k_birth": 310,
+      "branches": [
+        {
+          "members": [
+            "Mars",
+            "Mercury",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "offset": [
+            "6142/67",
+            "9620/93"
+          ],
+          "sun_sign": [
+            "549580/6231",
+            "90"
+          ],
+          "birth_full": [
+            "520/3",
+            "17122/93"
+          ],
+          "mars_stellar": [
+            [
+              "15490/93",
+              "13958/67"
+            ]
+          ],
+          "mercury_stellar": [
+            [
+              "4330/93",
+              "5918/67"
+            ]
+          ],
+          "stellar_graha_domains": {
+            "Mars": [
+              [
+                "15490/93",
+                "13958/67"
+              ]
+            ],
+            "Mercury": [
+              [
+                "4330/93",
+                "5918/67"
+              ]
+            ],
+            "Jupiter": [
+              [
+                "0",
+                "1898/67"
+              ],
+              [
+                "32230/93",
+                "360"
+              ]
+            ],
+            "Venus": [
+              [
+                "21070/93",
+                "17978/67"
+              ]
+            ],
+            "Saturn": [
+              [
+                "7120/93",
+                "7928/67"
+              ]
+            ],
+            "Moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "Sun": [
+              [
+                "32230/93",
+                "1072/3"
+              ]
+            ]
+          },
+          "battle_endpoint_delta_signed": {
+            "Mercury": [
+              "-3238/67",
+              "210/31"
+            ],
+            "Mars": [
+              "-558/67",
+              "1450/31"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "fact_id": "R03",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.8–10",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya;dasharatha",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये; कर्कटे लग्ने",
+      "interpretation": "month Caitra, Navami, paksha unspecified; Aditi star Punarvasu by Vedic mapping; Karkata, count five; Guru-Moon rising relation",
+      "status": "direct_plus_mapping"
+    },
+    {
+      "fact_id": "R04",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.12–15",
+      "event_id": "bharata_birth",
+      "characters": "bharata;kaikeyi",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "पुष्ये जातस्तु भरतो मीनलग्ने",
+      "interpretation": "Pushya, Mina lagna; tithi and precise interval unknown",
+      "status": "direct"
+    },
+    {
+      "fact_id": "R05",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.14 IITK;1.18.15 other received edition (§18/19)",
+      "event_id": "twins_birth",
+      "characters": "laksmana;satrughna;sumitra",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau",
+      "interpretation": "serpent-star = Ashlesha by Vedic comparison; Cancer and risen Sun; partial dataset omission retained",
+      "status": "mapped_root_parallel"
+    },
+    {
+      "fact_id": "ME10",
+      "witness": "VAL_REC",
+      "native_ref": "1.71.24",
+      "event_id": "wedding_election",
+      "characters": "rama_dasharathi;laksmana",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "मखा ह्यद्य महाबाहो तृतीये दिवसे प्रभो। फल्गुन्यामुत्तरे राजंस्तस्मिन्वैवाहिकं कुरु",
+      "interpretation": "Maghā today, Uttarā Phalgunī third day",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME12",
+      "witness": "VAL_REC",
+      "native_ref": "3.47.4",
+      "event_id": "residence",
+      "characters": "sita;rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "उषित्वा द्वादश समा इक्ष्वाकुणां निवेशने। भुञ्जाना मानुषान्भोगान्सर्वकामसमृद्धिनी",
+      "interpretation": "Twelve years residence",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME13",
+      "witness": "VAL_REC",
+      "native_ref": "3.47.5",
+      "event_id": "residence",
+      "characters": "sita;rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "ततस्त्रयोदशे वर्षे राजामन्त्रयत प्रभुः। अभिषेचयितुं रामं समेतो राजमन्त्रिभिः",
+      "interpretation": "Thirteenth year coronation",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME14",
+      "witness": "VAL_REC",
+      "native_ref": "3.47.10",
+      "event_id": "age",
+      "characters": "sita;rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "मम भर्तामहातेजा वयसा पञ्चविंशकः",
+      "interpretation": "Age twenty-five report; moment ambiguous",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME15",
+      "witness": "VAL_REC",
+      "native_ref": "2.3.4",
+      "event_id": "coronation",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "चैत्रश्श्रीमानयं मासः पुण्यः पुष्पितकाननः। यौवराज्याय रामस्य सर्वमेवोपकल्प्यताम्",
+      "interpretation": "Caitra",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME16",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.21",
+      "event_id": "coronation_eve",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "interpretation": "Punarvasu to Puṣya prediction",
+      "status": "source context"
+    },
+    {
+      "fact_id": "ME17",
+      "witness": "VAL_REC",
+      "native_ref": "2.15.3",
+      "event_id": "coronation_dawn",
+      "characters": "rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते",
+      "interpretation": "Risen Sun, Puṣya and Karka lagna; not exact sunrise measurement",
+      "status": "source context"
+    },
+    {
+      "fact_id": "G49",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.30",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "interpretation": "Following previous pāda: Budha encroaches and stands; independent received witness.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G50",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.32",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+      "interpretation": "Sun associated with Dhūmaketu; no physical identity or angle.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G51",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.33",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "interpretation": "Aṅgāraka stands after encroaching on Viśākhā, independently checked received root.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G22",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.027",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "interpretation": "Budha stands after encroaching on Rohiṇī. Moon beloved epithet not a Moon placement.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G23",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.029",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+      "interpretation": "Sun described in association with Dhūmaketu; no exact angular separation or physical identity.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G24",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.030",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "interpretation": "Aṅgāraka encroaches on Viśākhā in sky, deity Indra-Agni named. No pāda or retrograde stated.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G35",
+      "witness": "ADH",
+      "native_ref": "1.3.14",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "interpretation": "Bright Navamī, Punarvasu, Karkaṭa, five ucca unnamed; no explicit Moon noun.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G36",
+      "witness": "ADH",
+      "native_ref": "1.3.15",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+      "interpretation": "Pūṣan enters Meṣa; named sign, not numeric angle.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "G55",
+      "witness": "AN_PR",
+      "native_ref": "118.97",
+      "event_id": "AN_manohara_9",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "interpretation": "Meṣa Sun, Karkaṭaka lagna, five ucca; Guru + gaurāṃgyoḥ OCR uncertain, white-rayed body not confirmed.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "G56",
+      "witness": "AN_PR",
+      "native_ref": "121.4",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "interpretation": "Caitra bright Navamī, Punarvasu, five ucca unnamed.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "CI15",
+      "witness": "AN_PR",
+      "native_ref": "7.72",
+      "event_id": "exile",
+      "characters": "rama_dasharathi;sita;laksmana",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "samāśvāsya janān rāmastamasātīramāyayau | māghamāse site pakṣe paṃcamyāṃ parame'hani",
+      "interpretation": "Māgha bright Pañcamī",
+      "status": "source context"
+    },
+    {
+      "fact_id": "CI16",
+      "witness": "AN_PR",
+      "native_ref": "7.73",
+      "event_id": "exile",
+      "characters": "rama_dasharathi",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "prāpte hyaṣṭādaśe varṣe rāghavāya mahātmane | āsīnnahūnaprayāṇaṃ hi svapuryāstamasāvaṭam",
+      "interpretation": "Eighteenth year reached; test 17 completed years and sensitivity 18",
+      "status": "source context"
+    },
+    {
+      "fact_id": "CI20",
+      "witness": "AN_PR",
+      "native_ref": "13.15",
+      "event_id": "march",
+      "characters": "rama_dasharathi;hanuman;sugriva",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "āśvinī śukladaśamī śravaṇarkṣasamanvitā | śubhā'dya vānaraśreṣṭha gacchāmo lavaṇārṇavam",
+      "interpretation": "Āśvinī bright Daśamī Śravaṇa. Month Āśvina interpretation conditional",
+      "status": "source context"
+    },
+    {
+      "fact_id": "CI23",
+      "witness": "AN_PR",
+      "native_ref": "16.61",
+      "event_id": "return",
+      "characters": "rama_dasharathi;sita;bharadvaja",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "māghaśuklacaturthyāṃ hi pūrṇe varṣe caturdaśe | bhāradvājo'pi tapasā svarge nirmāya bhūtale",
+      "interpretation": "Māgha bright Caturthī; fourteen years complete",
+      "status": "source context"
+    },
+    {
+      "fact_id": "CI24",
+      "witness": "AN_PR",
+      "native_ref": "16.83",
+      "event_id": "arrival",
+      "characters": "rama_dasharathi;bharata",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "māghasya sitapaṃcamyāṃ prāpte paṃcadaśe'bdake | prabhāte bharato yāmye dadarśa puṣpakaṃ khagam",
+      "interpretation": "Māgha bright Pañcamī at dawn, fifteenth year reached",
+      "status": "source context"
+    },
+    {
+      "fact_id": "CI28",
+      "witness": "AN_MAN_PR",
+      "native_ref": "121.4",
+      "event_id": "birth",
+      "characters": "rama_dasharathi",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "interpretation": "Bright Navamī and Punarvasu; internal reconciliation test only",
+      "status": "source context"
+    }
+  ],
+  "blocked": {
+    "VAL_CE": "Birth horoscope absent from CE main text; cannot transfer received birth.",
+    "ADH": "No quantified birth-to-later named planet/star bridge.",
+    "ANANDA": "Earlier Sāra march to birth conditional §59; no planetary rates or timed natal bridge; Manohara only internal conditional reconciliation."
+  },
+  "changed": 0,
+  "errors": 0
+}

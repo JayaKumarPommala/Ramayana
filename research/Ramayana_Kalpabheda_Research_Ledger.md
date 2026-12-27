@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.51 • 27 December 2026  
+**Version:** 1.52 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3666,3 +3666,59 @@ If wedding W is Uttarā Phalgunī and E∈[48°,60°), the next full Moon must l
 
 ### 61.4 Chart and logging delta
 No new accepted natal or physical graha coordinates, no obliquity or nodes; no cross-work propagation. Adhyātma and Ānanda not eligible for this inversion absent their own named wedding star. Four Vālmīki couples use same calendar-day event, not same exact wedding instant. P177–P180; exact executable/result/log and specialist route Wedding month inverse. Expected rejection distinguished from error, isolated failure fixture, no new source-local fact (658 retained). All 50 natal records unchanged.
+
+## 62. Joint natal backtrack through marriage and coronation; planetary endpoint constraints (v1.52)
+
+### 62.1 Source-local evidence and gate
+Original Sanskrit already indexed, no new manuscript collation or observation. Received Bāla 1.18.8–15 (R03–R05): **चैत्रे नावमिके तिथौ**, Aditi-deity star/Punarvasu mapping, **पुष्ये जातस्तु भरतो मीनलग्ने**, **sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau**. Received 1.71.24 (ME10) Maghā to Uttarā Phalgunī wedding election; 3.47.4–5 (ME12–13) twelve years in residence, thirteenth-year coronation, 3.47.10 (ME14) age twenty-five (speech reference not fixed to coronation); 2.3.4 (ME15) Caitra; 2.4.21 (ME16) Punarvasu → Puṣya; 2.15.3 (ME17) **उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते**. The rising Sun is not necessarily on the geometric horizon at the instant of Karka lagna. Received Yuddha 6.103.29–33 (G49–G51) Mercury/Rohiṇī, Sun/Dhūmaketu, Mars/Viśākhā. CE 6.90.27–30 (G22–G24) separately has similar battle associations but lacks the natal horoscope in the constituted main text. Do not link them to received birth. No assumption that battle cluster shares a timestamp with dark Caturdaśī counsel. No physical planet latitude, stellar yōgatārā coordinates, or node rate inferred.
+
+### 62.2 Joint shared calendar (received only)
+Re-use equal-sector r=67/62, conditional Caitra full Moon Citrā/Svātī, received bright birth solution F_b∈[520/3,17122/93]. For associated full-Moon counts k_b birth→coronation, k_w wedding→coronation:
+F_c=F_b+360r k_b (mod 360), F_w=F_c−360r k_w (mod 360). E=H+(M−F)/r; S=M−E. For each nominal 24/25 completed year scenario at coronation, test wedding twelve named-year block + month offset as in §61; each birth/wedding/coronation triple uses the *same* 1,440 anonymous two-intercalation schedules per age/month (34,560 schedule tests total; repeated placements are not independent probabilities). Global birth Caitra index may be fixed at zero because all two-slot placements in distinct years span phase rotations. No start year selected. Exact rational interval clipping, bright/amānta dark/pūrṇimānta dark separately, same full Moon F projected for all three events. Residence starts after marriage; exact elapsed interval and age reference remain extra premises. Do not equate this clock to the historical system.
+
+- 24 completed nominal years: surviving birth→coronation counts 298; 12/12 wedding month families survive. Rejected: none.
+
+- 25 completed nominal years: surviving birth→coronation counts 310; 10/12 wedding month families survive. Rejected: Sravana, Pausa.
+
+All month families still survive across the union of age assumptions; neither age nor wedding date selected. The 25-completed scenario excludes Śrāvaṇa and Pauṣa only under all premises (new joint gate). Exact correlated results in natal_backtrack_results.json.
+
+### 62.3 Sibling phase and stellar domains (conditional consecutive passage)
+Assume no full lunar revolution between the birth descriptions and all share the associated bright Caitra full Moon F_b; this is a refinement of §25's looser diagnostic, not a change to native natal data. Tithi bounds derived from E=180+(M−F_b)/r. Day gap is difference of sectors divided by frozen mean lunar angular rate N=(603/610)(40/3) degrees/day, not measured delivery times. Sun signed relative to arbitrary stellar zero; negative longitude wraps at 360.
+
+| Person | Stellar Moon ° | Stellar Sun signed ° | Elongation ° | Bright tithi | Elapsed diagnostic days from Rāma |
+|---|---|---|---|---|---|
+| Rama | 82.5591–93.3333 | -13.4409–-2.6667 | 96.0000–105.9701 | 9 | 0.0000–0.0000 |
+| Bharata | 93.3333–106.6667 | -12.6368–-1.6716 | 96.0000–118.3085 | 9,10 | 0.0000–2.0232 |
+| Laksmana | 106.6667–120.0000 | -11.6418–-0.6766 | 108.3383–130.6468 | 10,11 | 1.0116–3.0348 |
+| Satrughna | 106.6667–120.0000 | -11.6418–-0.6766 | 108.3383–130.6468 | 10,11 | 1.0116–3.0348 |
+
+This gives Rāma bright Navamī phase 96–105.9701°, Bharata bright Navamī–Daśamī, twins bright Daśamī–Ekādaśī, rather than prior broader §25 ranges. All four receive no adopted natal field; Kulīra's grammatical role and exact rising time remain unresolved. Day interval and phase intervals are marginal closures, not fully independent. Adhyātma and Ānanda do not inherit these sibling star labels or timings.
+
+### 62.4 Conditional graha backtracking: correlated sunrise gate
+Use additional explicit assumptions of unchanged relative stellar/sign offset d between birth and coronation, exact geometric sunrise simultaneous with Karka lagna at coronation, conventional dignity comparator and interior Mercury/Venus from §§54–57. These are **not authenticated Tretā rules**. With r fixed, S_b=(1−1/r)M_b+F_b/r−180; S_c=(1−1/r)M_c+(F_b+δ)/r−180. Require S_c+d∈[90,120), and birth Sun/Moon sign domains correlated with their phases. Exact 3D rational plane intersections in (F_b,M_b,d), eliminate M_c by interval projection. Positive interior only. This tightens the §60 marginal sunrise gate; for both surviving k only comparator set Mars/Mercury/Jupiter/Venus/Saturn survives. Under this additional hypothesis there is no exalted Sun; not a textual identification or historical solution.
+
+| Associated birth→coronation lunations | d ° | Birth Sun sign longitude ° |
+|---|---|---|
+| 298 | 80.9254–103.4409 | 77.4547–90.0000 |
+| 310 | 91.6716–103.4409 | 88.2009–90.0000 |
+
+| Graha | Stellar natal envelope k=298 ° | Stellar natal envelope k=310 ° |
+|---|---|---|
+| Sun | 346.5591–357.3333 | 346.5591–357.3333 |
+| Moon | 80.0000–93.3333 | 80.0000–93.3333 |
+| Mars | 166.5591–219.0746 | 166.5591–208.3284 |
+| Mercury | 46.5591–99.0746 | 46.5591–88.3284 |
+| Jupiter | 0.0000–39.0746 ∪ 346.5591–360.0000 | 0.0000–28.3284 ∪ 346.5591–360.0000 |
+| Venus | 226.5591–279.0746 | 226.5591–268.3284 |
+| Saturn | 76.5591–129.0746 | 76.5591–118.3284 |
+
+These are conservative marginal envelopes in an abstract 27-sector frame, not exact simultaneous physical coordinates. For later battle Mercury [40,53⅓), Mars [200,213⅓), the signed principal-branch endpoint differences are:
+| k | Mercury battle minus natal ° | Mars battle minus natal ° |
+|---|---|---|
+| 298 | -59.0746–6.7742 | -19.0746–46.7742 |
+| 310 | -48.3284–6.7742 | -8.3284–46.7742 |
+
+These differences are endpoint constraints modulo 360, NOT net motion, rates or winding counts; retrograde is not inferred from negative endpoint difference. No natal graha from a later observation alone because no quantified native planetary periods or elapsed contact interval. Without exact sunrise three prior bright dignity cases remain (endpoint modulo unions in JSON), and without the introduced Caitra full-Moon convention dark birth branch remains in source record. No Rāhu/Ketu axis calibration or obliquity.
+
+### 62.5 Independent status and integrity
+CE main natal horoscope absent; no backtrack from CE battle to received birth. Adhyātma has bright Navamī, Punarvasu, Meṣa at birth (G35–36) but no timed later planet-star bridge. Ānanda Sāra march Śravaṇa/Daśamī with Māgha endpoints, §59 remains only conditional Sāra inverse; Manohara 12 internal reconciliation not asserted. No transfer of Vālmīki Rohiṇī/Viśākhā. All 50 actual birth records and 658 event facts retained, no new original observations. Patterns P181–P185. Structured logger, exact assertions, deliberate error fixture, specialist HTML route Natal backtrack with natal/battle interval comparison. No birth year or constant changed.
