@@ -480,3 +480,16 @@ All 50 natal records unchanged. No physical constants, year, astronomical natal 
 | Ānanda Manohara 12 | Same Rājya ambiguity, no inference applied | None |
 
 50 individual birth rows preserved, 976 alias/witness-group audit rows indexed; no natal field or physical constant changed. §48.
+
+## v1.39 — Baroda apparatus and Sanskrit birth pāda comparison
+
+| Independent chart | New source status | Natal delta |
+|---|---|---|
+| Vālmīki CE | Main text unchanged; apparatus 506* and 508* authenticated as separate textual tier; D9 दशमे, G4/M2 सोच्च, G1 प्रोच्यमानं | None |
+| Vālmīki received | Five unnamed; no named Sun sign or pakṣa; conditional comparison unchanged | None |
+| Adhyātma | Exact उच्चस्थे ग्रहपञ्चके; मेषं पूषणि; कर्कटे शुभे without lagne | None |
+| Ānanda Sāra | No five-graha statement in 2.4 | None |
+| Ānanda Manohara 9 | Exact own-ucca formulation; Guru/gaurāṃśu reading still provisional | None |
+| Ānanda Manohara 12 | प्रोच्चस्थे ग्रहपञ्चके; explicit midday, no named solar sign | None |
+
+All 50 natal rows unchanged. Do not add a CE apparatus-derived horoscope to the constituted chart. See §49.

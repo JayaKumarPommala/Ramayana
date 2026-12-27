@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.38 • 26 December 2026  
+**Version:** 1.39 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3087,3 +3087,53 @@ Targeted regex with same-chapter ±1 context across 63,704 units, 39 collections
 [NGMCP A 357/5, NAK accession 4/995](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html): paper Devanagari, part D Rājya/Manohara 289 folios, damaged/incomplete, handwriting changes from D.282; catalogue has no target 19.33 image or transcription. [British Library EAP729/1/2/430](https://searcharchives.bl.uk/catalog/040-003321189) is Sāra, not the target Rājya. Preserve earlier two printed root readings; handwritten 19.33 still unverified; no fabricated variant. Next step: obtain NAK reel part D target folio and find a second complete source-local yoga/karana event or explicit native rule.
 
 All 50 birth records unchanged; no birth year, change of constants, solved obliquity or inferred graha coordinate. New patterns P097–P102, source-local facts PT01–PT04, exact script and JSON, independent character matrix and Astronomical research → Personal transits & yoga decoding.
+
+## 49. Five-graha birth pāda concordance and directly inspected Baroda apparatus — v1.39
+
+**New evidence:** G. H. Bhatt (ed.), *The Vālmīki-Rāmāyaṇa*, vol. I, Oriental Institute, Baroda, 1960, directly inspected scanned printed pp.121–122, 125–126 (PDF pages 225–226, 228–229). [Scan repository](https://github.com/sanskrit-texts/ramayana/blob/master/G.%20H.%20Bhatt%2C%20editor%20-%20The%20V%C4%81lm%C4%ABki%20R%C4%81m%C4%81ya%E1%B9%87a%3A%20Critical%20Edition%2C%20vol.%20I%20%28B%C4%81lak%C4%81%E1%B9%87%E1%B8%8Da%29.pdf); scan SHA-256 01acd76ea0534c4165c4102cc1977358192e402331bba583881ed81d762d47e8. Earlier CE digital verification is now supplemented by editorial apparatus authentication, not fresh independent examination of every manuscript. No commentary, no birth-year search, no changed constants.
+
+### 49.1 CE apparatus 506*, 508* and 514*
+
+Printed p.122, following CE 1.17.5, 506* lines 3–7:
+
+> ततो यज्ञे समाप्ते तु ऋतूनां षट् समत्ययुः ।
+> ततश्च द्वादशे मासे चैत्रे नावमिके तिथौ ।
+> नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु ।
+> ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह ।
+> प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम् ।
+
+The apparatus's insertion rubric: Dt, D4, D6, D8–10 (D10 omits lines 1–3 and inserts 4–7 after 514* line 19), D14, S except M4; C-sigla also listed by editor (commentaries not used here). This is the recorded distribution, not a claim about the date or lineage of every MS. The editor records T1 damage from line 3 tu to line 4 nāvamike; damage not equivalent to omission. P.125 prints separate substitute 514* in other witnesses, and p.126 specifically notes D10 insertion of 506* lines 4–7 after line 19. Do not claim universal northern or southern absence.
+
+| Apparatus | Reading | Variant | Sigla | Consequence |
+|---|---|---|---|---|
+| 506* l4 | द्वादशे | दशमे | D9 | Twelfth vs tenth month; Caitra remains. Do not collapse elapsed ritual and gestation anchors. |
+| 506* l5 | स्वोच्च- | सोच्च- | G4 M2 | Own-ucca prefix not uniform. Five and graha wording retained in apparatus base, no enumerated identities. |
+| 506* l7 | प्रोद्यमाने | प्रोच्यमानं | G1 | Rising participle not uniform; this reading is not pūjyamāne. The cited apparatus does not authenticate that asserted variant. |
+| 508*, after 1.17.9 | पुष्ये जातस्तु भरतो मीनलग्ने प्रसन्नधीः । सार्पे जातौ तु सौमित्री कुलीरेऽभ्युदिते रवौ । | variants printed in apparatus | D and S groups specified by editor | Sibling horoscope belongs to apparatus, not CE main. |
+
+CE main 1.17.6: कौसल्याजनयद्रामं दिव्यलक्षणसंयुतम् । विष्णोरर्धं महाभागं पुत्रमिक्ष्वाकुनन्दनम् ॥. [Main-text digital concordance](https://indike.org/pramana/in.lit.ramayana.valmiki*crit.1.17). CE 1.17.7 Aditi comparison is a simile, not natal nakṣatra. Absence from constituted main is not proof of a precise interpolation date. Do not use apparatus to overwrite CE main birth chart. No source-local exaltation list established.
+
+### 49.2 Exact Sanskrit comparison
+
+Received 1.18.8–10 [Sanskrit](https://heritage.iitk.ac.in/VRAM/1.18.9): चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु; ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह; प्रोद्यमाने. Pakṣa and Sun sign unstated. Adity deity mapping to Punarvasu external, not named directly. Vākpati/Indu rising reading does not equal exact lunar longitude or named exaltation membership.
+
+Adhyātma 1.3.13–15 [root e-text](https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html):
+> दशमे मासि कौसल्या सुषुवे पुत्रमद्भुतम् ॥
+> मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे ।
+> पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके ॥
+> मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले ।
+> आविरासीज्जगन्नाथः परमात्मा सनातनः ॥
+
+Ānanda Manohara 9.96b–98a [printed p.667](https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg), earlier visual reading §20:
+> चैत्रे नवम्यां प्राक्पक्षे दिवा पुण्ये पुनर्वसौ ।
+> उदये गुरुगौरांश्वोः स्वोच्चस्थे ग्रहपञ्चके ।
+> मेषे पूषणि संप्राप्ते लग्ने कर्कटकाह्वये ।
+> आविरासीन्महाविष्णुः कौसल्यायां परः पुमान् ।
+
+Gurugaurāṃśvoḥ remains provisional printed reading (see §21); no new handwritten evidence for Manohara. Adhyātma and Manohara use locative singular grahapañcake vs received locative plural pañcasu graheṣu. Adhyātma simply uccasthe, Manohara svoccasthe; latter closer to received in own-ucca expression, while Meṣa–Pūṣan clause closely matches Adhyātma (accusative meṣam there vs locative meṣe in Manohara). No literary dependence direction can be inferred only from verbal agreement. Adhyātma karkaṭe śubhe lacks lagne; Manohara explicitly has lagne. No Guru/Moon pair in Adhyātma. Adhyātma tenth month and D9 tenth month are lexical parallels, not proof of shared chronology.
+
+Manohara 12.4–5 (print p.684, §20) has चैत्रे मासि सिते पक्षे नवम्यां परमे दिने; पुनर्वस्वृक्षनक्षत्रे प्रोच्चस्थे ग्रहपञ्चके; मध्याह्ने प्रकटो जातः. No explicit sva, Sun sign or lagna in this locus. Sāra 2.4 has चैत्रमासि नवम्यां मध्यगे रवौ (print; e-text madhage); no count, star, or solar sign. Independent passage provenance unchanged.
+
+### 49.3 Consequence for traditional five and angular audit
+
+The proposed Sun/Mars/Jupiter/Venus/Saturn assignment is a conditional inference using the conventional seven-graha set, conventional exaltation table, a Moon in Karka, and Mercury solar proximity. It is not an enumerated statement in any of these birth verses. Neither svocca nor ucca alone gives numerical degrees; do not silently use current exaltations or infer that a Karka lagna is a co-located Jupiter/Moon point. The conventional chart's Sun Meṣa cannot simultaneously satisfy bright Navamī with Punarvasu Moon under the same equal-sector shared-zero comparator. Retain §44.3–5 limiting envelopes: received conditional Karka/Punarvasu Moon intersection [90,280/3), bright Sun (342,357 1/3), dark Sun (162,177 1/3); neither Meṣa. Adhyātma and Manohara 9 (prākpakṣa conditional bright) separately require relative diagnostic offset (8/3,58) degrees without adoption; no shared calibration, no physical obliquity or natal longitude solution. Five identities 0/5 authenticated individually, not zero exalted. No chart field promoted. Record apparatus facts BA01–BA03 and Patterns P103–P106. All 50 natal rows unchanged.

@@ -1,0 +1,69 @@
+{
+  "scan": "https://github.com/sanskrit-texts/ramayana/blob/master/G.%20H.%20Bhatt%2C%20editor%20-%20The%20V%C4%81lm%C4%ABki%20R%C4%81m%C4%81ya%E1%B9%87a%3A%20Critical%20Edition%2C%20vol.%20I%20%28B%C4%81lak%C4%81%E1%B9%87%E1%B8%8Da%29.pdf",
+  "page": "122 (PDF 226); 125–126 (PDF 228–229)",
+  "variants": [
+    [
+      "506* l4",
+      "द्वादशे",
+      "दशमे",
+      "D9"
+    ],
+    [
+      "506* l5",
+      "स्वोच्च-",
+      "सोच्च-",
+      "G4 M2"
+    ],
+    [
+      "506* l7",
+      "प्रोद्यमाने",
+      "प्रोच्यमानं",
+      "G1"
+    ]
+  ],
+  "compare": [
+    [
+      "Vālmīki CE main",
+      "1.17.6",
+      "कौसल्याजनयद्रामं",
+      "No horoscope"
+    ],
+    [
+      "Vālmīki apparatus",
+      "506*",
+      "स्वोच्चसंस्थेषु पञ्चसु ग्रहेषु",
+      "Own-ucca; variants above"
+    ],
+    [
+      "Vālmīki received",
+      "1.18.9",
+      "स्वोच्चसंस्थेषु पञ्चसु ग्रहेषु",
+      "Five; no explicit pakṣa or Sun sign"
+    ],
+    [
+      "Adhyātma",
+      "1.3.14–15",
+      "उच्चस्थे ग्रहपञ्चके; मेषं पूषणि सम्प्राप्ते",
+      "Generic ucca; explicit Sun Meṣa"
+    ],
+    [
+      "Ānanda Sāra",
+      "2.4",
+      "चैत्रमासि नवम्यां मध्यगे रवौ",
+      "No count"
+    ],
+    [
+      "Ānanda Manohara 9",
+      "9.96–98",
+      "स्वोच्चस्थे ग्रहपञ्चके; मेषे पूषणि संप्राप्ते",
+      "Own-ucca; rising pair provisional"
+    ],
+    [
+      "Ānanda Manohara 12",
+      "12.4–5",
+      "प्रोच्चस्थे ग्रहपञ्चके; मध्याह्ने प्रकटो जातः",
+      "Five; explicit midday"
+    ]
+  ],
+  "natal_delta": "None; 50 records preserved"
+}

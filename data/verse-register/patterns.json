@@ -1709,5 +1709,74 @@
       "48"
     ],
     "formula": ""
+  },
+  {
+    "id": "P103",
+    "category": "variants",
+    "topic": "Five grahas and critical apparatus",
+    "title": "Baroda 506* horoscope variants",
+    "claim": "D9 reads दशमे; G4/M2 सोच्च; G1 प्रोच्यमानं.",
+    "limit": "Printed critical apparatus, not direct handwritten manuscript collation. No CE main transfer.",
+    "refs": [
+      "BA01",
+      "R03"
+    ],
+    "sections": [
+      "49"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P104",
+    "category": "observed",
+    "topic": "Five grahas and critical apparatus",
+    "title": "Sibling horoscope is a distinct star passage",
+    "claim": "508* records Bharata and twins; 514* placement differs in D10.",
+    "limit": "Not main CE; no new chronological interval.",
+    "refs": [
+      "BA02",
+      "BA03"
+    ],
+    "sections": [
+      "49"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P105",
+    "category": "observed",
+    "topic": "Five grahas and critical apparatus",
+    "title": "Own-ucca versus generic ucca wording",
+    "claim": "Received svocca, Adhyātma ucca, Ānanda M9 svocca, M12 procca; Sāra no count.",
+    "limit": "No enumeration or literary dependence proven.",
+    "refs": [
+      "BA01",
+      "R03",
+      "D02",
+      "M01",
+      "M02"
+    ],
+    "sections": [
+      "49"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P106",
+    "category": "excluded",
+    "topic": "Five grahas and critical apparatus",
+    "title": "Traditional five not a root enumeration",
+    "claim": "The conventional five depends on external dignity table and exclusion assumptions.",
+    "limit": "No birth-year, physical calibration or natal chart field promoted.",
+    "refs": [
+      "BA01",
+      "R03",
+      "D02",
+      "M01"
+    ],
+    "sections": [
+      "49"
+    ],
+    "formula": ""
   }
 ]
