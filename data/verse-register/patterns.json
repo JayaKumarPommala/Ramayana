@@ -2574,5 +2574,147 @@
       "57"
     ],
     "formula": ""
+  },
+  {
+    "id": "P153",
+    "category": "observed",
+    "topic": "Lunar event clock",
+    "title": "CE: Punarvasu prediction confirmed by Puṣya dawn",
+    "claim": "Tomorrow Puṣya prediction followed by narrator’s sunrise Puṣya; same exile first, fifth and sixth nights enumerated.",
+    "limit": "Puṣya is a calendar report, not measured lunar coordinates; elapsed hours unspecified.",
+    "refs": [
+      "LC01",
+      "LC02",
+      "LC03",
+      "LC04",
+      "LC05",
+      "LC06"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P154",
+    "category": "observed",
+    "topic": "Lunar event clock",
+    "title": "Received: Puṣya sunrise with Karka lagna",
+    "claim": "Same calendar transition; received 2.15.3 adds Karka lagna not in CE.",
+    "limit": "Do not import lagna to CE or treat this as natal observation.",
+    "refs": [
+      "LC07",
+      "LC08",
+      "LC09",
+      "LC10",
+      "LC11",
+      "LC12"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P155",
+    "category": "conditional",
+    "topic": "Lunar event clock",
+    "title": "Adjacent Moon displacement",
+    "claim": "On equal 27-sector comparator, Punarvasu to Puṣya, forward without full circuit, bounds Moon displacement.",
+    "limit": "No native stellar zero, exact time or rate derived.",
+    "refs": [
+      "LC01",
+      "LC02",
+      "LC07",
+      "LC08"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": "0° < Δλ_M < 80/3°"
+  },
+  {
+    "id": "P156",
+    "category": "conditional",
+    "topic": "Lunar event clock",
+    "title": "Received sunrise phase bound",
+    "claim": "If exact geometric sunrise, same instant Karka ascendant, shared stellar/sign zero and lunar Puṣya, signed phase −26°40′ to +16°40′.",
+    "limit": "Extra premises unconfirmed; not a natal chart or uniquely new Moon.",
+    "refs": [
+      "LC08"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": "λ_M − λ_S ∈ (−80/3°,50/3°)"
+  },
+  {
+    "id": "P157",
+    "category": "observed",
+    "topic": "Lunar event clock",
+    "title": "Adhyātma narrative clock only",
+    "claim": "Tomorrow morning → passed night → dawn; night entry in Laṅkā; return Pañcamī after 14 years.",
+    "limit": "No named Moon in these groups; no pakṣa for return.",
+    "refs": [
+      "LC15",
+      "LC16",
+      "LC17",
+      "LC18",
+      "LC19"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P158",
+    "category": "derived",
+    "topic": "Lunar event clock",
+    "title": "Ānanda exile phase displacement",
+    "claim": "Māgha bright Pañcamī departure and Māgha bright Caturthī return constrain endpoint phase difference modulo full cycle.",
+    "limit": "No number of lunations known; no natal linkage.",
+    "refs": [
+      "LC20",
+      "LC21",
+      "LC22"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": "ΔE = 360°k + (−24°,0°)"
+  },
+  {
+    "id": "P159",
+    "category": "excluded",
+    "topic": "Lunar event clock",
+    "title": "Ānanda adjacent ritual days",
+    "claim": "Aṣṭamī Punarvasu/Budha wording precedes annual Navamī Punarvasu and natal statement.",
+    "limit": "Ritual election, not observed consecutive natal-day Moon; no Mercury position.",
+    "refs": [
+      "LC23",
+      "LC24",
+      "LC25"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P160",
+    "category": "observed",
+    "topic": "Lunar event clock",
+    "title": "CE Laṅkā same-night sequence",
+    "claim": "Moon crosses sky and little night remains during search.",
+    "limit": "No quantitative lunar altitude, phase angle or stellar location.",
+    "refs": [
+      "LC13",
+      "LC14"
+    ],
+    "sections": [
+      "58"
+    ],
+    "formula": ""
   }
 ]

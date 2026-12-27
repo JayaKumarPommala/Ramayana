@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "VERIFIED", "detail": "25 exact indexed Sanskrit locators"}
+{"stage": "inverse", "level": "INFO", "event": "BOUNDS", "detail": "Exact rational endpoints; strict differences; no mean rate selected"}
+{"stage": "gate", "level": "INFO", "event": "EXPECTED_UNRESOLVED", "detail": "Birth-to-event durations and lunar rate/frame unknown; all natal rows unchanged"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "25 roots; 4 independent witness timelines; 0 natal positions changed"}

@@ -594,3 +594,14 @@ All 50 birth rows unchanged. Under hypothetical paired orbital-plane node model 
 | Ānanda Hanumān A/B | Prior distinct Maghā/Ekādaśī and Pūrṇimā/Darśa phase tests preserved | None |
 
 Earth-centred rays now map through sign frame, stellar frame, equator/horizon, and paired-node hypothesis with no assumed physical orbital distances. All 50 actual natal rows unchanged. Additional zero-latitude rising Moon premise alone leaves only first received bright comparator; not a textual conclusion. §57.
+
+### v1.48 — subsequent event clocks (not natal)
+| Source | Event lunar anchor | Relative propagation | Natal delta |
+|---|---|---|---|
+| Vālmīki CE | Punarvasu → Puṣya confirmed at dawn | First, fifth, sixth exile nights; no measured later lunar coordinate | None |
+| Vālmīki received | Same sequence; received Karka lagna at dawn | Conditional signed phase (−26°40′,+16°40′) only with exact geometric sunrise and common zero | None |
+| Adhyātma | 14-year return Pañcamī (pakṣa unspecified) | [48°,60°) or [228°,240°), no birth bridge | None |
+| Ānanda Sāra | Māgha bright Pañcamī → Caturthī after 14 years | Modular phase displacement (336°,360°), unknown cycle count | None |
+| Ānanda Manohara 9/12 | Existing natal anchors; Aṣṭamī ritual not historical | No new transit propagation | None |
+
+All 50 birth records, Rāhu/Ketu and obliquity unchanged. §58.

@@ -88,3 +88,9 @@ assert.equal(al.cases.reduce((n,c)=>n+c.branches.length,0),11);assert.equal(al.c
 assert(elem('layerBody').innerHTML.includes('Test-only integrated point geometry')&&elem('layerBody').innerHTML.includes('<svg'));
 const lay0=elem('layerBody').innerHTML;elem('layerEarth').value='1';elem('layerEarth').onchange();assert.notEqual(elem('layerBody').innerHTML,lay0);const lay1=elem('layerBody').innerHTML;elem('layerNode').value='1';elem('layerNode').onchange();assert.notEqual(elem('layerBody').innerHTML,lay1);
 elem('layerCase').value='5';elem('layerCase').onchange();assert(elem('layerBody').innerHTML.includes('No feasible branch'));console.log('Integrated layer coordinate transformations, fixture selectors, and rejected branch handled');
+call("research('lunar-event-clock')");
+assert(content().includes('Subsequent lunar event clock')&&content().includes('<svg')&&content().includes('26°40′'));
+const lc=JSON.parse(D.audits['lunar_event_clock_results.json']);
+assert.equal(lc.rows.length,25);assert.equal(lc.changed,0);assert.equal(lc.errors,0);assert.deepEqual(lc.conditional_sector.forward_no_full_turn_open,['0','80/3']);
+assert(elem('lunarRows').innerHTML.includes('LC25'));elem('lunarWitness').value='ce-2';elem('lunarWitness').onchange();assert(elem('lunarRows').innerHTML.includes('LC06')&&!elem('lunarRows').innerHTML.includes('LC07'));
+assert(JSON.parse(D.audits['lunar_event_clock.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Lunar clock source grouping, interval and witness filter passed');

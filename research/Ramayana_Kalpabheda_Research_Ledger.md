@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.47 • 27 December 2026  
+**Version:** 1.48 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3499,3 +3499,39 @@ Separate later events retained: CE and received battle Mercury/Rohiṇī, Mars/V
 ### 57.4 Integrity and presentation
 
 29 assertions, 11 independent geometric branch witnesses with two Earth frames/two node alternatives each. A variable-shadowing error in initial fixture execution was caught in the logger and corrected; separate failure fixture exercises exception logs/nonzero exit. Deterministic results and production log; all 50 natal rows unchanged. 569 prior reviewed facts retained, 63,704 indexed units unchanged; no new source search or facts. P147–P152 and dedicated Astronomical research → All layers inverse. Site includes interactive branch/fixture selection, four-layer schematic, conditional sign/stellar domains, test-only ray projection and node axes, Earth horizon/RA/dec table, separate Sanskrit evidence and logs. Actual physical graha positions, Earth site, ecliptic/equator registration, distances and node identities remain unresolved.
+
+## 58. Subsequent-chapter lunar event clock (v1.48)
+
+Focused original-mūla contextual traversal, rather than another general stellar keyword sweep. 25 exact indexed locator records (some anchors previously reviewed, now grouped with new intervening chronological witnesses). CE and received are independently tracked, not independent historical observations. Digital root transcriptions are not newly collated manuscripts. No dates, rates, constants, commentaries, cross-work or natal extrapolation.
+
+### 58.1 Vālmīki CE and received: prediction → calendar confirmation → counted exile nights
+
+| Event | CE (GRETIL) | Received source | Role |
+|---|---|---|---|
+| Coronation eve | 2.4.21 | 2.4.21 | Moon explicitly in Punarvasu today; tomorrow Puṣya predicted |
+| Coronation dawn | 2.13.3,18 | 2.15.3,23 | Narrator reports Puṣya arrived and sunrise; night has passed |
+| First exile night | 2.41.2 | 2.46.2 | First night, Rāma addresses Lakṣmaṇa |
+| Five nights counted | 2.56.14 | 2.62.18 | Kausalyā's count |
+| Sixth night at midnight | 2.57.3 | 2.63.4 | Daśaratha remembers his former deed |
+
+CE 2.13.3: **udite vimale sūrye puṣye cābhyāgate 'hani / abhiṣekāya rāmasya dvijendrair upakalpitam**. Received 2.15.3: **उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते**. A real narrative calendar confirmation, not merely the earlier prediction; Puṣya conventionally lunar, not a separate measured lunar ray. Received adds Karka lagna and birth wording at this later event; never transfer to natal or CE. CE 2.56.14: **vanavāsāya rāmasya pañcarātro 'dya gaṇyate / yaḥ śokahataharṣāyāḥ pañcavarṣopamo mama**. CE 2.57.3: **sa rājā rajanīṃ ṣaṣṭhīṃ rāme pravrajite vanam / ardharātre daśarathaḥ saṃsmaran duṣkṛtaṃ kṛtam / kausalyāṃ putraśokārtām idaṃ vacanam abravīt**. Counted nights are not measurements of elapsed hours or planetary positions. The received witnesses 2.62.18/2.63.4 parallel them; received 2.53.2 refers specifically to first night outside the kingdom without Sumantra, not a restart of the exile count.
+
+With frozen diagnostic equal sectors w=40/3°, Punarvasu=[80°,280/3°), Puṣya=[280/3°,320/3°). For forward transit with no complete circuit, strictly 0°<Δλ_M<80/3°; crossing sector boundary strengthens the previous election-only constraint. Let t0 be speech, t1 coronation dawn, t6 sixth night. λ_M(t)=λ_M(t1)+∫[t1,t] ω_M(u)du modulo 360. No native ω_M or exact fractional-day interval is supplied; cannot assign sixth-night nakṣatra. A simulation with assumed constant ω would use λ_M(t6)∈Puṣya+ω(t6−t1), diagnostic only.
+
+Received-only geometric extra test: if Sun is exactly on the geometric horizon at the same instant as rising Karka ascendant, solar ecliptic longitude lies [90°,120°) in sign frame. If Puṣya supplies Moon sector AND stellar/sign zeros coincide, then signed elongation lies (−80/3°,50/3°), modulo 360. This would constrain the phase near conjunction (not an exact tithi), but neither exact geometric simultaneity nor common zero is proven; no constraint propagated. Different sign/stellar offset d instead shifts this interval by d. No claim that the text supplies an eclipse.
+
+CE Sundara 5.2.54–55, 5.4.5–6 (previously recorded lunar ascent/qualitative illumination) followed by 5.15.1 **tataḥ kumudaṣaṇḍābho nirmalaṃ nirmalaḥ svayam / prajagāma nabhaś candro haṃso nīlam ivodakam**, and 5.16.1 **tathā viprekṣamāṇasya vanaṃ puṣpitapādapam / vicinvataś ca vaidehīṃ kiṃ cic cheṣā niśābhavat**. The search continues until little night remains. No numerical angle, star, or interval to Suvela full Moon. The visual paripūrṇaśṛṅga cannot be equated to exact full phase. No CE-to-received supplementation.
+
+### 58.2 Adhyātma independent clock
+
+Ayodhyā 2.2.9 **श्वः प्रभाते** (preparations for tomorrow morning), 2.3.34 **एवं रात्रिर्गता तस्य दुःखात् संवत्सरोपमा अरुणोदयकाले तु वन्दिनो गायका जगुः** (night passed, dawn). Sundara 5.1.45 night entry, 5.2.57 Sītā's forecast of dawn; no phase in these reviewed groups. Yuddha 6.14.15 **पूर्णे चतुर्दशे वर्षे पञ्चम्यां रघुनन्दनः भरद्वाजं मुनिं दृष्ट्वा ववन्दे सानुजः प्रभुः**. Pañcamī phase conditional on usual tithi grid is either [48°,60°) or [228°,240°); pakṣa/month absent here. Do not import the Vālmīki Puṣya or Ānanda Māgha. No exact connection to birth.
+
+### 58.3 Ānanda internal time links and ritual firewall
+
+Pramāṇa Sāra 7.72 **samāśvāsya janān rāmastamasātīramāyayau / māghamāse site pakṣe paṃcamyāṃ parame'hani**; 16.61 **māghaśuklacaturthyāṃ hi pūrṇe varṣe caturdaśe / bhāradvājo'pi tapasā svarge nirmāya bhūtale**. Prior endpoint dates retained, now expressed as modular displacement: E=λ_M−λ_S; E_dep∈[48°,60°), E_ret∈[36°,48°), ΔE∈360°k+(−24°,0°), modulo (336°,360°). Integer k unknown; 14 years alone without month count/adhimāsa and adopted native rates does not solve k. 16.65–68 gives Bharata's sunset deadline, specifically **so'hamagniṃ viśāmyadya ravāvastācalaṃ gate**, a proposed future act, not a measured sunrise/sunset instant or lunar ray.
+
+Manohara 9 (global 118.92–100): Aṣṭamī ritual uses Punarvasu and **punarvasubudhopetāṃ caitre māsi sitāṣṭamīm** (118.95), then Navamī Punarvasu and natal appearance in 118.96–98, followed by conditional annual observance (118.99 **caitraśuddhā tu navamī punarvasuyutā yadi**). Budha may be weekday; no Mercury longitude. Do not treat the ritual Aṣṭamī as the actual preceding birth day or infer measured lunar motion from consecutive festival instructions. The Sāra 108.28 comparison Sītā follows Rāma like Rohiṇī follows the Moon is simile, not a lunar observation. Rājya 98.32–34 independent earlier pañcāṅga discrepancies remain unchanged.
+
+### 58.4 Source, chart delta and integrity
+
+[CE root](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml); [received root dataset](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas); [Adhyātma Ayodhyā root](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AyodhyaKanda.tex), [Sundara](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex), [Yuddha](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex); [Ānanda Sanskrit root index](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1). Exact native locators and full Sanskrit stored in LC01–LC25 and the calculation JSON; source-local chronological event groups rather than independent observations. Patterns P153–P160. No change to any of 50 independent natal rows or obliquity/node solutions. Structured logger, rational interval assertions, and isolated deliberate invalid source fixture test. Website: Astronomical research → Subsequent lunar event clock. Remaining target: find a named Moon sector or tithi specifically inside the numbered exile nights, or a continuous phase/star clock with quantitative timing from birth; without it no natal back-propagation.

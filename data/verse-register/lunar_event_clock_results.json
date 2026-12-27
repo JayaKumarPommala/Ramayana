@@ -1,0 +1,309 @@
+{
+  "version": "1.48",
+  "rows": [
+    {
+      "id": "LC01",
+      "source": "ce-2",
+      "ref": "R_2.004.021",
+      "event": "CE_coronation_eve",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "meaning": "Moon Punarvasu today; Puṣya tomorrow predicted",
+      "grade": "reported"
+    },
+    {
+      "id": "LC02",
+      "source": "ce-2",
+      "ref": "R_2.013.003",
+      "event": "CE_coronation_dawn",
+      "people": "rama_dasharathi;vasistha",
+      "sanskrit": "udite vimale sūrye puṣye cābhyāgate 'hani / abhiṣekāya rāmasya dvijendrair upakalpitam",
+      "meaning": "Narrator confirms Puṣya at sunrise; no separate measured Moon position",
+      "grade": "direct calendar"
+    },
+    {
+      "id": "LC03",
+      "source": "ce-2",
+      "ref": "R_2.013.018",
+      "event": "CE_coronation_dawn",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "gatā bhagavatī rātrirahaḥ śivam upasthitam / budhyasva nṛpaśārdūla kuru kāryam anantaram",
+      "meaning": "Night has passed; morning present",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC04",
+      "source": "ce-2",
+      "ref": "R_2.041.002",
+      "event": "CE_exile_night1",
+      "people": "rama_dasharathi;lakshmana;sita",
+      "sanskrit": "iyam adya niśā pūrvā saumitre prasthitā vanam / vanavāsasya bhadraṃ te sa notkaṇṭhitum arhasi",
+      "meaning": "First exile night at Tamasā",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC05",
+      "source": "ce-2",
+      "ref": "R_2.056.014",
+      "event": "CE_exile_night5",
+      "people": "kausalya;rama_dasharathi",
+      "sanskrit": "vanavāsāya rāmasya pañcarātro 'dya gaṇyate / yaḥ śokahataharṣāyāḥ pañcavarṣopamo mama",
+      "meaning": "Kausalyā says five nights counted",
+      "grade": "direct ordinal"
+    },
+    {
+      "id": "LC06",
+      "source": "ce-2",
+      "ref": "R_2.057.003",
+      "event": "CE_exile_night6",
+      "people": "dasharatha;kausalya;rama_dasharathi",
+      "sanskrit": "sa rājā rajanīṃ ṣaṣṭhīṃ rāme pravrajite vanam / ardharātre daśarathaḥ saṃsmaran duṣkṛtaṃ kṛtam / kausalyāṃ putraśokārtām idaṃ vacanam abravīt",
+      "meaning": "Sixth night, at midnight, king recalls earlier deed; not an observed Moon",
+      "grade": "direct ordinal"
+    },
+    {
+      "id": "LC07",
+      "source": "val-rec-2",
+      "ref": "2.4.21",
+      "event": "REC_coronation_eve",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "meaning": "Moon Punarvasu today; Puṣya tomorrow predicted",
+      "grade": "reported"
+    },
+    {
+      "id": "LC08",
+      "source": "val-rec-2",
+      "ref": "2.15.3",
+      "event": "REC_coronation_dawn",
+      "people": "rama_dasharathi;vasistha",
+      "sanskrit": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते",
+      "meaning": "Puṣya and sunrise; received-only additional Cancer lagna and birth wording",
+      "grade": "direct calendar"
+    },
+    {
+      "id": "LC09",
+      "source": "val-rec-2",
+      "ref": "2.15.23",
+      "event": "REC_coronation_dawn",
+      "people": "dasharatha;rama_dasharathi",
+      "sanskrit": "गता भगवती रात्रिरहः शिवमुपस्थितम्",
+      "meaning": "Night gone, auspicious day present",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC10",
+      "source": "val-rec-2",
+      "ref": "2.46.2",
+      "event": "REC_exile_night1",
+      "people": "rama_dasharathi;lakshmana;sita",
+      "sanskrit": "इयमद्य निशा पूर्वा सौमित्रे प्रहिता वनम्। वनवासस्य भद्रं ते स नोत्कण्ठितुमर्हसि",
+      "meaning": "First exile night",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC11",
+      "source": "val-rec-2",
+      "ref": "2.62.18",
+      "event": "REC_exile_night5",
+      "people": "kausalya;rama_dasharathi",
+      "sanskrit": "वनवासाय रामस्य पञ्चरात्रोऽद्य गण्यते। य श्शोकहतहर्षायाः पञ्चवर्षोपमो मम",
+      "meaning": "Five nights counted",
+      "grade": "direct ordinal"
+    },
+    {
+      "id": "LC12",
+      "source": "val-rec-2",
+      "ref": "2.63.4",
+      "event": "REC_exile_night6",
+      "people": "dasharatha;kausalya;rama_dasharathi",
+      "sanskrit": "स राजा रजनीं षष्ठीं रामे प्रव्राजिते वनम्। अर्धरात्रे दशरथ स्संस्मरन् दुष्कृतं कृतम्",
+      "meaning": "Sixth night at midnight; not a measured lunar position",
+      "grade": "direct ordinal"
+    },
+    {
+      "id": "LC13",
+      "source": "ce-5",
+      "ref": "R_5.015.001",
+      "event": "CE_lanka_search",
+      "people": "hanuman;sita",
+      "sanskrit": "tataḥ kumudaṣaṇḍābho nirmalaṃ nirmalaḥ svayam / prajagāma nabhaś candro haṃso nīlam ivodakam",
+      "meaning": "Moon goes across sky after arrival",
+      "grade": "direct qualitative"
+    },
+    {
+      "id": "LC14",
+      "source": "ce-5",
+      "ref": "R_5.016.001",
+      "event": "CE_lanka_search",
+      "people": "hanuman;sita",
+      "sanskrit": "tathā viprekṣamāṇasya vanaṃ puṣpitapādapam / vicinvataś ca vaidehīṃ kiṃ cic cheṣā niśābhavat",
+      "meaning": "Little night remained during search; ordering not angular measurement",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC15",
+      "source": "adh-2",
+      "ref": "2.2.9",
+      "event": "ADH_coronation_eve",
+      "people": "rama_dasharathi;vasistha",
+      "sanskrit": "श्वः प्रभाते मध्यकक्षे कन्यकाः स्वर्णभूषिताः तिष्ठन्तु षोडश गजाः स्वर्णरत्नादि भूषिताः",
+      "meaning": "Preparations for tomorrow morning, no named star here",
+      "grade": "plan"
+    },
+    {
+      "id": "LC16",
+      "source": "adh-2",
+      "ref": "2.3.34",
+      "event": "ADH_coronation_dawn",
+      "people": "dasharatha;kaikeyi",
+      "sanskrit": "एवं रात्रिर्गता तस्य दुःखात् संवत्सरोपमा अरुणोदयकाले तु वन्दिनो गायका जगुः",
+      "meaning": "Night passed, singers at dawn",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC17",
+      "source": "adh-5",
+      "ref": "5.1.45",
+      "event": "ADH_lanka_entry",
+      "people": "hanuman",
+      "sanskrit": "प्रविश्य चोरवद्रात्रौ किं भवान् कर्तुमिच्छति इत्युक्त्वा रोषताम्राक्षी पादेनाभिजघान तम्",
+      "meaning": "Night entry in Lankini speech; no phase",
+      "grade": "direct relative time"
+    },
+    {
+      "id": "LC18",
+      "source": "adh-5",
+      "ref": "5.2.57",
+      "event": "ADH_lanka_search",
+      "people": "sita;hanuman",
+      "sanskrit": "अश्रुभिः पूर्णनयना चिन्तयन्तीदमब्रवीत् प्रभाते भक्षयिष्यन्ति राक्षस्यो मां न संशयः इदानीमेव मरणं केनोपायेन मे भवेत्",
+      "meaning": "Sītā fears next dawn; prospective, not actual death or Moon observation",
+      "grade": "prediction"
+    },
+    {
+      "id": "LC19",
+      "source": "adh-6",
+      "ref": "6.14.15",
+      "event": "ADH_return",
+      "people": "rama_dasharathi;lakshmana;bharadvaja",
+      "sanskrit": "पूर्णे चतुर्दशे वर्षे पञ्चम्यां रघुनन्दनः भरद्वाजं मुनिं दृष्ट्वा ववन्दे सानुजः प्रभुः",
+      "meaning": "Completed 14th year, Pañcamī; no pakṣa or nakṣatra stated",
+      "grade": "direct tithi"
+    },
+    {
+      "id": "LC20",
+      "source": "pr-1-20",
+      "ref": "7.72",
+      "event": "AN_exile_departure",
+      "people": "rama_dasharathi;lakshmana;sita",
+      "sanskrit": "samāśvāsya janān rāmastamasātīramāyayau | māghamāse site pakṣe paṃcamyāṃ parame'hani",
+      "meaning": "Māgha bright Pañcamī at Tamasā",
+      "grade": "direct tithi"
+    },
+    {
+      "id": "LC21",
+      "source": "pr-1-20",
+      "ref": "16.61",
+      "event": "AN_return",
+      "people": "rama_dasharathi;sita;bharadvaja",
+      "sanskrit": "māghaśuklacaturthyāṃ hi pūrṇe varṣe caturdaśe | bhāradvājo'pi tapasā svarge nirmāya bhūtale",
+      "meaning": "Completed 14th year, Māgha bright Caturthī",
+      "grade": "direct tithi"
+    },
+    {
+      "id": "LC22",
+      "source": "pr-1-20",
+      "ref": "16.68",
+      "event": "AN_return_deadline",
+      "people": "bharata;shatrughna",
+      "sanskrit": "laṃkā gatvā rāghavasya sāhāyyaṃ kartumicchatā | so'hamagniṃ viśāmyadya ravāvastācalaṃ gate",
+      "meaning": "Bharata proposes sunset deadline, not lunar observation",
+      "grade": "prediction"
+    },
+    {
+      "id": "LC23",
+      "source": "pr-manohara",
+      "ref": "118.95",
+      "event": "AN_ritual_ashtami",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "pibāmi śokasaṃtapto māmaśokaṃ sadā kuru | punarvasubudhopetāṃ caitre māsi sitāṣṭamīm",
+      "meaning": "Caitra bright Aṣṭamī with Punarvasu and Budha in ritual formula; Budha may denote Wednesday, not graha longitude",
+      "grade": "ritual"
+    },
+    {
+      "id": "LC24",
+      "source": "pr-manohara",
+      "ref": "118.96",
+      "event": "AN_manohara_9",
+      "people": "rama_dasharathi;kausalya",
+      "sanskrit": "prātastu vidhivatsnātvā vājapeyaphalaṃ labhet | caitre navamyāṃ prākpakṣe divā puṇye punarvasau",
+      "meaning": "Caitra Navamī Punarvasu; narrative natal statement continues next two verses",
+      "grade": "natal context"
+    },
+    {
+      "id": "LC25",
+      "source": "pr-manohara",
+      "ref": "118.99",
+      "event": "AN_ritual_navami",
+      "people": "rama_dasharathi",
+      "sanskrit": "tatra jāgaraṇaṃ kuryādraghunāthapure janaiḥ | caitraśuddhā tu navamī punarvasuyutā yadi",
+      "meaning": "Conditional annual festival, not historical consecutive transit",
+      "grade": "ritual"
+    }
+  ],
+  "conditional_sector": {
+    "Punarvasu": [
+      "80",
+      "280/3"
+    ],
+    "Pushya": [
+      "280/3",
+      "320/3"
+    ],
+    "forward_no_full_turn_open": [
+      "0",
+      "80/3"
+    ]
+  },
+  "received_exact_sunrise_shared_zero": {
+    "signed_phase_open": [
+      "-80/3",
+      "50/3"
+    ],
+    "premises": [
+      "exact simultaneous geometric sunrise",
+      "Karka rising ecliptic intersection",
+      "equal stellar/sign zero",
+      "Puṣya interpreted as lunar sector"
+    ]
+  },
+  "ananda_phase": {
+    "departure": [
+      48,
+      60
+    ],
+    "return": [
+      36,
+      48
+    ],
+    "unwrapped_shift": "360k + (-24°, 0°)",
+    "modulo_open": [
+      336,
+      360
+    ]
+  },
+  "adhyatma_return_phase": [
+    [
+      48,
+      60
+    ],
+    [
+      228,
+      240
+    ]
+  ],
+  "changed": 0,
+  "errors": 0,
+  "natal_unknown": true
+}
