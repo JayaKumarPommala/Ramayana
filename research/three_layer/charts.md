@@ -653,3 +653,12 @@ Exact-sunrise + dignity comparator yields §62 separate 298/310 stellar graha en
 | Adhyātma | No equivalent timed later observation | None |
 | Ānanda | No equivalent Mercury departure observation; independent lunar data only | None |
 Exact-contact assumption not authenticated; §62 longitude comparator also fails exact zero-lat co-rise in noncoincident horizon/ecliptic planes. No actual graha, obliquity or node fields solved.
+
+### v1.54 — correlated co-rise latitude inverse
+| Witness | New conditional chart delta | Actual natal change |
+|---|---|---|
+| Vālmīki CE | No constituted natal cluster | None |
+| Vālmīki received | 298 quarter-day contact + exact sunrise comparator: fourth pāda 91.4994–93.3333°, sign Moon 175.1169–187.6971°; latitude relation and free obliquity construction | None |
+| Adhyātma | No explicit Guru–Moon rising pair | None |
+| Ānanda | Manohara compound uncertain; no received family transfer | None |
+No physical latitude or obliquity inferred (§64). Conditional horizon geometry only.

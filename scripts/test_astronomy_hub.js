@@ -129,3 +129,10 @@ assert(elem('pmPlot').innerHTML.includes('<svg')&&elem('pmPlot').innerHTML.inclu
 elem('pmK').value='310';elem('pmK').onchange();assert(elem('pmPlot').innerHTML.includes('64.2009'));
 elem('pmW').value='VAL_REC';elem('pmW').onchange();assert(elem('pmVerses').innerHTML.includes('2.41.11'));
 assert(JSON.parse(D.audits['planet_motion_bridge.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Planet motion bridge exact contact, co-rise geometry and source selector passed');
+call("research('corise-latitude')");
+const cl=JSON.parse(D.audits['corise_latitude_inverse_results.json']);
+assert(cl.cases.filter(r=>r.compatible).length===4&&cl.actual_epsilon===null);
+assert(elem('clPlot').innerHTML.includes('<svg')&&elem('clPlot').innerHTML.includes('1.6068'));
+elem('clCase').value='298:1/4';elem('clCase').onchange();assert(elem('clPlot').innerHTML.includes('1.6406')&&elem('clPlot').innerHTML.includes('83.9123'));
+assert(cl.cases.filter(r=>r.compatible).every(r=>r.synthetic_fixtures.every(f=>Math.max(...f.residuals.map(Math.abs),Math.abs(f.coronation_sunrise_residual))<1e-12&&Math.min(...f.rising,f.coronation_rising_derivative)>0)));
+assert(JSON.parse(D.audits['corise_latitude_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Correlated co-rise latitude and free obliquity fixtures passed');

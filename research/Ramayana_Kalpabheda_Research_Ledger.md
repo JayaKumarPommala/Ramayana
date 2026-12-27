@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.53 • 27 December 2026  
+**Version:** 1.54 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3766,3 +3766,61 @@ Received natal R03 refers to Guru with Moon rising. If both have zero ecliptic l
 
 ### 63.4 Integrity
 12 original context verses in JSON (eight separate added context records PM01–PM08, four already indexed), no new measured planet/star fact. 666 reviewed records, 50 birth rows unchanged; P186–P190. Exact rational time/phase and coordinate gate, explicit failed-hypothesis vs actual error logging, isolated failure fixture, test route Astronomical research → Planet motion bridge. User's frozen constants, separate witnesses and no birth-year rule preserved. Actual birth chart stays unchanged.
+
+## 64. Correlated Guru–Moon co-rise, latitude and obliquity identifiability (v1.54)
+
+### 64.1 Sanskrit admission
+Received Bāla 1.18.9–10, indexed root context already audited (§51): **नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह । प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम्। कौसल्याऽजनयद्रामं सर्वलक्षणसंयुतम्**. This supports rising together; exact simultaneous geometric horizon crossing is an additional test, not a measured altitude. No width, latitude, azimuth, coordinate registration or obliquity supplied. CE main natal horoscope absent. Adhyātma 1.3.14–15 names Punarvasu, Meṣa Sun, five ucca, no explicit Guru–Moon pair. Ānanda Manohara print 9 (Pramāṇa 118.97) **udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye** retains OCR uncertainty in compound, not an exact authenticated Moon relation; 121.4–5 independent birth wording. No CE/Adhyātma/Ānanda transfer of received k families. Reuse existing original digital root evidence; no new manuscript collation or observation.
+
+### 64.2 Joint contact and coronation, not independent marginal intersections
+Maintain §62 optional conventional dignity (Guru in Karka, Sun sign [60,90), surviving Mercury/Mars/Guru/Venus/Saturn candidate), exact geometric coronation sunrise at Karka lagna, fixed relative stellar/sign offset d, and §63 additional optional exact Mercury–Moon longitude contact at departure. Frozen r=67/62, Ω=744/61°/day, A=1−1/r. Birth variables (F_b,M_b,d); F_c=F_b+δ on the lifted branch. Coronation M_c must simultaneously satisfy C_min≤M_c≤C_max and 90≤A M_c+F_c/r−180+d≤120. Exact departure contact t days additionally requires M_c<F_c−r(90+Ωt). Eliminating M_c from both lower bounds gives F_b>C_min+r(90+Ωt)−δ **and** F_b+d>270−δ+(r−1)(90+Ωt). Exact rational 3D vertex/positive-interior check, no independently mixed marginals or selected elapsed time.
+| k | Trial exact contact t days | Stellar natal Moon ° | Sign Moon ° | Relative offset d ° | Natal Sun sign ° |
+|---|---|---|---|---|---|
+| 298 | Not imposed | 82.5591–93.3333 | 173.4547–195.9701 | 80.9254–103.4409 | 77.4547–90.0000 |
+| 298 | 0 | 88.2043–93.3333 | 174.8710–190.7463 | 81.5376–97.7957 | 78.8710–90.0000 |
+| 298 | 1/4 | 91.4994–93.3333 | 175.1169–187.6971 | 81.7835–94.5006 | 79.1169–90.0000 |
+| 298 | 1/2 | Rejected | — | — | — |
+| 298 | 1 | Rejected | — | — | — |
+| 310 | Not imposed | 82.5591–93.3333 | 184.2009–195.9701 | 91.6716–103.4409 | 88.2009–90.0000 |
+| 310 | 0 | Rejected | — | — | — |
+| 310 | 1/4 | Rejected | — | — | — |
+| 310 | 1/2 | Rejected | — | — | — |
+| 310 | 1 | Rejected | — | — | — |
+
+Prior §62 table used broad lunar marginal 80–93⅓°; projection tightens it to 82.5591–93⅓° in both baseline extra-premise families. The quarter-day 298 cell remains nonempty with fourth pāda [91.4994°,93⅓°) and more restricted sign Sun and relative zero. Do not adopt these actual positions; exact contact is not textual and k=310 remains a valid earlier comparator without that premise.
+
+### 64.3 Free horizon and latitude relation
+Let L be ascending ecliptic longitude in Karka [90,120), i the angle between horizon normal and the nearer ecliptic pole, β ecliptic latitude, λ sign-frame longitude. In a consistent orientation n=(sin i sin L,−sin i cos L,cos i), u=(cosβ cosλ,cosβ sinλ,sinβ), n·u=0 gives **tanβ=tan i sin(λ−L)**; reversing orientation changes sign, not magnitude. For 0<i<90 and exact geometric same-instant rise, this is a necessary altitude relation. Distinct planes and geometric center only; no refraction/parallax or finite disk model. With Guru and L both Karka, |sin(λ_J−L)|≤1/2. Moon offset from L has the following bounds; c=min sin Δ over the interval.
+| Family | Moon−L ° | Minimum c | Tangent magnitude ratio lower bound |
+|---|---|---|---|
+| 298, t=free | 53.4547–105.9701 | 0.803386 | 1.606772 |
+| 298, t=0 | 54.8710–100.7463 | 0.817858 | 1.635717 |
+| 298, t=1/4 | 55.1169–97.6971 | 0.820320 | 1.640641 |
+| 310, t=free | 64.2009–105.9701 | 0.900326 | 1.800652 |
+
+In particular |tanβ_M|≥c tan i and |tanβ_J|≤(1/2)tan i, so inequality holds even if Jupiter latitude is zero. Ratio not a unique latitude, absolute positive lower bound absent as i→0. Horizon/ecliptic coincident or orthogonal limiting geometries handled separately; actual i unknown. Use geometric triangle between n, ecliptic pole and celestial pole: **|φ|+ε ≥ 90°−i** (ε∈[0,90], φ geographic latitude). If hypothetical lunar latitude cap B were independently known, i≤atan(tan B/c), hence |φ|+ε ≥90°−atan(tan B/c). The following are trial sensitivities only, not adopted lunar limits:
+| Trial B ° | Max i °, 298 quarter-day | Minimum absolute site latitude + ε ° |
+|---|---|---|
+| 1 | 1.2190 | 88.7810 |
+| 3 | 3.6555 | 86.3445 |
+| 5 | 6.0877 | 83.9123 |
+| 10 | 12.1311 | 77.8689 |
+
+No known B or φ in the Sanskrit evidence; not an actual obliquity bound. No modern site latitude or lunar inclination imported.
+
+### 64.4 Constructive non-identifiability, including coronation
+Choose a feasible rational interior point of each positive-area cell (not an inferred birth instant), trial i=10°, L=115°, Jupiter on L, Moon latitude computed from horizon equation. In each fixture Moon−L is between 0° and 90°. For any ε in [0,90] choose pole P=(−sin ε sin L,sin ε cos L,cos ε), then P×n=sin(i+ε)u_J, making both instantaneous diurnal rising derivatives positive. Geographic latitude φ=asin(P·n)=90°−i−ε varies in this family. This assumes free sign-to-equinoctial orientation, not Aries tied to equinox. For each fixture and the same pole/site latitude, solve for coronation M_c from shared bounds, compute Sun sign in Karka, and construct a horizon normal n_c perpendicular to solar ray with n_c·P=n·P and positive sunrise derivative. Numerically validate both birth horizon residuals and coronation residual <10⁻¹² and positive derivatives. Seven trial ε per accepted cell; no numerical obliquity selected. Fourth-pāda fixture samples:
+| Trial ε ° | Illustrative φ ° | Calculated Moon latitude ° | Coronation Sun sign ° |
+|---|---|---|---|
+| 0 | 80.0000 | 9.1610 | 95.3959 |
+| 5 | 75.0000 | 9.1610 | 95.3959 |
+| 15 | 65.0000 | 9.1610 | 95.3959 |
+| 30 | 50.0000 | 9.1610 | 95.3959 |
+| 45 | 35.0000 | 9.1610 | 95.3959 |
+| 60 | 20.0000 | 9.1610 | 95.3959 |
+| 89.9 | -9.9000 | 9.1610 | 95.3959 |
+
+The analytic construction and verified synthetic examples establish **non-identifiability under these admitted constraints**, not historical sky models, orbital dynamics or proof any actual ancient epoch existed. The celestial equator/equinox origin and physical site latitude must be independently determined before stronger claims. The actual graha latitudes, Moon–Guru exact horizon timing, Rāhu/Ketu and obliquity remain unknown.
+
+### 64.5 Integrity
+All 666 reviewed records and 50 independent natal rows remain unchanged, no additional original observation. Patterns P191–P195. New exact inverse script/results/log, deliberate invalid fixture, specialist route Astronomical research → Co-rise latitude inverse. No date search, new constants, modern ephemeris, changed natal field, or cross-work propagation. Source data restored from verified existing branch; publishing workflow regenerates full atlas.

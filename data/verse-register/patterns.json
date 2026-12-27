@@ -3280,5 +3280,87 @@
       "63"
     ],
     "formula": "Δλ=λ₂−λ₁+360n"
+  },
+  {
+    "id": "P191",
+    "category": "conditional",
+    "topic": "Co-rise latitude inverse",
+    "title": "Shared-coronation joint contact cell",
+    "claim": "298 quarter-day exact contact plus exact sunrise survives; Moon sign 175.1169–187.6971°, offset 81.7835–94.5006°.",
+    "limit": "Both extra premises unverified; no actual longitude.",
+    "refs": [
+      "R03",
+      "ME17",
+      "SF17"
+    ],
+    "sections": [
+      "64"
+    ],
+    "formula": "F_b+d>270−δ+(r−1)(90+Ωt)"
+  },
+  {
+    "id": "P192",
+    "category": "derived",
+    "topic": "Co-rise latitude inverse",
+    "title": "Horizon latitude relation",
+    "claim": "For exact geometric co-rise tan β=tan i sin(λ−L).",
+    "limit": "Horizon orientation sign convention; no measured i or β, distinct nonorthogonal planes.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "64"
+    ],
+    "formula": "n·u=0"
+  },
+  {
+    "id": "P193",
+    "category": "conditional",
+    "topic": "Co-rise latitude inverse",
+    "title": "Fourth-pāda latitude ratio",
+    "claim": "298 quarter-day comparator |tan β_M|≥0.820320 tan i and |tan β_M|≥1.640641 |tan β_J|.",
+    "limit": "No absolute positive β bound as i→0; no historical site.",
+    "refs": [
+      "R03",
+      "ME17",
+      "SF17"
+    ],
+    "sections": [
+      "64"
+    ],
+    "formula": "c=min sin(λ_M−L)"
+  },
+  {
+    "id": "P194",
+    "category": "conditional",
+    "topic": "Co-rise latitude inverse",
+    "title": "Latitude cap sensitivity",
+    "claim": "Hypothetical cap B yields i≤atan(tan B/c) and |φ|+ε≥90−i.",
+    "limit": "B and φ not established; no numerical obliquity.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "64"
+    ],
+    "formula": "|φ|+ε≥90−atan(tan B/c)"
+  },
+  {
+    "id": "P195",
+    "category": "unresolved",
+    "topic": "Co-rise latitude inverse",
+    "title": "Free obliquity constructive family",
+    "claim": "Different ε give exact co-rise and coronation sunrise at same illustrative site; no unique epsilon.",
+    "limit": "Free equinoctial registration and site, synthetic geometry only; no transfer.",
+    "refs": [
+      "R03",
+      "ME17",
+      "G35",
+      "G55"
+    ],
+    "sections": [
+      "64"
+    ],
+    "formula": "(P×n)·u>0"
   }
 ]

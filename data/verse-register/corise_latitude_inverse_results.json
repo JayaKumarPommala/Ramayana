@@ -1,0 +1,1032 @@
+{
+  "version": "1.54",
+  "formula": "tan(beta)=tan(i) sin(lambda-L); |phi|+epsilon >= 90-i; n dot u=0; (P cross n) dot u>0",
+  "cases": [
+    {
+      "k": 298,
+      "t": null,
+      "offset": [
+        "5422/67",
+        "9620/93"
+      ],
+      "stellar_moon": [
+        "7678/93",
+        "280/3"
+      ],
+      "moon_sign": [
+        "1080796/6231",
+        "13130/67"
+      ],
+      "sun_sign": [
+        "482620/6231",
+        "90"
+      ],
+      "delta_from_lagna": [
+        "333076/6231",
+        "7100/67"
+      ],
+      "sin_min": 0.8033859290857454,
+      "tan_ratio_lower": 1.6067718581714907,
+      "vertices": 6,
+      "sample": [
+        "16454/93",
+        "2782/31",
+        "194359/2077"
+      ],
+      "compatible": true,
+      "tilt_tests": [
+        {
+          "tilt": 1,
+          "min_abs_moon_beta": 0.803414853372486,
+          "max_abs_jupiter_beta": 0.5000380800773783
+        },
+        {
+          "tilt": 5,
+          "min_abs_moon_beta": 4.020545512141888,
+          "max_abs_jupiter_beta": 2.5047687215366006
+        },
+        {
+          "tilt": 10,
+          "min_abs_moon_beta": 8.062793927402792,
+          "max_abs_jupiter_beta": 5.038368773297493
+        },
+        {
+          "tilt": 15,
+          "min_abs_moon_beta": 12.1484801301458,
+          "max_abs_jupiter_beta": 7.630740212430057
+        },
+        {
+          "tilt": 30,
+          "min_abs_moon_beta": 24.883524507896123,
+          "max_abs_jupiter_beta": 16.102113751986014
+        },
+        {
+          "tilt": 45,
+          "min_abs_moon_beta": 38.77790537410882,
+          "max_abs_jupiter_beta": 26.56505117707799
+        }
+      ],
+      "latitude_caps": [
+        {
+          "cap": 1,
+          "max_tilt": 1.244662361558582,
+          "min_abs_phi_plus_epsilon": 88.75533763844142
+        },
+        {
+          "cap": 3,
+          "max_tilt": 3.732323383823935,
+          "min_abs_phi_plus_epsilon": 86.26767661617606
+        },
+        {
+          "cap": 5,
+          "max_tilt": 6.215014679030426,
+          "min_abs_phi_plus_epsilon": 83.78498532096957
+        },
+        {
+          "cap": 10,
+          "max_tilt": 12.378985980485794,
+          "min_abs_phi_plus_epsilon": 77.6210140195142
+        }
+      ],
+      "synthetic_fixtures": [
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 0.0,
+          "coronation_rising_derivative": 0.1736481776669306,
+          "epsilon": 0,
+          "latitude": 79.99999999999999,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.17364817766693036,
+            0.06330888955180224
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.2571798601680104,
+          "epsilon": 5,
+          "latitude": 74.99999999999997,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.25881904510252074,
+            0.09436060061469266
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.4136994730983336,
+          "epsilon": 15,
+          "latitude": 65.0,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.42261826174069944,
+            0.15407874251600578
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 0.0,
+          "coronation_rising_derivative": 0.6207566060503061,
+          "epsilon": 30,
+          "latitude": 50.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.6427876096865393,
+            0.23434838380490475
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.7844334116035309,
+          "epsilon": 45,
+          "latitude": 35.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.8191520442889919,
+            0.2986475700165149
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": -1.0408340855860843e-17,
+          "coronation_rising_derivative": 0.8941536668409792,
+          "epsilon": 60,
+          "latitude": 20.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.9396926207859084,
+            0.3425944178699443
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.50714171080084,
+          "coronation_moon_stellar": 100.0,
+          "coronation_sunrise_residual": 6.938893903907228e-18,
+          "coronation_rising_derivative": 0.926872232197193,
+          "epsilon": 89.9,
+          "latitude": -9.900000000000002,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 183.31872893596534,
+          "moon_beta": 9.305365797180704,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            3.5561831257524545e-17
+          ],
+          "rising": [
+            0.9851093261547739,
+            0.35915250228312623
+          ]
+        }
+      ]
+    },
+    {
+      "k": 298,
+      "t": "0",
+      "offset": [
+        "7583/93",
+        "9095/93"
+      ],
+      "stellar_moon": [
+        "8203/93",
+        "280/3"
+      ],
+      "moon_sign": [
+        "5421/31",
+        "12780/67"
+      ],
+      "sun_sign": [
+        "2445/31",
+        "90"
+      ],
+      "delta_from_lagna": [
+        "1701/31",
+        "6750/67"
+      ],
+      "sin_min": 0.8178582523616426,
+      "tan_ratio_lower": 1.6357165047232851,
+      "vertices": 6,
+      "sample": [
+        "16804/93",
+        "8521/93",
+        "18182/201"
+      ],
+      "compatible": true,
+      "tilt_tests": [
+        {
+          "tilt": 1,
+          "min_abs_moon_beta": 0.817885749079548,
+          "max_abs_jupiter_beta": 0.5000380800773783
+        },
+        {
+          "tilt": 5,
+          "min_abs_moon_beta": 4.0927283123028255,
+          "max_abs_jupiter_beta": 2.5047687215366006
+        },
+        {
+          "tilt": 10,
+          "min_abs_moon_beta": 8.20607740277461,
+          "max_abs_jupiter_beta": 5.038368773297493
+        },
+        {
+          "tilt": 15,
+          "min_abs_moon_beta": 12.36065419803442,
+          "max_abs_jupiter_beta": 7.630740212430057
+        },
+        {
+          "tilt": 30,
+          "min_abs_moon_beta": 25.276244603842226,
+          "max_abs_jupiter_beta": 16.102113751986014
+        },
+        {
+          "tilt": 45,
+          "min_abs_moon_beta": 39.27830008320172,
+          "max_abs_jupiter_beta": 26.56505117707799
+        }
+      ],
+      "latitude_caps": [
+        {
+          "cap": 1,
+          "max_tilt": 1.2226443175128179,
+          "min_abs_phi_plus_epsilon": 88.77735568248718
+        },
+        {
+          "cap": 3,
+          "max_tilt": 3.6664602227021077,
+          "min_abs_phi_plus_epsilon": 86.33353977729789
+        },
+        {
+          "cap": 5,
+          "max_tilt": 6.105875701446779,
+          "min_abs_phi_plus_epsilon": 83.89412429855322
+        },
+        {
+          "cap": 10,
+          "max_tilt": 12.166516558353722,
+          "min_abs_phi_plus_epsilon": 77.83348344164628
+        }
+      ],
+      "synthetic_fixtures": [
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": -3.469446951953614e-18,
+          "coronation_rising_derivative": 0.17364817766693064,
+          "epsilon": 0,
+          "latitude": 79.99999999999999,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.17364817766693036,
+            0.06674812932665737
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": 0.0,
+          "coronation_rising_derivative": 0.25716845695950674,
+          "epsilon": 5,
+          "latitude": 74.99999999999997,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.25881904510252074,
+            0.09948671691701266
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": -1.0408340855860843e-17,
+          "coronation_rising_derivative": 0.4136369554424277,
+          "epsilon": 15,
+          "latitude": 65.0,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.42261826174069944,
+            0.16244903211470596
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.6206011042453038,
+          "epsilon": 30,
+          "latitude": 50.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.6427876096865393,
+            0.24707930182385615
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": 1.0408340855860843e-17,
+          "coronation_rising_derivative": 0.7841872930051504,
+          "epsilon": 45,
+          "latitude": 35.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.8191520442889919,
+            0.3148715254315627
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": -1.734723475976807e-17,
+          "coronation_rising_derivative": 0.8938297823586747,
+          "epsilon": 60,
+          "latitude": 20.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.9396926207859084,
+            0.3612057749309071
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.43692826191622,
+          "coronation_moon_stellar": 94.18817204301075,
+          "coronation_sunrise_residual": 6.938893903907228e-18,
+          "coronation_rising_derivative": 0.9264556134601596,
+          "epsilon": 89.9,
+          "latitude": -9.900000000000002,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 182.08136735676456,
+          "moon_beta": 9.224723752533341,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            8.673617379884035e-18
+          ],
+          "rising": [
+            0.9851093261547739,
+            0.3786633731866534
+          ]
+        }
+      ]
+    },
+    {
+      "k": 298,
+      "t": "1/4",
+      "offset": [
+        "463958/5673",
+        "536102/5673"
+      ],
+      "stellar_moon": [
+        "519076/5673",
+        "280/3"
+      ],
+      "moon_sign": [
+        "331146/1891",
+        "767118/4087"
+      ],
+      "sun_sign": [
+        "149610/1891",
+        "90"
+      ],
+      "delta_from_lagna": [
+        "104226/1891",
+        "399288/4087"
+      ],
+      "sin_min": 0.8203202950849053,
+      "tan_ratio_lower": 1.6406405901698107,
+      "vertices": 6,
+      "sample": [
+        "1037506/5673",
+        "526012/5673",
+        "1084178/12261"
+      ],
+      "compatible": true,
+      "tilt_tests": [
+        {
+          "tilt": 1,
+          "min_abs_moon_beta": 0.8203475386084035,
+          "max_abs_jupiter_beta": 0.5000380800773783
+        },
+        {
+          "tilt": 5,
+          "min_abs_moon_beta": 4.105006816734005,
+          "max_abs_jupiter_beta": 2.5047687215366006
+        },
+        {
+          "tilt": 10,
+          "min_abs_moon_beta": 8.230442664831502,
+          "max_abs_jupiter_beta": 5.038368773297493
+        },
+        {
+          "tilt": 15,
+          "min_abs_moon_beta": 12.396715330212993,
+          "max_abs_jupiter_beta": 7.630740212430057
+        },
+        {
+          "tilt": 30,
+          "min_abs_moon_beta": 25.3428033938667,
+          "max_abs_jupiter_beta": 16.102113751986014
+        },
+        {
+          "tilt": 45,
+          "min_abs_moon_beta": 39.36272408929565,
+          "max_abs_jupiter_beta": 26.56505117707799
+        }
+      ],
+      "latitude_caps": [
+        {
+          "cap": 1,
+          "max_tilt": 1.2189758810047293,
+          "min_abs_phi_plus_epsilon": 88.78102411899528
+        },
+        {
+          "cap": 3,
+          "max_tilt": 3.655485888703984,
+          "min_abs_phi_plus_epsilon": 86.34451411129602
+        },
+        {
+          "cap": 5,
+          "max_tilt": 6.087687835824924,
+          "min_abs_phi_plus_epsilon": 83.91231216417508
+        },
+        {
+          "cap": 10,
+          "max_tilt": 12.131084064380124,
+          "min_abs_phi_plus_epsilon": 77.86891593561988
+        }
+      ],
+      "synthetic_fixtures": [
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": 0.0,
+          "coronation_rising_derivative": 0.17364817766693064,
+          "epsilon": 0,
+          "latitude": 79.99999999999999,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.17364817766693036,
+            0.06932631710544611
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": 0.0,
+          "coronation_rising_derivative": 0.25716178476068163,
+          "epsilon": 5,
+          "latitude": 74.99999999999997,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.25881904510252074,
+            0.10332945289021125
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": 1.3877787807814457e-17,
+          "coronation_rising_derivative": 0.41360037227019975,
+          "epsilon": 15,
+          "latitude": 65.0,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.42261826174069944,
+            0.16872372645444575
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.6205101027905667,
+          "epsilon": 30,
+          "latitude": 50.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.6427876096865393,
+            0.25662289267471633
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": 3.469446951953614e-18,
+          "coronation_rising_derivative": 0.7840432543298131,
+          "epsilon": 45,
+          "latitude": 35.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.8191520442889919,
+            0.32703363284858683
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": -6.938893903907228e-18,
+          "coronation_rising_derivative": 0.8936402246180305,
+          "epsilon": 60,
+          "latitude": 20.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.9396926207859084,
+            0.37515757139245776
+          ]
+        },
+        {
+          "coronation_sun_sign": 95.39594465535885,
+          "coronation_moon_stellar": 93.6389917151419,
+          "coronation_sunrise_residual": -1.0408340855860843e-17,
+          "coronation_rising_derivative": 0.9262117648716688,
+          "epsilon": 89.9,
+          "latitude": -9.900000000000002,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 181.14694112725635,
+          "moon_beta": 9.160995072956378,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            4.7271214720367993e-17
+          ],
+          "rising": [
+            0.9851093261547739,
+            0.39328948017831195
+          ]
+        }
+      ]
+    },
+    {
+      "k": 298,
+      "t": "1/2",
+      "compatible": false
+    },
+    {
+      "k": 298,
+      "t": "1",
+      "compatible": false
+    },
+    {
+      "k": 310,
+      "t": null,
+      "offset": [
+        "6142/67",
+        "9620/93"
+      ],
+      "stellar_moon": [
+        "7678/93",
+        "280/3"
+      ],
+      "moon_sign": [
+        "1147756/6231",
+        "13130/67"
+      ],
+      "sun_sign": [
+        "549580/6231",
+        "90"
+      ],
+      "delta_from_lagna": [
+        "400036/6231",
+        "7100/67"
+      ],
+      "sin_min": 0.9003258420667236,
+      "tan_ratio_lower": 1.8006516841334472,
+      "vertices": 6,
+      "sample": [
+        "16454/93",
+        "2782/31",
+        "205519/2077"
+      ],
+      "compatible": true,
+      "tilt_tests": [
+        {
+          "tilt": 1,
+          "min_abs_moon_beta": 0.9003431574624425,
+          "max_abs_jupiter_beta": 0.5000380800773783
+        },
+        {
+          "tilt": 5,
+          "min_abs_moon_beta": 4.50379226588719,
+          "max_abs_jupiter_beta": 2.5047687215366006
+        },
+        {
+          "tilt": 10,
+          "min_abs_moon_beta": 9.020528408221514,
+          "max_abs_jupiter_beta": 5.038368773297493
+        },
+        {
+          "tilt": 15,
+          "min_abs_moon_beta": 13.562977376907888,
+          "max_abs_jupiter_beta": 7.630740212430057
+        },
+        {
+          "tilt": 30,
+          "min_abs_moon_beta": 27.46556266219087,
+          "max_abs_jupiter_beta": 16.102113751986014
+        },
+        {
+          "tilt": 45,
+          "min_abs_moon_beta": 41.99752539673943,
+          "max_abs_jupiter_beta": 26.56505117707799
+        }
+      ],
+      "latitude_caps": [
+        {
+          "cap": 1,
+          "max_tilt": 1.1106826313694624,
+          "min_abs_phi_plus_epsilon": 88.88931736863054
+        },
+        {
+          "cap": 3,
+          "max_tilt": 3.33141605526403,
+          "min_abs_phi_plus_epsilon": 86.66858394473597
+        },
+        {
+          "cap": 5,
+          "max_tilt": 5.550259188472816,
+          "min_abs_phi_plus_epsilon": 84.44974081152718
+        },
+        {
+          "cap": 10,
+          "max_tilt": 11.081006389610726,
+          "min_abs_phi_plus_epsilon": 78.91899361038928
+        }
+      ],
+      "synthetic_fixtures": [
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": 1.0842021724855044e-19,
+          "coronation_rising_derivative": 0.1736481776669306,
+          "epsilon": 0,
+          "latitude": 79.99999999999999,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.17364817766693036,
+            0.04807733202100757
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": 4.553649124439119e-18,
+          "coronation_rising_derivative": 0.256246957200079,
+          "epsilon": 5,
+          "latitude": 74.99999999999997,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.25881904510252074,
+            0.0716582767060258
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": -8.673617379884035e-19,
+          "coronation_rising_derivative": 0.4085625241523657,
+          "epsilon": 15,
+          "latitude": 65.0,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.42261826174069944,
+            0.11700876312575391
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": 1.929879867024198e-17,
+          "coronation_rising_derivative": 0.6079267124785459,
+          "epsilon": 30,
+          "latitude": 50.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.6427876096865393,
+            0.17796624038960387
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": 1.3010426069826053e-17,
+          "coronation_rising_derivative": 0.7640733111552253,
+          "epsilon": 45,
+          "latitude": 35.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.8191520442889919,
+            0.22679561247402025
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": 2.1467203015212988e-17,
+          "coronation_rising_derivative": 0.8673056850354445,
+          "epsilon": 60,
+          "latitude": 20.00000000000001,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.9396926207859084,
+            0.2601692383658028
+          ]
+        },
+        {
+          "coronation_sun_sign": 90.31575991012679,
+          "coronation_moon_stellar": 102.43548387096774,
+          "coronation_sunrise_residual": -1.235990476633475e-17,
+          "coronation_rising_derivative": 0.8922089564981815,
+          "epsilon": 89.9,
+          "latitude": -9.900000000000002,
+          "horizon_tilt": 10,
+          "lagna": 115.0,
+          "jupiter_longitude": 115.0,
+          "moon_longitude": 188.69186326432353,
+          "moon_beta": 9.605302754777446,
+          "jupiter_beta": 0,
+          "residuals": [
+            1.3877787807814457e-17,
+            5.204170427930421e-18
+          ],
+          "rising": [
+            0.9851093261547739,
+            0.27274359447282376
+          ]
+        }
+      ]
+    },
+    {
+      "k": 310,
+      "t": "0",
+      "compatible": false
+    },
+    {
+      "k": 310,
+      "t": "1/4",
+      "compatible": false
+    },
+    {
+      "k": 310,
+      "t": "1/2",
+      "compatible": false
+    },
+    {
+      "k": 310,
+      "t": "1",
+      "compatible": false
+    }
+  ],
+  "sources": [
+    {
+      "witness": "VAL_REC",
+      "ref": "1.18.9–10",
+      "sanskrit": "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह । प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम्। कौसल्याऽजनयद्रामं सर्वलक्षणसंयुतम्",
+      "status": "rising relation, exact simultaneous horizon crossing extra premise"
+    },
+    {
+      "witness": "AN_PR",
+      "ref": "118.97",
+      "sanskrit": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "status": "uncertain OCR compound; no transfer of received co-rise cell"
+    }
+  ],
+  "scope": "Conditional sign/stellar comparator; no actual site, latitude cap, equinoctial registration or obliquity adopted.",
+  "blocked": {
+    "VAL_CE": "Constituted natal horoscope absent.",
+    "ADH": "No explicit Guru-Moon rising pair.",
+    "ANANDA": "Separate Manohara rising compound uncertain; no received-family transfer."
+  },
+  "actual_epsilon": null,
+  "actual_latitudes": null,
+  "changed": 0,
+  "errors": 0
+}
