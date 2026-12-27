@@ -1,0 +1,496 @@
+{
+  "scope": "All 519 reviewed observations and 50 natal rows indexed; numerical inversions of selected constraint-bearing records; no claim of full semantic review of all 63,704 units.",
+  "counts": {
+    "facts": 519,
+    "births": 50,
+    "facts_by_witness": {
+      "VAL_CE": 142,
+      "VAL_REC": 144,
+      "ADH": 37,
+      "AN_SAT": 61,
+      "ANANDA_MANOHARA": 2,
+      "AN_1947": 4,
+      "AN_MAN_PR": 17,
+      "AN_JAN_SAT;AN_JAN_PR": 13,
+      "AN_VIV_SAT;AN_VIV_PR": 10,
+      "AN_PR": 46,
+      "AN_VIV_SAT": 3,
+      "AN_VIV_PR": 3,
+      "AN_SAT_VILASA": 1,
+      "AN_SAT_YATRA": 1,
+      "AN_SAT_YAGA": 1,
+      "AN_PR_YAGA": 1,
+      "AN_PR_RAJYA": 33
+    },
+    "births_by_witness": {
+      "VAL_CE": 7,
+      "VAL_REC": 4,
+      "ADH": 5,
+      "AN_SAT": 17,
+      "AN_MANOHARA_9": 1,
+      "AN_MANOHARA_12": 1,
+      "AN_MAN_PR_KAVACA": 4,
+      "AN_MAN_PR_CAITRA_STORY": 1,
+      "AN_JAN_SAT_PR": 8,
+      "AN_VIV_SAT;AN_VIV_PR": 2
+    }
+  },
+  "hashes": {
+    "event_facts.tsv": "cdb60deee92fd3f7625fa4f150cc429c7df2299f90667c4a587dfbbf2d94c2fb",
+    "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd"
+  },
+  "evidence": {
+    "R03": {
+      "fact_id": "R03",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.8–10",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya;dasharatha",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये; कर्कटे लग्ने",
+      "interpretation": "month Caitra, Navami, paksha unspecified; Aditi star Punarvasu by Vedic mapping; Karkata, count five; Guru-Moon rising relation",
+      "status": "direct_plus_mapping"
+    },
+    "R04": {
+      "fact_id": "R04",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.12–15",
+      "event_id": "bharata_birth",
+      "characters": "bharata;kaikeyi",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "पुष्ये जातस्तु भरतो मीनलग्ने",
+      "interpretation": "Pushya, Mina lagna; tithi and precise interval unknown",
+      "status": "direct"
+    },
+    "R05": {
+      "fact_id": "R05",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.14 IITK;1.18.15 other received edition (§18/19)",
+      "event_id": "twins_birth",
+      "characters": "laksmana;satrughna;sumitra",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "sārpe jātau tu saumitrī kuḷīre 'bhyudite ravau",
+      "interpretation": "serpent-star = Ashlesha by Vedic comparison; Cancer and risen Sun; partial dataset omission retained",
+      "status": "mapped_root_parallel"
+    },
+    "D02": {
+      "fact_id": "D02",
+      "witness": "ADH",
+      "native_ref": "1.3.14–15",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां; पुनर्वस्वृक्षसहिते; मेषं पूषणि",
+      "interpretation": "bright Navami, Madhu, Punarvasu, Sun Mesha, five elevated, Karkata suggested",
+      "status": "direct"
+    },
+    "A01": {
+      "fact_id": "A01",
+      "witness": "AN_SAT",
+      "native_ref": "1.2.4@1:4",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रमासि नवम्यां मधगे रवौ",
+      "interpretation": "Caitra Navami; solar expression uncertain alone, see Manohara midday; no paksha or star directly in Sara",
+      "status": "direct"
+    },
+    "A15": {
+      "fact_id": "A15",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.162@1:161",
+      "event_id": "hanuman_birth_variant_a",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे",
+      "interpretation": "Caitra bright fortnight, Haridini, Magha; Hari-day ordinal not explicit; raw māti typo retained",
+      "status": "alternate_A"
+    },
+    "A16": {
+      "fact_id": "A16",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.163@1:162",
+      "event_id": "hanuman_birth_variant_b",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "महाचैत्रीपूर्णिमायां; कल्पभेदेन",
+      "interpretation": "Caitri great full moon, no star stated; other learned people say this due to Kalpabheda; do not merge A/B",
+      "status": "alternate_B"
+    },
+    "M01": {
+      "fact_id": "M01",
+      "witness": "ANANDA_MANOHARA",
+      "native_ref": "9.96–98",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "natal",
+      "original_sanskrit_key": "see §20 print p.667",
+      "interpretation": "Punarvasu, Mesha Sun, Karkataka lagna, count five; prākpakṣa; rising pair manuscript unresolved",
+      "status": "prior_root_collation"
+    },
+    "M02": {
+      "fact_id": "M02",
+      "witness": "ANANDA_MANOHARA",
+      "native_ref": "12.4–5",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "natal",
+      "original_sanskrit_key": "see §20 print p.684",
+      "interpretation": "Caitra bright Navami, madhyahna; independent passage provenance; same-work reconciliation conditional",
+      "status": "prior_root_collation"
+    },
+    "G44": {
+      "fact_id": "G44",
+      "witness": "AN_PR",
+      "native_ref": "98.32",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_calendar",
+      "original_sanskrit_key": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "interpretation": "Bright Daśamī, Sunday, Puṣya today, reported by gaṇaka.",
+      "status": "calendar"
+    },
+    "G45": {
+      "fact_id": "G45",
+      "witness": "AN_PR",
+      "native_ref": "98.33",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+      "interpretation": "Moon in Karka; same reported pañcāṅga preceding Puṣya, Aindra yoga and Bava karaṇa; dvitīyas te relative reference unresolved.",
+      "status": "direct_placement"
+    },
+    "G46": {
+      "fact_id": "G46",
+      "witness": "AN_PR",
+      "native_ref": "98.34",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_calendar",
+      "original_sanskrit_key": "māso'yaṃ caitramāso'sti vasaṃtākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale",
+      "interpretation": "Caitra, Vasanta. Royal daily routine during reign, not birth.",
+      "status": "calendar"
+    },
+    "RG03": {
+      "fact_id": "RG03",
+      "witness": "AN_PR_RAJYA",
+      "native_ref": "Rājyakāṇḍa 9.73; Pramāṇa 86.73",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi;sita",
+      "category": "Rājya source collation",
+      "original_sanskrit_key": "saikacatvāriṃśatsahasrasaptalakṣottaraṃ sārddhakoṭi (15741000) yojanaparimitaṃ merumānasottarācalayoraṃtarāle mānaṃ jñātavyam",
+      "interpretation": "Printed numeral corroborates 15,741,000 interval; no stated endpoint type. OCR compound retained.",
+      "status": "print numeral corroboration"
+    },
+    "RG02": {
+      "fact_id": "RG02",
+      "witness": "AN_PR_RAJYA",
+      "native_ref": "Rājyakāṇḍa 9.68–69; Pramāṇa 86.68 second half, 86.69",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi;sita",
+      "category": "Rājya source collation",
+      "original_sanskrit_key": "sarve sīmāparvatāste vistīrṇāśca pṛthak smṛtāḥ | dvisahasrayojanaiśca proccatāṃ te vadāmyaham",
+      "interpretation": "Generic boundary mountains 2,000 wide; no specific named Mānasottara width in this clause.",
+      "status": "print collation; conditional application"
+    },
+    "NG38": {
+      "fact_id": "NG38",
+      "witness": "AN_PR_RAJYA",
+      "native_ref": "pr-76-92 85.34",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi;sita",
+      "category": "Meru / ring geometry",
+      "original_sanskrit_key": "merulakṣayojanamunnato mūrdhni dvātriṃśatsahasrayojanavitato mūle ṣoḍaśasahasrayojanavitataścādhaḥ ṣoḍaśasahasrayojanamito bhūmyāṃ praviṣṭaścaturaśītisahasrayojanamito bhūmyā bahiścattūrapuṣpavaddṛśyate",
+      "interpretation": "Meru 100,000 total height, 32,000 summit width, 16,000 base width, 16,000 embedded, 84,000 above ground.",
+      "status": "OCR cosmography"
+    },
+    "NG51": {
+      "fact_id": "NG51",
+      "witness": "AN_PR_RAJYA",
+      "native_ref": "pr-76-92 86.58",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi;sita",
+      "category": "Meru / ring geometry",
+      "original_sanskrit_key": "catuḥṣaṣṭhilakṣamitaṃ puṣkaradvīpamāyayau | mekhalāvattasya madhye parvataṃ kaṃkaṇopamam",
+      "interpretation": "Puṣkara 6,400,000 yojanas; ring-like mountain in its middle.",
+      "status": "OCR cosmography"
+    },
+    "NG52": {
+      "fact_id": "NG52",
+      "witness": "AN_PR_RAJYA",
+      "native_ref": "pr-76-92 86.59",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi;sita",
+      "category": "Meru / ring geometry",
+      "original_sanskrit_key": "mānasottarācalākhyaṃ taṃ dadarśa raghūdvahaḥ | dve varṣe tatra vai prokte pūrvaṃ ramaṇakaṃ śubham",
+      "interpretation": "Ring mountain Mānasottara; two varṣas.",
+      "status": "OCR cosmography"
+    },
+    "QM22": {
+      "fact_id": "QM22",
+      "witness": "AN_PR",
+      "native_ref": "13.104",
+      "event_id": "vindhya_solar_obstruction",
+      "characters": "agastya",
+      "category": "quantitative_motion_context",
+      "original_sanskrit_key": "yojanānāṃ sahasre dve dve śate dve ca yojane | yaḥ svasthaśca nimeṣārddhāddhāti nāpi ciraṃ sthitaḥ",
+      "interpretation": "Two thousands + two hundreds + two yojanas in half a nimeṣa, subject Sun in context; normal motion, not ray propagation.",
+      "status": "native distance-time"
+    },
+    "QM93": {
+      "fact_id": "QM93",
+      "witness": "AN_PR",
+      "native_ref": "100.55",
+      "event_id": "quantitative_screen",
+      "characters": "",
+      "category": "quantitative_motion_context",
+      "original_sanskrit_key": "śeṣāṇi gaṃtuṃ naivāsti kālo bhānurudeṣyati | triṃśaddhaṭīmayī rātristvevaṃ me sā gamiṣyati",
+      "interpretation": "triṃśaddhaṭīmayī rātri: apparent 30-ghaṭī night (OCR dhaṭī; preceding ghaṭikā supports reading); future Kṛṣṇa narrative, not measured seasonal night.",
+      "status": "nonmetric / contextual"
+    },
+    "QM07": {
+      "fact_id": "QM07",
+      "witness": "VAL_REC",
+      "native_ref": "4.42.43",
+      "event_id": "west_search_solar_motion",
+      "characters": "sugriva",
+      "category": "quantitative_motion_context",
+      "original_sanskrit_key": "योजनानां सहस्राणि दश तानि दिवाकरः। मुहूर्तार्धेन तं शीघ्रमभियाति शिलोच्चयम्",
+      "interpretation": "10,000 yojanas per half muhūrta; text-local linear interval and rate, not angular speed.",
+      "status": "native distance-time"
+    },
+    "NG23": {
+      "fact_id": "NG23",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.022.003",
+      "event_id": "native_geometry",
+      "characters": "kausalya;rama_dasharathi",
+      "category": "time hierarchy",
+      "original_sanskrit_key": "ṛtavaś caiva pakṣāś ca māsāḥ saṃvatsarāḥ kṣapāḥ / dināni ca muhūrtāś ca svasti kurvantu te sadā",
+      "interpretation": "Seasons, fortnights, months, years, nights, days and muhūrtas named together; no conversion ratios.",
+      "status": "textual"
+    },
+    "NG26": {
+      "fact_id": "NG26",
+      "witness": "ADH",
+      "native_ref": "3.5.35",
+      "event_id": "native_geometry",
+      "characters": "rama_dasharathi",
+      "category": "time hierarchy",
+      "original_sanskrit_key": "खरं त्रिशिरसं चैव दूषणं चैव राक्षसम् जघान प्रहरार्धेन सर्वानेव रघूत्तमः",
+      "interpretation": "Half prahara used as narrative battle duration; no conversion.",
+      "status": "native interval"
+    },
+    "NG27": {
+      "fact_id": "NG27",
+      "witness": "ADH",
+      "native_ref": "6.9.57",
+      "event_id": "native_geometry",
+      "characters": "laksmana",
+      "category": "time hierarchy",
+      "original_sanskrit_key": "अहोरात्रैस्त्रिभिर्वीरः कथञ्चिद्विनिपातितः निःसपत्नः कृतोऽस्म्यद्य निर्यास्यति हि रावणः",
+      "interpretation": "Three ahorātras in narrative; not prahara/day conversion.",
+      "status": "native interval"
+    }
+  },
+  "geometry": {
+    "R": 15750000,
+    "gap": 15741000,
+    "width_hypotheses": [
+      {
+        "meru": "centre",
+        "ring": "inner edge",
+        "width": 18000,
+        "possible": true,
+        "match_2000": false
+      },
+      {
+        "meru": "centre",
+        "ring": "centreline",
+        "width": null,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "centre",
+        "ring": "outer edge",
+        "width": -18000,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "base edge",
+        "ring": "inner edge",
+        "width": 2000,
+        "possible": true,
+        "match_2000": true
+      },
+      {
+        "meru": "base edge",
+        "ring": "centreline",
+        "width": null,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "base edge",
+        "ring": "outer edge",
+        "width": -2000,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "summit edge",
+        "ring": "inner edge",
+        "width": -14000,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "summit edge",
+        "ring": "centreline",
+        "width": null,
+        "possible": false,
+        "match_2000": false
+      },
+      {
+        "meru": "summit edge",
+        "ring": "outer edge",
+        "width": 14000,
+        "possible": true,
+        "match_2000": false
+      }
+    ],
+    "coefficient": "315/2",
+    "implied_initial_width": "100000",
+    "T": 22470.519661234895,
+    "clock_bound": 749.0173220411632,
+    "angular_rate_if_circle": 0.01602099130003902
+  },
+  "calendar": {
+    "natal_offset": [
+      [
+        "8/3",
+        "58"
+      ]
+    ],
+    "royal_moon_sign_offset": [
+      [
+        "1030/3",
+        "360"
+      ],
+      [
+        "0",
+        "80/3"
+      ]
+    ],
+    "joint_offset": [
+      [
+        "8/3",
+        "80/3"
+      ]
+    ],
+    "royal_solar_from_sign": [
+      [
+        "330",
+        "360"
+      ],
+      [
+        "0",
+        "12"
+      ]
+    ],
+    "royal_sum_from_sign": [
+      [
+        "60",
+        "132"
+      ]
+    ],
+    "aindra": [
+      [
+        "1000/3",
+        "1040/3"
+      ]
+    ],
+    "yoga_zero_offset": [
+      [
+        "604/3",
+        "860/3"
+      ]
+    ],
+    "shared_yoga_offset": [
+      [
+        "114",
+        "140"
+      ],
+      [
+        "294",
+        "320"
+      ]
+    ],
+    "shared_yoga_and_royal_moon": [],
+    "karana": "Bava cannot occur within bright Daśamī under unchanged conventional sequence; shifts preserve elongation"
+  },
+  "valmiki": {
+    "moon": [
+      "90",
+      "280/3"
+    ],
+    "bright": [
+      [
+        "342",
+        "1072/3"
+      ]
+    ],
+    "dark": [
+      [
+        "162",
+        "532/3"
+      ]
+    ]
+  },
+  "layer": {
+    "rays": "p_i = rho_i u_i; independently positive rho_i preserve direction and all angular constraints",
+    "required": [
+      "Two calibrated nonparallel plane normals, or calibrated pole and solar extremum",
+      "Measured parallax or distance ratio for each independent body",
+      "A verified angular displacement with native elapsed time",
+      "Source-local time or phase bridge between distinct events"
+    ]
+  },
+  "charts": [
+    [
+      "Vālmīki CE",
+      "Native segment rate only; winter qualitative tilt; no received birth grid imported"
+    ],
+    [
+      "Vālmīki received",
+      "Conditional tighter lunar/solar envelope if exact common rising ecliptic point; five unnamed"
+    ],
+    [
+      "Adhyātma",
+      "Diagnostic natal grid-offset interval only; no independent zero calibration"
+    ],
+    [
+      "Ānanda Sāra",
+      "Caitra Navamī no named birth star; Hanumān alternatives separate"
+    ],
+    [
+      "Ānanda Manohara 9",
+      "Diagnostic natal grid-offset interval, independently; not adopted"
+    ],
+    [
+      "Ānanda Manohara 12",
+      "No Meṣa Sun asserted here; no offset by birth alone"
+    ],
+    [
+      "Ānanda royal routine",
+      "Moon Karka and Daśamī reject Aindra shared-zero comparator even without Puṣya"
+    ],
+    [
+      "Ānanda Rājya",
+      "Three positive ring widths from inverse endpoints; one matches generic 2,000; conditional native speed"
+    ]
+  ]
+}

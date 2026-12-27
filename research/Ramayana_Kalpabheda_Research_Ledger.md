@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.33 • 26 December 2026  
+**Version:** 1.34 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2848,3 +2848,50 @@ Reproducible narrow lexical scan of all indexed Ānanda collections returns nine
 | Native revolution/clock comparison | Quarter and circuit conditional; conversion unknown | Unresolved |
 
 Cosmographic directional pattern is strengthened, but there is no new celestial equator, solar declination, reference-frame transformation, obliquity, graha coordinate, or natal constraint. Independent charts remain unchanged. Next source target: handwritten Rājya folio at 9.63–73 and an actual Ānanda-only solar-route plus time-unit equation, if present. Artifacts: rajya_five_clues.py, rajya_five_clues_results.json, rajya_five_clues_reviewed.tsv; RG01–RG04 and P062–P068. Astronomical research → Rājya five-clue audit.
+
+## 44. Reverse engineering of the source-local astronomical constraints — v1.34
+
+**Scope:** Inverse calculations over the previously reviewed register (519 facts, 50 individual birth records, 39 indexed collections/63,704 units). The executable indexes every reviewed record by witness and computes selected constraint-bearing relations; this is not a fresh verse-by-verse or manuscript collation of all indexed units. No new textual observation claimed. No commentary, year search, changed physical constant, bīja, current stellar catalogue, or transferred constraint between Rāmāyaṇas. All calculated angular intervals below are diagnostic under unchanged earlier §29/32 comparator (equal 27 sectors, equal 12 rāśis, 30 equal tithis); no comparator position applied to the actual charts. Distinct Ānanda event witnesses remain distinct. Offsets are inverse feasibility ranges, NOT chosen constants, physical ayanāṃśa or historical equinox/obliquity.
+
+### 44.1 Reverse derive the ring width and original unit — Ānanda only
+
+RG03 (Rājya 9.73, OCR and print): saikacatvāriṃśatsahasrasaptalakṣottaraṃ sārddhakoṭi (15741000) ... merumānasottarācalayoraṃtarāle mānaṃ jñātavyam. NG38 gives Meru basal width 16,000 and summit 32,000. NG51–52 gives middle of Puṣkara ring; RG02 gives general boundary mountains 2,000. Use the §42 radial sum R=15,750,000 (not 86.71 land number). Rather than assume that the 2,000 width applies, solve g = R + s w/2 − m, with m Meru endpoint and s = −1,0,+1 for inner/centre/outer edge. For s nonzero, w=2s(m−9,000). For s=0 the residual cannot vanish at these three discrete Meru endpoints.
+
+| Meru endpoint | Ring inner width inferred | Centreline | Outer width inferred |
+|---|---:|---|---:|
+| Centre | 18,000 | No solution | −18,000 rejected |
+| Base | **2,000** | No solution | −2,000 rejected |
+| Summit | −14,000 rejected | No solution | 14,000 |
+
+Three positive models exist within these endpoint choices; 2,000 is the only one matching the generic boundary breadth of 9.68. This is a stronger inverse consistency test, not a proof of actual geometry. Continuous endpoints would admit additional families. Width of Mānasottara remains not specifically stated in the breadth clause.
+
+The concentric widths in §42 have coefficients 1/2,1,2,2,4,4,8,8,16,16,32,32,32 times B (the Jambūdvīpa diameter, 100,000 in NG35). Their sum is 315/2. Reverse the candidate edge relation:
+B=(15,741,000+8,000+1,000)/(315/2)=100,000 yojanas, matching NG35 exactly. This is a second direction of the same internal consistency, not another independent measurement or an astronomical orbit.
+
+### 44.2 Native clock reverse constraint — separate passages
+
+QM22 (Ānanda Sāra parallel print 13.104) gives 4,404 yojanas/nimeṣa; if actual uniform motion on the Rājya centreline circle, ω=360/T=0.016020991300 degrees/nimeṣa, T=22,470.519661 nimeṣas. If that circuit is a local civil day *and* QM93's provisional 30-ghaṭī night (future Kṛṣṇa narrative) belongs to a compatible native uniform clock, a positive daytime implies G>30 ghaṭīs/day; N/G < 749.017322 nimeṣas/ghaṭī. No equality, actual day length, or conversion is authenticated. No epoch simulation. Vālmīki CE 4.41.37 and received 4.42.43 separately give 20,000 yojana/muhūrta; no radius or elapsed full period, hence no angular rate. Adhyātma 3.5.35 and 6.9.57 provide durations without a ratio. No cross-text unit conversion.
+
+### 44.3 Reverse the natal contradiction without adopting a shift
+
+Let λ_sign = λ_stellar + d (mod 360) where d is a mathematical relative zero, not a physical equinox or an adjustment applied to the engine. Only for prior equal-sector comparator and assumed lunar birth star: Punarvasu [80,280/3) and bright Navamī Δ=[96,108) give unshifted solar interval (−28,−8/3). Explicit solar Meṣa [0,30) requires 8/3 < d < 58 degrees. **Adhyātma** D02 (मधुमासे सिते पक्षे नवम्यां; पुनर्वस्वृक्षसहिते; मेषं पूषणि) and **Ānanda Manohara 9** M01 independently give this same diagnostic range, with prākpakṣa=bright additionally conditional for latter. No shared d assumed between works. Neither range identifies tilt or physical ayanāṃśa. Manohara 12 has no explicit Meṣa; Sāra no named birth star; no natal offset inferred there.
+
+### 44.4 Stronger falsification: Ānanda royal pañcāṅga without nakṣatra geometry
+
+Pramāṇa 98.32 G44: tithiśca daśamī sitā ... puṣyākhyaṃ tvadya vartate. 98.33 G45: aindrayogo ... bavākhyaṃ karaṇaṃ ... karkasthito'dya candro'sti. 98.34 G46 Caitra and Vasanta. Direct Moon-in-Karka is an independently stated constraint, not inferred from Puṣya. Even if nakṣatras are unequally spaced or their zero is unknown, under the unchanged equal rāśi/tithi/equal-sum yoga comparator:
+
+M ∈ [90,120), Δ ∈ [108,120), S=M−Δ. Sun limiting envelope (330°,360°) ∪ [0°,12°). Sum Y=(2M−Δ) mod 360 lies between 60° and 132°. Conventional Aindra [333°20′,346°40′) has no overlap. Thus changing only nakṣatra placement cannot repair the royal tuple. If a separate yoga zero were posited, its additive diagnostic offset would need 201°20′–286°40′; source supplies no such offset. Bava still fails the conventional bright Daśamī karaṇa ordering; a common coordinate translation preserves Δ. No adoption of new yoga or karaṇa rule.
+
+For comparison, stellar Puṣya [280/3,320/3) and explicit lunar Karka independently constrain d to (−16°40′,26°40′) modulo 360. If same Ānanda sign/stellar convention is used for royal and Manohara 9 events (hypothetical, not asserted), their diagnostic intersection is (2°40′,26°40′). The conventional shared-sign-zero yoga instead needs d in (114°,140°) or (294°,320°) from the Puṣya–Daśamī sum, disjoint even with the royal Moon constraint alone. No constant translation resolves all three; this is a negative model test, not evidence that a Sanskrit statement is erroneous. Seek native yoga and karaṇa definitions or text variant, not a fitted offset.
+
+### 44.5 Vālmīki received — conditional inverse of lunar rising
+
+R03: Aditi star mapped to Punarvasu, Karkaṭa lagna, Guru/Indu rising relation. If, additionally, the Moon is exactly on the ascending ecliptic (zero latitude, exact rise at lagna) and lunar birth star is Punarvasu, their intersection is [90°,93°20′) (last quarter of Punarvasu in the comparator). Sun bright Navamī limiting interval (342°,357°20′); dark (162°,177°20′), with pakṣa unasserted. No actual lunar latitude or precise rise established; the interval is smaller than §32 but conditional. No Meṣa imposed, no inferred five identities. R04 Bharata Puṣya/Mīna lagna, R05 twins Sārpa/Kulīra/risen Sun have no same instant, elapsed duration or lunar-ascendant equality; no transfer. CE independent. Adhyātma only suggested Karka, no co-rising clause. Ānanda Manohara 9 ambiguous Guru–gaurāṃśu remains unresolved and not used.
+
+### 44.6 Three-layer inverse identifiability
+
+An Earth-centred sightline u_i with unknown distance ρ_i gives p_i=ρ_i u_i. Every positive independent scaling ρ_i→k_iρ_i preserves unit direction and all purely angular observations; extending a line across the three rings cannot itself determine planetary or stellar distances. For calibrated pole normal n_E and solar plane normal n_S, ε=acos(n_E·n_S) on oriented unit normals; the source-local data do not give both normals. Cardinal cosmographic names are not angular measurements of the Sun relative to this equator. A genuine parallax, measured distance or calibrated angle and elapsed time is needed, plus a source-local rotation/phase bridge to connect separate observations. All prior obliquity non-identifiability proofs remain valid. No new physical parameters.
+
+### 44.7 Result and next discriminator
+
+The strongest genuine improvement is a stronger royal pañcāṅga contradiction independent of nakṣatra geometry (Moon's sign plus tithi), a reverse derivation of the ring width and base scale, and conditional narrower received natal interval. These are inverse constraints, not recovered ephemerides. 519 existing event records and 50 birth records unchanged; 8 new patterns P069–P076. Next seek native definitions of yoga/karaṇa in Ānanda, an authentic solar-route/native clock bridge in Rājya, and quantified horizon/season angle or distance in each work. The unresolved manuscript collation of §43 remains open. Reproducible script reverse_engineering.py and reverse_engineering_results.json; website Astronomical research → Reverse engineering. No epoch, modified constants, or natal-coordinate change.

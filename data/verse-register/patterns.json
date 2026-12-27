@@ -1147,5 +1147,142 @@
       "43"
     ],
     "formula": ""
+  },
+  {
+    "id": "P069",
+    "category": "conditional",
+    "topic": "Geometry",
+    "title": "Reverse-inferred Mānasottara widths",
+    "claim": "Without assuming 2,000, three positive widths follow from discrete endpoint hypotheses: 18,000, 2,000, 14,000.",
+    "limit": "Only 2,000 matches generic boundary width; actual endpoint remains unproved.",
+    "refs": [
+      "RG02",
+      "RG03",
+      "NG38",
+      "NG52"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "w = 2s(m − 9,000)"
+  },
+  {
+    "id": "P070",
+    "category": "derived",
+    "topic": "Geometry",
+    "title": "Reverse radial base unit",
+    "claim": "Ring progression coefficient is 315/2; interval plus candidate edges yields base width 100,000, independently matching Jambūdvīpa statement.",
+    "limit": "Same source local geometry and conditional endpoint interpretation; not independent external observation.",
+    "refs": [
+      "NG35",
+      "NG38",
+      "NG51",
+      "RG02",
+      "RG03"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "B = (15,741,000+8,000+1,000)/(315/2)"
+  },
+  {
+    "id": "P071",
+    "category": "conditional",
+    "topic": "Native metrology",
+    "title": "Inverse native angular rate and clock bound",
+    "claim": "Uniform candidate circular path gives 0.0160209913 degrees/nimeṣa; if one circuit is one day and 30-ghaṭī night holds, conversion is below 749.017322 nimeṣas/ghaṭī.",
+    "limit": "Distinct passages, provisional night number and hypothetical full circuit/day bridge; no conversion adopted.",
+    "refs": [
+      "QM22",
+      "QM93",
+      "RG03",
+      "NG52"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "ω = 360/T; N/G < T/30"
+  },
+  {
+    "id": "P072",
+    "category": "conditional",
+    "topic": "Celestial frame",
+    "title": "Natal grid-zero diagnostic",
+    "claim": "Adhyātma and Ānanda Manohara 9 independently need positive stellar-to-sign offset 2°40′–58° under prior equal-sector comparator.",
+    "limit": "Open limiting range, not physical ayanāṃśa or fitted constant; Manohara prākpakṣa bright conditional.",
+    "refs": [
+      "D02",
+      "M01"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "d ∈ (8/3,58)"
+  },
+  {
+    "id": "P073",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Royal yoga contradiction independent of nakṣatra geometry",
+    "claim": "Moon Karka and bright Daśamī imply sum 60°–132°, disjoint from conventional Aindra 333°20′–346°40′.",
+    "limit": "Only rejects prior equal-sum/12-degree tithi comparator; no claim text is false.",
+    "refs": [
+      "G44",
+      "G45"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "2M − Δ"
+  },
+  {
+    "id": "P074",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Same-work offset consistency test",
+    "claim": "Ānanda natal and royal Moon sign allow common diagnostic offset 2°40′–26°40′ but shared-zero Aindra requires 114°–140° or 294°–320°; no overlap.",
+    "limit": "Common frame across events is hypothesis; karaṇa conflict invariant. No shift adopted.",
+    "refs": [
+      "M01",
+      "G44",
+      "G45"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "d ∈ (8/3,80/3)"
+  },
+  {
+    "id": "P075",
+    "category": "conditional",
+    "topic": "Birth chart",
+    "title": "Received simultaneous horizon inverse",
+    "claim": "If Moon rises exactly on Cancer ascendant and lunar Punarvasu, Moon 90°–93°20′; Sun bright 342°–357°20′ or dark 162°–177°20′.",
+    "limit": "Assumes zero lunar latitude and exact ecliptic rise; not a natal placement.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "M = Punarvasu ∩ Karkaṭa"
+  },
+  {
+    "id": "P076",
+    "category": "unresolved",
+    "topic": "Celestial frame",
+    "title": "Three-layer range ambiguity",
+    "claim": "Positive radial scaling preserves each sightline and angular relations. No stellar or planetary distance deduced by projecting a line.",
+    "limit": "Need parallax/range or independently calibrated plane and angle.",
+    "refs": [
+      "SF01",
+      "SF04",
+      "RG03",
+      "R03"
+    ],
+    "sections": [
+      "44"
+    ],
+    "formula": "p = ρu"
   }
 ]

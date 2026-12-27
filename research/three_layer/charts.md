@@ -424,3 +424,16 @@ No chart field is promoted. Geometry remains a cosmographic model, separate from
 | Ānanda, each passage retained | Rājya 9.67 recovered from merged OCR; interval 15,741,000 corroborated; one of nine endpoint models exact, solar identification and clock conversion still unknown | None |
 
 No change to all 50 birth records, stellar zero, celestial equator, solar plane, obliquity or graha positions. See §43 and the endpoint chart in the Astronomical research menu.
+
+## v1.34 — reverse engineering delta
+
+| Independent chart | Conditional inverse only | Actual natal field delta |
+|---|---|---|
+| Vālmīki CE | No new natal constraint; native segment rate remains separate | None |
+| Vālmīki received | Exact rising/lunar-star test: Moon 90–93°20′; bright Sun 342–357°20′ or dark 162–177°20′; not asserted placements | None |
+| Adhyātma | Relative grid-zero feasibility 2°40′–58°; no shift adopted | None |
+| Ānanda Sāra | Hanumān alternatives and Rāma sparse fields remain separate | None |
+| Ānanda Manohara 9 | Separately same diagnostic zero interval; royal event supplies only common-frame test | None |
+| Ānanda Manohara 12 | No direct Meṣa and no independent offset derived | None |
+
+All 50 records remain verbatim. Ānanda Rājya ring inverse and royal calendar falsification are non-natal. No equator, physical equinox, obliquity, range, or natal coordinate solved. See §44.
