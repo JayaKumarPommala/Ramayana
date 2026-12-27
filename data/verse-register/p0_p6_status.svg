@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 435" role="img" aria-label="P0 to P6 inverse status diagram">
+<rect width="700" height="435" rx="15" fill="#f4f1e7"/>
+<text x="20" y="30" font-size="17" fill="#233b31" font-weight="bold">P0–P6 · conditional results and unresolved gates</text>
+<rect x="18" y="49" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="49" width="47" height="44" rx="6" fill="#8a5b20"/>
+<text x="41" y="76" fill="white" text-anchor="middle" font-size="15">P0</text>
+<text x="78" y="66" font-size="14" font-weight="bold" fill="#253d33">Relative zero bounded</text>
+<text x="78" y="83" font-size="12" fill="#5d665e">conditional bounds; physical grid unknown</text>
+<rect x="18" y="101" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="101" width="47" height="44" rx="6" fill="#8a5b20"/>
+<text x="41" y="128" fill="white" text-anchor="middle" font-size="15">P1</text>
+<text x="78" y="118" font-size="14" font-weight="bold" fill="#253d33">Five-member comparator</text>
+<text x="78" y="135" font-size="12" fill="#5d665e">conditional discrimination</text>
+<rect x="18" y="153" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="153" width="47" height="44" rx="6" fill="#8a5b20"/>
+<text x="41" y="180" fill="white" text-anchor="middle" font-size="15">P2</text>
+<text x="78" y="170" font-size="14" font-weight="bold" fill="#253d33">Three minimal contradictions</text>
+<text x="78" y="187" font-size="12" fill="#5d665e">conditional bounds / model rejected</text>
+<rect x="18" y="205" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="205" width="47" height="44" rx="6" fill="#8a5b20"/>
+<text x="41" y="232" fill="white" text-anchor="middle" font-size="15">P3</text>
+<text x="78" y="222" font-size="14" font-weight="bold" fill="#253d33">Spherical separation &gt;56°40′</text>
+<text x="78" y="239" font-size="12" fill="#5d665e">conditional bound strengthened</text>
+<rect x="18" y="257" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="257" width="47" height="44" rx="6" fill="#566875"/>
+<text x="41" y="284" fill="white" text-anchor="middle" font-size="15">P4</text>
+<text x="78" y="274" font-size="14" font-weight="bold" fill="#253d33">Pole rank 0</text>
+<text x="78" y="291" font-size="12" fill="#5d665e">underdetermined</text>
+<rect x="18" y="309" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="309" width="47" height="44" rx="6" fill="#566875"/>
+<text x="41" y="336" fill="white" text-anchor="middle" font-size="15">P5</text>
+<text x="78" y="326" font-size="14" font-weight="bold" fill="#253d33">Physical tilt unknown</text>
+<text x="78" y="343" font-size="12" fill="#5d665e">underdetermined</text>
+<rect x="18" y="361" width="664" height="44" rx="6" fill="white" stroke="#cfcebe"/>
+<rect x="18" y="361" width="47" height="44" rx="6" fill="#566875"/>
+<text x="41" y="388" fill="white" text-anchor="middle" font-size="15">P6</text>
+<text x="78" y="378" font-size="14" font-weight="bold" fill="#253d33">50 independent natal rows preserved</text>
+<text x="78" y="395" font-size="12" fill="#5d665e">preserved, not solved</text>
+</svg>

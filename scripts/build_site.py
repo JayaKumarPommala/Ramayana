@@ -15,7 +15,7 @@ charts=research/'three_layer/charts.md'
 ledger_text=ledger.read_text(encoding='utf-8')
 chart_text=charts.read_text(encoding='utf-8')
 # Automatically index every canonical textual artifact, rather than a filename allowlist.
-text_types={'.json','.py','.txt','.tsv','.md','.csv','.svg','.html','.js','.css','.yml','.yaml'}
+text_types={'.json','.jsonl','.py','.txt','.tsv','.md','.csv','.svg','.html','.js','.css','.yml','.yaml'}
 files={}; inventory=[]
 for base,prefix in [(reg,''),(research,'')]:
  for p in sorted(base.rglob('*')):

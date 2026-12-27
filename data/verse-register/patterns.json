@@ -2120,5 +2120,128 @@
       "53"
     ],
     "formula": "0<Δλ<80/3°"
+  },
+  {
+    "id": "P127",
+    "category": "conditional",
+    "topic": "P0–P6 inverse",
+    "title": "Relative frame interval",
+    "claim": "Meṣa + bright Navamī and Punarvasu constrain relative zero to (8/3°,58°).",
+    "limit": "Diagnostic sector mapping; Manohara bright conditional; no adopted zero.",
+    "refs": [
+      "D02",
+      "M01"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "d = λ_sign − λ_stellar"
+  },
+  {
+    "id": "P128",
+    "category": "conditional",
+    "topic": "P0–P6 inverse",
+    "title": "Joint five-graha membership",
+    "claim": "Explicit Meṣa + bright Navamī isolates one conventional five-member set.",
+    "limit": "Seven-graha sign comparator and interior orbits only; no native identities.",
+    "refs": [
+      "D02",
+      "M01",
+      "R03"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "C(7,5)=21"
+  },
+  {
+    "id": "P129",
+    "category": "variants",
+    "topic": "P0–P6 inverse",
+    "title": "Royal minimal conflict cores",
+    "claim": "Three minimal infeasible field sets isolate Bava and Aindra conflicts.",
+    "limit": "Conventional calendar only; constraint removal is not textual correction.",
+    "refs": [
+      "G44",
+      "G45"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "2^5=32"
+  },
+  {
+    "id": "P130",
+    "category": "conditional",
+    "topic": "P0–P6 inverse",
+    "title": "Spherical Sun–Mars bound",
+    "claim": "Conditional battle sky separation strictly exceeds 56°40′.",
+    "limit": "Requires equal sectors, interior Mercury, solar latitude zero and event-local association hypothesis. No exact angle.",
+    "refs": [
+      "G22",
+      "G23",
+      "G24",
+      "G49",
+      "G50",
+      "G51"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "cos γ=cos β cos Δ"
+  },
+  {
+    "id": "P131",
+    "category": "unresolved",
+    "topic": "P0–P6 inverse",
+    "title": "Metric pole admission rank",
+    "claim": "Zero admitted metric pole rows; synthetic three-ray track has rank two.",
+    "limit": "Qualitative stellar or horizon observations do not supply numeric pole equations.",
+    "refs": [
+      "SF10",
+      "SH05"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "P·(u₂−u₁)=P·(u₃−u₁)=0"
+  },
+  {
+    "id": "P132",
+    "category": "unresolved",
+    "topic": "P0–P6 inverse",
+    "title": "Tilt non-identifiability",
+    "claim": "Arbitrarily rotated equator preserves admitted relative angular subset.",
+    "limit": "Not all qualitative horizon constraints tested; no recovered tilt.",
+    "refs": [
+      "G03",
+      "G04",
+      "SF10"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "P=(sin ε,0,cos ε)"
+  },
+  {
+    "id": "P133",
+    "category": "derived",
+    "topic": "P0–P6 inverse",
+    "title": "Independent natal integrity gate",
+    "claim": "All 50 independent birth rows preserved after exact inverse audit.",
+    "limit": "No new coordinates or member identity promoted.",
+    "refs": [
+      "R03",
+      "D02",
+      "A01",
+      "M01",
+      "G55",
+      "G56",
+      "G57"
+    ],
+    "sections": [
+      "54"
+    ],
+    "formula": "Δ rows = 0"
   }
 ]

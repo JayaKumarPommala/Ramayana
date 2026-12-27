@@ -67,3 +67,9 @@ elem('ray_s2b').value='91';call('rayMatchCompute()');assert(elem('rayResult').te
 console.log('Ray comparator input, exact pair, mismatch and latitude validation passed');
 
 call("research('multi-graha')");assert(content().includes('Conditional battle angular regions')&&content().includes('56°40′')&&content().includes('आहत्याङ्गारकस्तस्थौ')&&content().includes('<svg')&&content().includes('9 event groups'));const mg=JSON.parse(D.audits['multi_graha_inverse_results.json']);assert(mg.events.length===9&&mg.comparator.minimum_mars_sun==='170/3'&&mg.comparator.moon_step[1]==='80/3'&&mg.comparator.minimum_sun_mula==='170/3');console.log('Multi-graha exact bounds, variants, technical diagram and event independence passed');
+
+call("research('p0-p6')");assert(content().includes('56°40′')&&content().includes('50 independent chart records')&&content().includes('32 subset tests')&&content().includes('21 assertions passed')&&content().includes('<svg'));
+const inverse=JSON.parse(D.audits['p0_p6_inverse_results.json']),ilog=D.audits['p0_p6_inverse.log.jsonl'].trim().split('\n').map(JSON.parse);
+assert.equal(inverse.P1.adh_bright_mesha.count,1);assert.equal(inverse.P2.royal_minimal_conflict_cores.length,3);assert.equal(inverse.P4.rank,0);assert.equal(inverse.P6.changed,0);assert.equal(inverse.errors,0);assert(ilog.every(x=>x.level!=='ERROR')&&ilog.at(-1).event==='COMPLETE');assert.equal(typeof elem('p0Log').onclick,'function');assert.equal(typeof elem('p0Runtime').onclick,'function');
+call("for(let i=0;i<205;i++)atlasLog('INFO','fixture',{i})");assert.equal(call('atlasRuntimeLog.length'),200);assert.equal(call('atlasRuntimeLog[0].detail.i'),5);
+console.log('P0–P6 exact results, source-linked chart table, logger, bounded runtime buffer and download handlers passed');

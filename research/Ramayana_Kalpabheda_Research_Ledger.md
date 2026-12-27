@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.43 • 27 December 2026  
+**Version:** 1.44 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3317,3 +3317,49 @@ Vālmīki received natal Punarvasu by Aditi-star mapping, CE natal cluster absen
 
 ### 53.4 Results and publishing
 Three additional source-context variant rows MG01–03; five patterns P122–126. Reproducible exact rational calculation multi_graha_inverse.py/results.json and technical image multi_graha_battle.svg. Nine event-local groups (separate CE and received, coronation and birth and Ānanda royal/natal groups) in specialist route Astronomical research → Multi-graha inverse; additional 6.102 variant source rows included. All 50 independent natal rows preserved; no actual obliquity, graha latitude, physical stellar coordinates or birth year solved. No astrophysical numerical constants changed. Next seek the native measured Mercury elongation bound or named solar association within the same battle event; otherwise maintain region constraints only, never transfer Mūla from march to battle.
+
+## 54. P0–P6 closed-loop numerical inverse and error audit — v1.44
+
+No new verse search: reuse the existing Sanskrit-only reviewed records R03, D02, G35–36, M01, G55–57, A01, G44–45, G22–24, G49–51, SF10, SH05, G03–04. The executable records their original Sanskrit and locators verbatim. No birth year, adopted celestial zero, modified constants, inter-work or inter-event transfer. The equal-sector and dignity rules below are diagnostic hypotheses, not an authenticated Tretā Jyotiṣa system.
+
+| Gate | Result | Status |
+|---|---|---|
+| P0 | Sign minus stellar zero d in (8/3°,58°) for Adhyātma and conditionally Manohara 9; additional Moon Karka premise narrows to (8/3°,40°) | Conditional, actual zero unknown |
+| P1 | Unique feasible comparative five-member set for explicit Meṣa + bright Navamī | Conditional identities only |
+| P2 | Three inclusion-minimal royal pañcāṅga contradictions | Comparator rejected, native rule unknown |
+| P3 | Sun–Mars spherical separation strictly >56°40′ conditional | Strengthened bound |
+| P4 | Admitted metric pole rows 0, rank 0 | Equator unknown |
+| P5 | Relative-angle subset invariant under arbitrary tilt | Obliquity unknown |
+| P6 | 50 natal records unchanged, input hashes verified | No invented chart fields |
+
+### 54.1 Exact joint membership and relative frames
+
+Enumerate all C(7,5)=21 five-member candidates in each of seven scenarios. Rational half-plane cell intersection tests positive area, not isolated boundary contacts. Under the prior conventional sign-dignity comparison and Mercury/Venus interior-orbit hypothesis, explicit Sun Meṣa plus bright Navamī entails Moon sign-longitude [96°,138°), excludes exalted Moon (Vṛṣabha) and Mercury (Kanyā), hence the only feasible five-member subset is Sun/Mars/Jupiter/Venus/Saturn. Extra Karka Moon imposes [96°,120°) but is not needed for this conditional result. The native Sanskrit still does not identify the five. Manohara 9 bright fortnight remains conditional. Without the comparator, seven assumed grahas yield 21 possible subsets; the source itself need not even specify that universe.
+
+| Independent case | Feasible five-subsets |
+|---|---:|
+| Adhyātma bright Meṣa | 1 |
+| Ānanda Manohara 9 bright Meṣa (conditional bright) | 1 |
+| Received Vālmīki bright, shared zero and Moon at Karka/Punarvasu | 0 |
+| Received Vālmīki dark, same extra premises | 0 |
+| Received Vālmīki bright, free stellar offset, no Moon Karka restriction | 3 |
+| Received Vālmīki dark, same free premises | 3 |
+| Ānanda Manohara 12 bright, free offset | 3 |
+
+Bright free sets: Sun/Mars/Jupiter/Venus/Saturn; Moon/Mars/Jupiter/Venus/Saturn; Mars/Mercury/Jupiter/Venus/Saturn. Dark free sets: first set, Moon/Mars/Mercury/Jupiter/Saturn, third set. These are potential co-memberships, not proof exactly five are exalted or dynamically realizable. The received shared-zero conditional Sun branches are (342°,357°20′) and (162°,177°20′); no adopted solar longitude. The royal relative-zero bound from Puṣya/Karka alone is (-50/3°,80/3°), a separate event, not applied to birth.
+
+### 54.2 Exhaustive minimal contradiction audit
+
+Enumerate all 32 subsets of the five royal fields (G44–45) with the frozen conventional rules only: Daśamī, Puṣya, Karka, Aindra, Bava. Exactly three inclusion-minimal infeasible cores: {Bava, Daśamī}, {Aindra, Daśamī, Puṣya}, {Aindra, Daśamī, Karka}. Every proper subset of each core is feasible. Inclusion-minimal constraint-removal sets are {Daśamī}, {Aindra, Bava}, {Bava, Karka, Puṣya}. These are mathematical diagnostics, not suggested textual emendations. The Bava conflict survives dropping stellar coordinates, as does the Aindra–Daśamī–Karka core; merely shifting a stellar grid cannot resolve them. This is not a verdict on the native calendar. Full subset table and test logs preserved.
+
+### 54.3 Corrected spherical bound (supersedes §53.2 overbroad limitation)
+
+For the independent CE and received battle comparators, retain interior Mercury and solar ecliptic latitude zero, and shortest longitude separation Δ in (170/3°,180°]. For any valid Mars latitude β, cosγ=cosβ cosΔ. If Δ≤90°, cosγ≤cosΔ hence γ≥Δ; if Δ≥90°, cosγ≤0 hence γ≥90°. Therefore the actual spherical angle under these premises is **strictly greater than 56°40′, at most 180°**, with no assumed Mars latitude. This corrects §53.2's statement that no sky-angle bound follows without latitude constraints; the exact sky angle remains unknown. 49 synthetic fixtures test both branches. No claim of measured historical simultaneity.
+
+### 54.4 Equator, solar frame and obliquity
+
+Three measured same-frame star directions at distinct points on a diurnal arc would supply two independent difference vectors. Pole P perpendicular to both, oriented by motion sense. Admitted numerical rows: zero; rank 0, leaving two continuous degrees of freedom on the unit sphere for this metric inverse. Synthetic test recovers rank 2, demonstrating the algorithm, not a recovered epic pole. The ecliptic direction subset cannot fix relative equator orientation: P=(sin ε,0,cos ε), E=(0,0,1), leaves all admitted relative directions unchanged for arbitrary acute ε. Five arbitrary test tilts 1°,15°,30°,60°,89° give the same Sun–Moon angle. Not fitted constants and not a proof that all qualitative horizon clues can be realized at all tilts. Need independent metric direction/time/horizon constraints to continue; do not repeat uninformative searches.
+
+### 54.5 Audit artifacts and chart disposition
+
+Exact rational engine p0_p6_inverse.py, p0_p6_inverse_results.json, machine-readable p0_p6_inverse.log.jsonl (stage/level/event/detail), and status diagram p0_p6_status.svg. Separate injected-error fixture verifies exception logging and nonzero process exit; production log excludes the intentional error. All 21 assertions passed, 49 spherical fixtures, 147 membership case tests, 32 royal subsets and five tilt fixtures. 559 existing evidence records and all 50 independent natal rows preserved; no corpus re-scan. P127–P133 index the seven gates. The atlas includes the full results, source excerpts, chart dispositions, downloadable execution log and bounded browser session runtime logger. Unknown native astronomical system, physical pole, solar reference, obliquity, actual graha coordinates and five identities remain unresolved. Audit complete, historical inverse not identifiable from these data.

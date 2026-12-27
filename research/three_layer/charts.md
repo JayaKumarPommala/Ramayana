@@ -543,3 +543,15 @@ In the three-layer model angular direction alone may project to the stellar shel
 | Ānanda Manohara 12 | Punarvasu and midday; no named Sun sign | None |
 
 All 50 natal records unchanged. §53 and diagram are conditional battle constraints, not natal charts. Frozen HTML includes full visual/formula/source/validation artifacts every run.
+
+## v1.44 — P0–P6 numerical inverse / no new natal fields
+| Independent chart | Conditional research delta | Actual natal delta |
+|---|---|---|
+| Vālmīki CE | Separate battle spherical lower bound >56°40′; no natal transfer | None |
+| Vālmīki received | Shared-zero extra-premise bright/dark models rejected; free offset admits three comparative membership subsets each | None |
+| Adhyātma | Unique comparative five-set from bright Navamī + Meṣa; relative offset interval only | None |
+| Ānanda Sāra | No named birth star; no inference from Manohara | None |
+| Ānanda Manohara 9 | Unique comparative five-set conditional on bright Navamī; relative interval only | None |
+| Ānanda Manohara 12 | Three comparative sets under bright/free-offset hypothesis | None |
+
+Royal pañcāṅga belongs to a separate later event. No numerical stellar frame, physical obliquity, birth year or asserted five identities. All 50 rows and baseline input hashes preserved. §54.

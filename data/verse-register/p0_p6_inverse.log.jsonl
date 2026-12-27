@@ -1,0 +1,36 @@
+{"level": "INFO", "stage": "RUN", "event": "START", "detail": {"inputs": {"event_facts.tsv": "9d2e5f8cef866493469c0cac9afd7e001733b9bfd585c8b7adbdab76dd22436c", "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd", "ucca_semantic_audit_results.json": "54414408eaa37daa54b5d08b1c0c5594131400044b5d60c0298c9a9315ff59da", "corising_geometry_results.json": "7123247374ff3c9e50eb9b31a86e5da0219831ee5ce6f36452da22cdc5db06a6", "multi_graha_inverse_results.json": "53306464a79b9c58bc8cf4119143a68059a698209470813f328bf28b5f501475", "stellar_horizon_inverse_results.json": "4d69383c595a9da25d7502f4633bb1f383d343c2ab7beaa4d3837b36fd690196", "native_panchanga_results.json": "36476a808cc61f76aa0eac83e7e56cc9eabf1b1f8f9c3cffea42c622b6ab9c6f"}, "scope": "Existing Sanskrit root register; no scan, year, ephemeris, fitted constant"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "All source references exist"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "All 50 source-local birth records retained"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P0 exact diagnostic offset envelopes"}}
+{"level": "INFO", "stage": "P0", "event": "CONDITIONAL_BOUNDS", "detail": {"adh": ["8/3", "58"], "manohara9": ["8/3", "58"], "extra_moon_karka": ["8/3", "40"], "royal": ["-50/3", "80/3"], "physical_offset": null, "limitation": "Open bounds; no actual d adopted. Manohara bright paksha conditional; extra Karka Moon premise not native."}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P1 seven-choose-five inventory"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P1 unique comparative set without Moon-Karka assumption"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P1 received shared-grid comparator contradiction"}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "adh_bright_mesha", "count": 1}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "an_manohara9_bright_mesha", "count": 1}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "received_bright_shared_grid", "count": 0}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "received_dark_shared_grid", "count": 0}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "received_bright_free_offset", "count": 3}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "received_dark_free_offset", "count": 3}}
+{"level": "INFO", "stage": "P1", "event": "MEMBERSHIP_ENUMERATION", "detail": {"case": "manohara12_bright_free_offset", "count": 3}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P2 royal full subset enumeration"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P2 exact minimal conflict cores"}}
+{"level": "INFO", "stage": "P2", "event": "EXPECTED_MODEL_CONTRADICTION", "detail": {"cores": [["Bava", "Dasami"], ["Aindra", "Dasami", "Pusya"], ["Aindra", "Dasami", "Karka"]], "minimal_repairs": [["Dasami"], ["Aindra", "Bava"], ["Bava", "Karka", "Pusya"]]}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P3 prior battle lower bound preserved"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P3 49 spherical geometry checks"}}
+{"level": "INFO", "stage": "P3", "event": "CORRECTED_GEOMETRIC_BOUND", "detail": {"sun_mars_short_longitude_lower": "170/3", "sun_mars_sky_lower": "170/3", "upper": "180", "fixtures": 49, "physical_angle": null, "correction": "Conditional solar latitude zero implies cosγ=cosβ cosΔ; if |Δ|<90, γ≥|Δ|; if |Δ|≥90, γ≥90. Thus >56°40′ also bounds spherical angle, independent of Mars β."}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P4 source vs fixture rank"}}
+{"level": "INFO", "stage": "P4", "event": "UNDERDETERMINED", "detail": {"actual_metric_pole_rows": 0, "rank": 0, "unknown_pole_components": 3, "unit_sphere_freedom": 2, "synthetic_track_rank": 2, "limitation": "Three measured directions yield two independent differences; their normal gives pole axis up to sign. No numeric direction in admitted source."}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P5 free obliquity fixture 1"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P5 free obliquity fixture 15"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P5 free obliquity fixture 30"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P5 free obliquity fixture 60"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P5 free obliquity fixture 89"}}
+{"level": "INFO", "stage": "P5", "event": "UNDERDETERMINED", "detail": {"fixtures": 5}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "P6 baseline byte integrity"}}
+{"level": "INFO", "stage": "P6", "event": "PRESERVED", "detail": {"records": 50, "changed": 0}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Polygon clipping exact area"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Boundary-only boxes rejected"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Rank dependent rows"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "All baseline input hashes unchanged"}}
+{"level": "INFO", "stage": "RUN", "event": "COMPLETE", "detail": {"checks": 21, "errors": 0, "expected_conflict_cores": 3}}

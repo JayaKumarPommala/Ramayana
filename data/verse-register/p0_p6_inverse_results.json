@@ -1,0 +1,1131 @@
+{
+  "stages": [
+    {
+      "id": "P0",
+      "status": "conditional bounds; physical grid unknown",
+      "result": "Relative-zero interval only; no native origin"
+    },
+    {
+      "id": "P1",
+      "status": "conditional discrimination",
+      "result": "Unique five-member comparator for explicit Meṣa + bright Navamī; no native identity"
+    },
+    {
+      "id": "P2",
+      "status": "conditional bounds / model rejected",
+      "result": "Three minimal royal conflict cores; no lunar latitude"
+    },
+    {
+      "id": "P3",
+      "status": "conditional bound strengthened",
+      "result": "Sun–Mars spherical angle >56°40′ under same hypotheses"
+    },
+    {
+      "id": "P4",
+      "status": "underdetermined",
+      "result": "No admitted metric pole rows"
+    },
+    {
+      "id": "P5",
+      "status": "underdetermined",
+      "result": "Tilt unconstrained by relative angular subset"
+    },
+    {
+      "id": "P6",
+      "status": "preserved, not solved",
+      "result": "50 natal rows unchanged"
+    }
+  ],
+  "P0": {
+    "adh": [
+      "8/3",
+      "58"
+    ],
+    "manohara9": [
+      "8/3",
+      "58"
+    ],
+    "extra_moon_karka": [
+      "8/3",
+      "40"
+    ],
+    "royal": [
+      "-50/3",
+      "80/3"
+    ],
+    "physical_offset": null,
+    "limitation": "Open bounds; no actual d adopted. Manohara bright paksha conditional; extra Karka Moon premise not native."
+  },
+  "P1": {
+    "adh_bright_mesha": {
+      "count": 1,
+      "sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    },
+    "an_manohara9_bright_mesha": {
+      "count": 1,
+      "sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    },
+    "received_bright_shared_grid": {
+      "count": 0,
+      "sets": []
+    },
+    "received_dark_shared_grid": {
+      "count": 0,
+      "sets": []
+    },
+    "received_bright_free_offset": {
+      "count": 3,
+      "sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        [
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    },
+    "received_dark_free_offset": {
+      "count": 3,
+      "sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    },
+    "manohara12_bright_free_offset": {
+      "count": 3,
+      "sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        [
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    }
+  },
+  "P2": {
+    "mesha_bright_moon": [
+      "96",
+      "138"
+    ],
+    "mesha_bright_moon_if_karka": [
+      "96",
+      "120"
+    ],
+    "received_bright_sun": [
+      "342",
+      "1072/3"
+    ],
+    "received_dark_sun": [
+      "162",
+      "532/3"
+    ],
+    "actual_beta": null,
+    "royal_minimal_conflict_cores": [
+      [
+        "Bava",
+        "Dasami"
+      ],
+      [
+        "Aindra",
+        "Dasami",
+        "Pusya"
+      ],
+      [
+        "Aindra",
+        "Dasami",
+        "Karka"
+      ]
+    ],
+    "royal_subsets": [
+      {
+        "fields": [],
+        "positive_cells": 60
+      },
+      {
+        "fields": [
+          "Dasami"
+        ],
+        "positive_cells": 2
+      },
+      {
+        "fields": [
+          "Pusya"
+        ],
+        "positive_cells": 60
+      },
+      {
+        "fields": [
+          "Karka"
+        ],
+        "positive_cells": 60
+      },
+      {
+        "fields": [
+          "Aindra"
+        ],
+        "positive_cells": 123
+      },
+      {
+        "fields": [
+          "Bava"
+        ],
+        "positive_cells": 8
+      },
+      {
+        "fields": [
+          "Dasami",
+          "Pusya"
+        ],
+        "positive_cells": 2
+      },
+      {
+        "fields": [
+          "Dasami",
+          "Karka"
+        ],
+        "positive_cells": 2
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Dasami"
+        ],
+        "positive_cells": 4
+      },
+      {
+        "fields": [
+          "Bava",
+          "Dasami"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 60
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Pusya"
+        ],
+        "positive_cells": 7
+      },
+      {
+        "fields": [
+          "Bava",
+          "Pusya"
+        ],
+        "positive_cells": 8
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Karka"
+        ],
+        "positive_cells": 13
+      },
+      {
+        "fields": [
+          "Bava",
+          "Karka"
+        ],
+        "positive_cells": 8
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava"
+        ],
+        "positive_cells": 16
+      },
+      {
+        "fields": [
+          "Dasami",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 2
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Dasami",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Bava",
+          "Dasami",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Dasami",
+          "Karka"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Bava",
+          "Dasami",
+          "Karka"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Dasami"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 7
+      },
+      {
+        "fields": [
+          "Bava",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 8
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Pusya"
+        ],
+        "positive_cells": 1
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Karka"
+        ],
+        "positive_cells": 2
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Dasami",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Bava",
+          "Dasami",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Dasami",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Dasami",
+          "Karka"
+        ],
+        "positive_cells": 0
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 1
+      },
+      {
+        "fields": [
+          "Aindra",
+          "Bava",
+          "Dasami",
+          "Karka",
+          "Pusya"
+        ],
+        "positive_cells": 0
+      }
+    ],
+    "royal_minimal_repairs": [
+      [
+        "Dasami"
+      ],
+      [
+        "Aindra",
+        "Bava"
+      ],
+      [
+        "Bava",
+        "Karka",
+        "Pusya"
+      ]
+    ]
+  },
+  "P3": {
+    "sun_mars_short_longitude_lower": "170/3",
+    "sun_mars_sky_lower": "170/3",
+    "upper": "180",
+    "fixtures": 49,
+    "physical_angle": null,
+    "correction": "Conditional solar latitude zero implies cosγ=cosβ cosΔ; if |Δ|<90, γ≥|Δ|; if |Δ|≥90, γ≥90. Thus >56°40′ also bounds spherical angle, independent of Mars β."
+  },
+  "P4": {
+    "actual_metric_pole_rows": 0,
+    "rank": 0,
+    "unknown_pole_components": 3,
+    "unit_sphere_freedom": 2,
+    "synthetic_track_rank": 2,
+    "limitation": "Three measured directions yield two independent differences; their normal gives pole axis up to sign. No numeric direction in admitted source."
+  },
+  "P5": {
+    "actual_obliquity": null,
+    "fixtures": [
+      {
+        "test_epsilon": 1,
+        "recovered_tilt": 1.0000000000000049,
+        "unchanged_sun_moon_angle": 101.98331017678193
+      },
+      {
+        "test_epsilon": 15,
+        "recovered_tilt": 14.999999999999998,
+        "unchanged_sun_moon_angle": 101.98331017678193
+      },
+      {
+        "test_epsilon": 30,
+        "recovered_tilt": 30.00000000000001,
+        "unchanged_sun_moon_angle": 101.98331017678193
+      },
+      {
+        "test_epsilon": 60,
+        "recovered_tilt": 60.00000000000001,
+        "unchanged_sun_moon_angle": 101.98331017678193
+      },
+      {
+        "test_epsilon": 89,
+        "recovered_tilt": 89.0,
+        "unchanged_sun_moon_angle": 101.98331017678193
+      }
+    ],
+    "proof": "With ecliptic directions fixed, P=(sin ε,0,cos ε) yields any acute tilt, without changing planet/star relative directions. This only proves tilt-unidentifiability of the admitted non-horizon angular subset; not a full historical sky."
+  },
+  "P6": {
+    "records": 50,
+    "changed": 0,
+    "rows": [
+      {
+        "witness": "VAL_CE",
+        "person": "rama_dasharathi",
+        "record_refs": "C05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "bharata",
+        "record_refs": "C05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "laksmana",
+        "record_refs": "C05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "satrughna",
+        "record_refs": "C05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "sita",
+        "record_refs": "C11",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "vali",
+        "record_refs": "C18",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_CE",
+        "person": "sugriva",
+        "record_refs": "C18",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_REC",
+        "person": "rama_dasharathi",
+        "record_refs": "R03",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_REC",
+        "person": "bharata",
+        "record_refs": "R04",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_REC",
+        "person": "laksmana",
+        "record_refs": "R05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "VAL_REC",
+        "person": "satrughna",
+        "record_refs": "R05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "ADH",
+        "person": "rama_dasharathi",
+        "record_refs": "D01;D02",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "ADH",
+        "person": "bharata",
+        "record_refs": "D03",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "ADH",
+        "person": "laksmana",
+        "record_refs": "D03",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "ADH",
+        "person": "satrughna",
+        "record_refs": "D03",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "ADH",
+        "person": "sita",
+        "record_refs": "D05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "rama_dasharathi",
+        "record_refs": "A01",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "bharata",
+        "record_refs": "A02",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "laksmana",
+        "record_refs": "A02",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "satrughna",
+        "record_refs": "A02",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MANOHARA_9",
+        "person": "rama_dasharathi",
+        "record_refs": "M01",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MANOHARA_12",
+        "person": "rama_dasharathi",
+        "record_refs": "M02",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "hanuman_A",
+        "record_refs": "A15;A22",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "hanuman_B",
+        "record_refs": "A16;A23",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "sita",
+        "record_refs": "A04",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "gharghara",
+        "record_refs": "A14;A25",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "ravana",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "kumbhakarna",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "vibhisana",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "surpanakha",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "kraunci",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "kumbhinasi",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "kubera",
+        "record_refs": "A12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "vali",
+        "record_refs": "A13",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_SAT",
+        "person": "sugriva",
+        "record_refs": "A13",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MAN_PR_KAVACA",
+        "person": "laksmana",
+        "record_refs": "M03",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MAN_PR_KAVACA",
+        "person": "bharata",
+        "record_refs": "M04",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MAN_PR_KAVACA",
+        "person": "satrughna",
+        "record_refs": "M05",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MAN_PR_KAVACA",
+        "person": "rama_dasharathi",
+        "record_refs": "M11",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_MAN_PR_CAITRA_STORY",
+        "person": "ramadasa",
+        "record_refs": "M12",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "kusa",
+        "record_refs": "J03;J04;J05;J11",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "lava",
+        "record_refs": "J03;J06;J07;J11",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "angada_laksmana_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "citraketu_laksmana_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "puskar_bharata_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "taksa_bharata_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "subahu_satrughna_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_JAN_SAT_PR",
+        "person": "yupaketu_satrughna_son",
+        "record_refs": "J10",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_VIV_SAT;AN_VIV_PR",
+        "person": "atithi_kusa_son",
+        "record_refs": "V09",
+        "delta": "none",
+        "numeric_coordinates": null
+      },
+      {
+        "witness": "AN_VIV_SAT;AN_VIV_PR",
+        "person": "campakamalini",
+        "record_refs": "V09",
+        "delta": "none",
+        "numeric_coordinates": null
+      }
+    ]
+  },
+  "checks": [
+    "All source references exist",
+    "All 50 source-local birth records retained",
+    "P0 exact diagnostic offset envelopes",
+    "P1 seven-choose-five inventory",
+    "P1 unique comparative set without Moon-Karka assumption",
+    "P1 received shared-grid comparator contradiction",
+    "P2 royal full subset enumeration",
+    "P2 exact minimal conflict cores",
+    "P3 prior battle lower bound preserved",
+    "P3 49 spherical geometry checks",
+    "P4 source vs fixture rank",
+    "P5 free obliquity fixture 1",
+    "P5 free obliquity fixture 15",
+    "P5 free obliquity fixture 30",
+    "P5 free obliquity fixture 60",
+    "P5 free obliquity fixture 89",
+    "P6 baseline byte integrity",
+    "Polygon clipping exact area",
+    "Boundary-only boxes rejected",
+    "Rank dependent rows",
+    "All baseline input hashes unchanged"
+  ],
+  "baseline_hashes": {
+    "event_facts.tsv": "9d2e5f8cef866493469c0cac9afd7e001733b9bfd585c8b7adbdab76dd22436c",
+    "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd",
+    "ucca_semantic_audit_results.json": "54414408eaa37daa54b5d08b1c0c5594131400044b5d60c0298c9a9315ff59da",
+    "corising_geometry_results.json": "7123247374ff3c9e50eb9b31a86e5da0219831ee5ce6f36452da22cdc5db06a6",
+    "multi_graha_inverse_results.json": "53306464a79b9c58bc8cf4119143a68059a698209470813f328bf28b5f501475",
+    "stellar_horizon_inverse_results.json": "4d69383c595a9da25d7502f4633bb1f383d343c2ab7beaa4d3837b36fd690196",
+    "native_panchanga_results.json": "36476a808cc61f76aa0eac83e7e56cc9eabf1b1f8f9c3cffea42c622b6ab9c6f"
+  },
+  "sources": [
+    {
+      "fact_id": "R03",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.8–10",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya;dasharatha",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये; कर्कटे लग्ने",
+      "interpretation": "month Caitra, Navami, paksha unspecified; Aditi star Punarvasu by Vedic mapping; Karkata, count five; Guru-Moon rising relation",
+      "status": "direct_plus_mapping"
+    },
+    {
+      "fact_id": "D02",
+      "witness": "ADH",
+      "native_ref": "1.3.14–15",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां; पुनर्वस्वृक्षसहिते; मेषं पूषणि",
+      "interpretation": "bright Navami, Madhu, Punarvasu, Sun Mesha, five elevated, Karkata suggested",
+      "status": "direct"
+    },
+    {
+      "fact_id": "G35",
+      "witness": "ADH",
+      "native_ref": "1.3.14",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "interpretation": "Bright Navamī, Punarvasu, Karkaṭa, five ucca unnamed; no explicit Moon noun.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G36",
+      "witness": "ADH",
+      "native_ref": "1.3.15",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+      "interpretation": "Pūṣan enters Meṣa; named sign, not numeric angle.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "M01",
+      "witness": "ANANDA_MANOHARA",
+      "native_ref": "9.96–98",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "natal",
+      "original_sanskrit_key": "see §20 print p.667",
+      "interpretation": "Punarvasu, Mesha Sun, Karkataka lagna, count five; prākpakṣa; rising pair manuscript unresolved",
+      "status": "prior_root_collation"
+    },
+    {
+      "fact_id": "G55",
+      "witness": "AN_PR",
+      "native_ref": "118.97",
+      "event_id": "AN_manohara_9",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "interpretation": "Meṣa Sun, Karkaṭaka lagna, five ucca; Guru + gaurāṃgyoḥ OCR uncertain, white-rayed body not confirmed.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "G56",
+      "witness": "AN_PR",
+      "native_ref": "121.4",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "interpretation": "Caitra bright Navamī, Punarvasu, five ucca unnamed.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G57",
+      "witness": "AN_PR",
+      "native_ref": "121.5",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale",
+      "interpretation": "Midday appearance, no solar longitude.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "A01",
+      "witness": "AN_SAT",
+      "native_ref": "1.2.4@1:4",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रमासि नवम्यां मधगे रवौ",
+      "interpretation": "Caitra Navami; solar expression uncertain alone, see Manohara midday; no paksha or star directly in Sara",
+      "status": "direct"
+    },
+    {
+      "fact_id": "G44",
+      "witness": "AN_PR",
+      "native_ref": "98.32",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_calendar",
+      "original_sanskrit_key": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "interpretation": "Bright Daśamī, Sunday, Puṣya today, reported by gaṇaka.",
+      "status": "calendar"
+    },
+    {
+      "fact_id": "G45",
+      "witness": "AN_PR",
+      "native_ref": "98.33",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+      "interpretation": "Moon in Karka; same reported pañcāṅga preceding Puṣya, Aindra yoga and Bava karaṇa; dvitīyas te relative reference unresolved.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G22",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.027",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "interpretation": "Budha stands after encroaching on Rohiṇī. Moon beloved epithet not a Moon placement.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G23",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.029",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+      "interpretation": "Sun described in association with Dhūmaketu; no exact angular separation or physical identity.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G24",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.030",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "interpretation": "Aṅgāraka encroaches on Viśākhā in sky, deity Indra-Agni named. No pāda or retrograde stated.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G49",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.30",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "interpretation": "Following previous pāda: Budha encroaches and stands; independent received witness.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G50",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.32",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+      "interpretation": "Sun associated with Dhūmaketu; no physical identity or angle.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G51",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.33",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "interpretation": "Aṅgāraka stands after encroaching on Viśākhā, independently checked received root.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "SF10",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.004.043",
+      "event_id": "march_stars",
+      "characters": "rama_dasharathi;laksmana;trishanku",
+      "category": "four_clues_pole",
+      "original_sanskrit_key": "brahmarāśir viśuddhaś ca śuddhāś ca paramarṣayaḥ / arciṣmantaḥ prakāśante dhruvaṃ sarve pradakṣiṇam",
+      "interpretation": "brahmarāśi plus paramarṣayaḥ (not explicitly seven), dhruvaṃ may name object of pradakṣiṇam or act adverbially; no measured pole, rotation rate, or viewpoint.",
+      "status": "ambiguous"
+    },
+    {
+      "fact_id": "SH05",
+      "witness": "VAL_REC",
+      "native_ref": "6.4.49",
+      "event_id": "march_sky",
+      "characters": "rama_dasharathi;laksmana",
+      "category": "stellar horizon context review",
+      "original_sanskrit_key": "ब्रह्मराशिर्विशुद्धश्च शुद्दाश्च परमर्षयः । अर्चिष्मन्तः प्रकाशन्ते ध्रुवं सर्वे प्रदक्षिणम्",
+      "interpretation": "Dhruva/circumambulatory wording, no measured declination",
+      "status": "source-local contextual review; not measured coordinate"
+    },
+    {
+      "fact_id": "G03",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.004.021",
+      "event_id": "VAL_CE_coronation",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_direct_motion",
+      "original_sanskrit_key": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "interpretation": "Today Moon reaches Punarvasu, before Puṣya; tomorrow Puṣya yoga predicted; two ordered named locations, not a measured angular rate.",
+      "status": "direct_motion"
+    },
+    {
+      "fact_id": "G04",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.21",
+      "event_id": "VAL_REC_coronation",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_direct_motion",
+      "original_sanskrit_key": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "interpretation": "Received parallel: today Punarvasu, tomorrow Puṣya yoga.",
+      "status": "direct_motion"
+    }
+  ],
+  "errors": 0,
+  "scope": "Exact rational diagnostic constraints and synthetic geometry only; positive-area cells; no native model assumption, dates or changed constants."
+}
