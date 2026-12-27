@@ -2716,5 +2716,150 @@
       "58"
     ],
     "formula": ""
+  },
+  {
+    "id": "P161",
+    "category": "observed",
+    "topic": "Chronology inverse",
+    "title": "Vālmīki late-war dark fortnight",
+    "claim": "CE and received separately report Caturdaśī today and planned Amāvāsyā departure; subsequent dawn/overnight context.",
+    "limit": "Advice not exact new Moon observation or death date.",
+    "refs": [
+      "CI01",
+      "CI02",
+      "CI03",
+      "CI04",
+      "CI05",
+      "CI09",
+      "CI10"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P162",
+    "category": "conditional",
+    "topic": "Chronology inverse",
+    "title": "Vālmīki return phase interval",
+    "claim": "Fixed Lagadha inverse to unspecified return Pañcamī: bright and dark alternatives, with extra synodic cycles.",
+    "limit": "No exact elapsed time; no connection to birth.",
+    "refs": [
+      "CI01",
+      "CI06",
+      "CI07",
+      "CI08",
+      "CI09",
+      "CI11",
+      "CI12"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": "Δt=(360k+E₂−E₁)/(12T)"
+  },
+  {
+    "id": "P163",
+    "category": "observed",
+    "topic": "Chronology inverse",
+    "title": "Ānanda return adjacent tithis",
+    "claim": "Māgha bright Caturthī at Bharadvāja; Pañcamī at dawn at Ayodhyā, fifteenth year reached.",
+    "limit": "No measured lunar longitude on either return day.",
+    "refs": [
+      "CI23",
+      "CI24"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P164",
+    "category": "conditional",
+    "topic": "Chronology inverse",
+    "title": "Ānanda month-schedule consistency",
+    "claim": "2,880 anonymous schedules across two age interpretations; 17-year branch yields birth-to-march counts 390,391,392 and exile 172,173,174 lunations.",
+    "limit": "Nearest Māgha and cyclic intercalation test only; 172 possible when interval starts Māgha rather than calendar year boundary.",
+    "refs": [
+      "CI14",
+      "CI15",
+      "CI16",
+      "CI20",
+      "CI23",
+      "CI24"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": "n=B−A+intercalations"
+  },
+  {
+    "id": "P165",
+    "category": "conditional",
+    "topic": "Chronology inverse",
+    "title": "Ānanda conditional lunar natal branch",
+    "claim": "17 completed-year test: 390/391 compatible with Manohara bright Punarvasu; 392 rejected. 390 restricts Moon to 91.4839–93.3333°.",
+    "limit": "Same-natal-event reconciliation and model premises not established; no actual longitude.",
+    "refs": [
+      "CI14",
+      "CI16",
+      "CI20",
+      "CI28"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": "M₂=M₁+(67/62)(360k+E₂−E₁)"
+  },
+  {
+    "id": "P166",
+    "category": "conditional",
+    "topic": "Chronology inverse",
+    "title": "Ānanda return Moon forecast",
+    "claim": "4 or 5 anonymous lunations from Śravaṇa march to Caturthī return yield distinct modular Moon/Sun intervals.",
+    "limit": "Not attested return star; no calibration of zero or rates.",
+    "refs": [
+      "CI20",
+      "CI23",
+      "CI24"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P167",
+    "category": "unresolved",
+    "topic": "Chronology inverse",
+    "title": "Ānanda yuga time wording",
+    "claim": "Sāra 5.131–133 gives 12 years after marriage and yuga scaling vocabulary.",
+    "limit": "No conversion applied to event clock or astronomical rates; textual meaning needs separate audit.",
+    "refs": [
+      "CI25",
+      "CI26",
+      "CI27"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P168",
+    "category": "observed",
+    "topic": "Chronology inverse",
+    "title": "Adhyātma separate return anchor",
+    "claim": "Return Pañcamī with 14th year completed.",
+    "limit": "No phase branch selection or named lunar sector in passage.",
+    "refs": [
+      "CI13"
+    ],
+    "sections": [
+      "59"
+    ],
+    "formula": ""
   }
 ]

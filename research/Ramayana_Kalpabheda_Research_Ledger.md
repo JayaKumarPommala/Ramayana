@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.48 • 27 December 2026  
+**Version:** 1.49 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3535,3 +3535,60 @@ Manohara 9 (global 118.92–100): Aṣṭamī ritual uses Punarvasu and **punarv
 ### 58.4 Source, chart delta and integrity
 
 [CE root](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml); [received root dataset](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas); [Adhyātma Ayodhyā root](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AyodhyaKanda.tex), [Sundara](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex), [Yuddha](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex); [Ānanda Sanskrit root index](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1). Exact native locators and full Sanskrit stored in LC01–LC25 and the calculation JSON; source-local chronological event groups rather than independent observations. Patterns P153–P160. No change to any of 50 independent natal rows or obliquity/node solutions. Structured logger, rational interval assertions, and isolated deliberate invalid source fixture test. Website: Astronomical research → Subsequent lunar event clock. Remaining target: find a named Moon sector or tithi specifically inside the numbered exile nights, or a continuous phase/star clock with quantitative timing from birth; without it no natal back-propagation.
+
+## 59. Chronological inverse across event graph (v1.49)
+
+Source-local extension of §58, with 28 exact context records CI01–CI28. New results are numerical compatibility families, not uniquely identified physical grahas. No epoch, birth-year search, new constants, modern ephemerides or commentary. Existing Lagadha rates N=603/610 sectors/civil day, T=62/61 tithis/civil day and ratio (N×40/3)/(12T)=67/62 are explicitly a diagnostic comparator, not an identification of the Rāmāyaṇa Jyotiṣa. Stellar zero remains uncalibrated.
+
+### 59.1 Vālmīki: dark fortnight to return
+
+CE 6.80.55 **abhyutthānaṃ tvam adyaiva kṛṣṇapakṣacaturdaśīm / kṛtvā niryāhy amāvāsyāṃ vijayāya balair vṛtaḥ**. Received 6.93.66 independently full Sanskrit root **अभ्युत्थानंत्वमद्यैवकृष्णपक्षचतुर्धशीम् । कृत्वानिर्याह्यमावास्यांविजयायबलैर्वृतः ।** [IITK root](https://heritage.iitk.ac.in/VRAM/6.93.66) supplements truncated indexed line; no commentary adopted. Suparśva's advice locates today's dark Caturdaśī, future Amāvāsyā departure; CE 6.80.57 accepts counsel, 6.81.5 tomorrow in speech, 6.81.7 sunrise battle, 6.96.30–31 all-night battle, 6.109.1 night stayed and 6.109.8 one-day transport promise. Received 6.94.5 tomorrow speech, 6.124.1 night stayed, 6.127.1 return Pañcamī. CE 6.112.1 equivalent return independently: **pūrṇe caturdaśe varṣe pañcabhyāṃ lakṣmaṇāgrajaḥ / bharadvājāśramaṃ prāpya vavande niyato munim**. No explicit date for final combat endpoint, no precise time interval across intervening chapters, no explicit pakṣa for Pañcamī. Preserve each witness's event graph; no assumption of same instant or exact conjunction/eclipses.
+
+With E(t)=λ_M−λ_S mod 360, dark Caturdaśī [336,348), Amāvāsyā [348,360), Pañcamī bright [48,60) or dark [228,240), frozen angular phase rate 12T. First future occurrences (strict elapsed bounds; extra lunations add 30/T days each):
+
+| Start | Return phase hypothesis | ΔE | Diagnostic elapsed days |
+|---|---|---|---|
+| Caturdaśī speech | Bright Pañcamī | (60°,84°) | (4.919355,6.887097) |
+| Caturdaśī speech | Dark Pañcamī | (240°,264°) | (19.677419,21.645161) |
+| Planned Amāvāsyā | Bright Pañcamī | (48°,72°) | (3.935484,5.903226) |
+| Planned Amāvāsyā | Dark Pañcamī | (228°,252°) | (18.693548,20.661290) |
+
+Do not declare first occurrence actual or identify bright by a narrative impression of speed. Planned Amāvāsyā is a hypothesis, not measured conjunction. Neither positional lunar zero nor node proximity follows. Adhyātma 6.14.15 return Pañcamī remains independently [48°,60°) or [228°,240°), not linked to Vālmīki's advice.
+
+### 59.2 Ānanda Sāra chronological chain
+
+| Event | Original reference | Calendar anchor |
+|---|---|---|
+| Birth | 2.4 | Caitra Navamī, pakṣa unstated in Sāra |
+| Exile | 7.72–73 | Māgha bright Pañcamī; eighteenth year reached |
+| Exile travel | 7.75–76 | One night at Tamasā and another at Guha |
+| Search | 10.100–101 | Eighteen days in cave, not a resolved date |
+| Laṅkā march | 13.15 | Āśvinī bright Daśamī, Śravaṇa |
+| Shore | 13.54 | Two days passed, third day |
+| Bridge | 13.201–203 | Five days of construction |
+| Return to Bharadvāja | 16.61 | Māgha bright Caturthī after 14 years |
+| Arrival at dawn | 16.83 | Māgha bright Pañcamī, fifteenth year reached |
+
+**prāpte hyaṣṭādaśe varṣe rāghavāya mahātmane** (7.73); **māghasya sitapaṃcamyāṃ prāpte paṃcadaśe'bdake / prabhāte bharato yāmye dadarśa puṣpakaṃ khagam** (16.83). Adjacent return days corroborate narrative relative calendar, not precise lunar rays or 24-hour separation. Sāra 5.131–133 twelve years marriage and **sahasravarṣaṃvijñeyaṃ śreṣṭhaṃ varṣaṃ kṛte yuge / śatavarṣañca tretāyāṃ dvāpare daśavarṣajam / kalermānena boddhavyaṃ śūnyahāsāttrivikramāt** scaling wording is registered separately; not applied to observed calendar dates or rates. All use Pramāṇa Sāra text, not another Rāmāyaṇa.
+
+### 59.3 Joint modular inverse — conditional calendar model
+
+Define M as lunar stellar-grid longitude, E as elongation, r=67/62. Then target M=M_march+r(360k+E_target−E_march) mod 360 and S=M−E. k signed difference of anonymous lunation indices, not historical year. March anchor M∈[280°,293°20′), E∈[108°,120°). All arc endpoints are limiting bounds; wrap at 360. Solar ranges use correlation (r−1)E, not subtracting unrelated marginal lunar extrema.
+
+Test regular month occurrences only, Āśvinī interpreted as Āśvina, following Māgha is the nearest one, 17 completed years when eighteenth reached (18 completed sensitivity). Caitra to Māgha ten regular slots, Māgha to following same labelled month after 14 named years 168 slots, Āśvina to Māgha four slots. Use exactly two anonymous intercalations in distinct Caitra-indexed years of a repeating 60-ordinary-month schedule (62 lunations), inserted after regular month positions, all 1,440 possibilities per interpretation. No actual intercalary placement assigned. **Correction to §26 earlier simplified 173/174 result:** a Māgha-to-Māgha interval is not aligned to the calendar-year boundary; the complementary 12 ordinary slots can contain both intercalations across adjacent calendar years. Therefore 172 can also occur in this more granular model (20 of 1,440 in primary test). This is an explicit model correction, not textual evidence of 172.
+
+Return Caturthī with march→return k=4: lunar (305.354839°,344.623656°), solar (269.354839°,296.623656°); k=5: lunar (334.387097°,360°)∪[0°,13.655914°), solar (298.387097°,325.655914°). Next Pañcamī: k=4 lunar (318.322581°,357.591398°); k=5 lunar (347.354839°,360°)∪[0°,26.623656°). These are forecast domains under assumptions, not observed return nakṣatras. No fixed absolute longitude, latitude or physical star calibration.
+
+Primary age test (17 completed): 390 birth→march lunations (648 schedules), 391 (720), 392 (72). Sāra-only bright Navamī scenario lunar ranges respectively (91.483871°,130.752688°), (62.451613°,101.720430°), (33.419355°,72.688172°); separate dark scenario retained in result JSON. No Sāra Punarvasu imposed. Internal **conditional** Manohara 12 global 121.4 bright Punarvasu corroboration if these birth passages denote same astronomical event: exact rational two-dimensional clipping over (M,E), retaining only positive-area intersection with [80°,93°20′) and [96°,108°). Reconciliation not asserted as historical.
+
+| Birth→march lunations | Test schedules | Clipped Moon stellar arc | Correlated Sun stellar arc | Status |
+|---:|---:|---|---|---|
+| 390 | 648 | (91.483871°,93.333333°) | (355.483871°,357.333333°) | Compatible; restrict to Punarvasu fourth pāda |
+| 391 | 720 | [80°,93.333333°) | (332°,353.094527°) | Compatible; all pādas possible |
+| 392 | 72 | Empty | Empty | Rejected under all premises |
+
+1,368/1,440 compatible schedules **not probability or evidence of natal date**. Alternative 18-completed-year interpretation: counts 402 (288) rejected, 403 (864) compatible, 404 (288) compatible; 1,152 schedules. Do not select age from this test. For 390 only additional Meṣa solar sign from Manohara 9 if internally reconciled restricts d=λ_sign−λ_stellar to (2.666667°,34.516129°); 391 gives (6.905473°,58°). No new global fixed offset. All physical graha, Rahu/Ketu and obliquity remain indeterminate: these longitude-only phase constraints lack measured latitude, horizon altitude and eclipse contacts. No independent work transfers. No new assertion of five exalted identities.
+
+### 59.4 Audit and publication
+
+[CE GRETIL](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml), [received full advice root IITK](https://heritage.iitk.ac.in/VRAM/6.93.66), [received return root](https://heritage.iitk.ac.in/VRAM/6.127.1), [Adhyātma Yuddha](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex), [Ānanda Sāra root index](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.1). Original Sanskrit indexed digital readings, not newly collated manuscripts. 2,880 exact schedule fixtures, strict interval and clipping calculations, structured log, intentional invalid fixture tests. 28 context records (including some previously indexed anchor locators), patterns P161–P168. Preserve all 50 actual natal rows and prior independent diagrams; new dedicated chronological inverse page and conditional chart overlays. Next evidentiary requirement: authenticate actual month/intercalary sequence or another dated Moon sector in the SAME Sāra chronology; only then a branch may be eliminated textually.

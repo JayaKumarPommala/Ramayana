@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "VERIFIED", "detail": "28 Sanskrit locators including one full-root supplement"}
+{"stage": "inverse", "level": "INFO", "event": "PASS", "detail": "Exact rational arc propagation, 2880 schedule fixtures; no adopted constants"}
+{"stage": "gate", "level": "INFO", "event": "EXPECTED_UNRESOLVED", "detail": "Native calendar, count, stellar zero, graha rates and node/obliquity measurements not established"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "28 roots; 2,880 schedule fixtures; 0 actual natal fields changed"}

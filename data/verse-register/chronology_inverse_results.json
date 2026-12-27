@@ -1,0 +1,2774 @@
+{
+  "version": "1.49",
+  "rows": [
+    {
+      "id": "CI01",
+      "source": "ce-6",
+      "ref": "R_6.080.055",
+      "witness": "VAL_CE",
+      "event": "battle_advice",
+      "people": "ravana;suparsva",
+      "sanskrit": "abhyutthānaṃ tvam adyaiva kṛṣṇapakṣacaturdaśīm / kṛtvā niryāhy amāvāsyāṃ vijayāya balair vṛtaḥ",
+      "meaning": "Dark Caturdaśī today, Amāvāsyā future instruction; not measured lunar contact"
+    },
+    {
+      "id": "CI02",
+      "source": "ce-6",
+      "ref": "R_6.080.057",
+      "witness": "VAL_CE",
+      "event": "battle_advice",
+      "people": "ravana",
+      "sanskrit": "sa tad durātmā suhṛdā niveditaṃ vacaḥ sudharmyaṃ pratigṛhya rāvaṇaḥ / gṛhaṃ jagāmātha tataś ca vīryavān punaḥ sabhāṃ ca prayayau suhṛdvṛtaḥ",
+      "meaning": "Accepts counsel; no tithi confirmation"
+    },
+    {
+      "id": "CI03",
+      "source": "ce-6",
+      "ref": "R_6.081.005",
+      "witness": "VAL_CE",
+      "event": "battle_advice",
+      "people": "ravana",
+      "sanskrit": "atha vāhaṃ śarair tīkṣṇair bhinnagātraṃ mahāraṇe / bhavadbhiḥ śvo nihantāsmi rāmaṃ lokasya paśyataḥ",
+      "meaning": "Tomorrow in speech; future claim"
+    },
+    {
+      "id": "CI04",
+      "source": "ce-6",
+      "ref": "R_6.081.007",
+      "witness": "VAL_CE",
+      "event": "battle_dawn",
+      "people": "rama_dasharathi;ravana",
+      "sanskrit": "sa saṃgrāmo mahābhīmaḥ sūryasyodayanaṃ prati / rakṣasāṃ vānarāṇāṃ ca tumulaḥ samapadyata",
+      "meaning": "Battle at sunrise; no explicit tithi stated"
+    },
+    {
+      "id": "CI05",
+      "source": "ce-6",
+      "ref": "R_6.096.030",
+      "witness": "VAL_CE",
+      "event": "final_battle",
+      "people": "rama_dasharathi;ravana",
+      "sanskrit": "devadānavayakṣāṇāṃ piśācoragarakṣasām / paśyatāṃ tan mahad yuddhaṃ sarvarātram avartata",
+      "meaning": "Battle continues all night; no start or end tithi"
+    },
+    {
+      "id": "CI06",
+      "source": "ce-6",
+      "ref": "R_6.109.001",
+      "witness": "VAL_CE",
+      "event": "return",
+      "people": "rama_dasharathi;vibhisana",
+      "sanskrit": "tāṃ rātrim uṣitaṃ rāmaṃ sukhotthitam ariṃdamam / abravīt prāñjalir vākyaṃ jayaṃ pṛṣṭvā vibhīṣaṇaḥ",
+      "meaning": "Stayed that night; next morning"
+    },
+    {
+      "id": "CI07",
+      "source": "ce-6",
+      "ref": "R_6.109.008",
+      "witness": "VAL_CE",
+      "event": "return",
+      "people": "rama_dasharathi;vibhisana",
+      "sanskrit": "evam uktas tu kākutsthaṃ pratyuvāca vibhīṣaṇaḥ / ahnā tvāṃ prāpayiṣyāmi tāṃ purīṃ pārthivātmaja",
+      "meaning": "One day travel promise; not measured duration"
+    },
+    {
+      "id": "CI08",
+      "source": "ce-6",
+      "ref": "R_6.112.001",
+      "witness": "VAL_CE",
+      "event": "return",
+      "people": "rama_dasharathi;bharadvaja",
+      "sanskrit": "pūrṇe caturdaśe varṣe pañcabhyāṃ lakṣmaṇāgrajaḥ / bharadvājāśramaṃ prāpya vavande niyato munim",
+      "meaning": "Pañcamī at end of 14 years; fortnight unspecified"
+    },
+    {
+      "id": "CI09",
+      "source": "val-rec-6",
+      "ref": "6.93.66",
+      "witness": "VAL_REC",
+      "event": "battle_advice",
+      "people": "ravana;suparsva",
+      "sanskrit": "अभ्युत्थानंत्वमद्यैवकृष्णपक्षचतुर्धशीम् । कृत्वानिर्याह्यमावास्यांविजयायबलैर्वृतः ।",
+      "meaning": "Dark Caturdaśī / Amāvāsyā instruction; indexed line truncated, IITK full root supplement"
+    },
+    {
+      "id": "CI10",
+      "source": "val-rec-6",
+      "ref": "6.94.5",
+      "witness": "VAL_REC",
+      "event": "battle_advice",
+      "people": "ravana",
+      "sanskrit": "अथवाहंशरैस्तीक्ष्णैर्भिन्नगात्रंमहाहवे । भवद्भिःश्वोनिहन्तास्मिरामंलोकस्यपश्यतः",
+      "meaning": "Tomorrow in speech; no astronomical observation"
+    },
+    {
+      "id": "CI11",
+      "source": "val-rec-6",
+      "ref": "6.124.1",
+      "witness": "VAL_REC",
+      "event": "return",
+      "people": "rama_dasharathi;vibhisana",
+      "sanskrit": "तांरात्रिमुषितंरामंसुखोत्थिमरिन्दमम् । अब्रवीत्प्राञ्जलिर्वाक्यंजयंपृष्टवाविभीषणः",
+      "meaning": "Overnight stay"
+    },
+    {
+      "id": "CI12",
+      "source": "val-rec-6",
+      "ref": "6.127.1",
+      "witness": "VAL_REC",
+      "event": "return",
+      "people": "rama_dasharathi;bharadvaja",
+      "sanskrit": "पूर्णेचतुर्दशेवर्षेपञ्चम्यांलक्ष्मणाग्रजः । भरद्वाजाश्रमंप्राप्यववन्देनियतोमुनिम्",
+      "meaning": "Pañcamī, fortnight unexpressed"
+    },
+    {
+      "id": "CI13",
+      "source": "adh-6",
+      "ref": "6.14.15",
+      "witness": "ADH",
+      "event": "return",
+      "people": "rama_dasharathi;laksmana;bharadvaja",
+      "sanskrit": "पूर्णे चतुर्दशे वर्षे पञ्चम्यां रघुनन्दनः भरद्वाजं मुनिं दृष्ट्वा ववन्दे सानुजः प्रभुः",
+      "meaning": "Fourteenth year complete; Pañcamī, no pakṣa/month"
+    },
+    {
+      "id": "CI14",
+      "source": "pr-1-20",
+      "ref": "2.4",
+      "witness": "AN_PR",
+      "event": "birth",
+      "people": "rama_dasharathi;kausalya",
+      "sanskrit": "atha viṣṇuścaitramāsi navamyāṃ madhyage ravau | sūtikāgṛhamadhye'tha kausalyāyāḥ puro'bhavat caturbhujaḥ pītavāsā meghaśyāmo mahādyutiḥ",
+      "meaning": "Caitra Navamī; pakṣa unstated in this Sāra passage"
+    },
+    {
+      "id": "CI15",
+      "source": "pr-1-20",
+      "ref": "7.72",
+      "witness": "AN_PR",
+      "event": "exile",
+      "people": "rama_dasharathi;sita;laksmana",
+      "sanskrit": "samāśvāsya janān rāmastamasātīramāyayau | māghamāse site pakṣe paṃcamyāṃ parame'hani",
+      "meaning": "Māgha bright Pañcamī"
+    },
+    {
+      "id": "CI16",
+      "source": "pr-1-20",
+      "ref": "7.73",
+      "witness": "AN_PR",
+      "event": "exile",
+      "people": "rama_dasharathi",
+      "sanskrit": "prāpte hyaṣṭādaśe varṣe rāghavāya mahātmane | āsīnnahūnaprayāṇaṃ hi svapuryāstamasāvaṭam",
+      "meaning": "Eighteenth year reached; test 17 completed years and sensitivity 18"
+    },
+    {
+      "id": "CI17",
+      "source": "pr-1-20",
+      "ref": "7.75",
+      "witness": "AN_PR",
+      "event": "exile",
+      "people": "rama_dasharathi;sita;laksmana;guha",
+      "sanskrit": "uṣitvāaikāṃ niśāṃ tatra śṛṃgaverapuraṃ yayau | guhena mānitaścāpi tatra rātri nināya saḥ",
+      "meaning": "Two overnight stays enumerated"
+    },
+    {
+      "id": "CI18",
+      "source": "pr-1-20",
+      "ref": "10.100",
+      "witness": "AN_PR",
+      "event": "search",
+      "people": "hanuman;angada",
+      "sanskrit": "jalārthaṃ saṃpraviṣṭāste guhāyāṃ vānarottamāḥ | tasyāṃ tān gacchatastūṣṇīṃ dinānyaṣṭādaśaiva hi",
+      "meaning": "Eighteen days in cave; external calendar bridge unproven"
+    },
+    {
+      "id": "CI19",
+      "source": "pr-1-20",
+      "ref": "10.101",
+      "witness": "AN_PR",
+      "event": "search",
+      "people": "hanuman;angada",
+      "sanskrit": "atikrāṃtāni timire babhramustu itastataḥ | tatra ratnamaye divye gehe dṛṣṭvā striyaṃ śubhām",
+      "meaning": "Elapsed days in darkness"
+    },
+    {
+      "id": "CI20",
+      "source": "pr-1-20",
+      "ref": "13.15",
+      "witness": "AN_PR",
+      "event": "march",
+      "people": "rama_dasharathi;hanuman;sugriva",
+      "sanskrit": "āśvinī śukladaśamī śravaṇarkṣasamanvitā | śubhā'dya vānaraśreṣṭha gacchāmo lavaṇārṇavam",
+      "meaning": "Āśvinī bright Daśamī Śravaṇa. Month Āśvina interpretation conditional"
+    },
+    {
+      "id": "CI21",
+      "source": "pr-1-20",
+      "ref": "13.54",
+      "witness": "AN_PR",
+      "event": "shore",
+      "people": "rama_dasharathi;laksmana",
+      "sanskrit": "dinadvayamatikramya tṛtīyadivase tadā | utthāya darbhaśayanātpunalakṣmaṇamabravīt",
+      "meaning": "Two days elapsed, third day"
+    },
+    {
+      "id": "CI22",
+      "source": "pr-1-20",
+      "ref": "13.201",
+      "witness": "AN_PR",
+      "event": "bridge",
+      "people": "rama_dasharathi;nala",
+      "sanskrit": "kṛtaḥ paṃcadinaiḥ setuḥ śatayojanamuttamaḥ | kṛtāni prathamenāhnā yojanāni caturdaśa",
+      "meaning": "Bridge built in five days"
+    },
+    {
+      "id": "CI23",
+      "source": "pr-1-20",
+      "ref": "16.61",
+      "witness": "AN_PR",
+      "event": "return",
+      "people": "rama_dasharathi;sita;bharadvaja",
+      "sanskrit": "māghaśuklacaturthyāṃ hi pūrṇe varṣe caturdaśe | bhāradvājo'pi tapasā svarge nirmāya bhūtale",
+      "meaning": "Māgha bright Caturthī; fourteen years complete"
+    },
+    {
+      "id": "CI24",
+      "source": "pr-1-20",
+      "ref": "16.83",
+      "witness": "AN_PR",
+      "event": "arrival",
+      "people": "rama_dasharathi;bharata",
+      "sanskrit": "māghasya sitapaṃcamyāṃ prāpte paṃcadaśe'bdake | prabhāte bharato yāmye dadarśa puṣpakaṃ khagam",
+      "meaning": "Māgha bright Pañcamī at dawn, fifteenth year reached"
+    },
+    {
+      "id": "CI25",
+      "source": "pr-1-20",
+      "ref": "5.131",
+      "witness": "AN_PR",
+      "event": "marriage",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "tattaccakāra sā sādhvī hāsyakrīḍāsanādikam | vivāhānantaraṃ rāmaḥ samā dvādaśa sītayā",
+      "meaning": "Twelve years after marriage"
+    },
+    {
+      "id": "CI26",
+      "source": "pr-1-20",
+      "ref": "5.132",
+      "witness": "AN_PR",
+      "event": "yuga_time",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "ramayāmāsa sākete mahākrīḍāpuraḥsaram | sahasravarṣaṃvijñeyaṃ śreṣṭhaṃ varṣaṃ kṛte yuge",
+      "meaning": "Yuga time scaling passage context; do not apply to calendar count"
+    },
+    {
+      "id": "CI27",
+      "source": "pr-1-20",
+      "ref": "5.133",
+      "witness": "AN_PR",
+      "event": "yuga_time",
+      "people": "rama_dasharathi;sita",
+      "sanskrit": "śatavarṣañca tretāyāṃ dvāpare daśavarṣajam | kalermānena boddhavyaṃ śūnyahāsāttrivikramāt",
+      "meaning": "Hundred in Tretā, ten in Dvāpara, zero reduction; semantics unresolved"
+    },
+    {
+      "id": "CI28",
+      "source": "pr-manohara",
+      "ref": "121.4",
+      "witness": "AN_MAN_PR",
+      "event": "birth",
+      "people": "rama_dasharathi",
+      "sanskrit": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "meaning": "Bright Navamī and Punarvasu; internal reconciliation test only"
+    }
+  ],
+  "rates": {
+    "N": "603/610",
+    "T": "62/61",
+    "R": "67/62"
+  },
+  "valmiki": [
+    {
+      "witness": "VAL_CE",
+      "start_tithi": 29,
+      "end_tithi": 5,
+      "phase_delta": [
+        "60",
+        "84"
+      ],
+      "mean_days": [
+        "305/62",
+        "427/62"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_CE",
+      "start_tithi": 29,
+      "end_tithi": 20,
+      "phase_delta": [
+        "240",
+        "264"
+      ],
+      "mean_days": [
+        "610/31",
+        "671/31"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_CE",
+      "start_tithi": 30,
+      "end_tithi": 5,
+      "phase_delta": [
+        "48",
+        "72"
+      ],
+      "mean_days": [
+        "122/31",
+        "183/31"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_CE",
+      "start_tithi": 30,
+      "end_tithi": 20,
+      "phase_delta": [
+        "228",
+        "252"
+      ],
+      "mean_days": [
+        "1159/62",
+        "1281/62"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_REC",
+      "start_tithi": 29,
+      "end_tithi": 5,
+      "phase_delta": [
+        "60",
+        "84"
+      ],
+      "mean_days": [
+        "305/62",
+        "427/62"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_REC",
+      "start_tithi": 29,
+      "end_tithi": 20,
+      "phase_delta": [
+        "240",
+        "264"
+      ],
+      "mean_days": [
+        "610/31",
+        "671/31"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_REC",
+      "start_tithi": 30,
+      "end_tithi": 5,
+      "phase_delta": [
+        "48",
+        "72"
+      ],
+      "mean_days": [
+        "122/31",
+        "183/31"
+      ],
+      "additional_lunations": "add 30/T days each"
+    },
+    {
+      "witness": "VAL_REC",
+      "start_tithi": 30,
+      "end_tithi": 20,
+      "phase_delta": [
+        "228",
+        "252"
+      ],
+      "mean_days": [
+        "1159/62",
+        "1281/62"
+      ],
+      "additional_lunations": "add 30/T days each"
+    }
+  ],
+  "ananda": [
+    {
+      "completed_years": 17,
+      "groups": [
+        {
+          "birth_departure": 220,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 390,
+          "schedules": 192,
+          "birth_bright": {
+            "moon": [
+              [
+                "2836/31",
+                "12160/93"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "360"
+              ],
+              [
+                "0",
+                "2116/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "286",
+                "30250/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10",
+                "3466/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "2836/31",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "19640/201"
+            ],
+            "polygon": [
+              [
+                [
+                  "2836/31",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "19640/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 221,
+          "departure_return": 173,
+          "march_return": 4,
+          "birth_march": 390,
+          "schedules": 292,
+          "birth_bright": {
+            "moon": [
+              [
+                "2836/31",
+                "12160/93"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "360"
+              ],
+              [
+                "0",
+                "2116/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "286",
+                "30250/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10",
+                "3466/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "2836/31",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "19640/201"
+            ],
+            "polygon": [
+              [
+                [
+                  "2836/31",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "19640/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 221,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 391,
+          "schedules": 468,
+          "birth_bright": {
+            "moon": [
+              [
+                "1936/31",
+                "9460/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10120/31",
+                "32896/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "7966/31",
+                "27550/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10570/31",
+                "360"
+              ],
+              [
+                "0",
+                "766/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "332",
+                "70972/201"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "8254/93",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "6716/67"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "80",
+                  "108"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 221,
+          "departure_return": 174,
+          "march_return": 5,
+          "birth_march": 390,
+          "schedules": 104,
+          "birth_bright": {
+            "moon": [
+              [
+                "2836/31",
+                "12160/93"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "360"
+              ],
+              [
+                "0",
+                "2116/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "286",
+                "30250/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10",
+                "3466/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "2836/31",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "19640/201"
+            ],
+            "polygon": [
+              [
+                [
+                  "2836/31",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "19640/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 222,
+          "departure_return": 172,
+          "march_return": 4,
+          "birth_march": 390,
+          "schedules": 20,
+          "birth_bright": {
+            "moon": [
+              [
+                "2836/31",
+                "12160/93"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "360"
+              ],
+              [
+                "0",
+                "2116/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "286",
+                "30250/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10",
+                "3466/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "148/31",
+                "4096/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9820/31",
+                "31996/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "2836/31",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "19640/201"
+            ],
+            "polygon": [
+              [
+                [
+                  "2836/31",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "19640/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 222,
+          "departure_return": 173,
+          "march_return": 4,
+          "birth_march": 391,
+          "schedules": 204,
+          "birth_bright": {
+            "moon": [
+              [
+                "1936/31",
+                "9460/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10120/31",
+                "32896/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "7966/31",
+                "27550/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10570/31",
+                "360"
+              ],
+              [
+                "0",
+                "766/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "332",
+                "70972/201"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "8254/93",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "6716/67"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "80",
+                  "108"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 222,
+          "departure_return": 173,
+          "march_return": 5,
+          "birth_march": 390,
+          "schedules": 40,
+          "birth_bright": {
+            "moon": [
+              [
+                "2836/31",
+                "12160/93"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "360"
+              ],
+              [
+                "0",
+                "2116/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "286",
+                "30250/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10",
+                "3466/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "148/31",
+                "4096/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9820/31",
+                "31996/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "2836/31",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "11020/31",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "19640/201"
+            ],
+            "polygon": [
+              [
+                [
+                  "2836/31",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "19640/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 222,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 392,
+          "schedules": 72,
+          "birth_bright": {
+            "moon": [
+              [
+                "1036/31",
+                "6760/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9220/31",
+                "30196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "7066/31",
+                "24850/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9670/31",
+                "31546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 222,
+          "departure_return": 174,
+          "march_return": 5,
+          "birth_march": 391,
+          "schedules": 48,
+          "birth_bright": {
+            "moon": [
+              [
+                "1936/31",
+                "9460/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10120/31",
+                "32896/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "7966/31",
+                "27550/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10570/31",
+                "360"
+              ],
+              [
+                "0",
+                "766/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "332",
+                "70972/201"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "8254/93",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "6716/67"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "80",
+                  "108"
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "manohara_compatible": 1368,
+      "schedules": 1440
+    },
+    {
+      "completed_years": 18,
+      "groups": [
+        {
+          "birth_departure": 232,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 402,
+          "schedules": 24,
+          "birth_bright": {
+            "moon": [
+              [
+                "3196/31",
+                "13240/93"
+              ]
+            ],
+            "sun": [
+              [
+                "220/31",
+                "3196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "9226/31",
+                "31330/93"
+              ]
+            ],
+            "sun": [
+              [
+                "670/31",
+                "4546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 233,
+          "departure_return": 173,
+          "march_return": 4,
+          "birth_march": 402,
+          "schedules": 148,
+          "birth_bright": {
+            "moon": [
+              [
+                "3196/31",
+                "13240/93"
+              ]
+            ],
+            "sun": [
+              [
+                "220/31",
+                "3196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "9226/31",
+                "31330/93"
+              ]
+            ],
+            "sun": [
+              [
+                "670/31",
+                "4546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 233,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 403,
+          "schedules": 420,
+          "birth_bright": {
+            "moon": [
+              [
+                "2296/31",
+                "340/3"
+              ]
+            ],
+            "sun": [
+              [
+                "10480/31",
+                "360"
+              ],
+              [
+                "0",
+                "16/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "8326/31",
+                "28630/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10930/31",
+                "360"
+              ],
+              [
+                "0",
+                "1846/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "22680/67",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "2698/31",
+                  "108"
+                ],
+                [
+                  "80",
+                  "6800/67"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 233,
+          "departure_return": 174,
+          "march_return": 5,
+          "birth_march": 402,
+          "schedules": 56,
+          "birth_bright": {
+            "moon": [
+              [
+                "3196/31",
+                "13240/93"
+              ]
+            ],
+            "sun": [
+              [
+                "220/31",
+                "3196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "9226/31",
+                "31330/93"
+              ]
+            ],
+            "sun": [
+              [
+                "670/31",
+                "4546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 234,
+          "departure_return": 172,
+          "march_return": 4,
+          "birth_march": 402,
+          "schedules": 20,
+          "birth_bright": {
+            "moon": [
+              [
+                "3196/31",
+                "13240/93"
+              ]
+            ],
+            "sun": [
+              [
+                "220/31",
+                "3196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "9226/31",
+                "31330/93"
+              ]
+            ],
+            "sun": [
+              [
+                "670/31",
+                "4546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "148/31",
+                "4096/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9820/31",
+                "31996/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 234,
+          "departure_return": 173,
+          "march_return": 4,
+          "birth_march": 403,
+          "schedules": 348,
+          "birth_bright": {
+            "moon": [
+              [
+                "2296/31",
+                "340/3"
+              ]
+            ],
+            "sun": [
+              [
+                "10480/31",
+                "360"
+              ],
+              [
+                "0",
+                "16/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "8326/31",
+                "28630/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10930/31",
+                "360"
+              ],
+              [
+                "0",
+                "1846/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "22680/67",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "2698/31",
+                  "108"
+                ],
+                [
+                  "80",
+                  "6800/67"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 234,
+          "departure_return": 173,
+          "march_return": 5,
+          "birth_march": 402,
+          "schedules": 40,
+          "birth_bright": {
+            "moon": [
+              [
+                "3196/31",
+                "13240/93"
+              ]
+            ],
+            "sun": [
+              [
+                "220/31",
+                "3196/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "9226/31",
+                "31330/93"
+              ]
+            ],
+            "sun": [
+              [
+                "670/31",
+                "4546/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "148/31",
+                "4096/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9820/31",
+                "31996/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": null
+        },
+        {
+          "birth_departure": 234,
+          "departure_return": 174,
+          "march_return": 4,
+          "birth_march": 404,
+          "schedules": 288,
+          "birth_bright": {
+            "moon": [
+              [
+                "1396/31",
+                "7840/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9580/31",
+                "31276/93"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "7426/31",
+                "25930/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10030/31",
+                "32626/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "9508/31",
+                "32176/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8020/31",
+                "26596/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "9466/31",
+                "32050/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8350/31",
+                "27586/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "9868/31",
+                "33256/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8380/31",
+                "27676/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "7840/93"
+              ]
+            ],
+            "sun": [
+              [
+                "332",
+                "31276/93"
+              ]
+            ],
+            "phase": [
+              "20908/201",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "7840/93",
+                  "108"
+                ],
+                [
+                  "80",
+                  "108"
+                ],
+                [
+                  "80",
+                  "20908/201"
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "birth_departure": 234,
+          "departure_return": 174,
+          "march_return": 5,
+          "birth_march": 403,
+          "schedules": 96,
+          "birth_bright": {
+            "moon": [
+              [
+                "2296/31",
+                "340/3"
+              ]
+            ],
+            "sun": [
+              [
+                "10480/31",
+                "360"
+              ],
+              [
+                "0",
+                "16/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ]
+          },
+          "birth_dark": {
+            "moon": [
+              [
+                "8326/31",
+                "28630/93"
+              ]
+            ],
+            "sun": [
+              [
+                "10930/31",
+                "360"
+              ],
+              [
+                "0",
+                "1846/93"
+              ]
+            ],
+            "phase": [
+              "276",
+              "288"
+            ]
+          },
+          "departure": {
+            "moon": [
+              [
+                "10408/31",
+                "360"
+              ],
+              [
+                "0",
+                "1396/93"
+              ]
+            ],
+            "sun": [
+              [
+                "8920/31",
+                "29296/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "return4": {
+            "moon": [
+              [
+                "10366/31",
+                "360"
+              ],
+              [
+                "0",
+                "1270/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9250/31",
+                "30286/93"
+              ]
+            ],
+            "phase": [
+              "36",
+              "48"
+            ]
+          },
+          "arrival5": {
+            "moon": [
+              [
+                "10768/31",
+                "360"
+              ],
+              [
+                "0",
+                "2476/93"
+              ]
+            ],
+            "sun": [
+              [
+                "9280/31",
+                "30376/93"
+              ]
+            ],
+            "phase": [
+              "48",
+              "60"
+            ]
+          },
+          "manohara_bright_test": {
+            "moon": [
+              [
+                "80",
+                "280/3"
+              ]
+            ],
+            "sun": [
+              [
+                "22680/67",
+                "1072/3"
+              ]
+            ],
+            "phase": [
+              "96",
+              "108"
+            ],
+            "polygon": [
+              [
+                [
+                  "80",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "96"
+                ],
+                [
+                  "280/3",
+                  "108"
+                ],
+                [
+                  "2698/31",
+                  "108"
+                ],
+                [
+                  "80",
+                  "6800/67"
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "manohara_compatible": 1152,
+      "schedules": 1440
+    }
+  ],
+  "assumptions": [
+    "next Māgha after march; regular named months",
+    "Caitra to Māgha 10 ordinary month slots; Āśvina to Māgha 4",
+    "two intercalations in distinct Caitra years per 60 ordinary slots, repeated; no actual placement assumed",
+    "17 completed years primary age test, 18 sensitivity; 14 named years of exile",
+    "Sāra natal month and tithi; Manohara test conditional internal identity only",
+    "zero reference not physically calibrated; exact sector/tithi comparator only"
+  ],
+  "changed": 0,
+  "errors": 0
+}

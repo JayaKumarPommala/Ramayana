@@ -605,3 +605,15 @@ Earth-centred rays now map through sign frame, stellar frame, equator/horizon, a
 | Ānanda Manohara 9/12 | Existing natal anchors; Aṣṭamī ritual not historical | No new transit propagation | None |
 
 All 50 birth records, Rāhu/Ketu and obliquity unchanged. §58.
+
+### v1.49 — conditional chronological inverse, no actual natal delta
+| Independent source | New event calculation | Natal delta |
+|---|---|---|
+| Vālmīki CE | Dark Caturdaśī, future Amāvāsyā → return Pañcamī: four time families, unspecified fortnight | None |
+| Vālmīki received | Independently same calculation from respective Sanskrit advice and return root | None |
+| Adhyātma | Independent return Pañcamī bright/dark alternatives | None |
+| Ānanda Sāra | March Śravaṇa/Daśamī anchored inverse, 390–392 lunations primary test, 402–404 sensitivity | Conditional natal Moon/Sun domains, not adopted fields |
+| Ānanda Manohara | Internal bright Punarvasu reconciliation conditional: 390 fourth pāda only; 391 all pādas; 392 rejected | None actual; test only |
+| Four-layer geometry | Conditional Sun/Moon stellar rays; no latitude, fixed stellar zero, node orientation or obliquity | None |
+
+See §59 and exact JSON. The 172-lunation exile case corrects prior boundary-aligned comparator, under anonymous intercalation schedule only.
