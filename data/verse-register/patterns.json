@@ -1398,5 +1398,101 @@
       "45"
     ],
     "formula": ""
+  },
+  {
+    "id": "P084",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Atharva Jyotiṣa independently tests Bava",
+    "claim": "Eight Bava half-tithis match the frozen comparator; Kaustubha is a distinct fixed name. Bright Daśamī not permitted.",
+    "limit": "External Sanskrit rule, not established as native Ānanda.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": "j=1,8,15,22,29,36,43,50"
+  },
+  {
+    "id": "P085",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Weekday-based Ānandādi yoga",
+    "claim": "Sunday–Puṣya yields Śrīvatsa, eighth, not Aindra.",
+    "limit": "Muhūrtacintāmaṇi 1.23–25 comparison only.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": "8th"
+  },
+  {
+    "id": "P086",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Cyclic label phase underdetermined",
+    "claim": "Six of 189 phase pairs per orientation match royal tuple if arbitrary relabeling permitted.",
+    "limit": "No native evidence for a rotated or reversed sequence.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": "(±i+sY) mod 27; (±(j−1)+sK) mod 7"
+  },
+  {
+    "id": "P087",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Same-tithi observation time rescue",
+    "claim": "Nearest conventional Bava is more than 12 degrees elongation away from interior Daśamī.",
+    "limit": "Does not exclude different days; no native time bridge.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": "gap infimum 12°"
+  },
+  {
+    "id": "P088",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Caitra independent falsifier",
+    "claim": "Counterfactual dark Caturthī cannot have adjacent full Moon in Citrā/Svātī under prior Lagadha clock; bright Daśamī can.",
+    "limit": "Comparator only, not adopted native rate.",
+    "refs": [
+      "NP01",
+      "NP02",
+      "G46"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": "dM/dΔ=67/62"
+  },
+  {
+    "id": "P089",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Āśvina Sunday of Sītā",
+    "claim": "Janma 5.4.62 reports Sītā going to Tamasā; no birth/tithi/nakṣatra.",
+    "limit": "Narrative event only; weekday screen yielded no other new complete tuple.",
+    "refs": [
+      "CD01"
+    ],
+    "sections": [
+      "46"
+    ],
+    "formula": ""
   }
 ]

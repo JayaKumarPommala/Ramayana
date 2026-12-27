@@ -447,3 +447,13 @@ All 50 records remain verbatim. Ānanda Rājya ring inverse and royal calendar f
 | Ānanda | Royal print tuple corroborated; counterfactual half-tithi inverse applies only to royal event, not birth | None |
 
 All 50 natal records unchanged. No physical constants, year, astronomical natal placement, equator or obliquity changed. See §45.
+
+## v1.36 — calendar rule discrimination
+
+| Independent chart | New evidence | Natal field delta |
+|---|---|---|
+| Vālmīki CE / received | No new weekday observation (one false compound) | None |
+| Adhyātma | No new weekday compound | None |
+| Ānanda Sāra / Manohara 9 / Manohara 12 | Rāma preferences not birth; Janma Sītā Āśvina Sunday non-natal; Rājya comparison rejects alternative Ānandādi and counterfactual month under frozen clock | None |
+
+50 natal records unchanged. No physical tilt or celestial frame solved; no birth year. See §46.

@@ -1,0 +1,178 @@
+{
+  "rotations": [
+    {
+      "j": 18,
+      "yoga_sector": 6,
+      "yoga_shift_forward": 20,
+      "yoga_shift_reverse": 3,
+      "karana_shift_forward": 4,
+      "karana_shift_reverse": 3
+    },
+    {
+      "j": 18,
+      "yoga_sector": 7,
+      "yoga_shift_forward": 19,
+      "yoga_shift_reverse": 4,
+      "karana_shift_forward": 4,
+      "karana_shift_reverse": 3
+    },
+    {
+      "j": 18,
+      "yoga_sector": 8,
+      "yoga_shift_forward": 18,
+      "yoga_shift_reverse": 5,
+      "karana_shift_forward": 4,
+      "karana_shift_reverse": 3
+    },
+    {
+      "j": 19,
+      "yoga_sector": 6,
+      "yoga_shift_forward": 20,
+      "yoga_shift_reverse": 3,
+      "karana_shift_forward": 3,
+      "karana_shift_reverse": 4
+    },
+    {
+      "j": 19,
+      "yoga_sector": 7,
+      "yoga_shift_forward": 19,
+      "yoga_shift_reverse": 4,
+      "karana_shift_forward": 3,
+      "karana_shift_reverse": 4
+    },
+    {
+      "j": 19,
+      "yoga_sector": 8,
+      "yoga_shift_forward": 18,
+      "yoga_shift_reverse": 5,
+      "karana_shift_forward": 3,
+      "karana_shift_reverse": 4
+    }
+  ],
+  "forward_pairs": 6,
+  "total_pairs_per_orientation": 189,
+  "atharva_bava": [
+    1,
+    8,
+    15,
+    22,
+    29,
+    36,
+    43,
+    50
+  ],
+  "alternative_yoga": "Śrīvatsa (Sunday + Puṣya, Ānandādi 8); Aindra not listed",
+  "nearest_bava_gap_degrees": 12,
+  "lagadha_ratio": "67/62",
+  "full_moon": {
+    "bright_dasami_next": [
+      "14710/93",
+      "17156/93"
+    ],
+    "dark_caturthi_previous": [
+      "4862/93",
+      "5806/93"
+    ],
+    "dark_caturthi_next_unwrapped": [
+      "41042/93",
+      "41986/93"
+    ],
+    "citra": [
+      "520/3",
+      "560/3"
+    ],
+    "svati": [
+      "560/3",
+      "200"
+    ]
+  },
+  "units": 63704,
+  "weekday_hits": [
+    {
+      "collection": "an-janma",
+      "ref": "5.4.62@1:61",
+      "sanskrit": "जनकं चापि सा सीता दृष्ट्‍वा सर्वान्बहिर्गतान् । आश्विने रविवारे च नद्यां स्नातुं समुद्यता",
+      "context": [
+        [
+          "5.4.61@1:60",
+          "एकदा निद्रितं प्रेंखे दृष्ट्‍वा वालं मुनेः पुरः । अन्यकर्मणि व्यग्रा च सखीं स्वीयां स्वमातरम्"
+        ],
+        [
+          "5.4.62@1:61",
+          "जनकं चापि सा सीता दृष्ट्‍वा सर्वान्बहिर्गतान् । आश्विने रविवारे च नद्यां स्नातुं समुद्यता"
+        ],
+        [
+          "5.4.63@1:62",
+          "मुनिं तं बालरक्षाया कृत्वाऽथ तमसां ययौ । दास्या मागेण गच्छंती ददर्श पथि वानरीम्"
+        ]
+      ],
+      "adjudication": "Sītā leaves sleeping child with Vālmīki and goes to Tamasā on Āśvina Sunday; no tithi or star; non-natal"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "114.3",
+      "sanskrit": "sūryavaṃśasamudbhūtastasmācca bhānuvāsaraḥ | priyo'tirāghavasyaiva nakṣatreṣu punarvasuḥ",
+      "context": [
+        [
+          "114.2",
+          "pakṣayoḥ sitapakṣastu priyo'sti rāghavasya hi | sarvāsu tithiṣu śreṣṭhā navamī rāghavapriyā"
+        ],
+        [
+          "114.3",
+          "sūryavaṃśasamudbhūtastasmācca bhānuvāsaraḥ | priyo'tirāghavasyaiva nakṣatreṣu punarvasuḥ"
+        ],
+        [
+          "114.4",
+          "caṃpakaḥ puṣpajātau hi tulasī vai tathaiva ca | athavā navakaṃ cāpi puṣpāṇāṃ rāghavapriyam"
+        ]
+      ],
+      "adjudication": "Rāma preferences: bright pakṣa, Navamī, Sunday, Punarvasu; not contemporaneous birth record (M08)"
+    },
+    {
+      "collection": "val-rec-6",
+      "ref": "6.63.23",
+      "sanskrit": "मान्योगुरुवारिचार्यःकिमांत्वमनुशाससि । किमेवंवाक्छ्रमंकृत्वाकालेयुक्तंविधीयताम्",
+      "context": [
+        [
+          "6.63.22",
+          "तत्तुश्रुत्वादशग्रीवःकुम्भकर्णस्यभाषितम् । भ्रुकुटिंचैवसञ्चक्रेक्रुद्धश्चैनमभाषत"
+        ],
+        [
+          "6.63.23",
+          "मान्योगुरुवारिचार्यःकिमांत्वमनुशाससि । किमेवंवाक्छ्रमंकृत्वाकालेयुक्तंविधीयताम्"
+        ],
+        [
+          "6.63.24",
+          "विभ्रमाच्चित्तमोहाद्वाबलवीर्याश्रयेणवा । नाभिपन्नमिदानींयद्व्यर्थातस्यपुनःकथाः"
+        ]
+      ],
+      "adjudication": "False compound segmentation: guru and following words; no weekday observation"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "98.32",
+      "sanskrit": "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "context": [
+        [
+          "98.31",
+          "lakṣmīḥ syādacalā tithiśravaṇato vātāttathā''yuściraṃ nakṣatraṃ kṛtapāpasaṃcayaharaṃ yogo viyogāpahaḥ sarvābhīṣṭakaraṃ tathaiva karaṇaṃ paṃcāṃgametatsphuṭaṃ śrotavyaṃ prativāsare dvijamukhācchreyaskaraṃ saṃgraham"
+        ],
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ],
+        [
+          "98.33",
+          "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama"
+        ]
+      ],
+      "adjudication": "Royal calendrical observation, G44/NP01; not birth"
+    }
+  ],
+  "weekday_counts": {
+    "an-janma": 1,
+    "pr-manohara": 1,
+    "val-rec-6": 1,
+    "pr-93-109": 1
+  }
+}

@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.35 • 26 December 2026  
+**Version:** 1.36 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2940,3 +2940,39 @@ j=36 limiting Moon 284/3–313/3 (94°40′–104°20′), elongation 216°–22
 ### 45.4. Consequence and blockers
 
 The printed reading survives and is not repaired by a coordinate-zero change. Neither the narrow lexical scan nor the royal report establishes native yoga/karana computational rules. One tithi label could mathematically rescue the restricted tuple, but the original printed bright Daśamī reads clearly; no textual substitution allowed. Independent Vālmīki CE/received, Adhyātma and Ānanda charts unchanged (50 records). No physical angular scale, solar period, celestial equator or obliquity derived. Next obtain independent printed/handwritten Rājya witnesses, especially 19.32–33, and independently attested source-local rules for the two limbs. P077–P083; Astronomical research → Native pañcāṅga inverse.
+
+## 46. Alternative calendrical rule discrimination — v1.36
+
+**Scope:** Original Sanskrit rule comparisons only; external Jyotiṣa witnesses not transferred into any Rāmāyaṇa. No SS planetary revolutions, epoch, birth-year search, obliquity assumption or changes to baseline. Ānanda royal event (not birth) only. Six hypothetical relabeling cells, not an inferred ancient convention.
+
+### 46.1 Independent primary rule witnesses
+
+- [Ātharvaṇa Jyotiṣa, Karaṇaprakaraṇa 4.1–6, 5.1](https://www.csu-lucknow.edu.in/e-books/atharvajyotish/p3.html), Central Sanskrit University Sanskrit e-text. 4.1–2 gives Bava on bright Pratipad night, Pañcamī day, Aṣṭamī night, Dvādaśī day; Pūrṇimā night, then dark Caturthī day, Saptamī night and Ekādaśī day. 4.4–6 gives four fixed and seven movable, names Bava through Viṣṭi, and the fixed name Kaustubha where conventional comparison uses Kiṃstughna (5.1 first bright Pratipad day). Treat day/night as schematic half-tithi designations in this rule comparison, not equality of actual daylight and half-tithi. Recurrence yields j=1,8,15,22,29,36,43,50; does not admit bright Daśamī. Sanskrit key: बवं च बालवं चैव कौलवं तैतिलेति च । गराजि वणिजं चैव विष्टिर्भवति सप्तमम् । A distinct name is documented, not a distinct Bava phase.
+- [Bṛhatsaṃhitā 99.1–2](https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_९९), mūla only: lists Bava/Bālava (printed v/b variants), Kaulava, Taitila, Gara, Vaṇij, Viṣṭi; fixed four from second half dark Caturdaśī conventionally interpreted. Recurrence phase also independently anchored by Ātharvaṇa. These attestations do not prove the epic's rule.
+- [Muhūrtacintāmaṇi 1.23–25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः), mūla: आनन्दाख्यः कालदण्डश्च ... श्रीवत्साख्यो; दास्रादर्के मृगादिन्दौ सार्पाद्भौमे कराद्बुधे । मैत्राद्गुरौ भृगौ वैश्वाद्गण्या मन्दे च वारुणात् । The 28 Ānandādi names and weekday-based origin give Sunday counting from Aśvinī; Puṣya is eighth, Śrīvatsa, not Aindra. Aindra absent as an explicit name in this list. This rules out this specific alternate yoga, not every possible semantic synonym or tradition.
+
+### 46.2 Inverse label phase, orientation and time separation
+
+For zero-based yoga sector i and half-tithi j, write labels (±i+sY) mod 27 and (±(j−1)+sK) mod 7, with Aindra label 25 and Bava 0. Retain printed bright Daśamī, Puṣya and lunar Karka. Exact clipping gives j=18,19 and i=5,6,7, all six positive-area cells. Forward yoga offsets 20,19,18; reverse 3,4,5. Forward karaṇa offsets 4 (j18), 3 (j19); reverse 3,4. Exactly 6/189 phase pairs for **each** of four orientation combinations; arbitrary relabeling is underdetermined and not supported by the source. A common shift of longitude cannot change elongation or fix Bava. Nearest conventional Bava intervals [90,96) and [132,138) lie outside Daśamī [108,120): the gap has infimum 12°, strictly greater for interior instants. Even a sunrise vs instantaneous reading within the *same tithi* cannot fix this. Separate dates or noncontemporaneous observation would require a textual bridge and adequate relative angular displacement, not assumed.
+
+### 46.3 Month as an independent falsifier (unchanged prior comparator only)
+
+Use the already frozen Lagadha test clock (§29, §33; 67 lunar sidereal and 62 synodic revolutions in its cycle), so dM/dΔ=67/62. This is a diagnostic cross-check, **not** the native Ānanda model. Pāṇini 4.2.21 supports naming on full moon; previous §13 month mapping Caitra = Citrā/Svātī is conditional; no imported SS revolution rates. For any same-cycle full moon Δ*=180° or next 540°, M*=M+(Δ*−Δ)·67/62. Evaluate the vertices of the exact polygon, not independent ranges of a clipped polygon.
+
+| Case | Full-Moon limiting interval | Citrā/Svātī overlap |
+|---|---|---|
+| Actual bright Daśamī and Puṣya, ignoring contradictory yoga/karaṇa | next 158.1720–184.4731° | Yes, Citrā |
+| Counterfactual dark Caturthī retaining Aindra/Bava/Puṣya | previous 52.2796–62.4301° | No |
+| Same counterfactual | next 81.3118–91.4624° modulo 360 | No |
+
+Thus neither preceding nor following full-Moon naming (amānta/pūrṇimānta) rescues the counterfactual under this explicit month/clock comparator. Actual bright Daśamī remains compatible with Caitra in that test but not with Aindra/Bava. Sunday requires an absolute weekday anchor or another elapsed-day relation, absent here. Month compatibility is not a native-system identification, and no coordinate applied to natal charts.
+
+### 46.4 Weekday compounds across independent sources
+
+Targeted same-chapter ±1 unit screen over all 63,704 indexed units, 39 collections. Four hits: Vālmīki received 6.63.23 false segmentation (guru, not weekday); Ānanda Janma 5.4.62 Sītā leaves sleeping child with Vālmīki and goes toward Tamasā in Āśvina Sunday (not birth, no tithi/star); Manohara-labelled collection Pramāṇa 114.2–3 gives bright fortnight, Navamī, Sunday and Punarvasu as Rāma's preferences (M08; colophon Rājya 6; not simultaneous birth); Rājya 98.32 actual royal tuple. No hits in Vālmīki CE or Adhyātma under this narrow compound regex. No new independent complete tuple; no conclusions about absence of all weekday expressions. Source and context preserved in JSON.
+
+### 46.5 Manuscript status and chart consequences
+
+[NGMCP A 357/5](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html) is a catalogue lead for Rājya/Manohara; not a verified 19.32–33 folio reading. British Library EAP729/1/2/137 and /138 catalogue leads, [1947 Cīladakere Sūryanārāyaṇaśāstrī Pramāṇa alternate fragmented transcription](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda%2Asuryanarayanasastri1947) and 2006 Nagar vol. 2 are not an independent authenticated target passage. No manuscript variant asserted. Previous print confirmation stands.
+
+All 50 natal records unchanged. Vālmīki CE/received, Adhyātma, and Ānanda Sāra/Manohara 9/12 remain independent. No new equatorial or solar plane normal, tilt, or graha longitude. New Patterns P084–P089 and CD01 source-local non-natal event; script panchanga_model_discrimination.py, exact JSON, website Astronomical research → Calendar rule discrimination. Next required evidence: second independent Ānanda yoga/karana observation with known tithi and nakṣatra, or a native rule and independently collated Rājya text; no fitting.
