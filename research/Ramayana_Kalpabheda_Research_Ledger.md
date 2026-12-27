@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.45 • 27 December 2026  
+**Version:** 1.46 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3416,3 +3416,50 @@ For this fixture each 0<ε<90 gives δ_L>0, H=α_S−α_L in (−180°,0), and a
 ### 55.4 Publication and integrity
 
 50 assertions including 15 horizon fixtures, prior subset parity, exact-five monotonicity and positive-domain checks; 180 spherical fixtures. 147 combinations in each comparison mode (at-least-five and exactly-five, 294 total), two expected rejected scenarios. Stable original input hashes, 50 independent natal rows unchanged. Machine-readable execution logs, exact projected interval charts, and no actual positions/obliquity promoted. Patterns P134–P139 and dedicated Astronomical research → Graha domains & obliquity. No new Sanskrit source facts asserted, no new birth year or changed constant. Existing verse/character register maintained; only diagnostic data added. Unresolved physical coordinates, native planetary model and tilt remain honest unknowns.
+
+## 56. Rāhu–Ketu independent inverse and eclipse phase audit — v1.46
+
+Original Sanskrit root material only; no birth year, constants changed, modern ephemeris, or commentary. Focused node/eclipsing vocabulary query across existing 63,704 indexed units found 361 lexical matches (not 361 astronomical observations; homonyms prāhuḥ, Sāketa, Yūpaketu, flags, names, Dhūmaketu included by design). No exhaustive manuscript collation claimed. Ten additional reviewed original-source records NR01–NR10; existing source register preserved. Twenty source-local evidence groups drawn from 44 registered fact IDs (some duplicate witness context, not independent measurements). See node_lexical_candidates.tsv.gz and node_inverse_results.json.
+
+### 56.1 Vālmīki independent CE / received observations
+
+- CE 2.4.18 / received 2.4.18 (G05/G06): avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ. Daśaratha's unnamed star subject to Sun, Mars, Rāhu affliction as reported by astrologers. No named sector for this star, no explicit angular contact, no eclipse. **Only if** the three grahas each occupy that same equal 27-fold sector, their shortest pairwise longitude differences are below 40/3° (13°20′). Sector identity unknown; conditional relative bound is not evidence of conjunction. Moon Punarvasu/Puṣya prediction in adjacent speech does not identify the unnamed star.
+- CE 3.22.11 / received 3.23.12 (CF03/CF08): jagrāha sūryaṃ svarbhānur aparvaṇi mahāgrahaḥ. Sun dimming and extraordinary daytime stars in surrounding omen narrative, explicitly aparvaṇi (outside parvan). Do not force an ordinary solar eclipse, an exact conjunction, or an inferred node from it.
+- CE 7.35.31,35 / received 7.35.31,35 (CF13–14/CF17–18): yam eva divasaṃ hy eṣa grahītuṃ bhāskaraṃ plutaḥ / tam eva divasaṃ rāhur jighṛkṣati divākaram; adyāhaṃ parvakāle tu jighṛkṣuḥ sūryam āgataḥ. Rāhu seeks Sun on same day as infant leap and reports parvakāla; preceding birth narrative does not quantify age or elapsed time. Eclipse intention, not measured disk overlap or eclipse contact. No named star/longitude or node crossing sense.
+- CE 5.1.176 / received 5.1.193 (NR01/NR02): grasyamānaṃ yathā candraṃ pūrṇaṃ parvaṇi rāhuṇā. Explicit full-Moon-at-parvan eclipse simile; supports a lunar phase association, not an actual observed eclipse during Hanumān's ocean crossing.
+- Battle Rāma–Rāvaṇa as Moon–Rāhu (SF50/G48) is metaphor; Mūla/Dhūmaketu and Sun/Dhūmaketu (G15,G21,G23,G50) are not a Ketu-node identification. Ketu in chariot-flag context or names not graha. Neither Vālmīki witness supplies natal Rāhu or Ketu coordinates. No transfer between CE/received events.
+
+### 56.2 Adhyātma independent evidence
+
+6.8.25 (SF74): अभिदुद्राव निनदन् राहुश्चन्द्रमसं यथा. Explicit yathā simile. 6.11.35 rathaketu is chariot banner, and names Citraketu/Yūpaketu are people, not astronomical Ketu. No admitted eclipse event or natal node coordinate. The conditional seven-graha chart is not a node determination; no silent expansion of the previous seven-body membership universe to nine.
+
+### 56.3 Ānanda: new Ketu evidence and Rāhu event separation
+
+- Sāra 1.13.162–165 and print 18.162–165: Hanumān A bright Haridina/Maghā, Hanumān B Mahācaitrī Pūrṇimā with explicit kalpabheda, then bālabhāve infant leap on Darśa; Rāhu approaches Sun. Sāra 1.13.178 / print 18.178 (NR09/10): Rāhu returns to Sun after boon. No observed contact or exact duration between birth and leap. 1.13.180–184 (G37–39/SF89–98) describes Rāhu as eighth graha and eclipse doctrine; no node geometry.
+- Sāra 1.3.55–56 (CF55/56): land granted by Videha at solar eclipse, later annual muhūrta search. Not Sītā's birth/eclipse chronology.
+- Print 79.88 (NR06): kṛṣṇopāsaka uvāca sūryagrahe kurukṣetre snānaṃ kṛṣṇena me kṛtam rāmopāsaka uvāca sūryagrahe kurukṣetre rāmeṇāpyavagāhitam. Parallel retrospective dialogue, not an eclipse timestamp or statement of same eclipse. Rāma's solar-eclipse bathing at Kurukṣetra is newly registered; no chronological relationship to natal events.
+- Manohara flattened print 113.65–67 (NR03–05): uttare rāhave namaḥ rāhumā0 / īśānyaṃ ketave namaḥ ketumā0 / etā devatāḥ sarvatobhadre pratiṣṭhāpya. Context 113.58–64 lays out Sūrya in central lotus; Soma east, Bhauma southeast, Budha south, Bṛhaspati southwest, Śukra west, Śani northwest. **Rāhu north, Ketu northeast are ritual directions, 45° apart on a compass, not celestial longitudes.** Insufficient basis for assigning them 0° and 45° in an astronomical coordinate system. This distinction is essential: do not claim that the text contradicts the mathematical antipodal node model.
+- Sāra-accessible 4.4.5 / print 45.5 (NR07/NR08): भानुः शशी कुजबुधौ गुरुशुक्रमन्दा राहुः सकेतुः (transcribed continuous sandhi in source). Suprabhāta invocation names Rāhu with Ketu among deities, separate print witness. Rājya 98.30/105.40 (G43/G47) list both; no coordinate asserted. The eighth-graha narrative does not imply Ketu is absent from the entire work or prove node opposition. Native term-to-physical-node correspondence remains unverified.
+
+### 56.4 Hanumān phase reverse engineering — no rates or dates
+
+Conditional diagnostics: equal sectors, conventional 12° tithi, Haridina=bright Ekādaśī and Moon birth-star convention. Maghā occupies [120°,133°20′) on the stellar-sector diagnostic axis. Bright Ekādaśī Moon−Sun phase lies in [120°,132°). Sun=Moon−phase has limiting arc (−12°,13°20′), wrapped **348° through zero to 13°20′**, not actual sign longitude. No solar or node longitude inferred for alternative B. Pūrṇimā tithi [168°,180°), Darśa as Amāvāsyā tithi [348°,360°); neither natal phase overlaps the infancy Darśa phase. Thus neither birth account has the same tithi as the leap in this comparator; same civil date could encompass adjacent phases but these nonadjacent phase intervals cannot be equated, and no text gives birth-to-leap interval.
+
+| Ānanda independent alternative | First subsequent Darśa tithi limiting phase advance | If exact next conjunction |
+|---|---|---|
+| A — Haridina/Ekādaśī conditional | 216°–240° | 228°–240° |
+| B — Pūrṇimā tithi | 168°–192° | 180°–192° |
+
+Open limiting envelopes for differences of half-open phase bins; exact-conjunction upper endpoints may be included. Whole extra lunations contribute 360° each; no days calculated. Distinct kalpabheda account not mixed with A. This is stronger than imposing a solar eclipse at birth, which contradicts the selected tithi comparator. No authenticated natal node position.
+
+### 56.5 Conditional physical-node geometry
+
+Only for an explicitly hypothetical paired-node orbital-plane model: choose ascending longitude Ω, descending Ω+180° modulo 360. The Sanskrit passages do not specify which name corresponds to which physical crossing. For ecliptic longitude λ and lunar ecliptic latitude β in a plane inclined by i, tan β=tan i sin(λ−Ω). If an independently identified latitude limit B is available, |sin(λ−Ω)|≤tan B/tan i for 0<i<90°, 0≤B<90°. Node-axis angular half-width w=asin(min(1,tan B/tan i)). Without B and i there is no numerical arc width; if B≥i the axis is unrestricted. Exact geocentric syzygy and β=0 *as an idealized limit* yields Ω∈{λ_Sun,λ_Sun+180°}, the same unordered axis for solar and lunar conjunction/opposition. A finite actual eclipse can occur at nonzero lunar latitude, with disk radii, distance/parallax, observation location, and time; no constants supplied or adopted here. Even ideal exact axis requires solar longitude, and ascending/descending identification requires signed latitude crossing. None of the source events provides both.
+
+At birth, even if the seven graha longitudes or a conditional lunar longitude are known, β and i are not. For any Ω one can construct a plane latitude from the equation; 72 test-only configurations verify the freedom. Marginal Rāhu and Ketu each retain full 0°–360° circular domain in every natal chart; only under the paired-node hypothesis their joint relation is K=(R+180°) mod 360. The actual Sanskrit Rāhu/Ketu longitude and physical obliquity remain unknown. 9 test-only inclination/latitude-limit cases × 360° sampling verify the finite-arc formula; no model constants changed.
+
+### 56.6 Validation and publication
+
+34 assertions, 72 synthetic natal-plane configurations, 3240 latitude-band checks, 24 solar/lunar ideal-axis fixtures; expected two disjoint natal phase comparisons; zero unexpected production errors. Input hashes and all 50 natal rows preserved. 10 reviewed Sanskrit records added (569 total); 361 lexical matches retained separately. Patterns P140–P146. Node chart diagram and dedicated Astronomical research → Rāhu–Ketu inverse include source-local evidence, calculations, node-axis schematic, logs, phase comparisons and separate birth-chart deltas. Next meaningful input: named solar/lunar eclipse star or solar longitude in a securely dated *relative* event and measured lunar latitude/crossing direction, or a native node definition; no birth year search. 
+
+Regression correction: adding NR03 exposed an evidence deep-link substring collision with R03. Website now matches an existing fact ID exactly (case-insensitive) while retaining ordinary substring search for other inputs. Both R03 and NR03 deep links independently validated; no evidence rows deleted.

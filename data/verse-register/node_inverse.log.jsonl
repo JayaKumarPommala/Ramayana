@@ -1,0 +1,39 @@
+{"level": "INFO", "stage": "RUN", "event": "START", "detail": {"inputs": {"event_facts.tsv": "c0dbc9847f3e3b7f79ea5760835761cf5ea49eb07b8b7fe3e9a297e0ebf84c4d", "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd", "graha_frame_inverse_results.json": "ef920608e1e7c45ca2e36ed81a26913b61cab08116e1e024fe9a9ed62494ee5a"}}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Indexed units preserved"}}
+{"level": "INFO", "stage": "SOURCE", "event": "FOCUSED_SCREEN", "detail": {"units": 63704, "hits": 361}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "All event source locators resolve"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Maghā/bright Ekādaśī Sun limiting envelope"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Minimum forward phase advances to Darśa tithi"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Both natal phase alternatives disjoint from Darśa comparator"}}
+{"level": "INFO", "stage": "PHASE", "event": "CONDITIONAL_BOUNDS", "detail": {"hanuman_A_sun_stellar": [["348", "360"], ["0", "40/3"]], "A_birth_phase": [120, 132], "B_birth_phase": [168, 180], "darsa_phase": [348, 360], "A_first_following_darsa_phase_advance": ["216", "240"], "B_first_following_darsa_phase_advance": ["168", "192"], "A_exact_conjunction_advance": ["228", "240"], "B_exact_conjunction_advance": ["180", "192"], "limitation": "Forward phase difference only, limiting intervals. Haridina=Ekādaśī and Darśa=Amāvāsyā tithi conditional; if later lunations, add 360° per full cycle. Not elapsed days or proof which natal account preceded the leap."}}
+{"level": "INFO", "stage": "NODE", "event": "UNIDENTIFIABLE", "detail": {"charts": 8, "fixture_count": 72}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Finite-latitude node arcs verified on 3240 synthetic samples"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Antipodal node wrap test"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Ritual direction difference 45° not antipodal"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 0"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 15"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 30"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 45"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 60"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 75"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 90"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 105"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 120"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 135"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 150"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 165"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 180"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 195"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 210"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 225"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 240"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 255"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 270"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 285"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 300"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 315"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 330"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Solar/lunar axis equivalence fixture 345"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "Baseline input integrity"}}
+{"level": "INFO", "stage": "TEST", "event": "PASS", "detail": {"name": "All natal rows retained"}}
+{"level": "INFO", "stage": "RUN", "event": "COMPLETE", "detail": {"checks": 34, "errors": 0, "expected_rejections": 2}}

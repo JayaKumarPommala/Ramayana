@@ -2347,5 +2347,124 @@
       "55"
     ],
     "formula": "Δ actual chart fields = 0"
+  },
+  {
+    "id": "P140",
+    "category": "conditional",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Daśaratha common-sector conditional bound",
+    "claim": "If Sun, Mars, Rāhu truly occupy same equal sector, pairwise longitudinal separation <13°20′.",
+    "limit": "Affliction is not measured placement, unnamed sector and later event.",
+    "refs": [
+      "G05",
+      "G06"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": "360/27=40/3°"
+  },
+  {
+    "id": "P141",
+    "category": "observed",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Moon eclipse phase simile",
+    "claim": "Full Moon at parvan seized by Rāhu appears in CE and received simile.",
+    "limit": "No observed eclipse during ocean crossing.",
+    "refs": [
+      "NR01",
+      "NR02"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P142",
+    "category": "observed",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Rāhu and Ketu ritual directions",
+    "claim": "Rāhu north and Ketu northeast in sarvatobhadra ritual placement.",
+    "limit": "45° compass difference not astronomical node separation.",
+    "refs": [
+      "NR03",
+      "NR04",
+      "NR05"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": "45° ritual azimuth difference"
+  },
+  {
+    "id": "P143",
+    "category": "observed",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Kurukṣetra solar eclipse dialogue",
+    "claim": "Rāma eclipse bath retrospectively claimed; Kṛṣṇa parallel claim.",
+    "limit": "Not same eclipse or birth chronology, no time/longitude.",
+    "refs": [
+      "NR06"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P144",
+    "category": "conditional",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Hanumān distinct phase advances",
+    "claim": "Conditional Maghā/Ekādaśī bounds Sun to 348° through zero to 13°20′; both natal phase bins disjoint from Darśa.",
+    "limit": "Haridina and Darśa mappings conditional; no elapsed days or node position.",
+    "refs": [
+      "A15",
+      "A16",
+      "A17",
+      "G61"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": "λ_S=λ_M−phase"
+  },
+  {
+    "id": "P145",
+    "category": "unresolved",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Physical node axis not identifiable",
+    "claim": "At ideal exact syzygy and β=0, axis Ω=λ_S modulo 180°, but absolute λ and crossing sense absent.",
+    "limit": "Finite eclipse geometry has additional terms; no paired-node identity assumed.",
+    "refs": [
+      "CF13",
+      "CF14",
+      "CF55",
+      "NR06"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": "tan β=tan i sin(λ−Ω)"
+  },
+  {
+    "id": "P146",
+    "category": "variants",
+    "topic": "Rāhu–Ketu inverse",
+    "title": "Eighth graha vs Ketu also named",
+    "claim": "Rāhu eighth graha doctrine coexists with Rāhu and Ketu invocations in same work.",
+    "limit": "Does not establish ninth-body physical geometry or mutually exclusive counts.",
+    "refs": [
+      "G37",
+      "NR07",
+      "NR08",
+      "G43",
+      "G47"
+    ],
+    "sections": [
+      "56"
+    ],
+    "formula": ""
   }
 ]

@@ -1,0 +1,1173 @@
+{
+  "events": [
+    {
+      "witness": "Vālmīki CE",
+      "event": "Daśaratha omen",
+      "refs": [
+        "G05"
+      ],
+      "assessment": "Affliction of unnamed star; no conjunction/eclipse measurement.",
+      "classification": "conditional common sector only",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Daśaratha omen",
+      "refs": [
+        "G06"
+      ],
+      "assessment": "Independent parallel; no natal transfer.",
+      "classification": "conditional common sector only",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki CE",
+      "event": "Khara omen",
+      "refs": [
+        "CF03"
+      ],
+      "assessment": "Svarbhānu seizes Sun aparvaṇi; ordinary syzygy comparator not warranted.",
+      "classification": "exceptional omen",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Khara omen",
+      "refs": [
+        "CF08"
+      ],
+      "assessment": "Independent aparvaṇi reading.",
+      "classification": "exceptional omen",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki CE",
+      "event": "Hanumān infant leap",
+      "refs": [
+        "CF11",
+        "CF12",
+        "CF13",
+        "CF14"
+      ],
+      "assessment": "Rising Sun, parvakāla Rāhu intent; no confirmed physical eclipse contacts or exact elapsed birth interval.",
+      "classification": "solar phase only conditional",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Hanumān infant leap",
+      "refs": [
+        "CF15",
+        "CF16",
+        "CF17",
+        "CF18"
+      ],
+      "assessment": "Independent parallel; no stellar longitude.",
+      "classification": "solar phase only conditional",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki CE",
+      "event": "Full Moon eclipse simile",
+      "refs": [
+        "NR01"
+      ],
+      "assessment": "Pūrṇa and parvan with Rāhu: phase convention, not observed lunar eclipse.",
+      "classification": "simile",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Full Moon eclipse simile",
+      "refs": [
+        "NR02"
+      ],
+      "assessment": "Independent full Moon simile.",
+      "classification": "simile",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki CE",
+      "event": "Battle/march Dhūmaketu",
+      "refs": [
+        "G15",
+        "G23",
+        "SF50"
+      ],
+      "assessment": "Transient or omen distinct; not Ketu node. Rāma-Rāhu metaphor excluded.",
+      "classification": "not node",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Battle/march Dhūmaketu",
+      "refs": [
+        "G21",
+        "G48",
+        "G50"
+      ],
+      "assessment": "Same limitations independently.",
+      "classification": "not node",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Adhyātma",
+      "event": "Battle simile",
+      "refs": [
+        "SF74"
+      ],
+      "assessment": "Explicit yathā Moon–Rāhu comparison; no observed eclipse.",
+      "classification": "simile",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Sāra",
+      "event": "Hanumān alternative A",
+      "refs": [
+        "A15",
+        "A22"
+      ],
+      "assessment": "Maghā and conditional bright Ekādaśī; no birth node.",
+      "classification": "birth phase",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Sāra",
+      "event": "Hanumān alternative B",
+      "refs": [
+        "A16",
+        "A23"
+      ],
+      "assessment": "Mahācaitrī Pūrṇimā; no birth node.",
+      "classification": "birth phase",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Sāra",
+      "event": "Hanumān infant leap",
+      "refs": [
+        "A17",
+        "A24",
+        "G61",
+        "NR09"
+      ],
+      "assessment": "Darśa and Rāhu approaches/returns to Sun; separate infancy.",
+      "classification": "solar phase",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda print",
+      "event": "Hanumān infant leap",
+      "refs": [
+        "NR10",
+        "SF94",
+        "SF95",
+        "SF96"
+      ],
+      "assessment": "Rāhu returns, eighth graha doctrine; no numeric geometry.",
+      "classification": "solar phase",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Sāra",
+      "event": "Videha land gift",
+      "refs": [
+        "A04",
+        "CF55",
+        "CF56"
+      ],
+      "assessment": "Solar eclipse gift precedes later Sītā discovery; not a natal eclipse.",
+      "classification": "reported solar eclipse",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda print",
+      "event": "Kurukṣetra dialogue",
+      "refs": [
+        "NR06"
+      ],
+      "assessment": "Rāma solar-eclipse bath reported by devotee; Kṛṣṇa separate claim, not simultaneity.",
+      "classification": "reported solar eclipse",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Manohara print",
+      "event": "Sarvatobhadra ritual",
+      "refs": [
+        "NR03",
+        "NR04",
+        "NR05"
+      ],
+      "assessment": "Rāhu north, Ketu northeast; 45° ritual directions, not ecliptic.",
+      "classification": "ritual only",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Sāra / print",
+      "event": "Suprabhāta invocations",
+      "refs": [
+        "NR07",
+        "NR08"
+      ],
+      "assessment": "Named separately in both invocations.",
+      "classification": "invocation",
+      "actual_node_longitudes": null
+    },
+    {
+      "witness": "Ānanda Rājya print",
+      "event": "Royal benediction",
+      "refs": [
+        "G43",
+        "G47"
+      ],
+      "assessment": "Names both, not positions.",
+      "classification": "invocation",
+      "actual_node_longitudes": null
+    }
+  ],
+  "natal": [
+    {
+      "witness": "Vālmīki CE main",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": null
+    },
+    {
+      "witness": "Vālmīki received",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": null
+    },
+    {
+      "witness": "Adhyātma conditional",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": 112
+    },
+    {
+      "witness": "Ānanda Sāra",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": null
+    },
+    {
+      "witness": "Ānanda Manohara 9 conditional",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": 112
+    },
+    {
+      "witness": "Ānanda Manohara 12",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": null
+    },
+    {
+      "witness": "Ānanda Hanumān A conditional",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": 126
+    },
+    {
+      "witness": "Ānanda Hanumān B",
+      "rahu_domain": [
+        "0",
+        "360"
+      ],
+      "ketu_domain": [
+        "0",
+        "360"
+      ],
+      "joint_relation": "K=(R+180) mod 360 only if paired physical-node hypothesis",
+      "actual": null,
+      "fixture_moon": null
+    }
+  ],
+  "timing": {
+    "hanuman_A_sun_stellar": [
+      [
+        "348",
+        "360"
+      ],
+      [
+        "0",
+        "40/3"
+      ]
+    ],
+    "A_birth_phase": [
+      120,
+      132
+    ],
+    "B_birth_phase": [
+      168,
+      180
+    ],
+    "darsa_phase": [
+      348,
+      360
+    ],
+    "A_first_following_darsa_phase_advance": [
+      "216",
+      "240"
+    ],
+    "B_first_following_darsa_phase_advance": [
+      "168",
+      "192"
+    ],
+    "A_exact_conjunction_advance": [
+      "228",
+      "240"
+    ],
+    "B_exact_conjunction_advance": [
+      "180",
+      "192"
+    ],
+    "limitation": "Forward phase difference only, limiting intervals. Haridina=Ekādaśī and Darśa=Amāvāsyā tithi conditional; if later lunations, add 360° per full cycle. Not elapsed days or proof which natal account preceded the leap."
+  },
+  "sources": [
+    {
+      "fact_id": "A04",
+      "witness": "AN_SAT",
+      "native_ref": "1.3.55@1:251–1.3.59@1:255",
+      "event_id": "sita_land_donation_and_recovery",
+      "characters": "sita;janaka;ravana",
+      "category": "eclipse_and_election",
+      "original_sanskrit_key": "सा भूमिः सूर्यग्रहणे विदेहेन समर्पिता; प्रत्यब्दं वै पुनः पुनः",
+      "interpretation": "land gift at solar eclipse, later searches annually for muhurta, box recovered later; not Sita birth eclipse",
+      "status": "direct"
+    },
+    {
+      "fact_id": "A15",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.162@1:161",
+      "event_id": "hanuman_birth_variant_a",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे",
+      "interpretation": "Caitra bright fortnight, Haridini, Magha; Hari-day ordinal not explicit; raw māti typo retained",
+      "status": "alternate_A"
+    },
+    {
+      "fact_id": "A16",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.163@1:162",
+      "event_id": "hanuman_birth_variant_b",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "महाचैत्रीपूर्णिमायां; कल्पभेदेन",
+      "interpretation": "Caitri great full moon, no star stated; other learned people say this due to Kalpabheda; do not merge A/B",
+      "status": "alternate_B"
+    },
+    {
+      "fact_id": "A17",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.164@1:163–1.13.165@1:164",
+      "event_id": "hanuman_infant_leap",
+      "characters": "hanuman;surya;rahu",
+      "category": "phase_eclipse",
+      "original_sanskrit_key": "बालभावेऽपि; राहुस्तस्मिन्दिने दर्शे ययौ सूर्यं",
+      "interpretation": "infancy rising Sun and Rahu approach on Darsha (new-moon observance), same as leap not necessarily birth",
+      "status": "direct"
+    },
+    {
+      "fact_id": "A22",
+      "witness": "AN_1947",
+      "native_ref": "178-3 v.162",
+      "event_id": "hanuman_birth_variant_a",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "caitrē māsi sitē pakṣē haridinē makhābhidē",
+      "interpretation": "second printed-edition digitization supports māsi haridine; Haridina lexical Ekadashi, not numerical tithi or time of day",
+      "status": "alternate_A_print_OCR"
+    },
+    {
+      "fact_id": "A23",
+      "witness": "AN_1947",
+      "native_ref": "178-3 v.163",
+      "event_id": "hanuman_birth_variant_b",
+      "characters": "hanuman;anjana",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "mahācaitrī pūrṇimāyāṁ; vadaṁti kalpabhēdēna",
+      "interpretation": "full moon alternative; unspecified kalpa, star and birth hour",
+      "status": "alternate_B_print_OCR"
+    },
+    {
+      "fact_id": "A24",
+      "witness": "AN_1947",
+      "native_ref": "178-3 vv.164–165",
+      "event_id": "hanuman_infant_leap",
+      "characters": "hanuman;surya;rahu",
+      "category": "phase_eclipse",
+      "original_sanskrit_key": "bālabhāvēpi; darśē",
+      "interpretation": "childhood new-moon event, not either natal chart",
+      "status": "print_OCR"
+    },
+    {
+      "fact_id": "CF03",
+      "witness": "VAL_CE",
+      "native_ref": "R_3.022.011",
+      "event_id": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "original_sanskrit_key": "kabandhaḥ parighābhāso dṛśyate bhāskarāntike / jagrāha sūryaṃ svarbhānur aparvaṇi mahāgrahaḥ",
+      "interpretation": "Svarbhānu seizes Sun aparvaṇi: non-parvan exceptional omen. Do not impose ordinary eclipse.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "CF08",
+      "witness": "VAL_REC",
+      "native_ref": "3.23.12",
+      "event_id": "khara_omen",
+      "characters": "khara;rama_dasharathi;laksmana",
+      "category": "obscuration",
+      "original_sanskrit_key": "जग्राह सूर्यं स्वर्भानुरपर्वणि महाग्रहः। प्रवाति मारुतश्शीघ्रं निष्प्रभोऽभूद्दिवाकरः",
+      "interpretation": "Svarbhānu seizes Sun aparvaṇi: non-parvan exceptional omen. Do not impose ordinary eclipse.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "CF11",
+      "witness": "VAL_CE",
+      "native_ref": "R_7.035.021",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "śāliśūkasamābhāsaṃ prāsūtemaṃ tadāñjanā / phalāny āhartukāmā vai niṣkrāntā gahane carā",
+      "interpretation": "Birth narrated before mother leaves; no exact age or tithi supplied.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF12",
+      "witness": "VAL_CE",
+      "native_ref": "R_7.035.023",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "tatodyantaṃ vivasvantaṃ japāpuṣpotkaropamam / dadṛśe phalalobhāc ca utpapāta raviṃ prati",
+      "interpretation": "Infant sees rising Sun; no azimuth or named star.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF13",
+      "witness": "VAL_CE",
+      "native_ref": "R_7.035.031",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "yam eva divasaṃ hy eṣa grahītuṃ bhāskaraṃ plutaḥ / tam eva divasaṃ rāhur jighṛkṣati divākaram",
+      "interpretation": "Rāhu seeks Sun on same day as leap, not necessarily day of birth.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF14",
+      "witness": "VAL_CE",
+      "native_ref": "R_7.035.035",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "adyāhaṃ parvakāle tu jighṛkṣuḥ sūryam āgataḥ / athānyo rāhur āsādya jagrāha sahasā ravim",
+      "interpretation": "Parvakāla explicitly reported by Rāhu; intended solar seizure, no observed contact times.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF15",
+      "witness": "VAL_REC",
+      "native_ref": "7.35.21",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "शालिशूकनिभाभासं प्रासूतामुं तदा ऽञ्जना । फलान्याहर्तुकामा वै निष्क्रान्ता गहनेचरा",
+      "interpretation": "Birth narrated before mother leaves; no exact age or tithi supplied.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF16",
+      "witness": "VAL_REC",
+      "native_ref": "7.35.23",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "तदोद्यन्तं विवस्वन्तं जपापुष्पोत्करोपमम् । ददर्श फललोभाच्च ह्युत्पपात रविं प्रति",
+      "interpretation": "Infant sees rising Sun; no azimuth or named star.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF17",
+      "witness": "VAL_REC",
+      "native_ref": "7.35.31",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "यमेव दिवसं ह्येष ग्रहीतुं भास्करं प्लुतः । तमेव दिवसं राहुर्जिघृक्षति दिवाकरम्",
+      "interpretation": "Rāhu seeks Sun on same day as leap, not necessarily day of birth.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF18",
+      "witness": "VAL_REC",
+      "native_ref": "7.35.35",
+      "event_id": "hanuman_infancy",
+      "characters": "hanuman;anjana;rahu",
+      "category": "solar_phase",
+      "original_sanskrit_key": "अद्याहं पर्वकाले तु जिघृक्षुः सूर्यमागतः । अथान्यो राहुरासाद्य जग्राह सहसा रविम्",
+      "interpretation": "Parvakāla explicitly reported by Rāhu; intended solar seizure, no observed contact times.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF55",
+      "witness": "AN_SAT",
+      "native_ref": "1.3.55@1:251",
+      "event_id": "videha_land_grant",
+      "characters": "janaka;sita",
+      "category": "obscuration",
+      "original_sanskrit_key": "सा भूमिः सूर्यग्रहणे विदेहेन समर्पिता । ब्राह्मणाय द्विजश्चापि तां कर्षयित्य्मुद्यतः",
+      "interpretation": "Land granted at solar eclipse before furrow discovery; no date, phase or star; not Sita birth eclipse.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "CF56",
+      "witness": "AN_SAT",
+      "native_ref": "1.3.56@1:252",
+      "event_id": "videha_land_grant",
+      "characters": "janaka;sita",
+      "category": "interval",
+      "original_sanskrit_key": "पश्यन् मुहूर्तं प्रियः स प्रत्यब्दं वै पुनः पुनः । चिरकालेन दृष्ट्वाऽथ मुहूर्तं परमोदयम्",
+      "interpretation": "Repeated annual search for muhūrta over long time; eclipse grant cannot be equated with later emergence.",
+      "status": "qualitative"
+    },
+    {
+      "fact_id": "G05",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.004.018",
+      "event_id": "VAL_CE_dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ",
+      "interpretation": "Three named grahas afflict unnamed star, reported by astrologers. No exact co-location or proof of eclipse.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G06",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.18",
+      "event_id": "VAL_REC_dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "अवष्टब्धं च मे राम नक्षत्रं दारुणैर्ग्रहैः। आवेदयन्ति दैवज्ञाः सूर्याङ्गारकराहुभिः",
+      "interpretation": "Received parallel; not natal graha positions.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G15",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.004.046",
+      "event_id": "VAL_CE_march",
+      "characters": "rama_dasharathi;laksmana",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "nairṛtaṃ nairṛtānāṃ ca nakṣatram abhipīḍyate / mūlaṃ mūlavatā spṛṣṭaṃ dhūpyate dhūmaketunā",
+      "interpretation": "Mūla touched/afflicted by Dhūmaketu; retain independent transient label, not Ketu node.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G21",
+      "witness": "VAL_REC",
+      "native_ref": "6.4.52",
+      "event_id": "VAL_REC_march",
+      "characters": "rama_dasharathi;laksmana",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "नैरृतं नैरृतानां च नक्षत्रमभिपीड्यते । मूलो मूलवता स्पृष्टो धूप्यते धूमकेतुना",
+      "interpretation": "Received parallel; no node identification.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G23",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.029",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "śastravarṇaḥ suparuṣo mandaraśmir divākaraḥ / adṛśyata kabandhāṅgaḥ saṃsakto dhūmaketunā",
+      "interpretation": "Sun described in association with Dhūmaketu; no exact angular separation or physical identity.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G43",
+      "witness": "AN_PR",
+      "native_ref": "98.30",
+      "event_id": "AN_royal_day",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_catalogue",
+      "original_sanskrit_key": "vighneśvaro brahmaharīśvarāḥ surā bhānuḥ śaśī bhūmisuto budhaḥ śubhaḥ guruśca śukraḥ śanirahuketavaḥ sarve grahā maṃgaladā bhavaṃtu te",
+      "interpretation": "Nine grahas listed in benediction; not positions.",
+      "status": "catalogue"
+    },
+    {
+      "fact_id": "G47",
+      "witness": "AN_PR",
+      "native_ref": "105.40",
+      "event_id": "AN_deity_catalogue",
+      "characters": "rama_dasharathi",
+      "category": "outer_layer_catalogue",
+      "original_sanskrit_key": "vāyuṃ kuberamīśānaṃ raviṃ candraṃ budhaṃ gurum | śukraṃ śanaiścaraṃ rāhuṃ ketuṃ bhūmisutaṃ dhruvam",
+      "interpretation": "Named nine grahas and Dhruva in deity list; not sky locations.",
+      "status": "catalogue"
+    },
+    {
+      "fact_id": "G48",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.29",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_context",
+      "original_sanskrit_key": "रामचन्द्रमसं दृष्ट्वा ग्रस्तं रावणराहुणा । प्राजापत्यं च नक्षत्रं रोहिणीं शशिनः प्रियाम्",
+      "interpretation": "Full received root supplement names Rohiṇī; Rāma/Rāhu metaphor is not a real eclipse.",
+      "status": "context"
+    },
+    {
+      "fact_id": "G50",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.32",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_contact",
+      "original_sanskrit_key": "शस्त्रवर्णः सुपरुषो मन्दरश्मिर्दिवाकरः । अदृश्यत कबन्धाङ्कः संसक्तो धूमकेतुना",
+      "interpretation": "Sun associated with Dhūmaketu; no physical identity or angle.",
+      "status": "contact"
+    },
+    {
+      "fact_id": "G61",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.165@1:164",
+      "event_id": "AN_hanuman_leap",
+      "characters": "hanuman;rahu",
+      "category": "outer_layer_eclipse_story",
+      "original_sanskrit_key": "योजनानां पंचशतं वायुवेगेन मारुतिः । राहुस्तस्मिन्दिने दर्शे ययौ सूर्यं रघूत्तम",
+      "interpretation": "Rāhu approaches Sun on Darśa, separate infant event; no exact degree.",
+      "status": "eclipse_story"
+    },
+    {
+      "fact_id": "NR01",
+      "witness": "VAL_CE",
+      "native_ref": "R_5.001.176",
+      "event_id": "hanuman_simile_full_moon",
+      "characters": "hanuman",
+      "category": "node_phase_simile",
+      "original_sanskrit_key": "āsye tasyā nimajjantaṃ dadṛśuḥ siddhacāraṇāḥ / grasyamānaṃ yathā candraṃ pūrṇaṃ parvaṇi rāhuṇā",
+      "interpretation": "Full Moon at parvan seized by Rāhu is a simile for Hanumān entering the mouth; lunar eclipse phase convention, not an observed eclipse.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR02",
+      "witness": "VAL_REC",
+      "native_ref": "5.1.193",
+      "event_id": "hanuman_simile_full_moon",
+      "characters": "hanuman",
+      "category": "node_phase_simile",
+      "original_sanskrit_key": "आस्ये तस्या निमज्जन्तं ददृशुः सिद्धचारणाः। ग्रस्यमानं यथा चन्द्रं पूर्णं पर्वणि राहुणा",
+      "interpretation": "Received independent parallel; full Moon at parvan, not an actual eclipse dated to leap.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR03",
+      "witness": "AN_PR",
+      "native_ref": "113.65",
+      "event_id": "sarvatobhadra_ritual",
+      "characters": "rahu",
+      "category": "ritual_direction",
+      "original_sanskrit_key": "uttare rāhave namaḥ rāhumā0",
+      "interpretation": "Rāhu invoked in north, ritual placement only.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR04",
+      "witness": "AN_PR",
+      "native_ref": "113.66",
+      "event_id": "sarvatobhadra_ritual",
+      "characters": "ketu",
+      "category": "ritual_direction",
+      "original_sanskrit_key": "īśānyaṃ ketave namaḥ ketumā0",
+      "interpretation": "Ketu invoked in northeast; ritual placement only, not astronomical node longitude.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR05",
+      "witness": "AN_PR",
+      "native_ref": "113.67",
+      "event_id": "sarvatobhadra_ritual",
+      "characters": "",
+      "category": "ritual_context",
+      "original_sanskrit_key": "etā devatāḥ sarvatobhadre pratiṣṭhāpya tataḥ paridhibhūtapaṃktau suṣeṇāya namaḥ suṣeṇamā0",
+      "interpretation": "Context explicitly establishes deities in sarvatobhadra ritual diagram, not observed sky.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR06",
+      "witness": "AN_PR",
+      "native_ref": "79.88",
+      "event_id": "kurukshetra_eclipse_dialogue",
+      "characters": "rama_dasharathi;krishna",
+      "category": "reported_solar_eclipse",
+      "original_sanskrit_key": "kṛṣṇopāsaka uvāca sūryagrahe kurukṣetre snānaṃ kṛṣṇena me kṛtam rāmopāsaka uvāca sūryagrahe kurukṣetre rāmeṇāpyavagāhitam",
+      "interpretation": "Parallel Rāma/Kṛṣṇa devotees claim bathing at Kurukṣetra during solar eclipse; retrospective dialogue, no date or same eclipse asserted.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR07",
+      "witness": "AN_SAT",
+      "native_ref": "4.4.5@1:5",
+      "event_id": "suprabhata_invocation",
+      "characters": "rahu;ketu",
+      "category": "graha_invocation",
+      "original_sanskrit_key": "भानुः शशी कुजबुधौ गुरुशुक्रमन्दा राहुः सकेतुरदितिर्दितिरादितेयाः । शक्रादयः कमलभूः पुरुषोत्तमेनोः रुद्रः करोतु सततं तव सुप्रभातम्",
+      "interpretation": "Distinct Rāhu with Ketu among grahas and deities; no position.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR08",
+      "witness": "AN_PR",
+      "native_ref": "45.5",
+      "event_id": "suprabhata_invocation",
+      "characters": "rahu;ketu",
+      "category": "graha_invocation",
+      "original_sanskrit_key": "bhānuḥ śaśī kujabudhau guruśukramandā rāhuḥ saketuraditirditiśāditeyāḥ śakrādayaḥ kamalabhūḥ puruṣottamendrauḥ rudraḥ karotu satataṃ tava suprabhātam",
+      "interpretation": "Separate print parallel, Rāhu with Ketu among deities; no longitude.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR09",
+      "witness": "AN_SAT",
+      "native_ref": "1.13.178@1:177",
+      "event_id": "hanuman_infant_leap",
+      "characters": "hanuman;rahu",
+      "category": "eclipse_intention",
+      "original_sanskrit_key": "त्वं विष्णोरपि साहाय्यं करिष्यसि वरान्मम । इत्युक्त्वा‍ऽन्तर्दधे वेधा राहुः सूर्य ययौ पुनः",
+      "interpretation": "Rāhu returns to Sun after Brahmā grants boons; no observed contact, phase beyond Darśa, node direction or time.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "NR10",
+      "witness": "AN_PR",
+      "native_ref": "18.178",
+      "event_id": "hanuman_infant_leap",
+      "characters": "hanuman;rahu",
+      "category": "eclipse_intention",
+      "original_sanskrit_key": "tvaṃ viṣṇorapi sāhāyyaṃ kariṣyasi varānmama ityuktvā'ntardadhe vedhā rāhuḥ sūryaṃ yayau punaḥ",
+      "interpretation": "Print parallel Rāhu goes to Sun again; no measured contact.",
+      "status": "root_context_review"
+    },
+    {
+      "fact_id": "SF50",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.026",
+      "event_id": "battle_contacts",
+      "characters": "rama_dasharathi;ravana",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "vyathitā vānarendrāś ca babhūvuḥ savibhīṣaṇāḥ / rāmacandramasaṃ dṛṣṭvā grastaṃ rāvaṇarāhuṇā",
+      "interpretation": "Rāma–Moon seized by Rāvaṇa–Rāhu metaphor; not observed lunar eclipse.",
+      "status": "simile"
+    },
+    {
+      "fact_id": "SF74",
+      "witness": "ADH",
+      "native_ref": "6.8.25",
+      "event_id": "battle_simile",
+      "characters": "rama_dasharathi",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "अभिदुद्राव निनदन् राहुश्चन्द्रमसं यथा अपूरयच्छिताग्रैश्च सायकैस्तद् रघूत्तमः",
+      "interpretation": "Rāhu rushing upon Moon is simile (yathā), not measured eclipse.",
+      "status": "simile"
+    },
+    {
+      "fact_id": "SF94",
+      "witness": "AN_PR",
+      "native_ref": "18.180",
+      "event_id": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "agastiruvāca sudhāpānādayaṃ rāhurdaityo'bhūdamaraḥ svayam | graho'ṣṭamo'bhavatso'pi yadā'trāṃchadaghaṃ surān",
+      "interpretation": "Agastya explicitly speaks of Rāhu as eighth graha, not physical node geometry.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "SF95",
+      "witness": "AN_PR",
+      "native_ref": "18.181",
+      "event_id": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "pīḍāṃ kartuṃ tadā devāḥ sūryaṃ somaṃ dadustu vai | jñātvā dharmairjanāḥ sarve nijakarmādihetave",
+      "interpretation": "Sun and Soma assigned to Rāhu by gods; doctrine.",
+      "status": "narrative"
+    },
+    {
+      "fact_id": "SF96",
+      "witness": "AN_PR",
+      "native_ref": "18.182",
+      "event_id": "hanuman_eclipse_explanation",
+      "characters": "hanuman;agastya;rahu",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "mocayiṣyanti rāhośca śaśinaṃ bhāskaraṃ prati | yadā yadā bhavatyatroparāgo jagatītale",
+      "interpretation": "Uparāga and release from Rāhu; no measured times/angles.",
+      "status": "ritual"
+    }
+  ],
+  "coverage": {
+    "units": 63704,
+    "hits": 361,
+    "collections": [
+      {
+        "collection": "ce-1",
+        "units": 1941,
+        "hits": 8
+      },
+      {
+        "collection": "ce-2",
+        "units": 3160,
+        "hits": 7
+      },
+      {
+        "collection": "ce-3",
+        "units": 2060,
+        "hits": 4
+      },
+      {
+        "collection": "ce-4",
+        "units": 1987,
+        "hits": 4
+      },
+      {
+        "collection": "ce-5",
+        "units": 2487,
+        "hits": 10
+      },
+      {
+        "collection": "ce-6",
+        "units": 4436,
+        "hits": 22
+      },
+      {
+        "collection": "ce-7",
+        "units": 2690,
+        "hits": 22
+      },
+      {
+        "collection": "val_rec",
+        "units": 2217,
+        "hits": 8
+      },
+      {
+        "collection": "adh",
+        "units": 391,
+        "hits": 0
+      },
+      {
+        "collection": "an_sat",
+        "units": 2540,
+        "hits": 21
+      },
+      {
+        "collection": "adh-2",
+        "units": 729,
+        "hits": 1
+      },
+      {
+        "collection": "adh-3",
+        "units": 516,
+        "hits": 2
+      },
+      {
+        "collection": "adh-4",
+        "units": 560,
+        "hits": 2
+      },
+      {
+        "collection": "adh-5",
+        "units": 327,
+        "hits": 1
+      },
+      {
+        "collection": "adh-6",
+        "units": 1115,
+        "hits": 6
+      },
+      {
+        "collection": "adh-7",
+        "units": 611,
+        "hits": 2
+      },
+      {
+        "collection": "an-janma",
+        "units": 804,
+        "hits": 6
+      },
+      {
+        "collection": "an-vivaha",
+        "units": 579,
+        "hits": 41
+      },
+      {
+        "collection": "pr-manohara",
+        "units": 2294,
+        "hits": 9
+      },
+      {
+        "collection": "pr-janma",
+        "units": 812,
+        "hits": 6
+      },
+      {
+        "collection": "pr-vivaha",
+        "units": 580,
+        "hits": 41
+      },
+      {
+        "collection": "val-rec-2",
+        "units": 4266,
+        "hits": 8
+      },
+      {
+        "collection": "val-rec-3",
+        "units": 2439,
+        "hits": 4
+      },
+      {
+        "collection": "val-rec-4",
+        "units": 2445,
+        "hits": 4
+      },
+      {
+        "collection": "val-rec-5",
+        "units": 2772,
+        "hits": 12
+      },
+      {
+        "collection": "val-rec-6",
+        "units": 5694,
+        "hits": 34
+      },
+      {
+        "collection": "val-rec-7",
+        "units": 3520,
+        "hits": 24
+      },
+      {
+        "collection": "an-2",
+        "units": 735,
+        "hits": 2
+      },
+      {
+        "collection": "an-3",
+        "units": 622,
+        "hits": 1
+      },
+      {
+        "collection": "an-4",
+        "units": 668,
+        "hits": 1
+      },
+      {
+        "collection": "pr-1-20",
+        "units": 2115,
+        "hits": 15
+      },
+      {
+        "collection": "pr-21-40",
+        "units": 1317,
+        "hits": 2
+      },
+      {
+        "collection": "pr-41-52",
+        "units": 672,
+        "hits": 1
+      },
+      {
+        "collection": "pr-76-92",
+        "units": 1542,
+        "hits": 14
+      },
+      {
+        "collection": "pr-93-109",
+        "units": 1322,
+        "hits": 3
+      },
+      {
+        "collection": "pr-132-154",
+        "units": 733,
+        "hits": 11
+      },
+      {
+        "collection": "val-rec-battle-supp",
+        "units": 4,
+        "hits": 2
+      },
+      {
+        "collection": "val-rec-twins-supp",
+        "units": 1,
+        "hits": 0
+      },
+      {
+        "collection": "val-rec-suvela-supp",
+        "units": 1,
+        "hits": 0
+      }
+    ]
+  },
+  "geometry": {
+    "node_equation": "tan β = tan i sin(λ−Ω)",
+    "axis_halfwidth": "asin(min(1,tan B/tan i)) for 0<i<90° and 0≤B<90°",
+    "test_samples": [
+      {
+        "test_inclination": 1,
+        "test_latitude_limit": 0,
+        "halfwidth": 0.0
+      },
+      {
+        "test_inclination": 1,
+        "test_latitude_limit": 0.5,
+        "halfwidth": 29.997480738289724
+      },
+      {
+        "test_inclination": 1,
+        "test_latitude_limit": 1,
+        "halfwidth": 90.0
+      },
+      {
+        "test_inclination": 5,
+        "test_latitude_limit": 0,
+        "halfwidth": 0.0
+      },
+      {
+        "test_inclination": 5,
+        "test_latitude_limit": 2.5,
+        "halfwidth": 29.936960842765338
+      },
+      {
+        "test_inclination": 5,
+        "test_latitude_limit": 5,
+        "halfwidth": 90.0
+      },
+      {
+        "test_inclination": 30,
+        "test_latitude_limit": 0,
+        "halfwidth": 0.0
+      },
+      {
+        "test_inclination": 30,
+        "test_latitude_limit": 15.0,
+        "halfwidth": 27.65209560770575
+      },
+      {
+        "test_inclination": 30,
+        "test_latitude_limit": 30,
+        "halfwidth": 90.0
+      }
+    ],
+    "conditional_eclipse": "Ideal exact geocentric syzygy with β=0: Ω ∈ {λSun, λSun+180°}; ascending label needs signed latitude crossing; actual finite eclipse may involve parallax, radii and nonzero beta.",
+    "same_sector_omen": "If all three afflict an identical equal sector by placement, their pairwise shortest longitude separation < 40/3 degrees; unnamed sector, unproven placement, not eclipse.",
+    "ritual": {
+      "rahu": "north",
+      "ketu": "northeast",
+      "azimuth_difference": 45,
+      "astronomical": false
+    }
+  },
+  "checks": [
+    "Indexed units preserved",
+    "All event source locators resolve",
+    "Maghā/bright Ekādaśī Sun limiting envelope",
+    "Minimum forward phase advances to Darśa tithi",
+    "Both natal phase alternatives disjoint from Darśa comparator",
+    "Finite-latitude node arcs verified on 3240 synthetic samples",
+    "Antipodal node wrap test",
+    "Ritual direction difference 45° not antipodal",
+    "Solar/lunar axis equivalence fixture 0",
+    "Solar/lunar axis equivalence fixture 15",
+    "Solar/lunar axis equivalence fixture 30",
+    "Solar/lunar axis equivalence fixture 45",
+    "Solar/lunar axis equivalence fixture 60",
+    "Solar/lunar axis equivalence fixture 75",
+    "Solar/lunar axis equivalence fixture 90",
+    "Solar/lunar axis equivalence fixture 105",
+    "Solar/lunar axis equivalence fixture 120",
+    "Solar/lunar axis equivalence fixture 135",
+    "Solar/lunar axis equivalence fixture 150",
+    "Solar/lunar axis equivalence fixture 165",
+    "Solar/lunar axis equivalence fixture 180",
+    "Solar/lunar axis equivalence fixture 195",
+    "Solar/lunar axis equivalence fixture 210",
+    "Solar/lunar axis equivalence fixture 225",
+    "Solar/lunar axis equivalence fixture 240",
+    "Solar/lunar axis equivalence fixture 255",
+    "Solar/lunar axis equivalence fixture 270",
+    "Solar/lunar axis equivalence fixture 285",
+    "Solar/lunar axis equivalence fixture 300",
+    "Solar/lunar axis equivalence fixture 315",
+    "Solar/lunar axis equivalence fixture 330",
+    "Solar/lunar axis equivalence fixture 345",
+    "Baseline input integrity",
+    "All natal rows retained"
+  ],
+  "births": 50,
+  "changed": 0,
+  "errors": 0,
+  "baseline_hashes": {
+    "event_facts.tsv": "c0dbc9847f3e3b7f79ea5760835761cf5ea49eb07b8b7fe3e9a297e0ebf84c4d",
+    "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd",
+    "graha_frame_inverse_results.json": "ef920608e1e7c45ca2e36ed81a26913b61cab08116e1e024fe9a9ed62494ee5a"
+  }
+}

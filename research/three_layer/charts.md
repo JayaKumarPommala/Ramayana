@@ -567,3 +567,17 @@ Royal pañcāṅga belongs to a separate later event. No numerical stellar frame
 | Ānanda Manohara 12 | Mars/Jupiter/Venus/Saturn invariant in bright free-offset comparison | None |
 
 All 50 natal rows preserved; no Rāhu/Ketu, actual longitude, latitude, historical site or tilt recovered. Conditional Manohara 9+12 noon/lagna relation constrains φ and ε jointly, not separately. See §55 for all branches, interval image, source-local horizon fixtures and logs.
+
+## v1.46 — Rāhu–Ketu source-local inverse
+| Independent chart | New diagnostic constraint | Actual Rāhu / Ketu |
+|---|---|---|
+| Vālmīki CE main | Parvan solar intention and full moon eclipse simile; no natal node | Unknown / unknown |
+| Vālmīki received | Conditional Daśaratha same-sector affliction <13°20′; no natal transfer | Unknown / unknown |
+| Adhyātma | Rāhu–Moon simile only | Unknown / unknown |
+| Ānanda Sāra Rāma | Eclipse bath report (print separate), not birth | Unknown / unknown |
+| Ānanda Manohara 9 | Ritual Rāhu north/Ketu northeast not sky position | Unknown / unknown |
+| Ānanda Manohara 12 | No natal node | Unknown / unknown |
+| Ānanda Hanumān A | Conditional Maghā/bright Ekādaśī Sun 348° through zero to 13°20′; Darśa leap later phase | Unknown / unknown |
+| Ānanda Hanumān B | Pūrṇimā and Darśa phase disjoint; no longitude | Unknown / unknown |
+
+All 50 birth rows unchanged. Under hypothetical paired orbital-plane node model only, relation is antipodal and both marginal domains full circle. No true eclipse position, physical inclination or obliquity assumed. §56.
