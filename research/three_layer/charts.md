@@ -391,3 +391,16 @@ No new stellar azimuth, celestial angular separation, pole vector or obliquity v
 | Ānanda Manohara alternatives | Prior natal evidence only | None |
 
 The simultaneous-horizon counterexamples and paired-star polar-axis family are synthetic geometric tests, not chart values. No measured meridian, horizon direction, or obliquity. See §39; 50 natal records remain intact.
+
+## v1.30 — native quantitative motion and clock delta
+
+| Independent work/witness | Native quantitative evidence | Natal delta |
+|---|---|---|
+| Vālmīki CE | 4.41.37, 10,000 yojanas/half muhūrta; 20,000 per muhūrta; radius unknown | None |
+| Vālmīki received | 4.42.43 same independently in native units; no angular motion | None |
+| Adhyātma | 4.3.27 ghaṭīyantra simile; no native solar segment rate established | None |
+| Ānanda SAT | Sāra 1.10.4@1:103, 2,202 yojanas/half nimeṣa; 4,404 per nimeṣa | None |
+| Ānanda print/OCR | 13.104 independent reading; 100.55 nominal 30-ghaṭī night candidate, OCR and future Kṛṣṇa context; 120.24 six ghaṭikās from sunrise ritual | None |
+| Ānanda Manohara natal alternatives | No new natal scalar | None |
+
+No cross-work conversion, light speed identification, numerical obliquity, absolute graha/star coordinates or natal mutation. See §40.

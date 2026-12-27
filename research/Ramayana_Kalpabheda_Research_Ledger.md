@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.29 • 26 December 2026  
+**Version:** 1.30 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2648,3 +2648,68 @@ A measured non-setting star would supply a conditional inequality |δ|>90°−|�
 Prioritize full semantic adjudication of remaining high-specificity motion candidates and actual numerical observational constraints: same-object repeated direction at measured elapsed time, meridian altitude, signed shadow pair, or explicit duration with known horizon. Do not treat a negative focused result as exhaustive absence.
 
 Artifacts: horizon_motion.py, horizon_motion_reviewed.tsv, horizon_motion_results.json and horizon_motion_candidates.tsv.gz. Website: Astronomical research → Horizon & diurnal motion. No birth-year search, modern stellar identification, commentaries or modified astronomical constants.
+
+## 40. Native quantitative celestial motion, night duration and timekeeping (v1.30)
+
+### 40.1 Scope and authentication
+
+39 collections / 63,704 indexed Sanskrit units screened for narrow celestial-time, distance-time, shadow-length, turning/duration and clock terms (including OCR dhaṭīmayī). All 62 unique lexical candidates in this specific screen adjudicated, plus 35 supporting context units, 97 reviewed rows. CE 12, received 14, Adhyātma 2, Ānanda SAT 12, Ānanda print/OCR 22 candidate units. This is not a semantic exhaustive scan of the entire corpus; the broader §39 candidate backlog is not closed. Original root snapshots only; no commentary, modern star positions, changed constants or birth years. 28 context facts appended (452 total, some expanded previously registered contexts), zero new calibrated angular observations, 50 natal rows unchanged.
+
+### 40.2 Vālmīki — explicit distance and interval
+
+CE 4.41.35–38 / received 4.42.41–44: western twilight, Meru, solar homage, Sun becoming invisible and going to the setting mountain. Especially CE 4.41.37 / received 4.42.43:
+
+**योजनानां सहस्राणि दश तानि दिवाकरः । मुहूर्तार्धेन तं शीघ्रमभियाति शिलोच्चयम् ।**
+
+Received independently checked against [IITK Sanskrit mūla 4.42.43](https://heritage.iitk.ac.in/VRAM/4.42.43). CE reads yojanānāṃ sahasrāṇi daśatāni divākaraḥ / muhūrtārdhena taṃ śīghram abhiyāti śiloccayam.
+
+The native stated mean segment rate is 10,000 / (1/2) = **20,000 yojanas per muhūrta**. This is an actual numerical textual distance–duration relation, not a measured orbit: no calibrated radius, arc-vs-chord definition, global uniform motion, or number of muhūrtas per circuit follows from the passage. Subject is Sun, destination mountain, not speed of light. Do not convert to SI or infer ecliptic length. East Udaya/Saumanasa mountain dimensions (CE 4.39.49–51) measure mountain features rather than solar orbit, and northward Jambūdvīpa circuit (4.39.53) does not introduce a path radius.
+
+### 40.3 Ānanda — distinct quantitative solar statement
+
+Sāra SAT 1.10.1–8@1:100–107, internally reset numbering; flattened print/OCR 13.101–108. SAT root [Sāra 10](https://satsangdhara.net/anand/anand-01-10.htm) confirms the native label 4 in reset sequence after 100. Preserve provenance rather than renumber the source silently.
+
+**मेरुं प्रदक्षिणं कुर्यात् नित्यमेष दिवाकरः । सग्रर्क्षगणो नूनं मन्यमानो बलाधिकम् ॥ १ ॥**
+
+**योजनानां सहस्रे द्वे द्वे शते द्वे च योजने । यः स्वस्थश्च निमेषार्द्धात् याति नापि चिरं स्थितः ॥ ४ ॥**
+
+Print 13.104 reads yojanānāṃ sahasre dve dve śate dve ca yojane / yaḥ svasthaśca nimeṣārddhāddhāti nāpi ciraṃ sthitaḥ (OCR verb corruption ddhāti, SAT yāti supports motion). Numerals 2×1,000 + 2×100 + 2 = **2,202 yojanas in half a nimeṣa**, hence 4,404 yojanas/nimeṣa. In context the relative pronoun yaḥ refers back to sūryo'sau in previous verse, whose path Vindhya blocks; the expression describes normal motion contrasted with long obstruction, not propagation of light. The next verses mention rays heating east/north inhabitants, west/south inhabitants sleepy and a sky with stars/grahas. This qualitative regional contrast does not calibrate longitude, latitude, day length, azimuth, season or a rotating Earth model. SAT 1.10.18–19@1:117–118 describes Aruṇa urging horses and normal solar movement resuming; the duration of the actual obstruction is not quantified. The twelve-year recurrence of Vindhya looking for Agastya in 1.10.16@1:115 is a separate narrative after the intervention, not the duration of the Sun's stoppage.
+
+The native traffic rate remains separate from Vālmīki. Do **not** equate them, infer a cross-text conversion between nimeṣa and muhūrta, convert yojanas to kilometres or attach this number to a light-speed hypothesis. No proof here that the two passages describe the same Kalpa, reference frame, distance convention or physical quantity. The numeric statement is strong textual evidence, not validated measured astronomy.
+
+### 40.4 Clock units and night length — Ānanda only
+
+The Ānanda print/OCR chapter 100 has a particularly useful native duration declaration. [Original Sanskrit transcription 100.54–58](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.100):
+
+**śeṣāṇi gaṃtuṃ naivāsti kālo bhānurudeṣyati / triṃśaddhaṭīmayī rātristvevaṃ me sā gamiṣyati** (100.55).
+
+The literal OCR is dhaṭīmayī, not silently corrected. Preceding 100.54's ghaṭikāyāṃ and numeral triṃśat support a candidate reading “night of 30 ghaṭīs”; requires scan-level authentication of ghaṭī/dhaṭī. Verse 100.58 explicitly **dvāpare kṛṣṇajanmani**: the context is the speaker's future Kṛṣṇa manifestation, a projected narrative with a nominal night clock, not an observed Rāma birth, a seasonal night length, or a date of Kṛṣṇa's birth. 100.56 even describes desire for night extension. No explicit full-day ghaṭī total in this passage.
+
+| Source-local Sanskrit | Native time information | Limit |
+|---|---|---|
+| Manohara print 120.23–24: sūryodayaṃ samārabhya yāvat ṣaḍghaṭikāvadhi | 6 ghaṭikās from sunrise (Caitra ritual bathing) | No endpoint solar altitude; distinct event, ritual duration |
+| Yātrā SAT 2.4.6@1:6 / print 23.6: pūrvayāme ... puṣyanakṣatramaṃḍitaḥ | First-watch Puṣya election | No total number/duration of equal watches or star's angle |
+| Yātrā SAT 2.4.57@1:57 / print 23.58 (grouped) | Two yāmas of night passed | Not total night |
+| SAT 3.6.48@1:47,.50@1:49 / print 35.48,50 | Fourth prahara, then two night praharas | No native equation between ghaṭikā/yāma/prahara |
+| Yātrā SAT 2.5.74@1:74, 2.8.31@1:31 / print 24.74,27.31 | Ghaṭīyantra amusement and sound | Instrument named; mechanism and calibrated readings unprovided |
+| Print 141.10 / 148.44 | Composite days, ghaṭikās or nāḍīs, palas; repeated eleven | Additive duration denominations, not equivalence ratios |
+
+Adhyātma 4.3.27 **घटीयन्त्रमिवावशः** is a cyclic rebirth simile (a ghaṭīyantra), not a calibrated device reading or proof of water-clock mechanism. 4.5.9 gives Śarad season only; no authenticated numerical solar rate in this focused Adhyātma screen. CE 6.105.22 / received 6.120.25 assigns divine closing/opening eyes to night/day in cosmic-body praise; not a physical terrestrial nimeṣa conversion. No commentary or outside unit ladder used.
+
+### 40.5 Conditional geometry and identifiability
+
+Let L be the native segment distance and τ its native interval; v=L/τ. If the length is a circular arc at radius R, angular path Δθ=L/R radians. If it is a straight chord instead, Δθ=2 asin(L/(2R)), valid for L≤2R. Both require R and coordinate/arc definition. Arbitrary synthetic R/L=1,2,10,100 gives different angular displacements while keeping L and τ fixed. Neither text fixes R as a solar orbital radius. No conversion computed across works.
+
+Only *if* uniform closed circular path and period in matched native units are supplied, Vālmīki circumference C=20,000 M yojanas for M muhūrtas/circuit; Ānanda C=4,404 N yojanas for N nimeṣas/circuit. R=C/(2π). These symbolic expressions are conditional, not a new reconstructed orbit or assumed daily clock; M and N left unknown. No connection between the two equations.
+
+For the candidate Ānanda 30-ghaṭī night, let G equal total ghaṭīs per local full day in a uniform clock and H₀ be geometric sunset hour angle (ideal level horizon, ordinary rising/setting). Nnight/G=1−H₀/π, so H₀=π(1−30/G), and tanφ tanδ = −cos H₀ = cos(π·30/G). G>30, latitude φ and solar declination δ unknown, no seasonal anchor. Even if hypothetically G=60 (not adopted as a text-specific constant), equation only gives tanφ tanδ=0; equatorial site or equinoctial Sun could each produce equal day/night. No solstice or obliquity follows. No number imported into natal calculations.
+
+### 40.6 Shadow and winter evidence audit
+
+CE 5.1.69 / received 5.1.76 state 10×30 yojana water-shadow of flying Hanumān: aspect ratio 3:1, not height of vertical gnomon nor horizontal shadow from its foot. Solar altitude h would need H (known vertical object height) and horizontal shadow S, tan h=H/S; neither H nor a valid gnomon shadow S specified. CE 3.15.1,8,10,12,19 / received 3.16 analogues: southward Sun, longer winter nights, pleasant midday rays, unpleasant shade/water. Thermal descriptions do not give altitude; vṛddhatarāyāmāḥ (longer watches) compares durations qualitatively, triyāmā (night) cannot be silently treated as a measured three-watch count or a ratio. No signed pair of noon shadows or actual seasonal duration measurements were identified in the closed narrow screen.
+
+### 40.7 Consequence
+
+Two independently authenticated native solar distance–duration statements, a provisional 30-ghaṭī night and six-ghaṭikā sunrise ritual clock are preserved with witness boundaries. These materially expand native metrology, but do not supply numeric celestial direction, common reference frame, seasonal angular calibration, obliquity or natal graha coordinates. Six-stage dependency remains open at celestial equator. All 50 birth records unchanged. Next prioritize source scan of Ānanda print 100.55 and look for explicit circumference/radius, full-day time ladder, and paired angle/interval in each text separately. No year search or changed constants.
+
+Artifacts: quantitative_motion.py, quantitative_motion_candidates.tsv.gz, quantitative_motion_reviewed.tsv, quantitative_motion_results.json. Astronomical research → Quantitative motion & native clock.
