@@ -437,3 +437,13 @@ No change to all 50 birth records, stellar zero, celestial equator, solar plane,
 | Ānanda Manohara 12 | No direct Meṣa and no independent offset derived | None |
 
 All 50 records remain verbatim. Ānanda Rājya ring inverse and royal calendar falsification are non-natal. No equator, physical equinox, obliquity, range, or natal coordinate solved. See §44.
+
+## v1.35 — native pañcāṅga audit
+
+| Independent chart | Result | Natal field delta |
+|---|---|---|
+| Vālmīki CE/received | Narrow pañcāṅga false hits (pañcāṅgula); no new rules | None |
+| Adhyātma | Indrayoga in Kālanemi's worship (ambiguous calendrical interpretation) | None |
+| Ānanda | Royal print tuple corroborated; counterfactual half-tithi inverse applies only to royal event, not birth | None |
+
+All 50 natal records unchanged. No physical constants, year, astronomical natal placement, equator or obliquity changed. See §45.

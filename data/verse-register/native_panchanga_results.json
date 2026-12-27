@@ -1,0 +1,987 @@
+{
+  "units": 63704,
+  "collections": 39,
+  "coverage": {
+    "VAL_CE": {
+      "units": 18761,
+      "calendar": 1,
+      "solar-meru": 10,
+      "frame": 0
+    },
+    "VAL_REC": {
+      "units": 23359,
+      "calendar": 2,
+      "solar-meru": 6,
+      "frame": 0
+    },
+    "ADH": {
+      "units": 4249,
+      "calendar": 1,
+      "solar-meru": 1,
+      "frame": 0
+    },
+    "AN_SAT": {
+      "units": 5948,
+      "calendar": 1,
+      "solar-meru": 1,
+      "frame": 0
+    },
+    "AN_PR": {
+      "units": 11387,
+      "calendar": 8,
+      "solar-meru": 4,
+      "frame": 0
+    }
+  },
+  "hits": [
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "ref": "R_2.003.019",
+      "family": "solar-meru",
+      "sanskrit": "tad āsanavaraṃ prāpya vyadīpayata rāghavaḥ\nsvayeva prabhayā merum udaye vimalo raviḥ",
+      "context": [
+        [
+          "R_2.003.018",
+          "tasmai cābhyudyataṃ śrīmān maṇikāñcanabhūṣitam\ndideśa rājā ruciraṃ rāmāya paramāsanam"
+        ],
+        [
+          "R_2.003.019",
+          "tad āsanavaraṃ prāpya vyadīpayata rāghavaḥ\nsvayeva prabhayā merum udaye vimalo raviḥ"
+        ],
+        [
+          "R_2.003.020",
+          "tena vibhrājitā tatra sā sabhābhivyarocata\nvimalagrahanakṣatrā śāradī dyaur ivendunā"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-2",
+      "ref": "R_2.035.021",
+      "family": "solar-meru",
+      "sanskrit": "kṛtakṛtyā hi vaidehī chāyevānugatā patim\nna jahāti ratā dharme merum arkaprabhā yathā",
+      "context": [
+        [
+          "R_2.035.020",
+          "āyasaṃ hṛdayaṃ nūnaṃ rāmamātur asaṃśayam\nyad devagarbhapratime vanaṃ yāti na bhidyate"
+        ],
+        [
+          "R_2.035.021",
+          "kṛtakṛtyā hi vaidehī chāyevānugatā patim\nna jahāti ratā dharme merum arkaprabhā yathā"
+        ],
+        [
+          "R_2.035.022",
+          "aho lakṣmaṇa siddhārthaḥ satatāṃ priyavādinam\nbhrātaraṃ devasaṃkāśaṃ yas tvaṃ paricariṣyasi"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "ref": "R_3.017.005",
+      "family": "solar-meru",
+      "sanskrit": "enaṃ bhaja viśālākṣi bhartāraṃ bhrātaraṃ mama\nasapatnā varārohe merum arkaprabhā yathā",
+      "context": [
+        [
+          "R_3.017.004",
+          "apūrvī bhāryayā cārthī taruṇaḥ priyadarśanaḥ\nanurūpaś ca te bhartā rūpasyāsya bhaviṣyati"
+        ],
+        [
+          "R_3.017.005",
+          "enaṃ bhaja viśālākṣi bhartāraṃ bhrātaraṃ mama\nasapatnā varārohe merum arkaprabhā yathā"
+        ],
+        [
+          "R_3.017.006",
+          "iti rāmeṇa sā proktā rākṣasī kāmamohitā\nvisṛjya rāmaṃ sahasā tato lakṣmaṇam abravīt"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-3",
+      "ref": "R_3.068.022",
+      "family": "solar-meru",
+      "sanskrit": "sa meruśṛṅgāgragatām aninditāṃ praviśya pātālatale 'pi vāśritām\nplavaṃgamānāṃ pravaras tava priyāṃ nihatya rakṣāṃsi punaḥ pradāsyati",
+      "context": [
+        [
+          "R_3.068.021",
+          "vānarāṃś ca mahākāyān preṣayiṣyati rāghava\ndiśo vicetuṃ tāṃ sītāṃ tvadviyogena śocatīm"
+        ],
+        [
+          "R_3.068.022",
+          "sa meruśṛṅgāgragatām aninditāṃ praviśya pātālatale 'pi vāśritām\nplavaṃgamānāṃ pravaras tava priyāṃ nihatya rakṣāṃsi punaḥ pradāsyati"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "ref": "R_4.038.013",
+      "family": "solar-meru",
+      "sanskrit": "taruṇādityavarṇaiś ca śaśigauraiś ca vānaraiḥ\npadmakesaravarṇaiś ca śvetair merukṛtālayaiḥ",
+      "context": [
+        [
+          "R_4.038.012",
+          "nādeyaiḥ pārvatīyaiś ca sāmudraiś ca mahābalaiḥ\nharibhir meghanirhrādair anyaiś ca vanacāribhiḥ"
+        ],
+        [
+          "R_4.038.013",
+          "taruṇādityavarṇaiś ca śaśigauraiś ca vānaraiḥ\npadmakesaravarṇaiś ca śvetair merukṛtālayaiḥ"
+        ],
+        [
+          "R_4.038.014",
+          "koṭīsahasrair daśabhiḥ śrīmān parivṛtas tadā\nvīraḥ śatabalir nāma vānaraḥ pratyadṛśyata"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-4",
+      "ref": "R_4.041.043",
+      "family": "solar-meru",
+      "sanskrit": "praṣṭavyo merusāvarṇir maharṣiḥ sūryasaṃnibhaḥ\npraṇamya śirasā bhūmau pravṛttiṃ maithilīṃ prati",
+      "context": [
+        [
+          "R_4.041.042",
+          "yatra tiṣṭhati dharmātmā tapasā svena bhāvitaḥ\nmerusāvarṇir ity eva khyāto vai brahmaṇā samaḥ"
+        ],
+        [
+          "R_4.041.043",
+          "praṣṭavyo merusāvarṇir maharṣiḥ sūryasaṃnibhaḥ\npraṇamya śirasā bhūmau pravṛttiṃ maithilīṃ prati"
+        ],
+        [
+          "R_4.041.044",
+          "etāvaj jīvalokasya bhāskaro rajanīkṣaye\nkṛtvā vitimiraṃ sarvam astaṃ gacchati parvatam"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "ref": "R_6.048.050",
+      "family": "solar-meru",
+      "sanskrit": "tasya jājṛmbhamāṇasya vaktraṃ pātālasaṃnibham\ndadṛśe meruśṛṅgāgre divākara ivoditaḥ",
+      "context": [
+        [
+          "R_6.048.049",
+          "sa nāgabhogācalaśṛṅgakalpau vikṣipya bāhū giriśṛṅgasārau\nvivṛtya vaktraṃ vaḍavāmukhābhaṃ niśācaro 'sau vikṛtaṃ jajṛmbhe"
+        ],
+        [
+          "R_6.048.050",
+          "tasya jājṛmbhamāṇasya vaktraṃ pātālasaṃnibham\ndadṛśe meruśṛṅgāgre divākara ivoditaḥ"
+        ],
+        [
+          "R_6.048.051",
+          "vijṛmbhamāṇo 'tibalaḥ pratibuddho niśācaraḥ\nniśvāsaś cāsya saṃjajñe parvatād iva mārutaḥ"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "ref": "R_6.064.002",
+      "family": "calendar",
+      "sanskrit": "tataḥ sragdāmasaṃnaddhaṃ dattapañcāṅgulaṃ śubham\nādade parighaṃ vīro nagendraśikharopamam",
+      "context": [
+        [
+          "R_6.064.001",
+          "nikumbho bhrātaraṃ dṛṣṭvā sugrīveṇa nipātitam\npradahann iva kopena vānarendram avaikṣata"
+        ],
+        [
+          "R_6.064.002",
+          "tataḥ sragdāmasaṃnaddhaṃ dattapañcāṅgulaṃ śubham\nādade parighaṃ vīro nagendraśikharopamam"
+        ],
+        [
+          "R_6.064.003",
+          "hemapaṭṭaparikṣiptaṃ vajravidrumabhūṣitam\nyamadaṇḍopamaṃ bhīmaṃ rakṣasāṃ bhayanāśanam"
+        ]
+      ],
+      "adjudication": "pañcāṅgula, five-finger measure, not pañcāṅga"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "ref": "R_6.097.006",
+      "family": "solar-meru",
+      "sanskrit": "yasya vājeṣu pavanaḥ phale pāvakabhāskarau\nśarīram ākāśamayaṃ gaurave merumandarau",
+      "context": [
+        [
+          "R_6.097.005",
+          "brahmaṇā nirmitaṃ pūrvam indrārtham amitaujasā\ndattaṃ surapateḥ pūrvaṃ trilokajayakāṅkṣiṇaḥ"
+        ],
+        [
+          "R_6.097.006",
+          "yasya vājeṣu pavanaḥ phale pāvakabhāskarau\nśarīram ākāśamayaṃ gaurave merumandarau"
+        ],
+        [
+          "R_6.097.007",
+          "jājvalyamānaṃ vapuṣā supuṅkhaṃ hemabhūṣitam\ntejasā sarvabhūtānāṃ kṛtaṃ bhāskaravarcasaṃ"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-6",
+      "ref": "R_6.115.030",
+      "family": "solar-meru",
+      "sanskrit": "tato vimānāgragataṃ bharato bhrātaraṃ tadā\nvavande praṇato rāmaṃ merustham iva bhāskaram",
+      "context": [
+        [
+          "R_6.115.029",
+          "manasā brahmaṇā sṛṣṭe vimāne lakṣmaṇāgrajaḥ\nrarāja pṛthudīrghākṣo vajrapāṇir ivāparaḥ"
+        ],
+        [
+          "R_6.115.030",
+          "tato vimānāgragataṃ bharato bhrātaraṃ tadā\nvavande praṇato rāmaṃ merustham iva bhāskaram"
+        ],
+        [
+          "R_6.115.031",
+          "āropito vimānaṃ tad bharataḥ satyavikramaḥ\nrāmam āsādya muditaḥ punar evābhyavādayat"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_CE",
+      "collection": "ce-7",
+      "ref": "R_7.035.019",
+      "family": "solar-meru",
+      "sanskrit": "sūryadattavarasvarṇaḥ sumerur nāma parvataḥ\nyatra rājyaṃ praśāsty asya keṣarī nāma vai pitā",
+      "context": [
+        [
+          "R_7.035.018",
+          "yadi vāsti tv abhiprāyas tac chrotuṃ tava rāghava\nsamādhāya matiṃ rāma niśāmaya vadāmy aham"
+        ],
+        [
+          "R_7.035.019",
+          "sūryadattavarasvarṇaḥ sumerur nāma parvataḥ\nyatra rājyaṃ praśāsty asya keṣarī nāma vai pitā"
+        ],
+        [
+          "R_7.035.020",
+          "tasya bhāryā babhūveṣṭā hy añjaneti pariśrutā\njanayām āsa tasyāṃ vai vāyur ātmajam uttamam"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "ref": "1.9.69@1:168",
+      "family": "calendar",
+      "sanskrit": "न दृष्टं वल्गसे व्यर्थं श्रृणु किंचित् वदामि ते । पंचांगपाठकश्चायं पश्य ब्रह्मा कुतो मया",
+      "context": [
+        [
+          "1.9.68@1:167",
+          "इति तद्‍वचनं श्रुत्वा मारुतिं प्राह राअणः । विनिर्जिता येन देवाः तस्य मे पौरुषं त्वया"
+        ],
+        [
+          "1.9.69@1:168",
+          "न दृष्टं वल्गसे व्यर्थं श्रृणु किंचित् वदामि ते । पंचांगपाठकश्चायं पश्य ब्रह्मा कुतो मया"
+        ],
+        [
+          "1.9.170@1:169",
+          "प्रतीहारस्त्वयं सूर्यः शशी छत्रधरः कृतः । वरुणोऽयं जलग्राही मार्जकः पवनस्त्विह"
+        ]
+      ],
+      "adjudication": "Rāvaṇa claims Brahmā as pañcāṅga reader; no rule"
+    },
+    {
+      "witness": "AN_SAT",
+      "collection": "an_sat",
+      "ref": "1.10.1@1:100",
+      "family": "solar-meru",
+      "sanskrit": "मेरुं प्रदक्षिणं कुर्यात् नित्यमेष दिवाकरः । सग्रर्क्षगणो नूनं मन्यमानो बलाधिकम्",
+      "context": [
+        [
+          "1.10.100@1:99",
+          "गते मुनौ निनिंद स्वमतीवोद्विग्नमानसः । चित्ते विचारयामास मेरोः श्रैष्ठ्यं कथं त्विति"
+        ],
+        [
+          "1.10.1@1:100",
+          "मेरुं प्रदक्षिणं कुर्यात् नित्यमेष दिवाकरः । सग्रर्क्षगणो नूनं मन्यमानो बलाधिकम्"
+        ],
+        [
+          "1.10.2@1:101",
+          "इति निश्चित्य विंध्याद्रिः ववृधे स मृधेक्षणः । निरुध्य व्राध्नमध्वानं स्वस्थोऽभूद्‌गगनांगणे"
+        ]
+      ],
+      "adjudication": "Direct cosmographic solar circuit phrasing (optative); no radius or period"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-6",
+      "ref": "6.7.12",
+      "family": "calendar",
+      "sanskrit": "इन्द्रयोगं समास्थाय चकार शिवपूजनम् हनूमानभिवाद्याऽऽह गौरवेण महासुरम्",
+      "context": [
+        [
+          "6.7.11",
+          "वैरभावविनिर्मुक्तं शुद्धं निर्मललक्षणम् तस्मिन् महाश्रमे रम्ये कालनेमिः स राक्षसः"
+        ],
+        [
+          "6.7.12",
+          "इन्द्रयोगं समास्थाय चकार शिवपूजनम् हनूमानभिवाद्याऽऽह गौरवेण महासुरम्"
+        ],
+        [
+          "6.7.13",
+          "भगवन् रामदूतोऽहं हनूमान् नाम नामतः रामकार्येण महता क्षीराब्धिं गन्तुमुद्यतः"
+        ]
+      ],
+      "adjudication": "Indrayoga in Kālanemi Śiva worship; technical calendrical identity unproved"
+    },
+    {
+      "witness": "ADH",
+      "collection": "adh-6",
+      "ref": "6.14.82",
+      "family": "solar-meru",
+      "sanskrit": "ववन्दे प्रणतो रामं मेरुस्थमिव भास्करम् ततो रामाभ्यनुज्ञातं विमानमपतद् भुवि",
+      "context": [
+        [
+          "6.14.81",
+          "प्राञ्जलिर्भरतो भूत्वा प्रहृष्टो राघवोन्मुखः ततो विमानाग्रगतं भरतो राघवं मुदा"
+        ],
+        [
+          "6.14.82",
+          "ववन्दे प्रणतो रामं मेरुस्थमिव भास्करम् ततो रामाभ्यनुज्ञातं विमानमपतद् भुवि"
+        ],
+        [
+          "6.14.83",
+          "आरोपितो विमानं तद् भरतः सानुजस्तदा राममासाद्य मुदितः पुनरेवाभ्यवादयत्"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-janma",
+      "ref": "63.72",
+      "family": "calendar",
+      "sanskrit": "dṛṣṭvā paṃcāṃgapaṭṭeṣu rāghavaṃ vākyamabruvan | brāhmaṇasyāṣṭame prokto dvādaśe kṣatriyasya ca",
+      "context": [
+        [
+          "63.71",
+          "kuśāya paṃcamaṃ varṣe kiṃcinnyūnaṃ lavāya ca | jñātvā te gaṇakāḥ sarve guruśukrādikaṃ balam"
+        ],
+        [
+          "63.72",
+          "dṛṣṭvā paṃcāṃgapaṭṭeṣu rāghavaṃ vākyamabruvan | brāhmaṇasyāṣṭame prokto dvādaśe kṣatriyasya ca"
+        ],
+        [
+          "63.73",
+          "vaiśyasya ṣoḍaśe varṣe vratabaṃdho munīśvaraiḥ | janmāt ṣaṣṭhe tathā garbhātsaptame'bde nṛpasya ca"
+        ]
+      ],
+      "adjudication": "Pañcāṅga consulted for Kuśa/Lava initiation; guru-śukra strength context, no positions"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-3",
+      "ref": "3.72.27",
+      "family": "solar-meru",
+      "sanskrit": "स मेरुशृङ्गाग्रगतामनिन्दितां प्रविश्य पातालतलेऽपि वा श्रिताम्। प्लवङ्गमानां प्रवरस्तव प्रियां निहत्य रक्षांसि पुनः प्रदास्यति",
+      "context": [
+        [
+          "3.72.26",
+          "दिशो विचेतुं तां सीतां त्वद्वियोगेन शोचतीम्। स ज्ञास्यति वरारोहां निर्मलां रावणालये"
+        ],
+        [
+          "3.72.27",
+          "स मेरुशृङ्गाग्रगतामनिन्दितां प्रविश्य पातालतलेऽपि वा श्रिताम्। प्लवङ्गमानां प्रवरस्तव प्रियां निहत्य रक्षांसि पुनः प्रदास्यति"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "ref": "4.42.38",
+      "family": "solar-meru",
+      "sanskrit": "तेषां मध्ये स्थितो राजा मेरुरुत्तरपर्वतः। आदित्येन प्रसन्नेन शैलो दत्तवरः पुरा",
+      "context": [
+        [
+          "4.42.37",
+          "तरुणादित्यवर्णानि भ्राजमानानि सर्वतः। जातरूपमयैर्वृक्षै शोभितानि सुपुष्पितैः"
+        ],
+        [
+          "4.42.38",
+          "तेषां मध्ये स्थितो राजा मेरुरुत्तरपर्वतः। आदित्येन प्रसन्नेन शैलो दत्तवरः पुरा"
+        ],
+        [
+          "4.42.39",
+          "तेनैव मुक्तश्शैलेन्द्रस्सर्व एव त्वदाश्रयाः। मत्प्रसादाद्भविष्यन्ति दिवा रात्रं च काञ्चनाः"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-4",
+      "ref": "4.42.49",
+      "family": "solar-meru",
+      "sanskrit": "प्रष्टव्यो मेरुसावर्णिर्महर्षिः सूर्यसन्निभः। प्रणम्य शिरसा भूमौ प्रवृत्तिं मैथिलीं प्रति",
+      "context": [
+        [
+          "4.42.48",
+          "यत्र तिष्ठति धर्मज्ञस्तपसा स्वेन भावितः। मेरुसावर्णिरित्येव ख्यातो वै ब्रह्मणा समः"
+        ],
+        [
+          "4.42.49",
+          "प्रष्टव्यो मेरुसावर्णिर्महर्षिः सूर्यसन्निभः। प्रणम्य शिरसा भूमौ प्रवृत्तिं मैथिलीं प्रति"
+        ],
+        [
+          "4.42.50",
+          "एताव ज्जीवलोकस्य भास्करो रजनीक्ष्ये। कृत्वा वितिमिरं सर्वमस्तं गच्छति पर्वतम्"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "ref": "6.14.2",
+      "family": "calendar",
+      "sanskrit": "न्तरभोगराशिश्चिन्ताविषस्सुस्मिततीक्ष्णदंष्ट्रः । पञ्चाङ्गुलीपञ्चशिरोऽतिकायस्सीतामहाहिस्तवकेनराजन्",
+      "context": [
+        [
+          "6.14.1",
+          "निशाचरेन्द्रस्यनिशम्यवाक्यंसकुम्भकर्णस्यचगर्जितानि । विभीषणोराक्षसराजमुख्यमुवाचवाक्यंहितमर्थयुक्तम्"
+        ],
+        [
+          "6.14.2",
+          "न्तरभोगराशिश्चिन्ताविषस्सुस्मिततीक्ष्णदंष्ट्रः । पञ्चाङ्गुलीपञ्चशिरोऽतिकायस्सीतामहाहिस्तवकेनराजन्"
+        ],
+        [
+          "6.14.3",
+          "यावन्नलङ्कांसमभिद्रवन्तिवलीमुखाःपर्वतकूटमात्राः । दष्ट्रायुधाश्चैवनखायुधाश्चप्रदीयतांदाशरथायमैथिली"
+        ]
+      ],
+      "adjudication": "pañcāṅguli, serpent analogy, not pañcāṅga"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "ref": "6.60.57",
+      "family": "solar-meru",
+      "sanskrit": "तस्यजाजृम्भमाणस्यवक्त्रंपातालसन्निभम् । ददृशेमेरुशृङ्गाग्रेदिवाकरइवोदितः",
+      "context": [
+        [
+          "6.60.56",
+          "सनागभोगाचलशृङ्गकल्पौविक्षिप्यबाहूगिरशृङ्गसारौ । निवृत्यवक्त्रंवडवामुखाभंनिशाचरोऽसौविकृतंजजृम्भे"
+        ],
+        [
+          "6.60.57",
+          "तस्यजाजृम्भमाणस्यवक्त्रंपातालसन्निभम् । ददृशेमेरुशृङ्गाग्रेदिवाकरइवोदितः"
+        ],
+        [
+          "6.60.58",
+          "सजृम्भमाणोऽतिबलःप्रद्धोनिशाचरः । निःश्वासश्चास्यसञ्जज्ञेपर्वतादिवमारुतः"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "ref": "6.77.2",
+      "family": "calendar",
+      "sanskrit": "ततस्स्रग्दामसन्नद्धंदत्तपञ्चाङ्गुलंशुभम् । आददेपरिघंवीरोमहेन्द्रशिखरोपमम्",
+      "context": [
+        [
+          "6.77.1",
+          "निकुम्भोभ्रातरंदृष्टवासुग्रीवेणनिपातितम् । प्रदहन्निवकोपेनवानरेन्द्रमवैक्षत"
+        ],
+        [
+          "6.77.2",
+          "ततस्स्रग्दामसन्नद्धंदत्तपञ्चाङ्गुलंशुभम् । आददेपरिघंवीरोमहेन्द्रशिखरोपमम्"
+        ],
+        [
+          "6.77.3",
+          "हेमपट्टपरिक्षिप्तंवज्रविद्रुमभूषितम् । यमदण्डोपमंभीमंरक्षसांभयनाशनम्"
+        ]
+      ],
+      "adjudication": "pañcāṅgula, weapon measure, not pañcāṅga"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-6",
+      "ref": "6.111.6",
+      "family": "solar-meru",
+      "sanskrit": "यस्यवाजेषुपवनःफलेपावकभास्करौ । शरीरमाकाशमयंगौरवेमेरुमन्दरौ",
+      "context": [
+        [
+          "6.111.5",
+          "ब्रह्मणानिर्मितंपूर्वमिन्द्रार्थममितौजसा । दत्तंसुरपतेःपूर्वंत्रिलोकजयकाङ्क्षिणः"
+        ],
+        [
+          "6.111.6",
+          "यस्यवाजेषुपवनःफलेपावकभास्करौ । शरीरमाकाशमयंगौरवेमेरुमन्दरौ"
+        ],
+        [
+          "6.111.7",
+          "जाज्वल्यमानंवपुषासुपुङ्खंहेमभूषितम् । तेजसासर्वभूतानांकृतंभास्करवर्चसम्"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "VAL_REC",
+      "collection": "val-rec-7",
+      "ref": "7.35.19",
+      "family": "solar-meru",
+      "sanskrit": "सूर्यदत्तवरस्वर्णः सुमेरुर्नाम पर्वतः । यत्र राज्यं प्रशास्त्यस्य केसरी नाम वै पिता",
+      "context": [
+        [
+          "7.35.18",
+          "यदि वा ऽस्ति त्वभिप्रायस्तच्छ्रोतुं तव राघव । समाधाय मतिं राम निशामय वदाम्यहम्"
+        ],
+        [
+          "7.35.19",
+          "सूर्यदत्तवरस्वर्णः सुमेरुर्नाम पर्वतः । यत्र राज्यं प्रशास्त्यस्य केसरी नाम वै पिता"
+        ],
+        [
+          "7.35.20",
+          "तस्य भार्या बभूवैषा ह्यञ्जनेति परिश्रुता । जनयामास तस्यां वै वायुरात्मजमुत्तमम्"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "ref": "11.169",
+      "family": "calendar",
+      "sanskrit": "na dṛṣṭaṃ valgase vyarthaṃ śṛṇu kiṃcidvadāmi te | paṃcāṅgapāṭhakakṣārthaṃ paśya brahmā kṛto mayā",
+      "context": [
+        [
+          "11.168",
+          "iti tadvacanaṃ śrutvā mārutiṃ prāha rāvaṇaḥ | vinirjitā yena devāstasya me pauruṣaṃ tvayā"
+        ],
+        [
+          "11.169",
+          "na dṛṣṭaṃ valgase vyarthaṃ śṛṇu kiṃcidvadāmi te | paṃcāṅgapāṭhakakṣārthaṃ paśya brahmā kṛto mayā"
+        ],
+        [
+          "11.170",
+          "pratīhārastvayaṃ sūryaḥ śaśī chatradharaḥ kṛtaḥ | varuṇo'yaṃ jalagrāhī mārjakaḥ pavanastviha"
+        ]
+      ],
+      "adjudication": "Parallel boast; no rule"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-1-20",
+      "ref": "13.101",
+      "family": "solar-meru",
+      "sanskrit": "meruṃ pradakṣiṇaṃ kuryānnityameṣa divākaraḥ | sagraharkṣagaṇo nūnaṃ manyamāno balādhikam",
+      "context": [
+        [
+          "13.100",
+          "athavā madvidhānāṃ hi keyaṃ ciṃtā mahātmanām |svastyastu tubhyamityuktvā yayau sa vyomavartmanā 99 gate munau niṃdiṃda svamatovodvignamānasaḥ | citte vicārayāmāsa meroḥ śreṣṭhyaṃ kathaṃ tviti"
+        ],
+        [
+          "13.101",
+          "meruṃ pradakṣiṇaṃ kuryānnityameṣa divākaraḥ | sagraharkṣagaṇo nūnaṃ manyamāno balādhikam"
+        ],
+        [
+          "13.102",
+          "iti niścitya viṃdhyādrirvavṛdhe sa mudhekṣaṇaḥ | nirudhya bhrājanmadhvānaṃ svastho'bhūdgaganāṃgaṇe"
+        ]
+      ],
+      "adjudication": "Direct cosmographic solar circuit phrasing (optative); no radius or period"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-21-40",
+      "ref": "23.5",
+      "family": "calendar",
+      "sanskrit": "tadrāmavacanaṃ śrutvā gopālaḥ prāha rāghavam | pañcāṅgapaṭṭaṃ vistārya tatra dṛṣṭvā balābalam",
+      "context": [
+        [
+          "23.4",
+          "yātrārthaṃ jāhnavītīraṃ gantumicchāmi sāṃpratam | ato muhūrto dātavyaḥ samyagbuddhyā vivicya ca"
+        ],
+        [
+          "23.5",
+          "tadrāmavacanaṃ śrutvā gopālaḥ prāha rāghavam | pañcāṅgapaṭṭaṃ vistārya tatra dṛṣṭvā balābalam"
+        ],
+        [
+          "23.6",
+          "rāma rājīvapatrākṣa muhūrtastvadya vartate | pūrvayāme mahānchreṣṭhaḥ puṣyanakṣatramaṃḍitaḥ"
+        ]
+      ],
+      "adjudication": "Pañcāṅga consulted for pilgrimage; Puṣya, favorable time; no rule"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-76-92",
+      "ref": "85.9",
+      "family": "solar-meru",
+      "sanskrit": "tato merupaścimato merorāśrayabhūte supārśvaparvate virāja mānakaṃdabaṃvṛkṣama tisamunnatamativipulamatikamanīyaṃ puṣparaṃjitaṃ sa raghunāyako netraviṣayaṃ cakāra",
+      "context": [
+        [
+          "85.8",
+          "tatra ha vāva merorāśrayabhūte merordakṣaṇadiksthite merumaṃdaraparvate'tivirājamāne samunnatajaṃbūvakṣamativiśālaṃ jaṃbūdvīpākhyasūcakaṃ saphalamapūrvamatikamanīyaṃ sa rāmacaṃdro'vaniduhitre darśayāmāsa"
+        ],
+        [
+          "85.9",
+          "tato merupaścimato merorāśrayabhūte supārśvaparvate virāja mānakaṃdabaṃvṛkṣama tisamunnatamativipulamatikamanīyaṃ puṣparaṃjitaṃ sa raghunāyako netraviṣayaṃ cakāra"
+        ],
+        [
+          "85.10",
+          "atha meroruttaratastasyāśrayabhūte kumudanāmni parvate virāja mānamatisamunnataṃ vaṭavṛkṣamativiśālamatisthūlaṃ sa kausalyānaṃdano nṛpasamūhavirājito janakajāyai darśayāmāsa"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-76-92",
+      "ref": "85.11",
+      "family": "solar-meru",
+      "sanskrit": "atha meruparvatastasyāśrayabhūte maṃdaraparvate virāja mānamativiśālamatisamunnatamatisthūlaṃ sahakāravṛkṣama tikamanīyaṃ supakvamadhuraghaṭatulyaphalabhāravinamraṃ paśyansa raghuvaṃśabhūṣaṇo janakajājāniḥ",
+      "context": [
+        [
+          "85.10",
+          "atha meroruttaratastasyāśrayabhūte kumudanāmni parvate virāja mānamatisamunnataṃ vaṭavṛkṣamativiśālamatisthūlaṃ sa kausalyānaṃdano nṛpasamūhavirājito janakajāyai darśayāmāsa"
+        ],
+        [
+          "85.11",
+          "atha meruparvatastasyāśrayabhūte maṃdaraparvate virāja mānamativiśālamatisamunnatamatisthūlaṃ sahakāravṛkṣama tikamanīyaṃ supakvamadhuraghaṭatulyaphalabhāravinamraṃ paśyansa raghuvaṃśabhūṣaṇo janakajājāniḥ"
+        ],
+        [
+          "85.12",
+          "tatrelāvṛte virājamānasaṅkarṣaṇopāsyarudropāsakaṃ sa raghunāyako dayitāsahāyaḥ śirasā praṇāma"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-76-92",
+      "ref": "85.34",
+      "family": "solar-meru",
+      "sanskrit": "merulakṣayojanamunnato mūrdhni dvātriṃśatsahasrayojanavitato mūle ṣoḍaśasahasrayojanavitataścādhaḥ ṣoḍaśasahasrayojanamito bhūmyāṃ praviṣṭaścaturaśītisahasrayojanamito bhūmyā bahiścattūrapuṣpavaddṛśyate",
+      "context": [
+        [
+          "85.33",
+          "tā aṣṭapuryaḥ pṛthak pṛthak sārdhadvisahasrayojanaparimāṇenāyāmavistārato jñātavyāḥ"
+        ],
+        [
+          "85.34",
+          "merulakṣayojanamunnato mūrdhni dvātriṃśatsahasrayojanavitato mūle ṣoḍaśasahasrayojanavitataścādhaḥ ṣoḍaśasahasrayojanamito bhūmyāṃ praviṣṭaścaturaśītisahasrayojanamito bhūmyā bahiścattūrapuṣpavaddṛśyate"
+        ],
+        [
+          "85.35",
+          "tatra merurvatāgre'ṣṭadikpālapurīṇāṃ madhye brahmapurī daśasahasrayojanāyāmavistārato jñātavyā"
+        ]
+      ],
+      "adjudication": "Contextual simile, boon, names, terrestrial Meru description, or substring; no solar path radius, plane or clock established"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.29",
+      "family": "calendar",
+      "sanskrit": "tato vaidyāya tāṃbūlaṃ dadau rāmaḥ sadakṣiṇam | tataḥ sa gaṇakaḥ prāha vistārya susphuṭākṣaram pañcāṅgapatraṃ citraṃ ca rāghavāgre sthitaḥ sudhīḥ",
+      "context": [
+        [
+          "98.28",
+          "rāmakarṇe vihasyāha rātrāvācaritaḥ śramaḥ | tadvaidyavacanaṃ śrutvā'karodrāmaḥ smitānanam"
+        ],
+        [
+          "98.29",
+          "tato vaidyāya tāṃbūlaṃ dadau rāmaḥ sadakṣiṇam | tataḥ sa gaṇakaḥ prāha vistārya susphuṭākṣaram pañcāṅgapatraṃ citraṃ ca rāghavāgre sthitaḥ sudhīḥ"
+        ],
+        [
+          "98.30",
+          "vighneśvaro brahmaharīśvarāḥ surā bhānuḥ śaśī bhūmisuto budhaḥ śubhaḥ guruśca śukraḥ śanirahuketavaḥ sarve grahā maṃgaladā bhavaṃtu te"
+        ]
+      ],
+      "adjudication": "Written pañcāṅga sheet read by gaṇaka"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.31",
+      "family": "calendar",
+      "sanskrit": "lakṣmīḥ syādacalā tithiśravaṇato vātāttathā''yuściraṃ nakṣatraṃ kṛtapāpasaṃcayaharaṃ yogo viyogāpahaḥ sarvābhīṣṭakaraṃ tathaiva karaṇaṃ paṃcāṃgametatsphuṭaṃ śrotavyaṃ prativāsare dvijamukhācchreyaskaraṃ saṃgraham",
+      "context": [
+        [
+          "98.30",
+          "vighneśvaro brahmaharīśvarāḥ surā bhānuḥ śaśī bhūmisuto budhaḥ śubhaḥ guruśca śukraḥ śanirahuketavaḥ sarve grahā maṃgaladā bhavaṃtu te"
+        ],
+        [
+          "98.31",
+          "lakṣmīḥ syādacalā tithiśravaṇato vātāttathā''yuściraṃ nakṣatraṃ kṛtapāpasaṃcayaharaṃ yogo viyogāpahaḥ sarvābhīṣṭakaraṃ tathaiva karaṇaṃ paṃcāṃgametatsphuṭaṃ śrotavyaṃ prativāsare dvijamukhācchreyaskaraṃ saṃgraham"
+        ],
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ]
+      ],
+      "adjudication": "Five limbs and benefits, not numerical definition"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.33",
+      "family": "calendar",
+      "sanskrit": "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama",
+      "context": [
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ],
+        [
+          "98.33",
+          "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama"
+        ],
+        [
+          "98.34",
+          "māso'yaṃ caitramāso'sti vasaṃtākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale"
+        ]
+      ],
+      "adjudication": "Actual named yoga and karaṇa; print confirmed"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "98.36",
+      "family": "calendar",
+      "sanskrit": "evaṃ jyotirvidā gītaṃ pañcāṅgaṃ raghunandanaḥ | śrutvā taṃ dakṣiṇāṃ dattvā satāṃbūlom̐ nanāma saḥ",
+      "context": [
+        [
+          "98.35",
+          "sarve'pi sukhinaḥ santu sarve santu nirāmayāḥ | sarve bhadrāṇi paśyantu mā kaścidduḥkhamāpnuyāt"
+        ],
+        [
+          "98.36",
+          "evaṃ jyotirvidā gītaṃ pañcāṅgaṃ raghunandanaḥ | śrutvā taṃ dakṣiṇāṃ dattvā satāṃbūlom̐ nanāma saḥ"
+        ],
+        [
+          "98.37",
+          "tato rāmaṃ yayau vegānmālākāro manoharān | rāmāṃgre vaṃśapātrasthānpuṣpahārānnyavedayat"
+        ]
+      ],
+      "adjudication": "Pañcāṅga report concluded"
+    },
+    {
+      "witness": "AN_PR",
+      "collection": "pr-93-109",
+      "ref": "105.93",
+      "family": "calendar",
+      "sanskrit": "na nirākaraṇīyo'tra tvatithiñca kadācana na viprayāñcā kartavyā mṛṣā kāpi kadācana",
+      "context": [
+        [
+          "105.92",
+          "cāturmāsyavratādīni kartavyāni vratāni hi | pratyaṃgaṇeṣu tulasī pūjanīyā hi sarvadā"
+        ],
+        [
+          "105.93",
+          "na nirākaraṇīyo'tra tvatithiñca kadācana na viprayāñcā kartavyā mṛṣā kāpi kadācana"
+        ],
+        [
+          "105.94",
+          "yadīcchetsa tato deyaṃ sarvasvaṃ brāhmaṇāya vai| grāme gṛhe kvacincaiva kalahaṃ tu samācaret"
+        ]
+      ],
+      "adjudication": "False substring: nirākaraṇīya and atithi (guest), not karaṇa or tithi"
+    }
+  ],
+  "scan_pages": [
+    "https://sarvakosh.com/api/scan/6a906dc975440fbf28c4668f",
+    "https://sarvakosh.com/api/scan/6a906dc975440fbf28c46690"
+  ],
+  "actual": [],
+  "leave_tithi_out_pushya": [
+    {
+      "half_index": 36,
+      "tithi": 19,
+      "half": 1,
+      "karana": "Bava",
+      "yoga_index": 26,
+      "moon": [
+        "284/3",
+        "313/3"
+      ],
+      "elongation": [
+        "216",
+        "222"
+      ],
+      "sun_unwrapped": [
+        "-373/3",
+        "-344/3"
+      ]
+    }
+  ],
+  "leave_tithi_out_karka_only": [
+    {
+      "half_index": 36,
+      "tithi": 19,
+      "half": 1,
+      "karana": "Bava",
+      "yoga_index": 26,
+      "moon": [
+        "284/3",
+        "313/3"
+      ],
+      "elongation": [
+        "216",
+        "222"
+      ],
+      "sun_unwrapped": [
+        "-373/3",
+        "-344/3"
+      ]
+    },
+    {
+      "half_index": 43,
+      "tithi": 22,
+      "half": 2,
+      "karana": "Bava",
+      "yoga_index": 26,
+      "moon": [
+        "347/3",
+        "120"
+      ],
+      "elongation": [
+        "258",
+        "264"
+      ],
+      "sun_unwrapped": [
+        "-436/3",
+        "-138"
+      ]
+    }
+  ],
+  "keep_dasami": [
+    {
+      "half_index": 18,
+      "tithi": 10,
+      "half": 1,
+      "karana": "Taitila",
+      "yoga_index": 6,
+      "moon": [
+        "280/3",
+        "97"
+      ],
+      "elongation": [
+        "108",
+        "114"
+      ],
+      "sun_unwrapped": [
+        "-62/3",
+        "-14"
+      ]
+    },
+    {
+      "half_index": 18,
+      "tithi": 10,
+      "half": 1,
+      "karana": "Taitila",
+      "yoga_index": 7,
+      "moon": [
+        "94",
+        "311/3"
+      ],
+      "elongation": [
+        "108",
+        "114"
+      ],
+      "sun_unwrapped": [
+        "-17",
+        "-22/3"
+      ]
+    },
+    {
+      "half_index": 18,
+      "tithi": 10,
+      "half": 1,
+      "karana": "Taitila",
+      "yoga_index": 8,
+      "moon": [
+        "302/3",
+        "320/3"
+      ],
+      "elongation": [
+        "108",
+        "114"
+      ],
+      "sun_unwrapped": [
+        "-31/3",
+        "-4/3"
+      ]
+    },
+    {
+      "half_index": 19,
+      "tithi": 10,
+      "half": 2,
+      "karana": "Gara",
+      "yoga_index": 6,
+      "moon": [
+        "280/3",
+        "100"
+      ],
+      "elongation": [
+        "114",
+        "120"
+      ],
+      "sun_unwrapped": [
+        "-80/3",
+        "-17"
+      ]
+    },
+    {
+      "half_index": 19,
+      "tithi": 10,
+      "half": 2,
+      "karana": "Gara",
+      "yoga_index": 7,
+      "moon": [
+        "97",
+        "320/3"
+      ],
+      "elongation": [
+        "114",
+        "120"
+      ],
+      "sun_unwrapped": [
+        "-20",
+        "-31/3"
+      ]
+    },
+    {
+      "half_index": 19,
+      "tithi": 10,
+      "half": 2,
+      "karana": "Gara",
+      "yoga_index": 8,
+      "moon": [
+        "311/3",
+        "320/3"
+      ],
+      "elongation": [
+        "114",
+        "120"
+      ],
+      "sun_unwrapped": [
+        "-40/3",
+        "-22/3"
+      ]
+    }
+  ],
+  "limitations": [
+    "Unknown historical definitions; positive area cells under previous comparator only",
+    "No text substitution, no month or weekday validation, no birth year",
+    "No physical angular inputs, no imported constants, no chart changes"
+  ]
+}

@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.34 • 26 December 2026  
+**Version:** 1.35 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2895,3 +2895,48 @@ An Earth-centred sightline u_i with unknown distance ρ_i gives p_i=ρ_i u_i. Ev
 ### 44.7 Result and next discriminator
 
 The strongest genuine improvement is a stronger royal pañcāṅga contradiction independent of nakṣatra geometry (Moon's sign plus tithi), a reverse derivation of the ring width and base scale, and conditional narrower received natal interval. These are inverse constraints, not recovered ephemerides. 519 existing event records and 50 birth records unchanged; 8 new patterns P069–P076. Next seek native definitions of yoga/karaṇa in Ānanda, an authentic solar-route/native clock bridge in Rājya, and quantified horizon/season angle or distance in each work. The unresolved manuscript collation of §43 remains open. Reproducible script reverse_engineering.py and reverse_engineering_results.json; website Astronomical research → Reverse engineering. No epoch, modified constants, or natal-coordinate change.
+
+## 45. Native pañcāṅga terminology, print collation and leave-one-field-out inverse — v1.35
+
+**Scope:** Actual Sanskrit only, independently by work/witness, no commentary, translation, modern constants, changed baseline, epoch or birth year. Fresh targeted lexical sweep of all 39 indexed collections (63,704 units), not comprehensive manuscript or semantic collation. Seven additional context/print records NP01–NP07; original natal register unchanged. Reproducible native_panchanga.py and native_panchanga_results.json.
+
+### 45.1. Royal textual confirmation
+
+Rājyakāṇḍa uttarārdha sarga 19, print pp.511–512, [scan 527](https://sarvakosh.com/api/scan/6a906dc975440fbf28c4668f) and [scan 528](https://sarvakosh.com/api/scan/6a906dc975440fbf28c46690), were visually inspected at magnification, against [Pramāṇa 98.29–36](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.98). Printed 32 and 33 confirm the decisive words; some small glyphs blur and precise diplomatic collation still requires higher-quality print or handwritten folio. The printed text and transcription may derive from the same edition, so not counted as separate manuscripts. SarvaKosh site's OCR is severely corrupted and misnumbers 33 as 32; actual scan has 33. Do not normalize away the contradiction.
+
+98.31 gives the ritual benefits of hearing tithi, vāra, nakṣatra, yoga and karaṇa, and that the pañcāṅga is to be heard daily (prativāsare). 98.29 specifies a written pañcāṅgapatra presented by a gaṇaka, 98.36 calls it pañcāṅga explicitly. 98.32 bright Daśamī, Sunday, Puṣya; 98.33 Aindra yoga, Bava karaṇa, Moon in Karka; 98.34 Caitra, Vasanta. The dvitīyaste expression remains unresolved and not used as a natal relation. The tuple is reported during the royal routine, not a birth.
+
+### 45.2. All narrow lexical candidates adjudicated independently
+
+| Witness | Indexed units | Technical-calendar hits | Solar/Meru co-occurrence hits | Narrow frame terms |
+|---|---:|---:|---:|---:|
+| Vālmīki CE | 18,761 | 1 | 10 | 0 |
+| Vālmīki received | 23,359 | 2 | 6 | 0 |
+| Adhyātma | 4,249 | 1 | 1 | 0 |
+| Ānanda SAT | 5,948 | 1 | 1 | 0 |
+| Ānanda print/OCR | 11,387 | 8 | 4 | 0 |
+
+The regex includes technical pañcāṅga and named yoga/karaṇa compounds, same-unit yoga/tithi and karaṇa/tithi, not a comprehensive list of every possible name or spelling. Some matches are substrings: Vālmīki pañcāṅgula/pañcāṅguli (fingers, not almanac); Ānanda 105.93 nirākaraṇīya/atithi (guest, not calendar). All 13 narrow calendar hits classified with same-chapter context; all 22 solar/Meru matches retained with context and exclusion/circuit grade. Zero narrow frame terms (viṣuv, uttarāyaṇa/dakṣiṇāyaṇa, krāntivṛtta, dhruvākṣa spellings) is lexical result only, not proof the concepts are absent. No calibrated celestial equator or solar-plane relation obtained.
+
+- **Adhyātma Yuddha 6.7.12:** इन्द्रयोगं समास्थाय चकार शिवपूजनम् । हनूमानभिवाद्याऽऽह गौरवेण महासुरम् । Kālanemi performs Śiva worship adopting Indrayoga. [Original Sanskrit alternate](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.6.7) and [Gītā Press printed-text locator](https://sarvakosh.com/granth/adhyatma-ramayana-gita-press/295) corroborate term. Neither context nor grammar fixes an astronomical Aindra yoga, tithi or computation; no transfer to Ānanda.
+- **Ānanda Sāra 1.9.69 / Pramāṇa 11.169:** Rāvaṇa boasts about Brahmā as pañcāṅga reader (and other cosmic beings in household roles). Not an almanac algorithm or birth placement.
+- **Ānanda Yātrā 2.4 / Pramāṇa 23.5–8:** [pañcāṅgapaṭṭaṃ vistārya](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.23), strength considered, Puṣya early watch. Yoga and lagna factors mentioned separately in the election praise, not formulas or exact graha coordinates.
+- **Ānanda Janma / Pramāṇa 63.71–72:** guru/śukra strength and pañcāṅga consulted for Kuśa and Lava initiation. Not a birth observation or positions.
+- Solar/Meru: Ānanda Sāra 1.10.1 / print 13.101 meruṃ pradakṣiṇaṃ kuryānnityameṣa divākaraḥ (Vindhya's optative narrative); neither names Mānasottara as the path nor supplies a full interval. Rājya 9.58–73 geometry remains conditional. Vālmīki Meru/sun similes and boon, Adhyātma 6.14.82 simile only in the narrow same-unit screen. Existing quantified native solar segment remains independent. No new metric plane or time bridge.
+
+### 45.3. Exact leave-one-field-out comparator test
+
+Use *only* the previous equal 27/12/30 sectors, 60 half-tithi cells (6°), conventional equal-sum yoga/karana sequence from §§31–44. No parameter fitting. For each half-tithi j=0..59, test the polygon (M,Δ) clipped by M in lunar sector and sign, Δ in half-tithi, and Aindra sum in [1000/3,1040/3) modulo 360. Positive area required; endpoints limiting only. Bava occurs at j=1,8,15,22,29,36,43,50. Fixed karaṇas j=0,57–59. Actual bright Daśamī j=18,19 has no joint solution.
+
+| Constraint test | Positive-area result |
+|---|---|
+| All of bright Daśamī, Puṣya, Karka, Aindra, Bava | 0 cells |
+| Leave out tithi alone; retain Puṣya, Karka, Aindra, Bava | j=36 only: Kṛṣṇa Caturthī first half |
+| Also leave out Puṣya; retain Karka, Aindra, Bava | j=36 and 43: Kṛṣṇa Caturthī first half / Kṛṣṇa Saptamī second half |
+| Keep bright Daśamī and Puṣya/Karka; allow yoga/karana names to vary | 6 positive-area cells: yoga 6,7,8; Taitila/Gara |
+
+j=36 limiting Moon 284/3–313/3 (94°40′–104°20′), elongation 216°–222°, solar sign-coordinate 707/3–736/3 (235°40′–245°20′). These are mathematical counterfactual bounds, **not actual sky positions or a proposed corrected Sanskrit reading**. Month, weekday and actual orbital feasibility not tested. If retaining bright Daśamī, conventional yoga indices 6/7/8 (Atigaṇḍa, Sukarmā, Dhṛti) and first/second-half Taitila/Gara are possible, so both named fields would need to differ under the comparator. This is model discrimination, not proof of any alternative rule, erroneous print or actual tithi.
+
+### 45.4. Consequence and blockers
+
+The printed reading survives and is not repaired by a coordinate-zero change. Neither the narrow lexical scan nor the royal report establishes native yoga/karana computational rules. One tithi label could mathematically rescue the restricted tuple, but the original printed bright Daśamī reads clearly; no textual substitution allowed. Independent Vālmīki CE/received, Adhyātma and Ānanda charts unchanged (50 records). No physical angular scale, solar period, celestial equator or obliquity derived. Next obtain independent printed/handwritten Rājya witnesses, especially 19.32–33, and independently attested source-local rules for the two limbs. P077–P083; Astronomical research → Native pañcāṅga inverse.

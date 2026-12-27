@@ -1284,5 +1284,119 @@
       "44"
     ],
     "formula": "p = ρu"
+  },
+  {
+    "id": "P077",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Royal pañcāṅga print confirmation",
+    "claim": "Printed pages 511–512 confirm the decisive fields bright Daśamī, Puṣya, Aindra, Bava, Moon Karka.",
+    "limit": "Printed witness, not original manuscript; minor glyphs blurred.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P078",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Five limbs as separate ritual factors",
+    "claim": "98.31 enumerates ritual effects, with daily hearing; 23.5 consultation and 23.8 election factors.",
+    "limit": "No computational definitions, no same-event transfer.",
+    "refs": [
+      "NP03",
+      "NP07",
+      "G41"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P079",
+    "category": "unresolved",
+    "topic": "Calendar",
+    "title": "Adhyātma Indrayoga",
+    "claim": "Kālanemi adopts Indrayoga in Śiva worship.",
+    "limit": "Not proved astronomical yoga, no tithi or angle.",
+    "refs": [
+      "NP04"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P080",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Leave-tithi-out inverse",
+    "claim": "Holding Puṣya, Karka, Aindra and Bava fixed yields one positive-area conventional half-tithi cell, dark Caturthī first half.",
+    "limit": "Diagnostic of comparator only; not a variant or emendation; month and weekday not tested.",
+    "refs": [
+      "NP01",
+      "NP02",
+      "G46"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": "j=36, Δ∈[216°,222°)"
+  },
+  {
+    "id": "P081",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "No-nakṣatra leave-tithi-out inverse",
+    "claim": "With Moon Karka only, Aindra+Bava permits dark Caturthī first half and dark Saptamī second half.",
+    "limit": "No evidence that either is the reported tithi.",
+    "refs": [
+      "NP02"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": "j=36 or 43"
+  },
+  {
+    "id": "P082",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Keep bright Daśamī",
+    "claim": "Six positive-area cells under prior equal-sector comparator; yoga indices 6–8, only Taitila/Gara.",
+    "limit": "Conventional named Aindra/Bava both incompatible with retained bright Daśamī and Puṣya.",
+    "refs": [
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": "j=18 or 19"
+  },
+  {
+    "id": "P083",
+    "category": "unresolved",
+    "topic": "Celestial frame",
+    "title": "Narrow solar-Meru and technical frame screen",
+    "claim": "22 solar-Meru co-occurrences, only Ānanda direct optative habitual Meru circuit; no numerical plane or full path relation.",
+    "limit": "39 indexed collections, lexical rules only; no claim complete semantic absence.",
+    "refs": [
+      "O26",
+      "NG52",
+      "RG03",
+      "NG28"
+    ],
+    "sections": [
+      "45"
+    ],
+    "formula": ""
   }
 ]
