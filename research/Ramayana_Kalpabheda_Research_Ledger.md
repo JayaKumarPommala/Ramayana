@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.39 • 26 December 2026  
+**Version:** 1.40 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3137,3 +3137,47 @@ Manohara 12.4–5 (print p.684, §20) has चैत्रे मासि सि
 ### 49.3 Consequence for traditional five and angular audit
 
 The proposed Sun/Mars/Jupiter/Venus/Saturn assignment is a conditional inference using the conventional seven-graha set, conventional exaltation table, a Moon in Karka, and Mercury solar proximity. It is not an enumerated statement in any of these birth verses. Neither svocca nor ucca alone gives numerical degrees; do not silently use current exaltations or infer that a Karka lagna is a co-located Jupiter/Moon point. The conventional chart's Sun Meṣa cannot simultaneously satisfy bright Navamī with Punarvasu Moon under the same equal-sector shared-zero comparator. Retain §44.3–5 limiting envelopes: received conditional Karka/Punarvasu Moon intersection [90,280/3), bright Sun (342,357 1/3), dark Sun (162,177 1/3); neither Meṣa. Adhyātma and Manohara 9 (prākpakṣa conditional bright) separately require relative diagnostic offset (8/3,58) degrees without adoption; no shared calibration, no physical obliquity or natal longitude solution. Five identities 0/5 authenticated individually, not zero exalted. No chart field promoted. Record apparatus facts BA01–BA03 and Patterns P103–P106. All 50 natal rows unchanged.
+
+## 50. Ucca, svocca, paramocca and orbital reference discrimination — v1.40
+
+**Scope:** Original Sanskrit mūla only, independent witnesses. No commentary, changed astronomical constants, ephemeris, natal field, birth year or fitted zero. Prior EX04–08 and EX18 are comparative frameworks, not imposed as the native Rāmāyaṇa system.
+
+### 50.1 Primary semantic distinctions
+
+| Source and locator | Sanskrit key | Discriminator |
+|---|---|---|
+| [Sārāvalī 3.35–36](https://indike.org/pramana/in.astro.hora.yavana.saravali.3.35) | svoccagṛhakathitabhāgā yathākrameṇaiva paramoccāḥ; svoccātsaptamarāśirnīcaḥ | Sign vs exact peak degree; opposite fall; [3.36](https://indike.org/pramana/in.astro.hora.yavana.saravali.3.36) gives 10,3,28,15,5,27,20. |
+| [Horāsāra 2.3–6](https://www.csu-lucknow.edu.in/e-books/horasar/p3.html) | अत्युच्चराशिभागाः सूर्यादीनां क्रमेण निर्दिष्टाः; उच्चं भागत्रितयं वृष इन्दोः | Peak degree and finer allocation within rāśi (Moon's first 3°, Mercury subdivision); not an apsis. |
+| [Bṛhajjātaka 1.13](https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501576.html) | दिवाकरादि तुङ्गाः; अस्तनीचाः | Tuṅga in zodiacal dignity context. |
+| [Sārāvalī 44.44.24 and 26](https://indike.org/pramana/in.astro.hora.yavana.saravali.44.44) | khyātaṃ nṛpatī ṣṭatamaṃ pañca (OCR irregular; retain reading without emendation); svoccaṃ yātāḥ sarve | Count-only horā doctrine; five vs all, no named five in the numerical clause; not proof of borrowing. |
+| [SS 2.1–5, 29](https://sa.wikisource.org/wiki/सूर्यसिद्धान्तः/अध्यायः_२) | śīghramandoccapātākhyā grahāṇāṃ gatihetavaḥ; svoccābhimukham; grahaṃ saṃśodhya mandoccāt | Motion reference: the SAME bare compound svocca is used in SS 2.3 and 2.5. Word alone is insufficient; manda/śīghra offsets used in 2.29. No equation to dignity or literal radial maximum established. |
+| [Āryabhaṭīya 4.3](https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya.4) | apamaṇḍalasya candras pātāt ... śīghra-uccena api budha-śukrau | Śīghrocca in latitude/motion context, not natal dignity. No imported rates. |
+| [Received BPHS 27.1–2](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-27/verse-2/) and [27.24–25](https://enjoylearningsanskrit.com/scriptures/parashara/chapter-27/verse-24/) | bhāgīkṛtya tribhirbhaktaṃ labdhamuccabalaṃ bhavet; madhyamasphuṭayogārdhahīnaṃ svasvacaloccakam | Even ONE horā treatise distinguishes uccabala (distance from fall, divided by 3) and motion-related caloccaka used for ceṣṭākendra/ceṣṭābala. Verse segmentation varies by edition. Neither is specified in birth passages. |
+
+BPHS comparison uccabala = shortest circular distance from paramanīca / 3 in traditional strength units, 0–60. Paramocca is maximum 60 but sign membership, a threshold of uccabala, and exact maximum are different predicates. No natal threshold specified. No modern orbital distance or speed imported. Root Sārāvalī count-only doctrine makes horā context stronger than an unmarked orbital-apex interpretation; not a demonstration of the ancient system, exact degree, or that the statement is merely figurative.
+
+### 50.2 Targeted source-local morphology screen
+
+All 63,704 indexed units, 39 collections, exact compound/stem regex shared in ucca_semantic_audit.py. Seven candidates: received 1.18.9, Adhyātma 1.3.14, Manohara 118.97 and 121.4 (four natal); CE R_5.007.021 atyuccaiḥ is architectural pillar height, Ānanda 11.81 uccair intensifier, 98.62 proccasthāne elevated seats for sages. No mandocca/śīghrocca/paramocca/uccabala compound in this narrow pass. This does not exhaust synonyms, orthographic variants or missing manuscript material. CE apparatus 506* already distinct (§49), not part of constituted corpus. Sāra no natal five. No new individual member. Scan context and all hits saved.
+
+### 50.3 New constant-free conditional upper-bound test
+
+Use prior diagnostic shared zero/equal sectors only; no physical stellar calibration imposed. Assume 7 classical grahas and the comparative dignity table (not Rāmāyaṇa-native), Moon on ascending ecliptic in Karka/Punarvasu as §44.5, and inferior-orbit geometry for Mercury/Venus: if the planet's Sun-centered radius is strictly smaller than Earth–Sun distance, its elongation as seen from Earth is strictly less than 90°. This is a geometric conditional, not imported modern greatest elongations or a proved ancient planetary ordering. It does not apply without the stated assumption.
+
+Enumerate possible 5-member subsets with sign intervals, eliminating only where entire closed intervals cannot satisfy the predicate (upper bound, not ephemeris or simultaneous dynamical proof). Sun, Moon sign requirement checked separately. Prior received bright Sun interval closure [342,1072/3], dark [162,532/3], Moon [90,280/3]. Results:
+
+| Comparator | Remaining possible dignity members (upper bound) | Max count | Five sets |
+|---|---|---:|---:|
+| Vālmīki received bright branch | Mars, Jupiter, Venus, Saturn | 4 | 0 |
+| Vālmīki received dark branch | Mars, Mercury, Jupiter, Saturn | 4 | 0 |
+| Meṣa Sun + conditional Karka Moon, no stellar-zero alignment asserted | Sun, Mars, Jupiter, Venus, Saturn | 5 | 1 |
+
+Why: received bright Sun is in Pisces, Moon in Cancer, Mercury exaltation Virgo is necessarily beyond 90° of Sun. Dark Sun Virgo, Moon Cancer, Venus exaltation Pisces beyond 90°. Thus even choosing a different set of five among seven cannot rescue either RECEIVED shared-grid branch under these additional assumptions; it is not only the traditional five that fails. Explicit Meṣa with conditional Karka Moon forces the traditional set under seven-inventory/inferior-orbit assumptions; it does NOT solve the original shared-zero Punarvasu problem (and the Adhyātma root does not explicitly place Moon in Karka). No transfer or adoption.
+
+### 50.4 Exact paramocca versus sign-level co-rising test
+
+Under the prior Sārāvalī/Horāsāra point comparator, Sun = 10° Meṣa = 10°, Jupiter = 5° Karka = 95°. If the Moon and Jupiter are additionally stipulated to have equal ecliptic longitude at rising, Moon = 95°, their Sun–Moon elongation is 85°, tithi index floor(85/12)+1=8, not Navamī in either pakṣa. The discrepancy is **independent of any common shift of coordinate zero**. It is NOT an assertion the verse says exact conjunction or exact paramocca. For bright Navamī and exact Sun 10°, Moon necessarily 106° ≤ M <118°, i.e. 16°–28° Karka; if Jupiter remains at 95°, Moon must be 11°–23° ahead (upper endpoint exclusive). Same-sign coexistence possible, exact equality impossible, no horizon co-rising inferred. If the Moon is Punarvasu on earlier stellar comparator [80,280/3), a relative diagnostic offset must be (38/3,38) degrees for this hypothetical exact-Sun case; not a new adopted constant or physical ayanāṃśa. No source calls the five paramocca.
+
+### 50.5 Chart consequences
+
+Vālmīki CE main none and apparatus 506* separate. Received sign/equality assumptions now have stronger conditional exclusion; no natal member assigned. Adhyātma explicit Meṣa, generic ucca; no lunar Karka or rising pair established. Ānanda Sāra no count; Manohara 9 own-ucca and Meṣa remain, provisional rising pair not upgraded; Manohara 12 procca does not specify point, sign or individual. All 50 natal rows unchanged. Four new patterns P107–110 and three source-local lexical records UC01–03; reproducible script and exact JSON. Next seek source-local named exaltation or ucca/nīca definition, independent specific rising geometry; no epoch fitting.

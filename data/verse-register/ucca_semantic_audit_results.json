@@ -1,0 +1,255 @@
+{
+  "units": 63704,
+  "hits": [
+    {
+      "collection": "ce-5",
+      "ref": "R_5.007.021",
+      "sanskrit": "samair ṛjubhir atyuccaiḥ samantāt suvibhūṣitaiḥ\nstambhaiḥ pakṣair ivātyuccair divaṃ saṃprasthitām iva",
+      "context": [
+        [
+          "R_5.007.020",
+          "muktābhiś ca pravālaiś ca rūpyacāmīkarair api\nvibhūṣitāṃ maṇistambhaiḥ subahustambhabhūṣitām"
+        ],
+        [
+          "R_5.007.021",
+          "samair ṛjubhir atyuccaiḥ samantāt suvibhūṣitaiḥ\nstambhaiḥ pakṣair ivātyuccair divaṃ saṃprasthitām iva"
+        ],
+        [
+          "R_5.007.022",
+          "mahatyā kuthayāstrīṇaṃ pṛthivīlakṣaṇāṅkayā\npṛthivīm iva vistīrṇāṃ sarāṣṭragṛhamālinīm"
+        ]
+      ],
+      "adjudication": "Architectural height: pillars, atyuccaiḥ, not planets"
+    },
+    {
+      "collection": "val_rec",
+      "ref": "1.18.9",
+      "sanskrit": "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह",
+      "context": [
+        [
+          "1.18.8",
+          "ततो यज्ञे समाप्ते तु ऋतूनां षट्समत्ययु:। ततश्च द्वादशे मासे चैत्रे नावमिके तिथौ"
+        ],
+        [
+          "1.18.9",
+          "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह"
+        ],
+        [
+          "1.18.10",
+          "प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम्। कौसल्याऽजनयद्रामं सर्वलक्षणसंयुतम्"
+        ]
+      ],
+      "adjudication": "Received natal five, svocca, no sign/point table"
+    },
+    {
+      "collection": "adh",
+      "ref": "1.3.14",
+      "sanskrit": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "context": [
+        [
+          "1.3.13",
+          "देवता इव रेजुस्ताः स्वभासा राजमन्दिरे दशमे मासि कौसल्या सुषुवे पुत्रमद्भुतम्"
+        ],
+        [
+          "1.3.14",
+          "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके"
+        ],
+        [
+          "1.3.15",
+          "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः"
+        ]
+      ],
+      "adjudication": "Adhyātma natal five, ucca, no individual membership"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.97",
+      "sanskrit": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "context": [
+        [
+          "118.96",
+          "prātastu vidhivatsnātvā vājapeyaphalaṃ labhet | caitre navamyāṃ prākpakṣe divā puṇye punarvasau"
+        ],
+        [
+          "118.97",
+          "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye"
+        ],
+        [
+          "118.98",
+          "āvirāsīnmahāviṣṇuḥ kausalyāyāṃ paraḥ pumān | tasmindine tu kartavyamupavāsavrataṃ naraiḥ"
+        ]
+      ],
+      "adjudication": "Manohara 9 natal five, svocca, uncertain rising compound"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "121.4",
+      "sanskrit": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "context": [
+        [
+          "121.3",
+          "ayodhyāpālakasyātha rājño daśarathasya hi | kausalyāyāstu bhāryāyā jaṭharānnirgato bahiḥ"
+        ],
+        [
+          "121.4",
+          "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake"
+        ],
+        [
+          "121.5",
+          "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale"
+        ]
+      ],
+      "adjudication": "Manohara 12 natal five, procca, no peak degree"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "11.81",
+      "sanskrit": "bhavitrī laṃkāyāṃ tridaśavadanaglāniracirātsa rāmo'pi sthātā na yudhi purato lakṣmaṇasakhaḥ tathā yāsyatyuccairvipadamanujenātra jaṭilo jayaḥ śrīrāme syānna mama bahutoṣo'tra tu bhavet",
+      "context": [
+        [
+          "11.80",
+          "śrutvā rakṣo'dhipaḥ kruddho jānakyāḥ paruṣākṣaram | vākyaṃ krodhasamāviṣṭaḥ punarvacanamabravīt"
+        ],
+        [
+          "11.81",
+          "bhavitrī laṃkāyāṃ tridaśavadanaglāniracirātsa rāmo'pi sthātā na yudhi purato lakṣmaṇasakhaḥ tathā yāsyatyuccairvipadamanujenātra jaṭilo jayaḥ śrīrāme syānna mama bahutoṣo'tra tu bhavet"
+        ],
+        [
+          "11.82",
+          "tadrāvaṇavacaḥ śrutvā jānakī prāha taṃ punaḥ | ṣaṣṭhākṣaraparāṇyetra caturṣu caraṇeṣvapi"
+        ]
+      ],
+      "adjudication": "Unrelated uccair intensifier, battle context"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "98.62",
+      "sanskrit": "pārśvayoste rāghavasya proccasthāne munīśvarāḥ | purato nanṛtuḥ sarvā vāraveśyāḥ sahasraśaḥ",
+      "context": [
+        [
+          "98.61",
+          "nairṛtyāṃ jāṃbavāṃścāpi daurāḥ sarve samantataḥ | rāghavāgre nṛpāḥ sarve sthitāḥ sambaddhapāṇayaḥ"
+        ],
+        [
+          "98.62",
+          "pārśvayoste rāghavasya proccasthāne munīśvarāḥ | purato nanṛtuḥ sarvā vāraveśyāḥ sahasraśaḥ"
+        ],
+        [
+          "98.63",
+          "tato vīrāstato dūtāḥ sabhāyāṃ saṃsthitāḥ kramāt | niṣedurmunayaḥ sarve rāmaputrau niṣedatuḥ"
+        ]
+      ],
+      "adjudication": "Elevated place for sages, not planetary exaltation"
+    }
+  ],
+  "points": {
+    "Sun": 10,
+    "Moon": 33,
+    "Mars": 298,
+    "Mercury": 165,
+    "Jupiter": 95,
+    "Venus": 357,
+    "Saturn": 200
+  },
+  "cases": [
+    {
+      "case": "Received bright shared grid",
+      "kind": "sign",
+      "solar": [
+        "342",
+        "1072/3"
+      ],
+      "moon": [
+        "90",
+        "280/3"
+      ],
+      "candidates": [
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "excluded": {
+        "Sun": "dignity outside allowed interval",
+        "Moon": "dignity outside allowed interval",
+        "Mercury": "minimum separation ≥ 90°; inferior-orbit hypothesis excludes"
+      },
+      "upper_bound": 4,
+      "five_sets": []
+    },
+    {
+      "case": "Received dark shared grid",
+      "kind": "sign",
+      "solar": [
+        "162",
+        "532/3"
+      ],
+      "moon": [
+        "90",
+        "280/3"
+      ],
+      "candidates": [
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Saturn"
+      ],
+      "excluded": {
+        "Sun": "dignity outside allowed interval",
+        "Moon": "dignity outside allowed interval",
+        "Venus": "minimum separation ≥ 90°; inferior-orbit hypothesis excludes"
+      },
+      "upper_bound": 4,
+      "five_sets": []
+    },
+    {
+      "case": "Explicit Meṣa Sun + conditional Karka Moon",
+      "kind": "sign",
+      "solar": [
+        "0",
+        "30"
+      ],
+      "moon": [
+        "90",
+        "120"
+      ],
+      "candidates": [
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "excluded": {
+        "Moon": "dignity outside allowed interval",
+        "Mercury": "minimum separation ≥ 90°; inferior-orbit hypothesis excludes"
+      },
+      "upper_bound": 5,
+      "five_sets": [
+        [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ]
+      ]
+    }
+  ],
+  "exact": {
+    "sun": 10,
+    "jupiter": 95,
+    "moon_if_equal": 95,
+    "elongation": 85,
+    "tithi": 8,
+    "bright_navami_moon": [
+      106,
+      118
+    ],
+    "moon_east_of_jupiter": [
+      11,
+      23
+    ]
+  },
+  "scope": "Independent diagnostic scenarios; no ephemeris, orbital parameter, physical zero, star calibration or natal field adopted."
+}

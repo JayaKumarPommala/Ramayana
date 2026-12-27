@@ -493,3 +493,16 @@ All 50 natal records unchanged. No physical constants, year, astronomical natal 
 | Ānanda Manohara 12 | प्रोच्चस्थे ग्रहपञ्चके; explicit midday, no named solar sign | None |
 
 All 50 natal rows unchanged. Do not add a CE apparatus-derived horoscope to the constituted chart. See §49.
+
+## v1.40 — Ucca semantic and conditional five-member bounds
+
+| Independent chart | New source/diagnostic result | Natal delta |
+|---|---|---|
+| Vālmīki CE | Atyuccaiḥ pillar height, not natal; 506* apparatus separate | None |
+| Vālmīki received | Both previous shared-zero branches max 4 under explicitly conditional seven-graha, inferior-orbit and Moon-on-ascending-ecliptic assumptions | None |
+| Adhyātma | Ucca not paramocca; solar Meṣa remains direct; no Moon Karka assignment | None |
+| Ānanda Sāra | No count in 2.4 | None |
+| Ānanda Manohara 9 | Svocca not paramocca; conditional exact Sun/Jupiter/ Moon equality fails Navamī | None |
+| Ānanda Manohara 12 | Procca not explicit numerical maximum | None |
+
+No adopted constants or year. All 50 birth rows unchanged. See §50.

@@ -1778,5 +1778,73 @@
       "49"
     ],
     "formula": ""
+  },
+  {
+    "id": "P107",
+    "category": "observed",
+    "topic": "Ucca semantics and conditional bounds",
+    "title": "Svocca is not unambiguously horoscopic",
+    "claim": "SS 2.3 uses svocca in motion; Sārāvalī distinguishes sign from paramocca.",
+    "limit": "Rāmāyaṇa natal context favors horā, no source-local table.",
+    "refs": [
+      "R03",
+      "D02",
+      "M01",
+      "M02"
+    ],
+    "sections": [
+      "50"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P108",
+    "category": "excluded",
+    "topic": "Ucca semantics and conditional bounds",
+    "title": "Received shared-grid branches fail all five subsets",
+    "claim": "With seven classical planets, conventional signs, conditional Moon and inferior-orbit geometry, both branches allow at most four.",
+    "limit": "No native equality or orbital ordering established.",
+    "refs": [
+      "R03",
+      "BA01"
+    ],
+    "sections": [
+      "50"
+    ],
+    "formula": "max count=4 in both branches"
+  },
+  {
+    "id": "P109",
+    "category": "conditional",
+    "topic": "Ucca semantics and conditional bounds",
+    "title": "Exact paramocca Moon-Jupiter equality fails Navamī",
+    "claim": "Sun 10°, Guru 95° and Moon=Guru yield elongation 85°, tithi 8.",
+    "limit": "Exact coincidence and comparative point table not asserted in source.",
+    "refs": [
+      "R03",
+      "M01",
+      "D02"
+    ],
+    "sections": [
+      "50"
+    ],
+    "formula": "(95−10) mod 360=85"
+  },
+  {
+    "id": "P110",
+    "category": "observed",
+    "topic": "Ucca semantics and conditional bounds",
+    "title": "Technical compound screen identifies ordinary altitude",
+    "claim": "CE pillar atyuccaiḥ; Ānanda sages at proccasthāna, intensifier uccair.",
+    "limit": "Narrow screen, no claim of exhaustive synonyms or manuscripts.",
+    "refs": [
+      "UC01",
+      "UC02",
+      "UC03"
+    ],
+    "sections": [
+      "50"
+    ],
+    "formula": ""
   }
 ]
