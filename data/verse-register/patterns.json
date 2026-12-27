@@ -1033,5 +1033,119 @@
       "42"
     ],
     "formula": ""
+  },
+  {
+    "id": "P062",
+    "category": "variants",
+    "topic": "Textual transmission",
+    "title": "Rājyakāṇḍa 9.67 recovered",
+    "claim": "Unnumbered verse between 66 and 68 appears in the printed edition; merged in OCR 86.68.",
+    "limit": "Compound spelling needs manuscript collation.",
+    "refs": [
+      "RG01",
+      "NG56"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P063",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Boundary mountain width",
+    "claim": "2,000-yojana generic breadth in verse 68; height context in 69.",
+    "limit": "Specific Mānasottara breadth not explicitly stated.",
+    "refs": [
+      "RG02",
+      "NG57"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P064",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Printed interval numeral",
+    "claim": "15,741,000 yojanas corroborated in printed 9.73.",
+    "limit": "Interval endpoints unspecified; print is not a manuscript.",
+    "refs": [
+      "RG03"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P065",
+    "category": "conditional",
+    "topic": "Geometry",
+    "title": "Nine endpoint models",
+    "claim": "Only basal edge to ring inner edge reproduces interval among nine specified choices.",
+    "limit": "Assumes concentric midline and generic 2,000 width; not uniqueness beyond family.",
+    "refs": [
+      "RG02",
+      "RG03",
+      "NG38",
+      "NG52"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": "15,750,000 − 8,000 − 1,000 = 15,741,000"
+  },
+  {
+    "id": "P066",
+    "category": "excluded",
+    "topic": "Celestial frame",
+    "title": "City-time inference rejected",
+    "claim": "Cardinal naming and city distinction do not explicitly specify solar event times.",
+    "limit": "No transfer from a parallel Purāṇa.",
+    "refs": [
+      "RG04",
+      "RG01"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P067",
+    "category": "conditional",
+    "topic": "Native metrology",
+    "title": "Quarter-arc native time",
+    "claim": "Under circular uniform solar-path hypothesis, one quarter arc takes approximately 5,617.629915 nimeṣas.",
+    "limit": "No actual solar quarter or full-day conversion authenticated.",
+    "refs": [
+      "RG03",
+      "QM22"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": "T/4 = πR/(2 × 4,404)"
+  },
+  {
+    "id": "P068",
+    "category": "unresolved",
+    "topic": "Native metrology",
+    "title": "Clock calibration",
+    "claim": "Nine indexed nimeṣa lexical hits; no ghaṭikā ratio identified.",
+    "limit": "Incomplete textual coverage; no native day/circuit identification.",
+    "refs": [
+      "QM22",
+      "NG51",
+      "RG04"
+    ],
+    "sections": [
+      "43"
+    ],
+    "formula": ""
   }
 ]

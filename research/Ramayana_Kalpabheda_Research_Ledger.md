@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.32 • 26 December 2026  
+**Version:** 1.33 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2796,3 +2796,55 @@ No numerical obliquity, equator, plane inclination, orbital distance or natal co
 Sources: local GRETIL CE, IITK received text, independent Adhyātma Sanskrit, SAT Ānanda and Pramāṇa Sanskrit OCR; inspect the full [Rājyakāṇḍa sarga 8](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.85) and [sarga 9](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.86). Alternate OCR source: SarvaKosh/BharatKosha, Śrīmad Ānanda Rāmāyaṇa Hindi edition, Rājyakāṇḍa pūrvārdha sarga 9 (printed p.435 onward); OCR not used to replace Sanskrit numerals. No commentaries or translation used as evidence.
 
 Artifacts: native_geometry.py, native_geometry_candidates.tsv.gz, native_geometry_reviewed.tsv, native_geometry_results.json. Astronomical research → Native geometry & periods. Patterns updated with the directly attested OCR geometry, conditional edges/circle/period, native hierarchy and explicit unresolved states.
+
+## 43. Ānanda Rājyakāṇḍa — five-clue print collation and inverse test (v1.33)
+
+**Scope:** Ānanda alone; no commentary, birth year, epoch, planetary constant, or imported native time conversion. Actual Sanskrit print scan inspected visually: [SarvaKosh scan 455, printed p.439](https://sarvakosh.com/api/scan/6a906dc575440fbf28c46648); [edition index](https://sarvakosh.com/hi/granth/ananda-ramayana-hindi?from=451). Compared with [Pramāṇa 86](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.86). The print and OCR may share the same edition; they are not two independent manuscript witnesses. [NGMCP A 357/5, NAK 4/995](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html) catalogues Rājyakāṇḍa material but the relevant handwritten folio was not accessible. Thus manuscript-level authentication remains open. Only the underlying Sanskrit, not the edition's commentary/translation, is used. No claims of autograph or complete recension collation.
+
+### 43.1 Verse 67 recovered; direct solar timing not recovered
+
+The print has a discrete unnumbered śloka after 66 and before 68. Pramāṇa 86.68 merges both ślokas. The first (ordinal 67) is normalized from OCR, retaining its uncertain compound:
+
+> bhinnāḥ puryas tv imā jñeyā merusthāmyaḥśubhāvahāḥ | yathā nṛpasya sthānāni hy anekāni tathā tv imāḥ ||
+
+The scanned compound appears to read मेरुस्थाभ्यः शुभावहाः; it is not silently substituted for OCR merusthāmyaḥśubhāvahāḥ. The verse distinguishes the cities from Meru's cities by analogy with a king's multiple residences. It contains no explicit solar timing. This supersedes §42's description of missing 86.67 as an OCR omission: it is a merged verse, not evidence of an absent verse in this print.
+
+Verse 68 independently begins:
+
+> sarve sīmāparvatāste vistīrṇāśca pṛthak smṛtāḥ | dvisahasrayojanaiśca proccatāṃ te vadāmyaham ||
+
+The 2,000-yojana breadth concerns boundary mountains generally; 69 gives 10,000 height in the OCR. The width clause does not explicitly name Mānasottara. Verse 63's exact reading is not fully legible enough to resolve OCR discrepancies; no new height assigned from it.
+
+### 43.2 Interval semantics and all nine endpoint alternatives
+
+The printed parenthetic digits at 73 corroborate 15,741,000. The OCR verbal number is saikacatvāriṃśatsahasrasaptalakṣottaraṃ sārddhakoṭi, with Meru–Mānasottara interval language (antarāle). The separate 15,750,000 at 71 describes land, not explicit orbital radius. The R = 15,750,000 centreline model is the radial sum in §42, not taken from 71. Let m be Meru endpoint (centre 0, base edge 8,000, summit edge 16,000), k be ring endpoint offset (inner −1,000, centre 0, outer +1,000), latter assuming the generic 2,000 breadth applies. Then g = R + k − m.
+
+| Meru endpoint | Ring inner | Ring centre | Ring outer |
+|---|---:|---:|---:|
+| Centre | 15,749,000 | 15,750,000 | 15,751,000 |
+| Base edge | **15,741,000** | 15,742,000 | 15,743,000 |
+| Summit edge | 15,733,000 | 15,734,000 | 15,735,000 |
+
+Only one exact match among these nine explicitly enumerated hypotheses. This strengthens the internal edge-gap consistency without proving the 2,000 width assignment or excluding other geometries. No actual solar path radius is established.
+
+### 43.3 Four cities and solar path
+
+9.64–66: Devadhānī east, Saṃyamanī south, Nimlocanī west, Vibhāvarī north; 67 distinguishes them from Meru cities. No assignment to sunrise/noon/sunset/midnight and no explicit solar orbit on Mānasottara in the reviewed 63–73. As an isolated comparative control, [Bhāgavata 5.20.30](https://vedabase.io/en/library/sb/5/20/30/) explicitly supplies solar chariot and four cities, and [5.21.7](https://vedabase.io/en/library/sb/5/21/7/) explicitly assigns local solar times and a circuit dimension. Those statements are absent in the Ānanda passage; not transferred, nor the Bhāgavata width or circuit. Four orthogonal named directions are not four measured solar longitudes, time quarters, or declinations.
+
+### 43.4 Native period and missing bridge
+
+At candidate R, diameter 31,500,000 yojanas; circumference 98,960,168.588; quarter arc 24,740,042.147. If and only if Sun actually moves uniformly on this candidate circle at Ānanda Sāra native rate (4,404 yojanas/nimeṣa; separate passage), T = 22,470.519661 nimeṣas, T/4 = 5,617.629915 nimeṣas. If instead the stated interval is a radius, T = 22,457.679364. Neither is a measured solar period. The 90° geometric arc does not imply a timed solar quarter without a motion model.
+
+Reproducible narrow lexical scan of all indexed Ānanda collections returns nine nimeṣa-containing units, including overlapping witnesses: Sāra 1.3.35@1:132 (unblinking gaze), 1.10.4@1:103 (solar rate); Janma 5.7.20@1:20 (unblinking), Vivāha 6.8.70@1:70 / print 74.70 (rapid action); Yāga 3.4.10@1:10 / print 33.10 (unblinking); print 3.135 and 13.104 (parallel gaze/rate). No numerical ghaṭikā–nimeṣa equivalence in those units. This is a lexical inventory, not proof of absence in missing manuscripts. Prior 30-ghaṭī night is future Kṛṣṇa context and cannot be doubled without an independently proved day/night equality. If N is nimeṣas per day and G ghaṭikās per day, conversion N/G remains unknown; neither is supplied by the ring model. No Siddhānta ladder or secular approximation applied.
+
+### 43.5 Five clue adjudication and frame consequence
+
+| Clue | Result | Grade |
+|---|---|---|
+| Missing 67 | Recovered; split OCR | Printed root text; manuscript pending |
+| 2,000 width | Generic wording confirmed | Specific application conditional |
+| 15,741,000 endpoints | Numeral corroborated; unique exact match within nine models | Conditional geometry |
+| Four city solar timing/ring route | Not explicit in 63–73 | Unsupported in this passage |
+| Native revolution/clock comparison | Quarter and circuit conditional; conversion unknown | Unresolved |
+
+Cosmographic directional pattern is strengthened, but there is no new celestial equator, solar declination, reference-frame transformation, obliquity, graha coordinate, or natal constraint. Independent charts remain unchanged. Next source target: handwritten Rājya folio at 9.63–73 and an actual Ānanda-only solar-route plus time-unit equation, if present. Artifacts: rajya_five_clues.py, rajya_five_clues_results.json, rajya_five_clues_reviewed.tsv; RG01–RG04 and P062–P068. Astronomical research → Rājya five-clue audit.

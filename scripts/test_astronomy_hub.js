@@ -42,3 +42,5 @@ call("astroVerses('R03')");assert.equal(elem('astroEvSearch').value,'R03');asser
 console.log('Patterns menu, classification, evidence links, work filter and source deep links passed.');
 
 call("research('native-geometry')");assert(content().includes('15,750,000')&&content().includes('22,470.519661'));elem('ngWitness').value='ADH';elem('ngWitness').onchange();assert(elem('ngRows').innerHTML.includes('प्रहरार्धेन')&&!elem('ngRows').innerHTML.includes('NG59'));console.log('Native geometry evidence and conditional circuit checks passed.');
+
+call("research('rajya-clues')");assert(content().includes('15,741,000')&&content().includes('0 — exact')&&content().includes('RG01')&&content().includes('5,617.629915'));assert.equal(JSON.parse(D.audits['rajya_five_clues_results.json']).hypotheses.filter(h=>h.residual===0).length,1);console.log('Rājya endpoint, scan and conditional time chart passed.');

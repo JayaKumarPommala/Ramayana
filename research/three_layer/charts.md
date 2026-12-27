@@ -414,3 +414,13 @@ No cross-work conversion, light speed identification, numerical obliquity, absol
 | Ānanda | Rājyakāṇḍa ring centreline candidate 15,750,000 yojanas; interval 15,741,000; 9,000 edge-gap identity conditional; circuit 22,470.519661 nimeṣas only if solar path and constant rate | None |
 
 No chart field is promoted. Geometry remains a cosmographic model, separate from physical celestial frame. See §42.
+
+## v1.33 — Rājya five-clue print collation
+
+| Independent chart | New information | Natal-coordinate delta |
+|---|---|---|
+| Vālmīki CE / received separately | Not investigated in this Ānanda-only run | None |
+| Adhyātma | Not investigated in this Ānanda-only run | None |
+| Ānanda, each passage retained | Rājya 9.67 recovered from merged OCR; interval 15,741,000 corroborated; one of nine endpoint models exact, solar identification and clock conversion still unknown | None |
+
+No change to all 50 birth records, stellar zero, celestial equator, solar plane, obliquity or graha positions. See §43 and the endpoint chart in the Astronomical research menu.

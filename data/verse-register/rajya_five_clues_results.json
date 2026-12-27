@@ -1,0 +1,147 @@
+{
+  "scan": "https://sarvakosh.com/api/scan/6a906dc575440fbf28c46648",
+  "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.86",
+  "R": 15750000,
+  "gap": 15741000,
+  "width_assumed": 2000,
+  "hypotheses": [
+    {
+      "meru": "Centre",
+      "ring": "Inner edge",
+      "prediction": 15749000,
+      "residual": 8000
+    },
+    {
+      "meru": "Centre",
+      "ring": "Centreline",
+      "prediction": 15750000,
+      "residual": 9000
+    },
+    {
+      "meru": "Centre",
+      "ring": "Outer edge",
+      "prediction": 15751000,
+      "residual": 10000
+    },
+    {
+      "meru": "Base edge",
+      "ring": "Inner edge",
+      "prediction": 15741000,
+      "residual": 0
+    },
+    {
+      "meru": "Base edge",
+      "ring": "Centreline",
+      "prediction": 15742000,
+      "residual": 1000
+    },
+    {
+      "meru": "Base edge",
+      "ring": "Outer edge",
+      "prediction": 15743000,
+      "residual": 2000
+    },
+    {
+      "meru": "Summit edge",
+      "ring": "Inner edge",
+      "prediction": 15733000,
+      "residual": -8000
+    },
+    {
+      "meru": "Summit edge",
+      "ring": "Centreline",
+      "prediction": 15734000,
+      "residual": -7000
+    },
+    {
+      "meru": "Summit edge",
+      "ring": "Outer edge",
+      "prediction": 15735000,
+      "residual": -6000
+    }
+  ],
+  "diameter": 31500000,
+  "circumference": 98960168.58807848,
+  "quarter_arc": 24740042.14701962,
+  "quarter_nimesa": 5617.629915308724,
+  "circuit_nimesa": 22470.519661234895,
+  "gap_radius_nimesa": 22457.679364285617,
+  "nimesa_hits": [
+    [
+      "an_sat",
+      "1.3",
+      "1.3.35@1:132",
+      "सीताऽपि मुदिता जाता हर्षरोमांचनिर्भरा । अनिमेषा कंजनेत्रा राममुत्कंठिता ह्यभूत्"
+    ],
+    [
+      "an_sat",
+      "1.10",
+      "1.10.4@1:103",
+      "योजनानां सहस्रे द्वे द्वे शते द्वे च योजने । यः स्वस्थश्च निमेषार्द्धात् याति नापि चिरं स्थितः"
+    ],
+    [
+      "an-janma",
+      "5.7",
+      "5.7.20@1:20",
+      "रामं तौ दारकौ दृष्ट्‍वा विस्मिता निर्निमेषकाः । अवोचन्सर्व एवैते परस्परमथानयोः"
+    ],
+    [
+      "an-vivaha",
+      "6.8",
+      "6.8.70@1:70",
+      "निमेषान्निजकन्याया वैरतो हरणं बलात् । महाक्रोधान्निर्ययौ स स्वसैन्येन परिवेष्टितः"
+    ],
+    [
+      "pr-vivaha",
+      "74",
+      "74.70",
+      "nimeṣānnijakanyāyā vairato haraṇaṃ balāt | mahākrodhānniryayau sa svasainyena pariveṣṭitaḥ"
+    ],
+    [
+      "an-3",
+      "3.4",
+      "3.4.10@1:10",
+      "अनिमेषाः कजनेत्रकटाक्षाः सन्निराक्ष्य हि । तयोश्चिनोपमा आसन् न विदुः के वयं त्विति"
+    ],
+    [
+      "pr-1-20",
+      "3",
+      "3.135",
+      "sītā'pi muditā jātā harṣaromāṃcanirmarā | animeṣā kaṃjanetrā rāmamutkaṃṭhitā hyabhūt"
+    ],
+    [
+      "pr-1-20",
+      "13",
+      "13.104",
+      "yojanānāṃ sahasre dve dve śate dve ca yojane | yaḥ svasthaśca nimeṣārddhāddhāti nāpi ciraṃ sthitaḥ"
+    ],
+    [
+      "pr-21-40",
+      "33",
+      "33.10",
+      "animeṣāḥ kaṃjanetrakaṭākṣāḥ sanniraikṣya hi | tayościtropamā āsanna viduḥ ke vayaṃ tviti"
+    ]
+  ],
+  "clues": [
+    [
+      "Missing 67",
+      "Recovered in print; OCR merged it with 68. Distinct cities, not a timing rule."
+    ],
+    [
+      "Boundary width",
+      "2,000 general boundary mountains; specific application to Mānasottara conditional."
+    ],
+    [
+      "Interval endpoints",
+      "15,741,000 corroborated in print; one exact match among nine specified models, not explicit endpoints."
+    ],
+    [
+      "Solar route and city timing",
+      "Cardinal cities only; no solar times or explicit ring orbit in 63–73."
+    ],
+    [
+      "Native clock",
+      "No authenticated ghaṭikā–nimeṣa conversion or full-day period. Conditional circuit only."
+    ]
+  ]
+}
