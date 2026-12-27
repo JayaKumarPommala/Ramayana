@@ -378,3 +378,16 @@ Two conditional Ānanda departure scenarios (SAT and print) reuse the existing s
 | Ānanda SAT / print | Focused SAT zero label hits (indexed scope); print preference, ritual condition, deity homonym and own natal Punarvasu | None |
 
 No new stellar azimuth, celestial angular separation, pole vector or obliquity value. Terrestrial ratio and conditional pair/pole geometry are not natal or astronomical measurements. See §38.
+
+## v1.29 — horizon and diurnal motion delta
+
+| Independent work/witness | Source-local progression | Natal delta |
+|---|---|---|
+| Vālmīki CE | Viśvāmitra midnight/twilight/rising Moon; Hanumān sunset awaited → pradoṣa → rising Moon → middle sky | None |
+| Vālmīki received | Same event-local sequences with explicit sunset; separate autumn twilight and sparse-star eastern dawn | None |
+| Adhyātma | Hanumān nocturnal search/entry only, 5.1.42/5.2.1 | None |
+| Ānanda SAT | Sāra 1.9.17 night entry | None |
+| Ānanda print/OCR | 11.17 night entry; no imported lunar geometry | None |
+| Ānanda Manohara alternatives | Prior natal evidence only | None |
+
+The simultaneous-horizon counterexamples and paired-star polar-axis family are synthetic geometric tests, not chart values. No measured meridian, horizon direction, or obliquity. See §39; 50 natal records remain intact.

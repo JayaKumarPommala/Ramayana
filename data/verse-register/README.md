@@ -71,3 +71,5 @@ v1.26: `obliquity_identifiability.py` reauthenticates existing SF adjudications 
 v1.27: `stellar_sequence.py` indexes 43 stellar lexical label families across all 39 source collections; compressed candidate rows are not confirmed observations. Reviewed TSV and results JSON preserve source-specific Sanskrit, partial temporal graphs, conditional departure phase bounds and six-stage reconstruction status. Twelve additional event rows; natal records unchanged.
 
 v1.28: `stellar_frame_context.py` classifies every hit in the five selected stellar label families (30) and contextualizes with 30 further Sanskrit passages. Twelve additional context records, all natal records unchanged; no metric celestial inputs. See §38 and Four-lead frame geometry.
+
+- v1.29 horizon_motion.py: 39 collections/63,704 display units, 323 narrow lexical candidates (not authenticated facts), 36 selected root/context adjudications, 18 additional contextual event records, 424 total; no numeric celestial input or natal modifications. Candidate gzip and reviewed TSV retain witness and source locator. Geometry examples are synthetic non-identifiability tests.

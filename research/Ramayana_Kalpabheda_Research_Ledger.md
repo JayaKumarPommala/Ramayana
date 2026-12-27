@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.28 • 26 December 2026  
+**Version:** 1.29 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2595,3 +2595,56 @@ CE 6.4.40 / received 6.4.46 introduce Lakṣmaṇa's **nimittāni divi bhūmau**
 Four contextual leads now have explicit evidence grades and missing metric conditions. Zero new metric celestial inputs. The terrestrial bridge dimensions are not new celestial measurements; prior 50 birth entries unchanged. The strongest new constraints are a confirmed southward search context and an independently stated elongated bridge/parting analogy, plus explicit distinction of dual stellar morphology vs similes. These do not solve celestial equator, solar plane, equinoctial zero or obliquity. Next search the remaining motion/time candidates for **actual** measured repeated directions, signed shadow ratios, or day/night durations paired with a seasonal anchor, rather than assigning a stellar identity or birth year.
 
 Artifacts: `stellar_frame_context.py`, `stellar_frame_context_reviewed.tsv`, `stellar_frame_context_results.json`; website Astronomical research → Four-lead frame geometry, original Sanskrit contexts and mathematical identifiability chart. All 39 collections preserved; focused five-label scan 30 matches and 30 added context rows, not a new full semantically adjudicated corpus.
+
+## 39. Horizon crossings, stellar visibility and diurnal sequence inverse audit (v1.29)
+
+### 39.1 Corpus scope and source discipline
+
+39 indexed Sanskrit collections, 63,704 display units scanned for five targeted lexical families (celestial rise/set, celestial clock, directional rise/set, shadow/duration/turning stems, visibility). 323 unique candidate units, including homonyms, similes and previously registered evidence. 36 selected source/context units manually adjudicated (not all 323). Candidate counts overlap across families. Source-local results: CE 144/18,761; received 73/23,359; Adhyātma 11/4,249; Ānanda SAT 20/5,948; Ānanda print/OCR 75/11,387. Counts are a lexical screen of the present snapshots, not a semantic absence result for all recensions. The selected register retains original Sanskrit, collection, native locator and SHA-256. 18 additional contextual event rows (424 total), zero new measured celestial directions or natal fields. Some context is a finer-grained re-audit of already established event clusters, not 18 new independent observations.
+
+### 39.2 Vālmīki: narrative clock of Rāma's journey with Viśvāmitra
+
+CE 1.33.14–17, received 1.34.14–17: **gato 'rdharātraḥ kākutstha** (midnight passed); **naiśena tamasā vyāptā diśaḥ** (directions covered by nocturnal darkness); **śanair viyujyate saṃdhyā ... nakṣatratārāgahanaṃ** (twilight gradually departs; sky dense with stars); **uttiṣṭhati ca śītāṃśuḥ śaśī** (Moon rises/is up). The explicit midnight-passed statement must not be silently changed to evening because of the twilight verse. No clock value, solar depression, lunar azimuth or measured horizon crossing is provided. If interpreted as actual moonrise later than midnight, phase reasoning would require local latitude, horizon and time interval, and the twilight wording itself remains a tension. The Sanskrit does not compel an exact tithi. Do not infer that every visible star physically rose in sequence. [Received root 1.34.16](https://path.vrindopnishad.in/grantha/valmiki-ramayana/bal-kand-sarga-34/shanairviyujyate-sandhya-nabho-shlok-16).
+
+### 39.3 Hanumān's sky in Laṅkā — separately retained event chains
+
+| Event step | CE | Received | Constraint |
+|---|---|---|---|
+| Solar setting | 5.2.46 | 5.2.49 | CE awaits setting; received explicitly says Sun set |
+| Entry | 5.2.47 | 5.2.50 | pradoṣakāle, evening/twilight |
+| Lunar arrival | 5.2.54–55 | 5.2.57–58 | uttiṣṭhate, udgacchamānam — rising among stellar groups, seen by Hanumān |
+| Later sky position | 5.4.1–2 | 5.5.1–2 | madhyaṃ gatam, athābhiyāntam — middle/approaching; meridian not explicitly named |
+| Lunar appearance | 5.4.5 | 5.5.5 | paripūrṇaśṛṅgaḥ — filled horns, not a numerical phase angle |
+
+Root [CE 5.4.1](https://indike.org/pramana/in.lit.ramayana.valmiki%2Acrit.5.4.1). Important lexical distinction: **tārāgaṇair madhyagataḥ** explicitly places the Moon amidst stars in the first sighting; later **madhyaṃ gatam** alone does not give a measured upper culmination, zenith, or meridian crossing. The narrative sequence is setting/entry/rising/later bright Moon; no measured time between the first two bodies, and no elapsed time from rising to middle. The descriptions do not establish exact opposition, lunar longitude, stellar identities or natal positions. Even if same-night, don't force all verses to be instantaneous or all imagery literal. 
+
+Adhyātma 5.1.42, 5.2.1 **रात्रौ सूक्ष्मतनुर्भूत्वा बभ्राम परितः पुरीम्**: intended night search then nocturnal entry; no corresponding explicit lunar position in those units. Ānanda SAT Sāra 1.9.17@1:17 **लंकां रात्रौ विवेश सः**; printed/OCR 11.17 **laṃkā rātrīṃ viveśa saḥ** retain night label only. Do not transfer Vālmīki's lunar progression to either other work. Preserve exact OCR spelling and provenance.
+
+### 39.4 Twilight visibility vs actual stellar motion
+
+Received 4.30.45 **चञ्चच्चन्द्रकरस्पर्शहर्षोन्मीलिततारका / अहो रागवती सन्ध्या जहाति स्वयमम्बरम्** describes stars appearing as ruddy twilight departs in the autumn setting. Received 7.59.23 **प्रविरलतरतारं व्योम जज्ञे तदानीम् / अरुणकिरणरक्ता दिग्बभौ चैव पूर्वा** describes fewer apparent stars and eastern red dawn light as Rāma narrates. Independently cross-checked from IITK's root [7.59.23](https://heritage.iitk.ac.in/VRAM/section/4069/read) and [received 4.30.45](https://bhav.vrindopnishad.in/grantha/valmiki-ramayana/kishkindha-kand-sarga-30/chanychachchandrakarasparshaharshonmilitatar-shlok-45); no matched CE parallel established in this pass. These are two different episodes; build a qualitative visibility class (evening more stars; dawn fewer), not a single measured night's track. CE 1.33.16 already supports evening visibility independently. No named star is given a sky position at two times; loss of visibility is not evidence of physical setting, and apparent eastern reddening is not exact solar rising azimuth. Thus no heliacal rising date, celestial equator or declination.
+
+### 39.5 Northern itinerary and the non-setting hypothesis
+
+CE 4.42.35–36,53,55 / received 4.43.37–38,55,57 independently report a sky without Sun, Moon and stellar groups, shine from self-radiant beings, the northern ocean and golden Somagiri; **sa tu deśo visūryo 'pi tasya bhāsā prakāśate**. The description supplies narrative cosmographic ordering, not a timed period of midnight Sun or polar night. Absence of Sun *and* Moon *and* stars is not an observation of a single non-setting star, and luminosity is attributed to non-solar sources. No latitude, season or duration can be inferred quantitatively. Earlier O15–O16 retained but read through this contextual limitation. Hanumān's 10×30 yojana water-shadow (§31) is a footprint with no vertical gnomon or orientation; cannot supply solar altitude. Hemanta longer nights (§34/36) is qualitative, with no day/night ratio. No new signed noon-shadow length or solstitial pair in these 36 selected rows.
+
+### 39.6 Constructive inverse tests — why rising/setting words alone cannot recover the pole
+
+Use local east-north-up Cartesian basis; an ideal horizon direction at clockwise-from-north azimuth A is u(A)=(sin A, cos A, 0). For one fixed star with paired rising/setting directions u_r,u_s, the diurnal pole obeys P·u_r=P·u_s. At the ideal horizon an east/west symmetric pair satisfies A_s=360°−A_r. Let P=(0,cos φ,sin φ) for unknown site latitude φ. Then P·u_r=P·u_s=cos φ cos A_r. Even an exactly measured paired azimuth would merely constrain sin δ=cos φ cos A_r; without known latitude or declination or a third elevation vector the pole altitude is unidentifiable. Synthetic example A_r=60°, A_s=300° yields the same paired directions for φ=0°,30°,60° and distinct implied declinations (30°, approximately 25.66°, 14.48°). These are deliberately arbitrary geometric counterexamples, not observed angles, not constants, not site assignments.
+
+At simultaneous geometric Sun setting and Moon rising, both unit directions would lie on the horizon, and their sky separation γ would satisfy cos γ=cos(A_sun−A_moon). Arbitrary example west/east pairs (270°,90°), (240°,100°), (300°,60°) yield γ=180°,140°,120° respectively; all satisfy the directional east/west signs in an ideal equatorial-observer illustration. Therefore even the *stronger hypothetical* exact simultaneity of one setting and another rising does not force γ=180°. The actual text gives only order, no exact simultaneity or bearings; elongation remains unmeasured. Sky separation is not necessarily longitude difference. No change to earlier calendar comparison grids or constants.
+
+A measured non-setting star would supply a conditional inequality |δ|>90°−|φ| for a same-hemisphere star above the ideal horizon throughout its diurnal cycle; sign and duration would be necessary. The cosmographic northern verses are not such a recorded stellar cycle.
+
+### 39.7 Six-stage result and next evidence gate
+
+1. Celestial equator: qualitative horizon orientation and candidate polar group, but no measured three-vector track or pole altitude.
+2. Solar path: qualitative daily/seasonal timing, no metric vector samples.
+3. Stellar–equinoctial relationship: no common reference measurement.
+4. Obliquity: no numerical value; no new calibrated inputs.
+5. Graha and Nakṣatra coordinates: existing text-local associations only; no new angular coordinates.
+6. Independent birth charts: all 50 existing entries preserved, exact delta zero for Vālmīki, Adhyātma, and Ānanda (including distinct Ānanda passages).
+
+Prioritize full semantic adjudication of remaining high-specificity motion candidates and actual numerical observational constraints: same-object repeated direction at measured elapsed time, meridian altitude, signed shadow pair, or explicit duration with known horizon. Do not treat a negative focused result as exhaustive absence.
+
+Artifacts: horizon_motion.py, horizon_motion_reviewed.tsv, horizon_motion_results.json and horizon_motion_candidates.tsv.gz. Website: Astronomical research → Horizon & diurnal motion. No birth-year search, modern stellar identification, commentaries or modified astronomical constants.

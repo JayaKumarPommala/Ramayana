@@ -1,0 +1,673 @@
+{
+  "version": "1.29",
+  "units": 63704,
+  "collections": 39,
+  "candidates": 323,
+  "coverage": {
+    "Vālmīki CE": {
+      "units": 18761,
+      "candidates": 144,
+      "families": {
+        "celestial_rise_set": 51,
+        "celestial_clock": 43,
+        "visibility": 11,
+        "shadow_duration_or_turning_stem": 40,
+        "directional_rise_set": 2
+      }
+    },
+    "Vālmīki received": {
+      "units": 23359,
+      "candidates": 73,
+      "families": {
+        "celestial_rise_set": 8,
+        "celestial_clock": 18,
+        "visibility": 6,
+        "shadow_duration_or_turning_stem": 43
+      }
+    },
+    "Adhyātma": {
+      "units": 4249,
+      "candidates": 11,
+      "families": {
+        "shadow_duration_or_turning_stem": 10,
+        "celestial_clock": 1
+      }
+    },
+    "Ānanda SAT": {
+      "units": 5948,
+      "candidates": 20,
+      "families": {
+        "shadow_duration_or_turning_stem": 18,
+        "celestial_clock": 2
+      }
+    },
+    "Ānanda print/OCR": {
+      "units": 11387,
+      "candidates": 75,
+      "families": {
+        "shadow_duration_or_turning_stem": 53,
+        "celestial_clock": 10,
+        "celestial_rise_set": 11,
+        "visibility": 2,
+        "directional_rise_set": 2
+      }
+    }
+  },
+  "reviewed": 36,
+  "rows": [
+    {
+      "id": "HM01",
+      "witness": "Vālmīki CE",
+      "collection": "ce-1",
+      "ref": "R_1.033.014",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "clock",
+      "grade": "direct wording",
+      "sanskrit": "gato 'rdharātraḥ kākutstha kathāḥ kathayato mama / nidrām abhyehi bhadraṃ te mā bhūd vighno 'dhvanīha naḥ",
+      "assessment": "Midnight has passed (gato ardhārātraḥ); no numerical clock.",
+      "sha256": "9c48d919000f2bd7c04fbc10b0b6c9dc36e124c064ad6fd1c0b5c86c0b97738d",
+      "register": false
+    },
+    {
+      "id": "HM02",
+      "witness": "Vālmīki CE",
+      "collection": "ce-1",
+      "ref": "R_1.033.015",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "darkness",
+      "grade": "direct wording",
+      "sanskrit": "niṣpandās taravaḥ sarve nilīnā mṛgapakṣiṇaḥ / naiśena tamasā vyāptā diśaś ca raghunandana",
+      "assessment": "Directions covered by nocturnal darkness, vegetation and animals quiet.",
+      "sha256": "bc257de37fe10d1c0fe68eb930fe89758908b80c198e97851c35bd7bfedcfd43",
+      "register": false
+    },
+    {
+      "id": "HM03",
+      "witness": "Vālmīki CE",
+      "collection": "ce-1",
+      "ref": "R_1.033.016",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "visibility",
+      "grade": "visibility description",
+      "sanskrit": "śanair viyujyate saṃdhyā nabho netrair ivāvṛtam / nakṣatratārāgahanaṃ jyotirbhir avabhāsate",
+      "assessment": "Twilight gradually separates; sky dense with stars. This is stellar visibility, not measured rise of each star.",
+      "sha256": "406f86857770f2164939d16436b5ed35690eed4d1559574e59d380f5523d955f",
+      "register": true
+    },
+    {
+      "id": "HM04",
+      "witness": "Vālmīki CE",
+      "collection": "ce-1",
+      "ref": "R_1.033.017",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "moonrise",
+      "grade": "rise wording",
+      "sanskrit": "uttiṣṭhati ca śītāṃśuḥ śaśī lokatamonudaḥ / hlādayan prāṇināṃ loke manāṃsi prabhayā vibho",
+      "assessment": "Moon rises/is up; no azimuth, phase or interval. Relation to midnight and twilight must remain conditional.",
+      "sha256": "15b46fc2a442e85bfbefab213f401c6dfa7d6a8cbd34da5ae03ea3c3e79ca28a",
+      "register": false
+    },
+    {
+      "id": "HM05",
+      "witness": "Vālmīki received",
+      "collection": "val_rec",
+      "ref": "1.34.14",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "clock",
+      "grade": "direct wording",
+      "sanskrit": "गतोऽर्धरात्र: काकुत्स्थ कथा: कथयतो मम। निद्रामभ्येहि भद्रं ते मा भूद्विघ्नोऽध्वनीह न:",
+      "assessment": "Midnight has passed (gato ardhārātraḥ); no numerical clock.",
+      "sha256": "abe9acd9eff92162f5b645146123afaf7b9c6aafda0c881497cbe833f65ed76c",
+      "register": false
+    },
+    {
+      "id": "HM06",
+      "witness": "Vālmīki received",
+      "collection": "val_rec",
+      "ref": "1.34.15",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "darkness",
+      "grade": "direct wording",
+      "sanskrit": "निष्पन्दास्तरवस्सर्वे निलीनमृगपक्षिण:। नैशेन तमसा व्याप्ता दिशश्च रघुनन्दन",
+      "assessment": "Directions covered by nocturnal darkness, vegetation and animals quiet.",
+      "sha256": "943b709e4d8554acdd4e857a1937f30caeca36729ef787828e3696a36dcc0be3",
+      "register": false
+    },
+    {
+      "id": "HM07",
+      "witness": "Vālmīki received",
+      "collection": "val_rec",
+      "ref": "1.34.16",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "visibility",
+      "grade": "visibility description",
+      "sanskrit": "शनैर्वियुज्यते सन्ध्या नभो नेत्रैरिवावृतम् । नक्षत्रतारागहनं ज्योतिर्भिरिव भासते",
+      "assessment": "Twilight gradually separates; sky dense with stars. This is stellar visibility, not measured rise of each star.",
+      "sha256": "ebd24db1e79efa170a420c249b264c59ac415b81cc0576f00705a532d27f24ad",
+      "register": true
+    },
+    {
+      "id": "HM08",
+      "witness": "Vālmīki received",
+      "collection": "val_rec",
+      "ref": "1.34.17",
+      "event": "visvamitra_night",
+      "characters": "visvamitra;rama_dasharathi;laksmana",
+      "kind": "moonrise",
+      "grade": "rise wording",
+      "sanskrit": "उत्तिष्ठति च शीतांशुश्शशी लोकतमोनुद:। ह्लादयन् प्राणिनां लोके मनांसि प्रभया विभो",
+      "assessment": "Moon rises/is up; no azimuth, phase or interval. Relation to midnight and twilight must remain conditional.",
+      "sha256": "1f28a2b8725475a1b8aa789c9d50ca91b8eda502f406cc0e30e56232ebb79e3f",
+      "register": false
+    },
+    {
+      "id": "HM09",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.002.046",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "sunset",
+      "grade": "narrative",
+      "sanskrit": "iti saṃcintya hanumān sūryasyāstamayaṃ kapiḥ / ācakāṅkṣe tadā vīrā vaidehyā darśanotsukaḥ / pṛṣadaṃśakamātraḥ san babhūvādbhutadarśanaḥ",
+      "assessment": "CE awaits sunset; received explicitly Sun set. Do not infer measured setting direction.",
+      "sha256": "e9cd17230ee5b49415305e7694648eac0d4409c97b7b1eb9eb3307a99da07f72",
+      "register": false
+    },
+    {
+      "id": "HM10",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.002.047",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "evening entry",
+      "grade": "narrative",
+      "sanskrit": "pradoṣakāle hanumāṃs tūrṇam utpatya vīryavān / praviveśa purīṃ ramyāṃ suvibhaktamahāpatham",
+      "assessment": "Entry at pradoṣa.",
+      "sha256": "38df4869505b41c43361399d02a8ea81b16c9c6e783c2b6e3d8bc981f277c096",
+      "register": false
+    },
+    {
+      "id": "HM11",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.002.054",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "moonrise",
+      "grade": "direct wording",
+      "sanskrit": "candro 'pi sācivyam ivāsya kurvaṃs tārāgaṇair madhyagato virājan / jyotsnāvitānena vitatya lokam uttiṣṭhate naikasahasraraśmiḥ",
+      "assessment": "Moon among stars rises/stands up.",
+      "sha256": "205f5c010ccee1f17bad92f638708bef84ba6f12b1e9113d79a016df8e338370",
+      "register": false
+    },
+    {
+      "id": "HM12",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.002.055",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "moonrise",
+      "grade": "direct wording",
+      "sanskrit": "śaṅkhaprabhaṃ kṣīramṛṇālavarṇam udgacchamānaṃ vyavabhāsamānam / dadarśa candraṃ sa kapipravīraḥ poplūyamānaṃ sarasīva haṃsaṃ",
+      "assessment": "Moon described rising, observed by Hanumān; no time difference relative to sunset.",
+      "sha256": "f63810b079aaa04b5ad8fb6fb12d601a2fe60d30a9779175366d0c137b668291",
+      "register": false
+    },
+    {
+      "id": "HM13",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.004.001",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "middle sky",
+      "grade": "ambiguous geometry",
+      "sanskrit": "tataḥ sa madhyaṃ gatam aṃśumantaṃ jyotsnāvitānaṃ mahad udvamantam / dadarśa dhīmān divi bhānumantaṃ goṣṭhe vṛṣaṃ mattam iva bhramantam",
+      "assessment": "Later madhyaṃ gatam; no explicitly named meridian, zenith or measured altitude.",
+      "sha256": "b1f768a7dd723f5c6ab3e6f4e80b4146f728cef7fe426c4b4e59dbb2435706d4",
+      "register": true
+    },
+    {
+      "id": "HM14",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.004.002",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "approach",
+      "grade": "qualitative motion",
+      "sanskrit": "lokasya pāpāni vināśayantaṃ mahodadhiṃ cāpi samedhayantam / bhūtāni sarvāṇi virājayantaṃ dadarśa śītāṃśum athābhiyāntam",
+      "assessment": "Moon approaches/moves; no angular rate or signed trajectory.",
+      "sha256": "5996aa5d08c832c7192b4b782bdc0e1703e34726931c42800761e7ae58e5f5ee",
+      "register": true
+    },
+    {
+      "id": "HM15",
+      "witness": "Vālmīki CE",
+      "collection": "ce-5",
+      "ref": "R_5.004.005",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "lunar shape",
+      "grade": "shape imagery",
+      "sanskrit": "sthitaḥ kakudmān iva tīkṣṇaśṛṅgo mahācalaḥ śveta ivoccaśṛṅgaḥ / hastīva jāmbūnadabaddhaśṛṅgo vibhāti candraḥ paripūrṇaśṛṅgaḥ",
+      "assessment": "paripūrṇaśṛṅgaḥ, full horns; no explicit tithi number or calibrated illuminated fraction.",
+      "sha256": "5ff77d2e4459419ec9038daeaf5c7fc3ff55081d69d23c6db2c127d2dcbeefa8",
+      "register": false
+    },
+    {
+      "id": "HM16",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.2.49",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "sunset",
+      "grade": "narrative",
+      "sanskrit": "सूर्ये चास्तं गते रात्रौ देहं सङ्क्षिप्य मारुतिः। पृषदंशकमात्रः सन् बभूवाद्भुतदर्शनः",
+      "assessment": "CE awaits sunset; received explicitly Sun set. Do not infer measured setting direction.",
+      "sha256": "634bacb149ed495136941d2f9949610cca7221de14a0f3e706f860022183d928",
+      "register": false
+    },
+    {
+      "id": "HM17",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.2.50",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "evening entry",
+      "grade": "narrative",
+      "sanskrit": "प्रदोषकाले हनुमांस्तूर्णमुत्प्लुत्य वीर्यवान्। प्रविवेश पुरीं रम्यां सुविभक्तमहापथाम्",
+      "assessment": "Entry at pradoṣa.",
+      "sha256": "0619e2ac34a23064406b91af82356c168b073bffb9c2097546eb51a1b7bcee27",
+      "register": false
+    },
+    {
+      "id": "HM18",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.2.57",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "moonrise",
+      "grade": "direct wording",
+      "sanskrit": "चन्द्रोऽपि साचिव्यमिवास्य कुर्वंस्तारागणैर्मध्यगतो विराजन्। ज्योत्स्नावितानेन वितत्य लोक मुत्तिष्ठते नैकसहस्ररश्मि:",
+      "assessment": "Moon among stars rises/stands up.",
+      "sha256": "ed4151c68d085a84f7308e3ba3c867858595141179e132ed4330b8732d3d8f26",
+      "register": false
+    },
+    {
+      "id": "HM19",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.2.58",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "moonrise",
+      "grade": "direct wording",
+      "sanskrit": "शङ्खप्रभं क्षीरमृणालवर्ण मुद्गच्छमानं व्यवभासमानम्। ददर्श चन्द्रं स हरिप्रवीरः पोप्लूयमानं सरसीव हंसम्",
+      "assessment": "Moon described rising, observed by Hanumān; no time difference relative to sunset.",
+      "sha256": "6f9dab2e7123d45bd98b4f74c99066a61b0373296aaa8a9c9fd3f5e54b9e8b1d",
+      "register": false
+    },
+    {
+      "id": "HM20",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.5.1",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "middle sky",
+      "grade": "ambiguous geometry",
+      "sanskrit": "ततः स मध्यंगतमंशुमन्तं ज्योत्स्नावितानं महदुद्वमन्तम्। ददर्श धीमान् दिवि भानुमन्तं गोष्ठे वृषं मत्तमिव भ्रमन्तम्",
+      "assessment": "Later madhyaṃ gatam; no explicitly named meridian, zenith or measured altitude.",
+      "sha256": "604da7d0fc1db8204567277ba956eceb7769f970bd6db387f6eb3eee47a3adab",
+      "register": true
+    },
+    {
+      "id": "HM21",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.5.2",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "approach",
+      "grade": "qualitative motion",
+      "sanskrit": "लोकस्य पापानि विनाशयन्तं महोदधिं चापि समेधयन्तम्। भूतानि सर्वाणि विराजयन्तं ददर्श शीतांशुमथाभियान्तम्",
+      "assessment": "Moon approaches/moves; no angular rate or signed trajectory.",
+      "sha256": "0476a9da21b394daab24748b60eb1b5d845cf98f02b49b985dbcc921d5add4da",
+      "register": true
+    },
+    {
+      "id": "HM22",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-5",
+      "ref": "5.5.5",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "lunar shape",
+      "grade": "shape imagery",
+      "sanskrit": "स्थितः ककुद्मानिव तीक्ष्णशृङ्गो महाचलः श्वेत इवोच्चशृङ्गः। हस्तीव जाम्बूनदबद्धशृङ्गो रराज चन्द्रः परिपूर्णशृङ्गः",
+      "assessment": "paripūrṇaśṛṅgaḥ, full horns; no explicit tithi number or calibrated illuminated fraction.",
+      "sha256": "7b3a73ba110e82fc6c7828b7190b82d31ca0aeefc19126c30b43eced399015c0",
+      "register": false
+    },
+    {
+      "id": "HM23",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-4",
+      "ref": "4.30.45",
+      "event": "autumn_evening",
+      "characters": "rama_dasharathi;laksmana",
+      "kind": "visibility",
+      "grade": "poetic observation",
+      "sanskrit": "चञ्चच्चन्द्रकरस्पर्शहर्षोन्मीलिततारका। अहो रागवती सन्ध्या जहाति स्वयमम्बरम्",
+      "assessment": "Red twilight departs and stars become visible with lunar radiance. Not observed stellar horizon crossings.",
+      "sha256": "36b9f879b3ed68e0f26f713c27881aa98836684fd0fe0dd317fdd6ac3739c20e",
+      "register": true
+    },
+    {
+      "id": "HM24",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-7",
+      "ref": "7.59.23",
+      "event": "rama_narration_dawn",
+      "characters": "rama_dasharathi",
+      "kind": "visibility",
+      "grade": "poetic observation",
+      "sanskrit": "इति कथयति रामे चन्द्रतुल्यानने च प्रविरलतरतारं व्योम जज्ञे तदानीम् । अरुणकिरणरक्ता दिग्बभौ चैव पूर्वा कुसुमरसविमुक्तं वस्त्रमाकुण्ठितेव",
+      "assessment": "Stars sparser; eastern quarter red with aruṇa rays. No individual star setting or measured solar azimuth. No CE match established.",
+      "sha256": "6af30b36ff17937df438a85fdda9b2a0222b68dc4257ad5c4dd83e900919e3ba",
+      "register": true
+    },
+    {
+      "id": "HM25",
+      "witness": "Vālmīki CE",
+      "collection": "ce-4",
+      "ref": "R_4.042.035",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "tat sāraḥ samatikramya naṣṭacandradivākaram / anakṣatragaṇaṃ vyoma niṣpayodam anādimat",
+      "assessment": "Sky without Sun, Moon or stellar groups in northern itinerary. No duration.",
+      "sha256": "32eff761dec4ffacb7fffb6188a4139de395eb20c9352a484f56c6708d3215e3",
+      "register": false
+    },
+    {
+      "id": "HM26",
+      "witness": "Vālmīki CE",
+      "collection": "ce-4",
+      "ref": "R_4.042.036",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "gabhastibhir ivārkasya sa tu deśaḥ prakāśate / viśrāmyadbhis tapaḥ siddhair devakalpaiḥ svayamprabhaiḥ",
+      "assessment": "Region lit by self-radiant ascetic beings; cosmographic context.",
+      "sha256": "b24f8b83a37989aa53fe99fa3e76a5df5cc7af4a1e9b8e4245d8ecc5cf62e0e9",
+      "register": true
+    },
+    {
+      "id": "HM27",
+      "witness": "Vālmīki CE",
+      "collection": "ce-4",
+      "ref": "R_4.042.053",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "samatikramya taṃ deśam uttaras toyasāṃ nidhiḥ / tatra somagirir nāma madhye hemamayo mahān",
+      "assessment": "Beyond this region lies northern ocean with golden Somagiri.",
+      "sha256": "38f122c8f0b2a64e0966bc14166646076573950e937f2c1513f2889944c63286",
+      "register": true
+    },
+    {
+      "id": "HM28",
+      "witness": "Vālmīki CE",
+      "collection": "ce-4",
+      "ref": "R_4.042.055",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "sa tu deśo visūryo 'pi tasya bhāsā prakāśate / sūryalakṣmyābhivijñeyas tapaseva vivasvatā",
+      "assessment": "Sunless land illuminated by mountain radiance; not a solar altitude or duration.",
+      "sha256": "0eaf927bf6a5974660b92f5b5ab6d0e0a79089042d15b4e5295402d6c4771022",
+      "register": false
+    },
+    {
+      "id": "HM29",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-4",
+      "ref": "4.43.37",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "तत्सरस्समतिक्रम्य नष्टचन्द्रदिवाकरम्। अनक्षत्रगणं व्योम निष्पयोदमनादितम्",
+      "assessment": "Sky without Sun, Moon or stellar groups in northern itinerary. No duration.",
+      "sha256": "efba19baf428ca3639e1e0569de32a55ebd541b7d996565747a566b2b00fed06",
+      "register": true
+    },
+    {
+      "id": "HM30",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-4",
+      "ref": "4.43.38",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "गभस्तिभिरिवार्कस्य स तु देशः प्रकाशते। विश्राम्यद्भिस्तपस्सिद्धैर्देवकल्पैः स्वयंप्रभैः",
+      "assessment": "Region lit by self-radiant ascetic beings; cosmographic context.",
+      "sha256": "aa5418251340b12a05622844a238ede5f01c29e3d6f7dd0a4d1e04c670af7c0d",
+      "register": true
+    },
+    {
+      "id": "HM31",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-4",
+      "ref": "4.43.55",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "समतिक्रम्य तं देशमुत्तरः पयसां निधिः। तत्र सोमगिरिर्नाम मध्ये हेममयो महान्",
+      "assessment": "Beyond this region lies northern ocean with golden Somagiri.",
+      "sha256": "58661c37c773797674befed6b4a4a5504675e1b353baa8ae728a419139908dc5",
+      "register": true
+    },
+    {
+      "id": "HM32",
+      "witness": "Vālmīki received",
+      "collection": "val-rec-4",
+      "ref": "4.43.57",
+      "event": "north_search_cosmography",
+      "characters": "sugriva",
+      "kind": "northern cosmography",
+      "grade": "not a polar observation",
+      "sanskrit": "स तु देशो विसूर्योऽपि तस्य भासा प्रकाशते। सूर्यलक्ष्म्याऽभिविज्ञेयस्तपतेव विवस्वता",
+      "assessment": "Sunless land illuminated by mountain radiance; not a solar altitude or duration.",
+      "sha256": "f89b8b4cf5fc23d8ba00c9df4a0b8d79fceaa2d411616474493a562a0ada7ec6",
+      "register": true
+    },
+    {
+      "id": "HM33",
+      "witness": "Adhyātma",
+      "collection": "adh-5",
+      "ref": "5.1.42",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "night entry",
+      "grade": "direct night label",
+      "sanskrit": "रात्रौ वेक्ष्यामि सूक्ष्मोऽहं लङ्कां रावणपालिताम् एवं विचिन्त्य तत्रैव स्थित्वा लङ्कां जगाम सः",
+      "assessment": "Night entry or intended search. No lunar rising, phase, azimuth or meridian in this root unit.",
+      "sha256": "486076a27d3caaff622fce35f24fb2c0525e74c378749e96cfd09b6504f96009",
+      "register": true
+    },
+    {
+      "id": "HM34",
+      "witness": "Adhyātma",
+      "collection": "adh-5",
+      "ref": "5.2.1",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "night entry",
+      "grade": "direct night label",
+      "sanskrit": "ततो जगाम हनुमान् लङ्कां परमशोभनाम् रात्रौ सूक्ष्मतनुर्भूत्वा बभ्राम परितः पुरीम्",
+      "assessment": "Night entry or intended search. No lunar rising, phase, azimuth or meridian in this root unit.",
+      "sha256": "c236a2713e769451d78ca356d52cbbdc6fa5d339b34a3313b76da173fecb2143",
+      "register": true
+    },
+    {
+      "id": "HM35",
+      "witness": "Ānanda SAT",
+      "collection": "an_sat",
+      "ref": "1.9.17@1:17",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "night entry",
+      "grade": "direct night label",
+      "sanskrit": "पपात परलंकायां तत्र तां रावणस्वसाम् । क्रौंचां हत्वा सिंहिकावत् लंकां रात्रौ विवेश सः",
+      "assessment": "Night entry or intended search. No lunar rising, phase, azimuth or meridian in this root unit.",
+      "sha256": "a3fbc029674b4bc1fcb3a0211e311a1b27206c7c36659312bdaafc2a86cfb157",
+      "register": true
+    },
+    {
+      "id": "HM36",
+      "witness": "Ānanda print/OCR",
+      "collection": "pr-1-20",
+      "ref": "11.17",
+      "event": "hanuman_lanka_entry",
+      "characters": "hanuman",
+      "kind": "night entry",
+      "grade": "direct night label",
+      "sanskrit": "papāta paralaṃkāyāṃ tatra tāṃ rāvaṇasvasām | krauṃcāṃ hatvā siṃhikāvallaṃkā rātrīṃ viveśa saḥ",
+      "assessment": "Night entry or intended search. No lunar rising, phase, azimuth or meridian in this root unit.",
+      "sha256": "2bfb26e2c9a6f3a318ef30f6847aa1e67fb3dc1883b44d7e6f703ede259b6347",
+      "register": true
+    }
+  ],
+  "cases": [
+    {
+      "witness": "Vālmīki CE",
+      "event": "Viśvāmitra night",
+      "sequence": "Midnight passed → darkness → twilight fading / stars visible → Moon rises",
+      "limit": "Narrative ordering; midnight and twilight tension; not exact elapsed time or a tithi."
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Viśvāmitra night",
+      "sequence": "Midnight passed → darkness → twilight fading / stars visible → Moon rises",
+      "limit": "Same tension independently; no imposed local clock."
+    },
+    {
+      "witness": "Vālmīki CE",
+      "event": "Hanumān entry",
+      "sequence": "Sunset awaited → pradoṣa → Moon rising among stars → middle sky / filled horns",
+      "limit": "No measured intervals, horizon bearings, or meridian transit."
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Hanumān entry",
+      "sequence": "Sun set → pradoṣa → Moon rising among stars → middle sky / filled horns",
+      "limit": "No measured intervals, horizon bearings, or meridian transit."
+    },
+    {
+      "witness": "Vālmīki received",
+      "event": "Autumn evening / separate dawn",
+      "sequence": "Twilight fades with stars appearing; separate dawn eastern red and stars sparse",
+      "limit": "Visibility vs physical horizon crossing; never align dates."
+    },
+    {
+      "witness": "Adhyātma",
+      "event": "Hanumān entry",
+      "sequence": "Night intended → night entry",
+      "limit": "No inherited lunar sequence."
+    },
+    {
+      "witness": "Ānanda SAT",
+      "event": "Hanumān entry",
+      "sequence": "Night entry only",
+      "limit": "No inherited lunar sequence."
+    },
+    {
+      "witness": "Ānanda print/OCR",
+      "event": "Hanumān entry",
+      "sequence": "Night entry only",
+      "limit": "No inherited lunar sequence."
+    }
+  ],
+  "new_event_records": 18,
+  "total_event_records": 424,
+  "metric_inputs": 0,
+  "birth_delta": "No change; 50 source-local birth records retain all unknowns.",
+  "geometry": {
+    "horizon_pair_azimuths": [
+      60,
+      300
+    ],
+    "pole_family_examples": [
+      {
+        "phi": 0,
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "declination": 30.00000000000001,
+        "equal_declination": true
+      },
+      {
+        "phi": 30,
+        "axis": [
+          0.0,
+          0.8660254037844387,
+          0.49999999999999994
+        ],
+        "declination": 25.658906273255287,
+        "equal_declination": true
+      },
+      {
+        "phi": 60,
+        "axis": [
+          0.0,
+          0.5000000000000001,
+          0.8660254037844386
+        ],
+        "declination": 14.47751218592993,
+        "equal_declination": true
+      }
+    ],
+    "simultaneous_horizon_examples": [
+      {
+        "sun_azimuth": 270,
+        "moon_azimuth": 90,
+        "elongation": 180.0
+      },
+      {
+        "sun_azimuth": 240,
+        "moon_azimuth": 100,
+        "elongation": 140.0
+      },
+      {
+        "sun_azimuth": 300,
+        "moon_azimuth": 60,
+        "elongation": 120.0
+      }
+    ],
+    "note": "Synthetic geometric counterexamples only. No epoch, site or star coordinates adopted."
+  }
+}
