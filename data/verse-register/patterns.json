@@ -1494,5 +1494,119 @@
       "46"
     ],
     "formula": ""
+  },
+  {
+    "id": "P090",
+    "category": "variants",
+    "topic": "Calendar",
+    "title": "Second printed Sanskrit edition: Indrayoga",
+    "claim": "1949 p205 reads Indrayoga rather than Aindrayoga; decisive other fields unchanged.",
+    "limit": "No manuscript ancestry established.",
+    "refs": [
+      "AY01",
+      "NP01",
+      "NP02"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P091",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Coronation Aindra rule",
+    "claim": "Vidyāmādhavīya mūla 12 requires Kaulava and Indra-star; Sunday alone agrees with royal report.",
+    "limit": "External source, no rule adoption.",
+    "refs": [
+      "AY01",
+      "NP02"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P092",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Moon–Sun yoga family",
+    "claim": "Śivadharmaśāstra 6.137–139 names Māhendra 26th and explicitly says Moon and Sun origin.",
+    "limit": "External root text gives no numerical sum rule.",
+    "refs": [
+      "AY01",
+      "NP02"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P093",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Internal Caitra–Citrā link",
+    "claim": "Pramāṇa 118.137–138 conditionally praises Caitra full moon joined to Citrā.",
+    "limit": "Not every Caitra full moon required to occupy Citrā.",
+    "refs": [
+      "AY02",
+      "G46"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P094",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Two same-tithi monthly patterns",
+    "claim": "Śravaṇa Daśamī departure and Puṣya Daśamī royal event each compatible with month under frozen comparison.",
+    "limit": "No shared year, precise instant or native system inferred.",
+    "refs": [
+      "ST30",
+      "ST31",
+      "AY04",
+      "NP01"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P095",
+    "category": "unresolved",
+    "topic": "Calendar",
+    "title": "Personal second-sign reference",
+    "claim": "If dvitīyaste means 2nd from natal lunar sign, Mithuna follows conditionally; if from natal Karka lagna, fails.",
+    "limit": "No explicit origin; no natal field assigned.",
+    "refs": [
+      "AY01",
+      "NP02"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P096",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Calendar categories distinct",
+    "claim": "Yāga Pramāṇa 33.24 lists stars, tithis, yogas, karaṇas and rāśis.",
+    "limit": "Personification, no algorithm or simultaneous positions.",
+    "refs": [
+      "AY03"
+    ],
+    "sections": [
+      "47"
+    ],
+    "formula": ""
   }
 ]

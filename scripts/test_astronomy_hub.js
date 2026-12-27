@@ -50,3 +50,5 @@ call("research('reverse-engineering')");assert(content().includes('18,000')&&con
 call("research('native-panchanga')");assert(content().includes('Kṛṣṇa Caturthī')&&content().includes('NP02')&&content().includes('63,704')===false);const np=JSON.parse(D.audits['native_panchanga_results.json']);assert.equal(np.actual.length,0);assert.equal(np.leave_tithi_out_pushya[0].half_index,36);assert.equal(np.keep_dasami.length,6);console.log('Native pañcāṅga print and exact cell audit passed.');
 
 call("research('panchanga-models')");assert(content().includes('Śrīvatsa')&&content().includes('67/62')&&content().includes('63,704')&&content().includes('Āśvina Sunday'));console.log('Alternative rule discrimination and weekday context passed.');
+
+call("research('aindra-witnesses')");assert(content().includes('ಇಂದ್ರಯೋಗೋ')&&content().includes('17,335')&&content().includes('10690/31')&&content().includes('620 fragment headings'));console.log('Indrayoga print witness, independent calendar and exact relative constraints passed.');

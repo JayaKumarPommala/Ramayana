@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.36 • 26 December 2026  
+**Version:** 1.37 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2976,3 +2976,67 @@ Targeted same-chapter ±1 unit screen over all 63,704 indexed units, 39 collecti
 [NGMCP A 357/5](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html) is a catalogue lead for Rājya/Manohara; not a verified 19.32–33 folio reading. British Library EAP729/1/2/137 and /138 catalogue leads, [1947 Cīladakere Sūryanārāyaṇaśāstrī Pramāṇa alternate fragmented transcription](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda%2Asuryanarayanasastri1947) and 2006 Nagar vol. 2 are not an independent authenticated target passage. No manuscript variant asserted. Previous print confirmation stands.
 
 All 50 natal records unchanged. Vālmīki CE/received, Adhyātma, and Ānanda Sāra/Manohara 9/12 remain independent. No new equatorial or solar plane normal, tilt, or graha longitude. New Patterns P084–P089 and CD01 source-local non-natal event; script panchanga_model_discrimination.py, exact JSON, website Astronomical research → Calendar rule discrimination. Next required evidence: second independent Ānanda yoga/karana observation with known tithi and nakṣatra, or a native rule and independently collated Rājya text; no fitting.
+
+## 47. Indrayoga variant, independent Ānanda calendar observations and Sanskrit rule alternatives — v1.37
+
+**Scope:** Only root Sanskrit evidence; preserved independent works and passage witnesses. No birth-year search, imported ephemeris, changed constants, ayanāṃśa or obliquity. Previous §46 Lagadha mean clock used only as frozen diagnostic comparator. Actual breakthrough is collating a distinct printed Sanskrit edition, not obtaining a handwritten folio.
+
+### 47.1 Rājyakāṇḍa 19.32–34: second printed edition located and visually verified
+
+Archive item [Sri Anandaramayanam: Idaneya Bhaga (Beladakere Sūryanārāyaṇaśāstrī, 1949)](https://archive.org/details/ksu.3992.srianandaramayan0000bela), [actual scanned printed p.205, n218 JPEG](https://archive.org/download/ksu.3992.srianandaramayan0000bela/page/n218.jpg). Root Sanskrit is printed in Kannada script above the horizontal line; only those Sanskrit lines used (not the Kannada prose below). The actual page visibly shows 32–36; compared to previous SarvaKosh 511–512 and Pramāṇa 98.32–34. Actual image inspected; defective OCR not used as authority. Sanskrit transliteration of diagnostic clauses:
+
+| Field | 1949 Kannada-script Sanskrit, p.205 | Pramāṇa / earlier print |
+|---|---|---|
+| 32 | svasti śrī rāghavendrāsti tithiśca daśamī sitā | svasti śrīrāghavādyāsti tithiśca daśamī sitā |
+| 32 | bhānuvāraṃ sunakṣatraṃ puṣyākhyaṃ tvadya vartate | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate |
+| 33 | **indrayogo** mahānadya bavākhyaṃ karaṇaṃ śubham | **aindrayogo** mahānadya bavākhyaṃ karaṇaṃ śubham |
+| 33 | karkasthito’dya candro’sti dvitīyaste raghūttama | same |
+| 34 | māso’yaṃ caitramāso’sti vasantākhya ṛtustvayam | same in decisive labels |
+
+Indrayoga is visibly **ಇಂದ್ರಯೋಗೋ**, not ಐಂದ್ರಯೋಗೋ. Minor sandhi and orthographical segmentation provisional; the decisive words clear. This is a genuine printed variant in the yoga-name morphology, not a changed tithi, karaṇa, star or month. No proof of independent manuscript ancestry; two witnesses to the same event, not two observations. Neither can be silently replaced. The Bava–Daśamī contradiction remains in both. Source scan numbering discrepancy: archive scandata leafNum 219 says p205, but direct download n218.jpg visibly bears printed 205; cite actual visually verified image.
+
+### 47.2 Aindra / Indra / Māhendra: distinguish two explicitly attested families
+
+- [Śivadharmaśāstra 6.137–139](https://indike.org/pramana/in.sampradaya.saiva.sivadharma.sivadharmasastra.6), mūla: siddhaḥ sādhyaḥ śubho śubhro brāhmo māhendravaidhṛtī / candrasya bhānorutpannā hyete yogā mahābalāḥ. Enumerated 26th **Māhendra**, followed by Vaidhṛti, explicitly arises from Moon and Sun; does not prescribe the numerical sum or zero. [Lakṣmīnārāyaṇa Saṃhitā 2.175.20–23](https://vishvasa.github.io/AgamaH_vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/laxmI-nArAyaNa-saMhitA/2_tretA-yuga-santAnaH/175/) gives brahmā aindraśca vaidhṛtiḥ (26th Aindra); separate primary lexical witness, not antiquity proof. No date inference.
+- [Vidyāmādhavīya vol.3, Nṛpābhiṣeka mūla 12](https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/vidyAmAdhavaH/vidyAmAdhavIyam_tRtIyasampuTam/): रवेःदिवसोसकौलवसुरेन्द्रतारके । कलयन्ति योगवरमैन्द्रसंज्ञितं स महीपतेरभिमतोऽभिषेचने । OCR imperfect, decisive Kaulava, Surendra-star, Ravi day, Guru/navāṃśa terms and coronation use clear. Jyeṣṭhā–Indra association independently attested in [Taittirīya Brāhmaṇa 3.1.2](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/2_yamanaxatrANAM_yAjyAnuvAkyAH/), इन्द्राय ज्येष्ठा मधुमद् दुहाना (mūla only). This Aindra is a royal election with Kaulava and Indra-star Jyeṣṭhā, not Puṣya and Bava. Hence it cannot match the printed royal tuple even though Sunday agrees. No commentary is used and no exact lagna degree is inferred.
+- Bṛhatsaṃhitā 99.1 independently assigns Indra to Bava karaṇa (patayaḥ syur indra...). This is a deity association, **not** a textual equation that Indrayoga means Bava or a specific different yoga. Whether Indra is a deity-based alternative name for one of the conventional yoga indices 6–8 remains a hypothesis; no original Sanskrit rule establishing that identity has been authenticated. The previous Ānandādi Sunday–Puṣya Śrīvatsa result stands.
+
+### 47.3 Complete narrow context screen of existing Ānanda corpus, not full manuscript collation
+
+All 15 Ānanda collections (17,335 indexed units) screened: tithi names and nakṣatra terms in same or adjacent unit, with compounds included. 59 reviewed hit rows (duplicates and false positives retained). 1947 alternate e-text separately retrieved 21 linked groups, 620 fragment headings (mixed/transliterated OCR); targeted keyword screen recovered 15 and 19-5.2–3 only for departure and pilgrimage, not royal target. These are not verse-count equivalents or a claim of exhaustive semantic coverage. Earlier 1947 source target now superseded by actual 1949 volume five scan for Rājya.
+
+| Independent event or rule | Source | Direct calendar content |
+|---|---|---|
+| Laṅkā departure | Sāra 1.10.15 / Pramāṇa 13.15 / 1947 fragment 15 | Āśvinī Śukla Daśamī, Śravaṇa, adjacent Vijaya muhūrta |
+| Pilgrimage | Yātrā 2.4.5–8 / Pramāṇa 23.5–8 / 1947 fragments 19-5.2–3 | Pañcāṅga consulted; first watch, Puṣya; no exact tithi/yoga/karaṇa |
+| Hanumān birth alternatives | Sāra 1.13.162–163 / Pramāṇa 18.162–163 | Caitra bright, Haridina, Maghā vs Mahācaitrī Pūrṇimā; kept separate |
+| Rāma preferences | Pramāṇa 114.2–3 | preferred bright Navamī/Sunday/Punarvasu, not one observation |
+| Aṣṭamī rite | Pramāṇa 118.95–96 | Caitra bright Aṣṭamī + Punarvasu + Budha; ritual condition, not birth |
+| Navamī rite | Pramāṇa 118.99–100 | if Navamī joined to Punarvasu/noon preferred; otherwise Navamī also |
+| Rāma birth | Pramāṇa 118.96–98 and 121.4 | previously registered; distinct natal witnesses |
+| **Caitra full moon rite** | **Pramāṇa 118.137–138** | citrī citrāyutā cetsyāttadā puṇya mahātithiḥ: exceptional full moon in Citrā conditional, internal evidence of this month–star association |
+| **Yāga personifications** | **Pramāṇa 33.23–25** | ṛkṣāṇi tithayo yogāḥ karaṇāni ca rāśayaḥ: distinct categories listed with navagraha, six seasons and 60 years; not positions |
+| Royal report | Rājya 19.29–36 / Pramāṇa 98.29–36 / 1949 p205 | only independently reviewed complete five-limb event |
+
+Citrā relation now attested within Ānanda itself: it is conditional ritual exaltation, not proof every Caitra full moon falls in Citrā, nor proof of amānta/pūrṇimānta. This strengthens the motivation of §46 without adopting external naming rules.
+
+### 47.4 Same bright Daśamī, two separate stellar observations
+
+Frozen Lagadha comparator ratio dM/dΔ=67/62. Each event evaluated independently. For bright Daśamī Δ∈[108,120), and respective lunar sectors Puṣya [280/3,320/3), Śravaṇa [280,880/3). Exact next opposition M'=M+(180−Δ)·67/62. Limits only, not actual coordinates.
+
+| Event | Next full moon unwrapped | Possible yoga sectors (one-based) |
+|---|---|---|
+| Royal Caitra | 14710/93–17156/93° (158.172–184.473) | 6,7,8 |
+| Departure Āśvinī | 10690/31–34516/93° (344.839–371.140) | 7,8,9 |
+
+Both month-star patterns are compatible with their respective full-moon association (Citrā and Aśvinī) in the frozen clock. The departure passage is not a second five-limb record; no departure yoga or karaṇa name can be selected. No same-year or elapsed-day bridge, no current orbital rates. No attempt to infer physical obliquity from this.
+
+### 47.5 Conditional relative reference, not a new natal placement
+
+The visually verified second printed witness preserves dvitīyaste (second for you). A source-local compound sweep for janmarāśi/janmarkṣa/janmanakṣatra/janmalagna/dhanasthāna and dvitīyaste yielded only this one hit; narrow lexical result, not semantic absence. If 'second' is a sign counted inclusively from a personal natal Moon sign, Karka as second would imply Mithuna; conditionally intersecting Punarvasu in prior equal grid yields first three pādas. If instead counted from explicitly reported natal Karka lagna, Karka is first, contradiction. If counted from current lagna, no natal conclusion follows. The Sanskrit does not specify the origin. Do **not** propagate Mithuna or pāda selection into any natal chart. No commentary/translation used for adjudication.
+
+### 47.6 Manuscript status and publication
+
+Four Mysore series items identified by Archive metadata: 1947 book 1 ksu.3990, 1947 book 2 ksu.3988, 1948 book 4 ksu.3989 (Rājya pūrvārdha), 1949 book 5 ksu.3992 (actual target). They are PRINT, not handwritten manuscripts. [NGMCP A357/5, NAK 4/995](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html), part D has 289 folios Rājya/Manohara, damaged; target folio not retrieved. British Library EAP729/1/2/137 and /138 public archive-file requests returned HTTP 202 with empty body; unable to examine handwritten pages. No stemmatic independence or manuscript-level authentication claimed. Further manuscript acquisition genuinely remains.
+
+Artifacts aindra_independent_audit.py / results JSON; AY01–AY04, P090–P096, website Astronomical research → Indrayoga and independent calendar witnesses. All 50 natal records unchanged; no equator, solar plane, obliquity or graha coordinate solved.

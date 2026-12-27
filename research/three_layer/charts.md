@@ -457,3 +457,14 @@ All 50 natal records unchanged. No physical constants, year, astronomical natal 
 | Ānanda Sāra / Manohara 9 / Manohara 12 | Rāma preferences not birth; Janma Sītā Āśvina Sunday non-natal; Rājya comparison rejects alternative Ānandādi and counterfactual month under frozen clock | None |
 
 50 natal records unchanged. No physical tilt or celestial frame solved; no birth year. See §46.
+
+## v1.37 — Indrayoga variant and independent calendar observations
+
+| Independent chart | New source finding | Natal delta |
+|---|---|---|
+| Vālmīki CE and received | No new source-local natal evidence | None |
+| Adhyātma | Kālanemi's Indrayoga remains ritual context; no Ānanda transfer | None |
+| Ānanda Sāra | Departure alternate e-text confirms Āśvinī Daśamī/Śravaṇa, not birth | None |
+| Ānanda Manohara 9 / 12 | Rājya p205 Indrayoga variant, dvitīyaste origin unresolved; no natal pāda propagated | None |
+
+50 natal records unchanged; explicit non-natal variants and conditional constraints only. See §47.

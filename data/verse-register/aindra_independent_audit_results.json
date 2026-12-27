@@ -1,0 +1,1244 @@
+{
+  "edition_survey": {
+    "1947": {
+      "groups": 21,
+      "fragment_headings": 620,
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda%2Asuryanarayanasastri1947",
+      "screen": "narrow keyword test; mixed Sanskrit and Kannada transliterations, not full semantic collation; no target passage located there",
+      "departure": "āśvinī śukladaśamī śravaṇarkṣasamanvitā",
+      "pilgrimage": "paṁcāṁgapaṭṭaṁ vistārya tatra dr̥ṣṭvā balābalaṁ"
+    },
+    "1949": {
+      "edition": "Beladakere Sūryanārāyaṇaśāstrī, 1949, fifth part, p.205",
+      "scan": "https://archive.org/download/ksu.3992.srianandaramayan0000bela/page/n218.jpg",
+      "item": "https://archive.org/details/ksu.3992.srianandaramayan0000bela/page/n218/mode/1up",
+      "root_32": "svasti śrī rāghavendrāsti tithiśca daśamī sitā | bhānuvāraṃ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+      "root_33": "indrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito’dya candro’sti dvitīyaste raghūttama",
+      "root_34": "māso’yaṃ caitramāso’sti vasantākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale",
+      "variant": "indrayogo (ಇಂದ್ರಯೋಗೋ) vs aindrayogo; rāghavendrāsti vs rāghavādyāsti; bhānuvāraṃ vs bhānuvāraḥ",
+      "status": "separate printed edition, Sanskrit in Kannada script; descent from independent manuscript not established"
+    },
+    "manuscript": {
+      "NGMCP": "NAK 4/995, A357/5, D Rājya/Manohara 289 folios; target folio not retrieved",
+      "EAP729/1/2/137": "catalogue lead; archive-file HTTP 202 empty, not inspected",
+      "EAP729/1/2/138": "catalogue lead; archive-file HTTP 202 empty, not inspected"
+    }
+  },
+  "counts": {
+    "an_sat": 2540,
+    "an-janma": 804,
+    "an-vivaha": 579,
+    "pr-manohara": 2294,
+    "pr-janma": 812,
+    "pr-vivaha": 580,
+    "an-2": 735,
+    "an-3": 622,
+    "an-4": 668,
+    "pr-1-20": 2115,
+    "pr-21-40": 1317,
+    "pr-41-52": 672,
+    "pr-76-92": 1542,
+    "pr-93-109": 1322,
+    "pr-132-154": 733
+  },
+  "units": 17335,
+  "reviewed": [
+    {
+      "collection": "an_sat",
+      "ref": "1.10.15@1:15",
+      "context": [
+        [
+          "1.10.14@1:14",
+          "सुग्रीवसैनिकान् सर्वान् प्रस्थानामाभिनोदय । इदानीमेव विजयोप् मुहूर्तस्त्वद्य वर्तते"
+        ],
+        [
+          "1.10.15@1:15",
+          "अश्विनी शुक्लदशमी श्रवण्र्क्षसमन्विता । शुभाद्य वानरश्रेष्ठ गच्छामो लवणार्णवम्"
+        ],
+        [
+          "1.10.16@1:16",
+          "रक्षन्तु यूथपाः सेनां अग्रे पृष्ठे च पार्श्वयोः । नलो भवत्वग्र पृष्ठे नीलोऽथ रक्षतु"
+        ]
+      ],
+      "adjudication": "departure"
+    },
+    {
+      "collection": "an_sat",
+      "ref": "1.13.163@1:162",
+      "context": [
+        [
+          "1.13.162@1:161",
+          "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे । नक्षत्रे स समुत्पन्नो हनुमान्‍ रिपुसूदनः"
+        ],
+        [
+          "1.13.163@1:162",
+          "महाचैत्रीपूर्णिमायां समुत्पन्नोऽञ्जनीसुतः । वदन्ति कल्पभेदेन बुधा इत्यादि केचन"
+        ],
+        [
+          "1.13.164@1:163",
+          "बालभावेऽपि यः पूर्वं दृष्ट्वोद्यंतं विभावसुम् । मत्वा पक्वफलं चेति जिघृत्तुर्लीलयोत्प्लुतः"
+        ]
+      ],
+      "adjudication": "Hanumān accounts"
+    },
+    {
+      "collection": "an-janma",
+      "ref": "5.4.75@1:73",
+      "context": [
+        [
+          "5.4.74@1:72",
+          "नमस्कृत्य ततः सीतां सर्वं वृत्तं न्यवेदयत् । अंके निधाय तं बालं सीताया ह्यब्रवीन्मुनिः"
+        ],
+        [
+          "5.4.75@1:73",
+          "प्रसादान्मम वैदेहि द्वितीयोऽयं सुतस्तव । भवत्वद्य लवो नाम्ना लवैर्यस्माद्विनिर्मितः"
+        ],
+        [
+          "5.4.76@1:74",
+          "वाल्मीकेर्वचनात्साऽपि शिशुं जग्राह जानकी । मुनिस्तयोर्नाम चक्रे कुशो ज्येष्ठोऽनुजो लवः"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "an-janma",
+      "ref": "5.6.8@1:8",
+      "context": [
+        [
+          "5.6.7@1:7",
+          "एवं वृद्धिर्नवाब्जैश्च कार्या सीते दिने दिने । नवम्यामेकाशीत्यब्जैः पूज्यस्व भर्तृपादुके"
+        ],
+        [
+          "5.6.8@1:8",
+          "नववारं जन्मकांडं पुत्रास्याम्यां सुखं शृणु । ततो दशम्यां सुस्नातैकाशीति द्विजदंपतीन्"
+        ],
+        [
+          "5.6.9@1:9",
+          "संपूज्य वस्त्राभरणैभोजयस्वात्र मैथिलि । दत्त्वा तेभ्यो दक्षिणास्त्वं विसर्जय प्रणम्य तान्"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.4.45@1:44",
+      "context": [
+        [
+          "6.4.44@1:43",
+          "दीपावल्याश्च चत्वारि दिनान्यतिमहान्ति च । मारशीर्षे पंचमी च सिता षष्ठी तथा पुनः"
+        ],
+        [
+          "6.4.45@1:44",
+          "सक्रान्तिमकराख्यो तु तथा च रथसप्तमी । हुताशनी चैत्रशुक्ल प्रतिपच्चापि पुण्यदा"
+        ],
+        [
+          "6.4.46@1:45",
+          "अक्षय्याख्या तृतीया च तथा वै ज्येष्ठपौर्णिमा । पंचमी श्रावणे शुक्त्वा षोडशैव स्मृतानि हि"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.4.46@1:45",
+      "context": [
+        [
+          "6.4.45@1:44",
+          "सक्रान्तिमकराख्यो तु तथा च रथसप्तमी । हुताशनी चैत्रशुक्ल प्रतिपच्चापि पुण्यदा"
+        ],
+        [
+          "6.4.46@1:45",
+          "अक्षय्याख्या तृतीया च तथा वै ज्येष्ठपौर्णिमा । पंचमी श्रावणे शुक्त्वा षोडशैव स्मृतानि हि"
+        ],
+        [
+          "6.4.47@1:46",
+          "संवत्सरसमुत्साहदिनान्यन्तिमहान्ति च । एतेषु भूरिकीर्तिः स रामं नीता प्रपूजयत्"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.6.42@1:41",
+      "context": [
+        [
+          "6.6.41@1:40",
+          "पक्षांतरेण वैशाखे द्वौ मुहूर्तौ शुभावहौ । तथा ददुर्मुहुर्तौ द्वौ ज्येष्ठे पक्षांतरेण ते"
+        ],
+        [
+          "6.6.42@1:41",
+          "द्वावेव मार्गशीर्षेऽपि त्रीन् माघेफाल्गुनेऽपि च । एवं द्वादशनारीणां चक्रुर्लग्नविनिश्चयम्"
+        ],
+        [
+          "6.6.43@1:42",
+          "लवस्याथांगदस्यापि विवाहौ तैर्विनिश्चितौ । ज्योतिर्विद्‌भिर्वसिष्ठेन वैशाखे राघवाग्रतः"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.9.15@1:15",
+      "context": [
+        [
+          "6.9.14@1:14",
+          "चंपिकायां दुहितरः कुशाञ्जाताः शुभा नव । कुशस्याग्रे कुमुद्वत्यां भविष्यंत्यष्ट सूनवः"
+        ],
+        [
+          "6.9.15@1:15",
+          "भविष्यति तथा कन्या त्वेका चंपकमालिनी । ज्येष्ठः पुत्रोऽतिथिरिति नाम्ना राज्यं करिष्यति"
+        ],
+        [
+          "6.9.16@1:16",
+          "चतुर्दश सुमत्याद्याः स्त्रियः सर्वाः क्रमेण हि । सुषुवुस्तनयानष्ट कन्यैकाऽपि पृथक् पृथक्"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.9.16@1:16",
+      "context": [
+        [
+          "6.9.15@1:15",
+          "भविष्यति तथा कन्या त्वेका चंपकमालिनी । ज्येष्ठः पुत्रोऽतिथिरिति नाम्ना राज्यं करिष्यति"
+        ],
+        [
+          "6.9.16@1:16",
+          "चतुर्दश सुमत्याद्याः स्त्रियः सर्वाः क्रमेण हि । सुषुवुस्तनयानष्ट कन्यैकाऽपि पृथक् पृथक्"
+        ],
+        [
+          "6.9.17@1:17",
+          "स द्वादशशतं पौत्रान्पौत्रीश्चैव मनोरमाः । त्रयोविंशद्‍रामचन्द्रो लालयामास सीतया"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "an-vivaha",
+      "ref": "6.9.42@1:42",
+      "context": [
+        [
+          "6.9.41@1:41",
+          "विवाहकाण्डं परमं पवित्र- मानन्ददं मङ्‌गलकारकं च । स्त्रीदं मनोज्ञं श्रुतिसौख्यदं वै नरैः सदा संश्रवणीयमेतत्"
+        ],
+        [
+          "6.9.42@1:42",
+          "आनन्दरामायणमध्यसंस्थं विवाहकाडं परमं हि षष्ठम् । शृण्वंति भक्त्या भुवि मानवा ये लभन्ति कामानखिलान्मनोज्ञान्"
+        ],
+        [
+          "6.9.1@1:44",
+          "विवाहकांडे सर्गा आनंदरामायणे नवैव ज्ञातव्याः । पञ्चशताश्चश्लोकाः पञ्चाशीत्युपरिष्ठाः"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "110.36",
+      "context": [
+        [
+          "110.35",
+          "ato daśāvatārāṇāṃ śiṣya janmadināni te | procyante'tra śṛṇuṣva tvaṃ yeṣu tānpūjayennaraḥ"
+        ],
+        [
+          "110.36",
+          "caitre tu śuklapañcamyāṃ bhagavānmīnarūpadhṛk | jyeṣṭhe tu śukladvādaśyāṃ kūrmarūpadharo hariḥ"
+        ],
+        [
+          "110.37",
+          "caitrakṛṣṇanavamyāṃ tu harivārāharūpadhṛk | vaiśākhe'bhūccaturdaśyāṃ śuklapakṣe nṛkesarī"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "110.37",
+      "context": [
+        [
+          "110.36",
+          "caitre tu śuklapañcamyāṃ bhagavānmīnarūpadhṛk | jyeṣṭhe tu śukladvādaśyāṃ kūrmarūpadharo hariḥ"
+        ],
+        [
+          "110.37",
+          "caitrakṛṣṇanavamyāṃ tu harivārāharūpadhṛk | vaiśākhe'bhūccaturdaśyāṃ śuklapakṣe nṛkesarī"
+        ],
+        [
+          "110.38",
+          "māsi bhādrapade śukle dvādaśyāṃ vāmanastvabhūt | vaiśākhe jāmadagnyastu tṛtīyāyāṃ site tvabhūt"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "110.38",
+      "context": [
+        [
+          "110.37",
+          "caitrakṛṣṇanavamyāṃ tu harivārāharūpadhṛk | vaiśākhe'bhūccaturdaśyāṃ śuklapakṣe nṛkesarī"
+        ],
+        [
+          "110.38",
+          "māsi bhādrapade śukle dvādaśyāṃ vāmanastvabhūt | vaiśākhe jāmadagnyastu tṛtīyāyāṃ site tvabhūt"
+        ],
+        [
+          "110.39",
+          "caitraśuklanavamyāṃ tu madhyāhne rāghavastvabhūt | kṛṣṇāṣṭamyāṃ śrāvaṇe hi kṛṣṇo'bhūnmathurāpuri"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "110.39",
+      "context": [
+        [
+          "110.38",
+          "māsi bhādrapade śukle dvādaśyāṃ vāmanastvabhūt | vaiśākhe jāmadagnyastu tṛtīyāyāṃ site tvabhūt"
+        ],
+        [
+          "110.39",
+          "caitraśuklanavamyāṃ tu madhyāhne rāghavastvabhūt | kṛṣṇāṣṭamyāṃ śrāvaṇe hi kṛṣṇo'bhūnmathurāpuri"
+        ],
+        [
+          "110.40",
+          "pauṣaśuklā saptamī yā buddhajanmatithistu sā | māghaśuklatṛtīyā tu kalkinaḥ sā tithiḥ smṛtā"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "112.42",
+      "context": [
+        [
+          "112.41",
+          "ṣaṭtriṃśadrāmanāmāni vai lekhyāni ca hastataḥ | kṛṣṇā tatkarṇikā kāryā catubhiśca śiraḥ smṛtam"
+        ],
+        [
+          "112.42",
+          "kaṭiścatuṣpadaiḥ kāryā pārśve dvādaśapādaje | skandhā viṃśatyadairjñeyau mūlaṃ viṃśatpadātmakam"
+        ],
+        [
+          "112.43",
+          "ṣaḍviṃśapādaje jñeye dve vāpīśakale site | dvābhyāṃ śivasya vai netre site śeṣapadāni hi"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "113.12",
+      "context": [
+        [
+          "113.11",
+          "someśānamadhye bhadre 'namaste rudra0' vīrabhadraṃ śaṃbhu giriśaṃ ajaikapādaṃ ahirbudhnyaṃ pinākinaṃ bhuvanādhīśvaraṃ kapālinaṃ dikpatiṃ sthāṇuṃ rudramityekādaśa rudrānāvāhayāmi"
+        ],
+        [
+          "113.12",
+          "īśāne̍dramadhye bhadre 'ākṛṣṇena0' bhagaṃ varuṇa sūrya vedāṃgaṃ bhānuṃ raviṃ gabhastima hiraṇyaretasaṃ divākaraṃ mitraṃ ādityaṃ viṣṇumiti dvādaśādityānāvāhayāmi"
+        ],
+        [
+          "113.13",
+          "indrāgnimadhye bhadre 'aśvinā tejasā cakṣu0' aśvinīkumārābhyāṃ namaḥ aśvinau devāvāvāhayāmi"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "114.2",
+      "context": [
+        [
+          "114.1",
+          "atha rāmanavamīkathā śrīrāmadāsa uvāca śiṣya yadyatpriyaṃ tasmai rāmāya taddadāmyaham | māseṣu caitramāsastu rāghavasyātivallabhaḥ"
+        ],
+        [
+          "114.2",
+          "pakṣayoḥ sitapakṣastu priyo'sti rāghavasya hi | sarvāsu tithiṣu śreṣṭhā navamī rāghavapriyā"
+        ],
+        [
+          "114.3",
+          "sūryavaṃśasamudbhūtastasmācca bhānuvāsaraḥ | priyo'tirāghavasyaiva nakṣatreṣu punarvasuḥ"
+        ]
+      ],
+      "adjudication": "preferences"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.31",
+      "context": [
+        [
+          "118.30",
+          "māghaśuklapaṃcamī sā jñeyā śrīpaṃcamī śubhā | tasyāṃ tithau ramānāthaṃ rāmacandraṃ śriyā'rcayet"
+        ],
+        [
+          "118.31",
+          "māghaśuklacaturthyāṃ tu varamārādhya ca śriyā | pañcamyāṃ kundakusumaiḥ pūjāṃ kuryātsamuddhaye"
+        ],
+        [
+          "118.32",
+          "nītvā rāmaṃ cūtavṛkṣatale dolakasaṃsthitam | sītārāmaṃ pūjayecca gehe vā'tha prapūjayet"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.33",
+      "context": [
+        [
+          "118.32",
+          "nītvā rāmaṃ cūtavṛkṣatale dolakasaṃsthitam | sītārāmaṃ pūjayecca gehe vā'tha prapūjayet"
+        ],
+        [
+          "118.33",
+          "pravṛtte madhumāse tu pratipadyudite ravau | kṛtvā cāvaśyakaryāṇi saṃtarpya pitṛdevatāḥ"
+        ],
+        [
+          "118.34",
+          "vaṃdayeddholikābhūmiṃ sarvaduḥkhopaśāṃtaye | vaṃditā'si sureṃdreṇa brahmaṇā śaṃkareṇa ca"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.96",
+      "context": [
+        [
+          "118.95",
+          "pibāmi śokasaṃtapto māmaśokaṃ sadā kuru | punarvasubudhopetāṃ caitre māsi sitāṣṭamīm"
+        ],
+        [
+          "118.96",
+          "prātastu vidhivatsnātvā vājapeyaphalaṃ labhet | caitre navamyāṃ prākpakṣe divā puṇye punarvasau"
+        ],
+        [
+          "118.97",
+          "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye"
+        ]
+      ],
+      "adjudication": "Aṣṭamī rite and natal context"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.99",
+      "context": [
+        [
+          "118.98",
+          "āvirāsīnmahāviṣṇuḥ kausalyāyāṃ paraḥ pumān | tasmindine tu kartavyamupavāsavrataṃ naraiḥ"
+        ],
+        [
+          "118.99",
+          "tatra jāgaraṇaṃ kuryādraghunāthapure janaiḥ | caitraśuddhā tu navamī punarvasuyutā yadi"
+        ],
+        [
+          "118.100",
+          "saiva madhyāhnayogena mahāpuṇyatamā bhavet | kevalāpi sadopoṣyā navamīśabdasaṃgrahāt"
+        ]
+      ],
+      "adjudication": "Navamī rite"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.100",
+      "context": [
+        [
+          "118.99",
+          "tatra jāgaraṇaṃ kuryādraghunāthapure janaiḥ | caitraśuddhā tu navamī punarvasuyutā yadi"
+        ],
+        [
+          "118.100",
+          "saiva madhyāhnayogena mahāpuṇyatamā bhavet | kevalāpi sadopoṣyā navamīśabdasaṃgrahāt"
+        ],
+        [
+          "118.101",
+          "tasmātsarvātmanā sarvaiḥ kāryaṃ vai navamīvratam | śrīrāmanavamī proktā koṭisūryagrahādikā"
+        ]
+      ],
+      "adjudication": "Navamī rite"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.133",
+      "context": [
+        [
+          "118.132",
+          "anyadviśeṣaṃ vakṣyāmi caitre māsi śṛṇuṣva tat | caitrasya śuklakādaśyāṃ dolakasthaṃ raghūttamam"
+        ],
+        [
+          "118.133",
+          "pūjayenmānavo bhaktyā āmravṛkṣatale sthitam | caitramāsasya śuklāyāmekādaśyāṃ tu vaiṣṇavaiḥ"
+        ],
+        [
+          "118.134",
+          "āṃdolanīyo deveśaḥ salakṣmīko mahotsavaiḥ | dvādaśyāṃ caitramāsasya śuklāyāṃ damanotsavaḥ"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.134",
+      "context": [
+        [
+          "118.133",
+          "pūjayenmānavo bhaktyā āmravṛkṣatale sthitam | caitramāsasya śuklāyāmekādaśyāṃ tu vaiṣṇavaiḥ"
+        ],
+        [
+          "118.134",
+          "āṃdolanīyo deveśaḥ salakṣmīko mahotsavaiḥ | dvādaśyāṃ caitramāsasya śuklāyāṃ damanotsavaḥ"
+        ],
+        [
+          "118.135",
+          "baudhāyanādibhi proktaḥ kartavyaḥ prativatsaram ūrje vrataṃ madhau dolā śrāvaṇe taṃtu buildpūjanam | caitre ca damanāropamakurvāṇo vrajatyadhaḥ"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.136",
+      "context": [
+        [
+          "118.135",
+          "baudhāyanādibhi proktaḥ kartavyaḥ prativatsaram ūrje vrataṃ madhau dolā śrāvaṇe taṃtu buildpūjanam | caitre ca damanāropamakurvāṇo vrajatyadhaḥ"
+        ],
+        [
+          "118.136",
+          "vahviviriṃco girijā gaṇeśaḥ phaṇī viśākho dinakṛnmaheśaḥ durgā'ntakau viśvahariḥ smaraśca śarvaḥ śaśī vai tithiṣu prapūjyāḥ"
+        ],
+        [
+          "118.137",
+          "atha caitrapaurṇimāyāṃ bhaktyā rāmaṃ prapūjayet | sītayā dolakasthaṃ vai damanena mahotsavaiḥ"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "118.138",
+      "context": [
+        [
+          "118.137",
+          "atha caitrapaurṇimāyāṃ bhaktyā rāmaṃ prapūjayet | sītayā dolakasthaṃ vai damanena mahotsavaiḥ"
+        ],
+        [
+          "118.138",
+          "citrī citrāyutā cetsyāttadā puṇya mahātithiḥ | jñeyā sarvādhikā sā hi snānadānajapādiṣu"
+        ],
+        [
+          "118.139",
+          "strībhirdeyaṃ citravastraṃ tasyāḥ saubhāgyadāyakam | sītārāmau citravastraiḥ pūjanīyau mahotsavaiḥ"
+        ]
+      ],
+      "adjudication": "Caitra Citrā full-moon rite"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "120.89",
+      "context": [
+        [
+          "120.88",
+          "yāvadbhavaittu daśamī tāvatsnānaṃ prakārayet| snānasyaivaṃ trayo bhedāḥ śiṣya te samudīritāḥ"
+        ],
+        [
+          "120.89",
+          "caitraśuklatṛtīyāyā yāvadvaiśākhasaṃbhavā| tṛtīyā śuklapakṣasya hyakṣayeti smṛtā'tra yā"
+        ],
+        [
+          "120.90",
+          "tāvacca śītalā gaurī svātantyā sukhalabdhaye | sītātārthe tu nārībhiḥ pūjanīyā ca jānakī"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "120.91",
+      "context": [
+        [
+          "120.90",
+          "tāvacca śītalā gaurī svātantyā sukhalabdhaye | sītātārthe tu nārībhiḥ pūjanīyā ca jānakī"
+        ],
+        [
+          "120.91",
+          "tṛtīyā yā tu caitrasya sitapakṣodbhavā tathā | vaiśākhaśuklapakṣe yā tṛtīyā'kṣayyasaṃjñikā"
+        ],
+        [
+          "120.92",
+          "nārī yā śītalāgaurīvratasnānaparāyaṇā | abhyaṃgaṃ sā karotvanayostithyornānyadine kadā"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "120.118",
+      "context": [
+        [
+          "120.117",
+          "bherīmṛdaṃgatūryaiśca gītanṛtyādi kārayet | nānāpakkānnanaivedyairupacāraiḥ supūjayet"
+        ],
+        [
+          "120.118",
+          "pratipaddinamārabhya yāvattu navamīdinam | rāmāyaṇa tāvadeva paṭhanīyamidaṃ śubham"
+        ],
+        [
+          "120.119",
+          "yadvai vālmīkinā gītaṃ śravaṇānmaṃgalapradam | ānandasaṃjñakaṃ ramyaṃ paṭhanīyaṃ manoramam"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-manohara",
+      "ref": "121.4",
+      "context": [
+        [
+          "121.3",
+          "ayodhyāpālakasyātha rājño daśarathasya hi | kausalyāyāstu bhāryāyā jaṭharānnirgato bahiḥ"
+        ],
+        [
+          "121.4",
+          "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake"
+        ],
+        [
+          "121.5",
+          "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale"
+        ]
+      ],
+      "adjudication": "natal"
+    },
+    {
+      "collection": "pr-janma",
+      "ref": "56.75",
+      "context": [
+        [
+          "56.74",
+          "namaskṛtya tataḥ sītāṃ sarvaṃ vṛttaṃ nyavedayat | aṃke nidhāya taṃ bālaṃ sītāyā hyabravīnmuniḥ"
+        ],
+        [
+          "56.75",
+          "prasādānmama vaidehi dvitīyo'yaṃ sutastava | bhavatvadya lavo nāmnā lavairyasmādvinirmitaḥ"
+        ],
+        [
+          "56.76",
+          "vālmīkervacanātsā'pi śiśuṃ jagrāha jānakī| munistayornāma cakre kuśo jyeṣṭho'nujo lavaḥ"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-janma",
+      "ref": "59.8",
+      "context": [
+        [
+          "59.7",
+          "evaṃ vṛddhinavaiśca kāryā sīte dine dine | navamyāmekāśītyabjaiḥ pūjayasva bhartṛpāduke"
+        ],
+        [
+          "59.8",
+          "navavāraṃ janmakāṃḍaṃ putrāsyābhyāṃ sukhaṃ śṛṇu | tato daśamyāṃ susnātaikāśīti dvijadaṃpatīn"
+        ],
+        [
+          "59.9",
+          "saṃpūjya vastrābharaṇairbhojayitvātra maithili | dattvā tebhyo dakṣiṇāstvaṃ visarjya praṇamya tān"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-janma",
+      "ref": "62.12",
+      "context": [
+        [
+          "62.11",
+          "munīśvarādyāḥ sarve tāṃ jānantu gatakalmaṣām | tathā mamāpi vālmīke śuddhiṃ jānaṃtu vegataḥ"
+        ],
+        [
+          "62.12",
+          "iti tadvacanaṃ śrutvā lakṣmaṇādyā mahīṃ gatāḥ rāmasya hṛdgataṃ sarvaṃ jñātvā vālmīkirabravīt yuṣmābhiḥ kathanīyaṃ yadvākyaṃ śrīrāghavaṃ prati yoṣitāṃ paramo devaḥ patireko na cāparaḥ lakṣmaṇādyāstataḥ sarve rāmamāgatya te punaḥ vālmīkervacanaṃ harṣācchrutvā raghunāyakam sumaṃtraṃ bharataṃ vāyuputraṃ vānaranāyakaḥ sītayā pālitāḥ sarve vayaṃ lavajitāstviti dvitīye divase kṛtvā sabhāṃ śreṣṭhāṃ manoramām munayaḥ pārthivāḥ sarve śṛṇuta svasthamānasāḥ ityuktā rāghaveṇātha lokāḥ sītādidṛkṣavaḥ savānarāḥ samājagmustaddivyaṃ draṣṭumudyatāḥ agratastaṃ muniṃ kṛtvā yāṃtī kiñcidavāṅmukhī dṛṣṭvā lakṣmīmivāyāṃtīṃ śrīviṣṇoranuyāyinīm tadā madhye janaughasya praviśya munipuṅgavaḥ iyaṃ dāśarathe sītā suvṛttā dharmacāriṇī lokāpavādabhītena yamunādakṣiṇe taṭe imau tu sītātanayau kuśastvatto lavo mayā ūcuryathoktaṃ rāmeṇa vālmīkiṃ lakṣmaṇādikāḥ"
+        ],
+        [
+          "62.13",
+          "samarcitān sumaṃtrādyān lakṣmaṇāya samarpya ca"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "69.45",
+      "context": [
+        [
+          "69.44",
+          "dīpāvalyāśca catvāri dinānyatimahāṃti ca | mārgaśīrṣe paṃcamī ca sitā ṣaṣṭhī tathā punaḥ"
+        ],
+        [
+          "69.45",
+          "saṃkrāntimarkarākhyā tu tathā ca rathasaptamī | hutāśanī caitraśuklapratipaccāpi puṇyadā"
+        ],
+        [
+          "69.46",
+          "akṣayyākhyā tṛtīyā ca tathā vai jyeṣṭhapaurṇimā| paṃcamī śrāvaṇe śuklā ṣoḍaśaiva smṛtāni hi"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "69.46",
+      "context": [
+        [
+          "69.45",
+          "saṃkrāntimarkarākhyā tu tathā ca rathasaptamī | hutāśanī caitraśuklapratipaccāpi puṇyadā"
+        ],
+        [
+          "69.46",
+          "akṣayyākhyā tṛtīyā ca tathā vai jyeṣṭhapaurṇimā| paṃcamī śrāvaṇe śuklā ṣoḍaśaiva smṛtāni hi"
+        ],
+        [
+          "69.47",
+          "saṃvatsarasamutsāhadinānyatimahāṃti ca | eteṣu bhūrikīrtiḥ sa rāmaṃ nītvā prapūjayat"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "71.42",
+      "context": [
+        [
+          "71.41",
+          "pakṣāṃtareṇa vaiśākhe dvau muhūrttau śubhāvahau | tathā dadurmuhūrttau dvau jyeṣṭhe pakṣāṃtareṇa te"
+        ],
+        [
+          "71.42",
+          "dvāveva mārgaśīrṣe'pi trīn māghe phālgune'pi ca | evaṃ dvādaśanārīṇāṃ cakrurlagnaviniścayam"
+        ],
+        [
+          "71.43",
+          "lavasyāthāṃgadasyāpi vivāhau tairviniścitau | jyotirvidbhirvasiṣṭhena vaiśākhe rāghavāgrataḥ"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "75.15",
+      "context": [
+        [
+          "75.14",
+          "caṃpikāyāṃ duhitaraḥ kuśājjātāḥ śubhā nava | kuśasyāgre kumudvatyāṃ bhaviṣyaṃtyaṣṭa sūnavaḥ"
+        ],
+        [
+          "75.15",
+          "bhaviṣyati tathā kanyā tvekā caṃpakamālinī | jyeṣṭhaḥ putro'tithirīti nāmnā rājyaṃ kariṣyati"
+        ],
+        [
+          "75.16",
+          "caturdaśa susatyādyāḥ striyaḥ sarvāḥ krameṇa hi | suṣuvustanayānaṣṭa kanyaikā'pi pṛthak pṛthak"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "75.16",
+      "context": [
+        [
+          "75.15",
+          "bhaviṣyati tathā kanyā tvekā caṃpakamālinī | jyeṣṭhaḥ putro'tithirīti nāmnā rājyaṃ kariṣyati"
+        ],
+        [
+          "75.16",
+          "caturdaśa susatyādyāḥ striyaḥ sarvāḥ krameṇa hi | suṣuvustanayānaṣṭa kanyaikā'pi pṛthak pṛthak"
+        ],
+        [
+          "75.17",
+          "sa dvādaśaśataṃ pautrānpautrīścaiva manoramāḥ | trayoviṃśadrāmacandro lālayāmāsa sītayā"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-vivaha",
+      "ref": "75.42",
+      "context": [
+        [
+          "75.41",
+          "vivāhakāṇḍaṃ paramaṃ pavitramānandadaṃ maṅgalakārakaṃ ca strīdaṃ manojñaṃ śrutisaukhyadaṃ vai naraiḥ sadā saṃśravaṇīyametat"
+        ],
+        [
+          "75.42",
+          "ānandarāmāyaṇamadhyasaṃsthaṃ vivāhakāṃḍaṃ paramaṃ hi ṣaṣṭham śṛṇvaṃti bhaktyā bhuvi mānavā ye labhanti kāmānakhilānmanojñān"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "an-2",
+      "ref": "2.8.23@1:23",
+      "context": [
+        [
+          "2.8.22@1:22",
+          "विमाने ये स्थिताः पूर्वमयोध्यापुरवासिनः । तथा ये पूर्वदेशीया दाक्षिणात्या नृपाश्च ये"
+        ],
+        [
+          "2.8.23@1:23",
+          "पाश्चिमात्या नृपा एवं ते बलैर्वाहनैः सह । रामेणातिथिवत्सर्वे वस्त्रान्नाभरणादिभिः"
+        ],
+        [
+          "2.8.24@1:24",
+          "पूजिता मानिता आसन् सादरं ते यथासुखम् । न कश्चिद्भिन्नपाकं हि चकार पुष्पके नरः"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "5.27",
+      "context": [
+        [
+          "5.26",
+          "tataḥ puṇye kṣayaṃ prāpte yadā yāsyasi bhūtale || sūryavaṃśodbhavo rājā vikhyātastvaṃ bhaviṣyasi"
+        ],
+        [
+          "5.27",
+          "nāmnā daśarathastatra bhāryādvayayutaḥ pumān | tṛtīyeyaṃ tadā bhāryā puṇyasyaivārdhabhāginī"
+        ],
+        [
+          "5.28",
+          "kalahā kaikeyī nāmnī bhaviṣyati na saṃśayaḥ | tatrāpi tava sānnidhyaṃ viṣṇurdāsyati bhūtale"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "8.119",
+      "context": [
+        [
+          "8.118",
+          "dadau rahasi sītāyai tena tuṣṭā babhūva sā | samarpya pāyasaṃ kiṃcidrāmāya lakṣmaṇāya ca"
+        ],
+        [
+          "8.119",
+          "surānatithaye dattvā dattvā dhenuṃ ca khecarān | dattvā'tha trijaṭāṃ kiṃcidbhakṣayāmāsa jānakī"
+        ],
+        [
+          "8.120",
+          "saṃmaṃtrya rāvaṇenāpi rākṣasāṃścaiva ṣoḍaśa | preṣitā rāmaghātārthaṃ te kabandhena bhakṣitāḥ"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "13.15",
+      "context": [
+        [
+          "13.14",
+          "sugrīvasainikān sarvānprasthānāyābhinodaya | idānīmeva vijayo muhūrttastvadya vartate"
+        ],
+        [
+          "13.15",
+          "āśvinī śukladaśamī śravaṇarkṣasamanvitā | śubhā'dya vānaraśreṣṭha gacchāmo lavaṇārṇavam"
+        ],
+        [
+          "13.16",
+          "rakṣantu yūthapāḥ senāmagre pṛṣṭhe ca pārśvayoḥ | nalo bhavatvagrasaraḥ pṛṣṭhe nīlo'tha rakṣatu"
+        ]
+      ],
+      "adjudication": "departure"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "18.34",
+      "context": [
+        [
+          "18.33",
+          "śiraḥ saṃyojya hastena śivoktaṃ taṃ nyavedayat | tacchrutvā rāvaṇaścāpi samatikramya tāṃ niśām"
+        ],
+        [
+          "18.34",
+          "cakāra pūrvavadgānaṃ dvitīyadivase punaḥ | nandinā śaṃkaraścāpi pūrvavattaṃ nyavedayat"
+        ],
+        [
+          "18.35",
+          "itthaṃ daśa dinānyeva gatāni rāvaṇasya ca | atha tatkarmaṇā tuṣṭaḥ śaṃkaro gāyanena ca"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-1-20",
+      "ref": "18.163",
+      "context": [
+        [
+          "18.162",
+          "caitre māsi site pakṣe haridinyāṃ maghā'bhidhe | nakṣatre sa samutpanno hanumān ripusūdanaḥ"
+        ],
+        [
+          "18.163",
+          "mahācaitrīpūrṇimāyāṃ samutpanno'ñjanīsutaḥ | vadanti kalpabhedena budhā ityādi kecana"
+        ],
+        [
+          "18.164",
+          "bālabhāve'pi yaḥ pūrvaṃ dṛṣṭvodyantaṃ vibhāvasum matvā pakvaphalaṃ ceti jighṛkṣurlīlayotplutaḥ"
+        ]
+      ],
+      "adjudication": "Hanumān accounts"
+    },
+    {
+      "collection": "pr-21-40",
+      "ref": "27.23",
+      "context": [
+        [
+          "27.22",
+          "vimāne ye sthitāḥ pūrvamayodhyāpuravāsinaḥ | tathā ye pūrvadeśīyā dākṣiṇātyā nṛpāśca ye"
+        ],
+        [
+          "27.23",
+          "pāścimātyā nṛpā evaṃ te balairvāhanaiḥ saha | rāmeṇātithivatsarve vastrānnābharaṇādibhiḥ"
+        ],
+        [
+          "27.24",
+          "pūjitā mānitā āsan sādaraṃ te yathāsukham | na kaścicchinnapākaṃ hi cakāra puṣpake naraḥ"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-21-40",
+      "ref": "33.24",
+      "context": [
+        [
+          "33.23",
+          "lokapālāśca dikpālā rasātalanivāsinaḥ | navagrahāḥ ṣaḍṛtavaḥ ṣaṣṭisaṃvatsarāstathā"
+        ],
+        [
+          "33.24",
+          "ṛkṣāṇi tithayo yogāḥ karaṇāni ca rāśayaḥ | parvatāstaravaḥ sarve sāgarāśca nadā api"
+        ],
+        [
+          "33.25",
+          "sarovarāṇi nadyaśca vāpyaḥ kūpastathā'pare | dhṛtvā jaṃgamarūpāṇi yayuste yajñamaṇḍapam"
+        ]
+      ],
+      "adjudication": "calendar personification"
+    },
+    {
+      "collection": "pr-21-40",
+      "ref": "37.6",
+      "context": [
+        [
+          "37.5",
+          "sāṃvatsaraṃ vrataṃ cedaṃ nṛpairdṛṣṭvā samāgatam | āropitā dhvajāḥ sarvairyajñavāṭe tadā mudā"
+        ],
+        [
+          "37.6",
+          "nocedviṣṇugṛhenvāropaṇīyā dhvajā nṛbhiḥ | madhuśukladaśamyāṃ ca puṇyāyāṃ pratipattithau"
+        ],
+        [
+          "37.7",
+          "athavā ropaṇīyāste śrīrāmanavamīdine | madhuśukladaśamyāṃ vā daśamyāmaśvine site"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-21-40",
+      "ref": "37.7",
+      "context": [
+        [
+          "37.6",
+          "nocedviṣṇugṛhenvāropaṇīyā dhvajā nṛbhiḥ | madhuśukladaśamyāṃ ca puṇyāyāṃ pratipattithau"
+        ],
+        [
+          "37.7",
+          "athavā ropaṇīyāste śrīrāmanavamīdine | madhuśukladaśamyāṃ vā daśamyāmaśvine site"
+        ],
+        [
+          "37.8",
+          "athavojaṃpratipadi śuklapakṣe'pi bho dvija | ete kālā mayā proktā vratasyāsya tavāgrataḥ"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-21-40",
+      "ref": "37.8",
+      "context": [
+        [
+          "37.7",
+          "athavā ropaṇīyāste śrīrāmanavamīdine | madhuśukladaśamyāṃ vā daśamyāmaśvine site"
+        ],
+        [
+          "37.8",
+          "athavojaṃpratipadi śuklapakṣe'pi bho dvija | ete kālā mayā proktā vratasyāsya tavāgrataḥ"
+        ],
+        [
+          "37.9",
+          "adhunā saṃpravakṣyāmi dhvajāropaṇamuttamam | vrataṃ pāpaharaṃ puṇyaṃ rāmasaṃtoṣakārakam"
+        ]
+      ],
+      "adjudication": "ritual/month ordinal or election; no simultaneous tithi-star reading"
+    },
+    {
+      "collection": "pr-41-52",
+      "ref": "44.10",
+      "context": [
+        [
+          "44.9",
+          "tasyātmanaśca catvāro bhedāste baṃdhavaḥ smṛtāḥ | tūryāvasthastatra varastato jāgradavasthakaḥ"
+        ],
+        [
+          "44.10",
+          "svapnāvasthastṛtīyaścāvaraḥ suṣuptyavasthakaḥ | hṛdayākāśastatsthānaṃ manovego bahirgamaḥ"
+        ],
+        [
+          "44.11",
+          "manodurvṛttighātaśca manovegasya khaṃḍanam | māyāyogastavastvasya pūrvasaṃskāranigrahaḥ"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-41-52",
+      "ref": "44.42",
+      "context": [
+        [
+          "44.41",
+          "rāmasaumitribharataśatrughnā eva cātra hi | turyāvasthasteṣu varaḥ sa tvaṃ daśarathātmajaḥ"
+        ],
+        [
+          "44.42",
+          "tato jāgradavasthaśca lakṣmaṇaḥ so'tra kathyayate | svapnāvasthastṛtīyaśca bharato'pi nigadyate"
+        ],
+        [
+          "44.43",
+          "avaraḥ suṣuptyavasthastu jñeyaḥ śatrughna eva saḥ | hṛdayākāśaṃ tattasthānamayodhyā'tra smṛtā tu sā"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-76-92",
+      "ref": "78.61",
+      "context": [
+        [
+          "78.60",
+          "airāvataścāpsarasaḥ kalpavṛkṣo bhiṣagvaraḥ | uccaiḥśravāḥ pārijāto surā jyeṣṭheti rāghavaḥ"
+        ],
+        [
+          "78.61",
+          "caturdaśa suratnāni vibhaktāni purā tvayā | devebhyo yāni tānyete bhokṣyaṃti kṛpayā tava"
+        ],
+        [
+          "78.62",
+          "tvadājñāpālinaḥ sarve śaṅkarādyāśca nirjarāḥ | sarveṣāṃ jīvanopāyāstvayā sarve pṛthak pṛthak"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "98.31",
+      "context": [
+        [
+          "98.30",
+          "vighneśvaro brahmaharīśvarāḥ surā bhānuḥ śaśī bhūmisuto budhaḥ śubhaḥ guruśca śukraḥ śanirahuketavaḥ sarve grahā maṃgaladā bhavaṃtu te"
+        ],
+        [
+          "98.31",
+          "lakṣmīḥ syādacalā tithiśravaṇato vātāttathā''yuściraṃ nakṣatraṃ kṛtapāpasaṃcayaharaṃ yogo viyogāpahaḥ sarvābhīṣṭakaraṃ tathaiva karaṇaṃ paṃcāṃgametatsphuṭaṃ śrotavyaṃ prativāsare dvijamukhācchreyaskaraṃ saṃgraham"
+        ],
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ]
+      ],
+      "adjudication": "royal report context"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "98.32",
+      "context": [
+        [
+          "98.31",
+          "lakṣmīḥ syādacalā tithiśravaṇato vātāttathā''yuściraṃ nakṣatraṃ kṛtapāpasaṃcayaharaṃ yogo viyogāpahaḥ sarvābhīṣṭakaraṃ tathaiva karaṇaṃ paṃcāṃgametatsphuṭaṃ śrotavyaṃ prativāsare dvijamukhācchreyaskaraṃ saṃgraham"
+        ],
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ],
+        [
+          "98.33",
+          "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama"
+        ]
+      ],
+      "adjudication": "royal report"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "98.33",
+      "context": [
+        [
+          "98.32",
+          "svasti śrīrāghavādyāsti tithiśca daśamī sitā | bhānuvāraḥ sunakṣatraṃ puṣyākhyaṃ tvadya vartate"
+        ],
+        [
+          "98.33",
+          "aindrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito'dya candro'sti dvitīyaste raghūttama"
+        ],
+        [
+          "98.34",
+          "māso'yaṃ caitramāso'sti vasaṃtākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale"
+        ]
+      ],
+      "adjudication": "royal report"
+    },
+    {
+      "collection": "pr-93-109",
+      "ref": "105.17",
+      "context": [
+        [
+          "105.16",
+          "apūrvamabhavajjanma sumantrasyāsya rāghava | māturyonyā bahiścāsya mukhaṃ hastau vinirgatau"
+        ],
+        [
+          "105.17",
+          "pūrvaṃ tato'sya daśame divase daivayogataḥ | udarādīnyadho'ṅgāni padāṃtāni śanaiḥ śanaiḥ"
+        ],
+        [
+          "105.19",
+          "vinirgatāni śrīrāma sumantrai rakṣito budhaiḥ | yasmājjanmanyayaṃ tasmānsumaṃtrākhyā'sya sārpitā 18 ataḥ pūrvadinārabhya saṃkhyayā''yuḥ prapūritam | asya tu taddinārabhya saṃkhyayā divasā nava"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-132-154",
+      "ref": "151.5",
+      "context": [
+        [
+          "151.4",
+          "śrīrāmadāsa uvāca anukramaṇikāsargaḥ procyate'yaṃ mayā'dhunā | yasyāḥ saṃśravaṇātproktaṃ sarvagraṃthaphalaṃ śubham"
+        ],
+        [
+          "151.5",
+          "sarge'tra prathame proktaṃ kausalyāyāḥ svayaṃvaram | rāmādīnāṃ saṃjanmāni dvitīye kīrtitāni hi"
+        ],
+        [
+          "151.6",
+          "sītāsvayaṃvaraṃ proktaṃ tṛtīye mithilāpuri | bhṛṃgyannāpādikathanaṃ caturthe mudralena hi"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    },
+    {
+      "collection": "pr-132-154",
+      "ref": "151.63",
+      "context": [
+        [
+          "151.62",
+          "saptame sūryavaṃśīyanṛpāṇāṃ varṇanaṃ kṛtam | anukramaṇikāsargaḥ prokto'yamaṣṭamo mahān"
+        ],
+        [
+          "151.63",
+          "graṃthaśrutiphalādīni navame kīrttitāni hi | navasargaṃ pūrṇakāṇḍaṃ sampūrṇaṃ navamaṃ tvidam"
+        ],
+        [
+          "151.64",
+          "anukramaṇikā ceyaṃ mayā śiṣya pravarṇitā | asyāḥ śravaṇamātreṇa rāmāyaṇaśruteḥ phalam"
+        ]
+      ],
+      "adjudication": "false positive: ordinal, homonym, liturgical name or ordinary hearing; no tithi-star observation"
+    }
+  ],
+  "royal": {
+    "moon": [
+      "280/3",
+      "320/3"
+    ],
+    "tithi_elongation": [
+      "108",
+      "120"
+    ],
+    "next_full_moon_unwrapped": [
+      "14710/93",
+      "17156/93"
+    ],
+    "possible_yoga_indices": [
+      6,
+      7,
+      8
+    ]
+  },
+  "departure": {
+    "moon": [
+      "280",
+      "880/3"
+    ],
+    "tithi_elongation": [
+      "108",
+      "120"
+    ],
+    "next_full_moon_unwrapped": [
+      "10690/31",
+      "34516/93"
+    ],
+    "possible_yoga_indices": [
+      7,
+      8,
+      9
+    ]
+  },
+  "relative_reference": {
+    "conditional_origin": "Mithuna",
+    "if_natal_moon_punarvasu_same_grid": "pādas 1–3",
+    "if_natal_karka_lagna_reference": "inconsistent (Karka=first)",
+    "status": "unresolved; no natal chart propagation"
+  },
+  "witness": {
+    "edition": "Beladakere Sūryanārāyaṇaśāstrī, 1949, fifth part, p.205",
+    "scan": "https://archive.org/download/ksu.3992.srianandaramayan0000bela/page/n218.jpg",
+    "item": "https://archive.org/details/ksu.3992.srianandaramayan0000bela/page/n218/mode/1up",
+    "root_32": "svasti śrī rāghavendrāsti tithiśca daśamī sitā | bhānuvāraṃ sunakṣatraṃ puṣyākhyaṃ tvadya vartate",
+    "root_33": "indrayogo mahānadya bavākhyaṃ karaṇaṃ śubham | karkasthito’dya candro’sti dvitīyaste raghūttama",
+    "root_34": "māso’yaṃ caitramāso’sti vasantākhya ṛtustvayam | sukhaṃ kuruṣva rājyaṃ tvaṃ ciraṃ tiṣṭhāvanītale",
+    "variant": "indrayogo (ಇಂದ್ರಯೋಗೋ) vs aindrayogo; rāghavendrāsti vs rāghavādyāsti; bhānuvāraṃ vs bhānuvāraḥ",
+    "status": "separate printed edition, Sanskrit in Kannada script; descent from independent manuscript not established"
+  },
+  "primary_rules": [
+    {
+      "text": "Śivadharmaśāstra 6.137–139",
+      "sanskrit": "siddhaḥ sādhyaḥ śubho śubhro brāhmo māhendravaidhṛtī | candrasya bhānorutpannā hyete yogā mahābalāḥ",
+      "url": "https://indike.org/pramana/in.sampradaya.saiva.sivadharma.sivadharmasastra.6",
+      "result": "Māhendra in 26th place, Sun/Moon origin explicit; numerical sum not specified"
+    },
+    {
+      "text": "Lakṣmīnārāyaṇa Saṃhitā 2.175.20–23",
+      "sanskrit": "siddhiḥ sādhya śubhaḥ śuklo brahmā aindraśca vaidhṛtiḥ",
+      "url": "https://vishvasa.github.io/AgamaH_vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/laxmI-nArAyaNa-saMhitA/2_tretA-yuga-santAnaH/175/",
+      "result": "Aindra in 26th position; no formula"
+    },
+    {
+      "text": "Vidyāmādhavīya, vol. 3, Nṛpābhiṣeka 12",
+      "sanskrit": "रवेःदिवसोसकौलवसुरेन्द्रतारके । कलयन्ति योगवरमैन्द्रसंज्ञितं स महीपतेरभिमतोऽभिषेचने",
+      "url": "https://vishvasa.github.io/jyotiSham/observation/history/hindu/prakIrNam/vidyAmAdhavaH/vidyAmAdhavIyam_tRtIyasampuTam/",
+      "result": "Distinct coronation election: Sunday, Kaulava, Indra-star (Jyeṣṭhā), Guru conditions; conflicts with Puṣya/Bava; no commentary used; OCR sandhi provisional"
+    },
+    {
+      "text": "Bṛhatsaṃhitā 99.1",
+      "sanskrit": "patayaḥ syur indra-kamalaja-mitrāryama-bhū-śriyaḥ sa-yamāḥ",
+      "url": "https://sa.wikisource.org/wiki/बृहत्संहिता/अध्यायः_९९",
+      "result": "Indra presides over Bava; no equation equating Indrayoga to Bava or another yoga"
+    }
+  ]
+}
