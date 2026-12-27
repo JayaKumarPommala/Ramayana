@@ -2031,5 +2031,94 @@
       "52"
     ],
     "formula": "cosγ=cosβ_M cosΔλ"
+  },
+  {
+    "id": "P122",
+    "category": "observed",
+    "topic": "Simultaneous multi-graha inverse",
+    "title": "Battle cluster preserved despite received variant",
+    "claim": "6.102 alternate has āhatya where CE and supplement have ākramya; Mercury, Mars, Sun associations survive.",
+    "limit": "No strictly simultaneous measured instant, degree, occultation, or source date.",
+    "refs": [
+      "G22",
+      "G23",
+      "G24",
+      "MG01",
+      "MG02",
+      "MG03"
+    ],
+    "sections": [
+      "53"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P123",
+    "category": "conditional",
+    "topic": "Simultaneous multi-graha inverse",
+    "title": "Mercury restricts possible solar region at battle",
+    "claim": "If Mercury is inside Earth–Sun radius and in equal-sector Rohiṇī, Sun longitude lies in limiting wrapped region (310°, 143°20′).",
+    "limit": "Inner-orbit and sector comparator only; no planetary radius or actual stellar zero assigned.",
+    "refs": [
+      "G22",
+      "G49"
+    ],
+    "sections": [
+      "53"
+    ],
+    "formula": "|Δλ(Sun,Mercury)|<90°"
+  },
+  {
+    "id": "P124",
+    "category": "conditional",
+    "topic": "Simultaneous multi-graha inverse",
+    "title": "Mars must be separated from Sun under same model",
+    "claim": "Battle Mars/Viśākhā plus Mercury/Rohiṇī and interior Mercury imply shortest longitude difference Sun–Mars >56°40′.",
+    "limit": "Not actual sky angle when latitude unknown; no observation of opposition.",
+    "refs": [
+      "G22",
+      "G24",
+      "G49",
+      "G51"
+    ],
+    "sections": [
+      "53"
+    ],
+    "formula": "min(d,360°−d)>170/3°"
+  },
+  {
+    "id": "P125",
+    "category": "excluded",
+    "topic": "Simultaneous multi-graha inverse",
+    "title": "Do not freeze Dhūmaketu at Mūla across events",
+    "claim": "Counterfactual battle Sun in Mūla would force Mercury–Sun shortest longitude difference >146°40′ and fails the interior-Mercury model.",
+    "limit": "Only counterfactual; no common comet identity, exact Sun alignment or fixed-star coordinate inferred.",
+    "refs": [
+      "G15",
+      "G23",
+      "G22"
+    ],
+    "sections": [
+      "53"
+    ],
+    "formula": "146°40′<d<173°20′"
+  },
+  {
+    "id": "P126",
+    "category": "conditional",
+    "topic": "Simultaneous multi-graha inverse",
+    "title": "Coronation lunar sector step is bounded not observed",
+    "claim": "If today Punarvasu and next-day Puṣya prediction both realized in contiguous equal sectors, forward displacement lies (0°,26°40′).",
+    "limit": "No elapsed duration, observed tomorrow crossing or rate. Daśaratha star unnamed.",
+    "refs": [
+      "G03",
+      "G04",
+      "SF65",
+      "SF66"
+    ],
+    "sections": [
+      "53"
+    ],
+    "formula": "0<Δλ<80/3°"
   }
 ]

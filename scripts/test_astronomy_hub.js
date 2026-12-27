@@ -65,3 +65,5 @@ call('rayMatchCompute()');assert(elem('rayResult').innerHTML.includes('Pair sepa
 elem('ray_s2l').value='110';call('rayMatchCompute()');assert(elem('rayResult').innerHTML.includes('Exact rotation cannot'));
 elem('ray_s2b').value='91';call('rayMatchCompute()');assert(elem('rayResult').textContent.includes('Latitude must'));
 console.log('Ray comparator input, exact pair, mismatch and latitude validation passed');
+
+call("research('multi-graha')");assert(content().includes('Conditional battle angular regions')&&content().includes('56°40′')&&content().includes('आहत्याङ्गारकस्तस्थौ')&&content().includes('<svg')&&content().includes('9 event groups'));const mg=JSON.parse(D.audits['multi_graha_inverse_results.json']);assert(mg.events.length===9&&mg.comparator.minimum_mars_sun==='170/3'&&mg.comparator.moon_step[1]==='80/3'&&mg.comparator.minimum_sun_mula==='170/3');console.log('Multi-graha exact bounds, variants, technical diagram and event independence passed');

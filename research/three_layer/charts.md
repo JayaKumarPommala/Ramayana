@@ -531,3 +531,15 @@ All 50 birth rows unchanged. See §51 for latitude sensitivity and test-only fix
 | Ānanda Manohara 12 | Explicit midday not measured zenith distance | None |
 
 In the three-layer model angular direction alone may project to the stellar shell, but no actual exact paired planet/star vectors or common frame recovered. All 50 natal rows remain unchanged; §52.
+
+## v1.43 — Simultaneous multi-graha inverse
+| Independent chart | Research delta | Natal delta |
+|---|---|---|
+| Vālmīki CE | Battle Mercury/Rohiṇī and Mars/Viśākhā provide conditional Sun–Mars longitude constraint; CE natal main remains separate | None |
+| Vālmīki received | Alternate 6.102 variant confirms categorical battle associations; birth not inferred | None |
+| Adhyātma | Punarvasu natal label; Sun Meṣa; no battle pair transferred | None |
+| Ānanda Sāra | No birth star supplied in 2.4 | None |
+| Ānanda Manohara 9 | Punarvasu and Meṣa Sun; royal Puṣya separate | None |
+| Ānanda Manohara 12 | Punarvasu and midday; no named Sun sign | None |
+
+All 50 natal records unchanged. §53 and diagram are conditional battle constraints, not natal charts. Frozen HTML includes full visual/formula/source/validation artifacts every run.
