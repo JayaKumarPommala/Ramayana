@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.37 • 26 December 2026  
+**Version:** 1.38 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3040,3 +3040,50 @@ The visually verified second printed witness preserves dvitīyaste (second for y
 Four Mysore series items identified by Archive metadata: 1947 book 1 ksu.3990, 1947 book 2 ksu.3988, 1948 book 4 ksu.3989 (Rājya pūrvārdha), 1949 book 5 ksu.3992 (actual target). They are PRINT, not handwritten manuscripts. [NGMCP A357/5, NAK 4/995](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html), part D has 289 folios Rājya/Manohara, damaged; target folio not retrieved. British Library EAP729/1/2/137 and /138 public archive-file requests returned HTTP 202 with empty body; unable to examine handwritten pages. No stemmatic independence or manuscript-level authentication claimed. Further manuscript acquisition genuinely remains.
 
 Artifacts aindra_independent_audit.py / results JSON; AY01–AY04, P090–P096, website Astronomical research → Indrayoga and independent calendar witnesses. All 50 natal records unchanged; no equator, solar plane, obliquity or graha coordinate solved.
+
+## 48. Dvitīyaste, Indra versus Sukarmā, and independent character transit audit — v1.38
+
+### 48.1 Original wording and reference discrimination
+
+Ānanda Rājya, Pramāṇa 98.33 and 1949 printed Rājya 19.33 (p.205; AY01, NP02): **karkasthito'dya candro'sti dvitīyaste raghūttama**. Parse dvitīyas te = dvitīyaḥ + te: masculine nominative qualifying candraḥ; enclitic te expresses relation to the addressed Rāma; adya anchors the statement to the royal present. The origin of the count is not expressed. It is not a second birth Moon or a stated natal lagna.
+
+Independent Sanskrit root comparator [Phaladīpikā 26.1–2](https://sa.wikisource.org/wiki/फलदीपिका/षड्विंशोऽध्यायः_(गोचरफलम्)): सर्वेषु लग्नेष्वपि सत्सु चन्द्रलग्नं प्रधानं खलु गोचरेषु । तस्मात्तदृक्षादपि वर्तमान्-ग्रहेन्द्रचारैः कथयेत्फलानि ॥१॥ (online transcription line break retained). This explicitly prioritizes Candra-lagna for transit reckoning; it does not prove Ānanda uses the same system. The Moon's favorable positions in verse 2 do not include second. In Ānanda śubham qualifies karaṇam, not the Moon's second position. [Nārada-saṃhitā 12.5](https://vedicpupil.in/hi/library/books/narada-samhita/chapter-12) explicitly has जन्मराशेर्गुरुः श्रेष्ठो ग्रहैर्यदि न विध्यते, a natal-rāśi reference for Jupiter; the root excerpt is a comparator, not proof of Ānanda's Moon rule.
+
+| Candidate reference | Consequence | Evidence grade |
+|---|---|---|
+| Natal Moon sign, ordinary inclusive succession | Karka is 2 from Mithuna. If Manohara Punarvasu is compared internally under the frozen equal-sector grid, Moon ∈ [80°,90°), Punarvasu pādas 1–3. | Conditional, not assigned |
+| Natal nakṣatra, inclusive succession | Punarvasu → Puṣya is second; all four Punarvasu pādas remain possible. | Conditional, not assigned |
+| Natal Karka ascendant (Manohara 9) | Karka is first, not second. | Reject this interpretation if sign counting |
+| Other sign reference, e.g. event lagna | Mithuna would be the origin, but it is not a natal placement. | Unresolved |
+
+Ānanda Janma 5.9.93 / Pramāṇa 63.93 and Vivāha 6.4.2 / Pramāṇa 69.3 distinguish tārābala and candrabala in ritual formula: tadeva lagnaṃ sudinaṃ tadeva tārābalaṃ candrabalaṃ tadeva. Sāra 1.3.17 variant (Kāśīpati); Yātrā 2.4.8 mentions Puṣya and election factors. They establish separate vocabulary, but no native calculation or choice of origin in 98.33. Do not propagate any of these hypotheses to Sāra, Manohara 9 or 12 natal charts.
+
+### 48.2 Indra is not the named Sukarmā yoga in a Sanskrit list
+
+[Brahmavaivartapurāṇa 4.96.78–82, Sanskrit mūla](https://indike.org/pramana/in.purana.brahmavaivarta.4.96): 78 lists the first five, 79 has **atigaṇḍaḥ sukarmā ca ghṛtiḥ śūlastathaiva ca**, and 80 ends **siddhiḥ sādhyaḥ śubhaḥ śuklo brahmendro vaidhṛtistathā**. Counting in the printed sequence, Sukarmā = 7, Indra = 26, Vaidhṛti = 27. The transcription prints ghṛtiḥ and repeats siddhi; preserve without silent repair. 81–82 list karaṇas beginning bava, bālava, kaulava, taitila. This directly distinguishes named yogas; neither proves which angular rule Ānanda uses, nor proves the deity-name hypothesis. No original Sanskrit verse establishing Indra as Sukarmā's deity was authenticated in this pass; modern tables excluded. Even if later source confirms a deity, it would not establish Ānanda's usage.
+
+Frozen prior equal-sector diagnostic: M = lunar longitude, D = (M−S) mod 360; Puṣya M ∈ [280/3,320/3), bright Daśamī D ∈ [108,120), yoga sum 2M−D modulo 360. Exact polygon intersection, no constants changed:
+
+| Half index (zero-based) | Yoga index | Area (deg²) | Moon closure (deg) | Sun closure (deg, signed) | Karaṇa under frozen sequence | Further intersection area if next full Moon in Citrā (Lagadha 67/62 comparator) |
+|---|---|---:|---|---|---|---:|
+| 18 | 7 | 40 | 94–311/3 | −17 to −22/3 | Taitila | 632/31 |
+| 19 | 7 | 40 | 97–320/3 | −20 to −31/3 | Gara | 5929/2511 |
+| 18 | 26 | 0 | — | — | Taitila | 0 |
+| 19 | 26 | 0 | — | — | Gara | 0 |
+
+Sukarmā counterfactual is geometrically possible and Caitra/Citrā-compatible under the explicit unchanged comparator, but neither half has Bava. Therefore substitution alone does not solve the tuple. Areas are intersections in (M,D), closure bounds not inclusive upper endpoints. No physical sidereal zero or ephemeris assumed. Bava conflict remains independent; 1949 Indrayoga does not rescue it. Adhyātma Kālanemi's Indrayoga is worship; not a confirmed named calendar yoga or transfer to Ānanda.
+
+### 48.3 Character-specific transit audit and no automatic natal transfer
+
+Targeted regex with same-chapter ±1 context across 63,704 units, 39 collections; 26 candidate rows reviewed. This is not a claim of complete handwritten manuscript or all linguistic construction coverage. The output retains all hits including false positives and ritual formulas. 244 alias IDs × four work/witness groups = 976 candidate index rows; linked fact IDs are related events, not necessarily personal observations. All 50 individual birth rows preserve their witness and unchanged fields. Named participants, targets and collective omens are not interchangeable.
+
+- **Vālmīki CE** R_2.004.018 (G05/SF65): avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ. Daśaratha says *my nakṣatra*, Rāma is addressee. Sun/Mars/Rāhu reported affliction, unidentified star; adjacent Moon Punarvasu/Puṣya event is not Daśaratha's named natal star. Received 2.4.18 G06/SF66 independently parallel; no exact co-location or natal graha positions.
+- CE R_6.004.045–46: Viśākhe nirupadrave; nakṣatraṃ param asmākam ikṣvākūṇāṃ; nairṛtaṃ nairṛtānāṃ ca nakṣatram abhipīḍyate. Collective Ikṣvāku Viśākhā and Nairṛta Mūla, not individual Rāma or Rāvaṇa birth stars. Received 6.4.52 parallel Nairṛta omen. CE 6.90.27,30 and received 6.103.29–33 supplement G22/G24/G48–51: Mercury Rohiṇī and Mars Viśākhā; collective battle sky, no individual natal longitudinal link. 
+- **Adhyātma** 2.1.14 CF44 Rāma Moon/Sītā Rohiṇī divine pairing; 6.1.37 Sun/Moon simile for brothers; 6.7.12 NP04 Kālanemi worship. No personal relative transit authenticated by this targeted screen.
+- **Ānanda** Rājya 98.33 only explicit personal relative Moon found for Rāma; origin unresolved, not shared with brothers. Sītā's Āśvina Sunday and Hanumān's independent births remain separate. Yātrā 2.4.8 election and Janma/Vivāha tārābala–candrabala formulas do not specify individual natal coordinates. All other character rows remain unknown for personal relative transit under this targeted pass, including Bharata, Lakṣmaṇa, Śatrughna, Sītā, Hanumān A and B, Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa, Vāli, Sugrīva and descendants. Related event facts linked separately.
+
+### 48.4 Manuscript boundaries and chart release
+
+[NGMCP A 357/5, NAK accession 4/995](https://indology.info/NGMCP-Descriptive-Catalogue/A%20357-5%20%C4%80nandar%C4%81m%C4%81ya%E1%B9%87a.html): paper Devanagari, part D Rājya/Manohara 289 folios, damaged/incomplete, handwriting changes from D.282; catalogue has no target 19.33 image or transcription. [British Library EAP729/1/2/430](https://searcharchives.bl.uk/catalog/040-003321189) is Sāra, not the target Rājya. Preserve earlier two printed root readings; handwritten 19.33 still unverified; no fabricated variant. Next step: obtain NAK reel part D target folio and find a second complete source-local yoga/karana event or explicit native rule.
+
+All 50 birth records unchanged; no birth year, change of constants, solved obliquity or inferred graha coordinate. New patterns P097–P102, source-local facts PT01–PT04, exact script and JSON, independent character matrix and Astronomical research → Personal transits & yoga decoding.

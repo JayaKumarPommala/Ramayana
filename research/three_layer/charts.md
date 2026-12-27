@@ -468,3 +468,15 @@ All 50 natal records unchanged. No physical constants, year, astronomical natal 
 | Ānanda Manohara 9 / 12 | Rājya p205 Indrayoga variant, dvitīyaste origin unresolved; no natal pāda propagated | None |
 
 50 natal records unchanged; explicit non-natal variants and conditional constraints only. See §47.
+
+## v1.38 — Dvitīyaste and transit discrimination
+
+| Independent chart | New evidence | Natal delta |
+|---|---|---|
+| Vālmīki CE / received | Daśaratha personal unnamed star; collective Ikṣvāku / Kosala and Nairṛta stars distinguished from individual charts | None |
+| Adhyātma | Kālanemi ritual, divine/simile pairs not personal transits | None |
+| Ānanda Sāra | Ritual tārābala / candrabala separate, no natal coordinates | None |
+| Ānanda Manohara 9 | Rājya conditional lunar rāśi count would narrow Punarvasu to pādas 1–3; star count instead permits all four; natal Karka lagna count rejected | None |
+| Ānanda Manohara 12 | Same Rājya ambiguity, no inference applied | None |
+
+50 individual birth rows preserved, 976 alias/witness-group audit rows indexed; no natal field or physical constant changed. §48.
