@@ -109,3 +109,9 @@ assert.equal(me.rows.length,36);assert.equal(me.changed,0);assert.deepEqual(me.a
 assert(content().includes('Marriage &amp; exile inverse')&&content().includes('93.6318')&&content().includes('76.9652')&&elem('mePlot').innerHTML.includes('<svg'));
 elem('meWitness').value='AN_SAT';elem('meWitness').onchange();assert(elem('meRows').innerHTML.includes('ME23')&&!elem('meRows').innerHTML.includes('ME01'));
 assert(JSON.parse(D.audits['marriage_exile_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Marriage/exile source local phase, age and offset sensitivities passed');
+call("research('wedding-month')");
+const wm=JSON.parse(D.audits['wedding_month_inverse_results.json']);
+assert.equal(wm.rows.length,24);assert(wm.rows.every(r=>r.tests.some(t=>t.branches.length)));
+assert(wm.margasirsa_pancami.every(r=>!r.compatible));assert(content().includes('<svg')&&elem('wmRows').innerHTML.includes('Margasirsa'));
+elem('wmW').value='VAL_REC';elem('wmW').onchange();assert(elem('wmRows').innerHTML.includes('153'));
+assert(JSON.parse(D.audits['wedding_month_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Wedding-month phase matrix, witness selector, rejection and chart passed');

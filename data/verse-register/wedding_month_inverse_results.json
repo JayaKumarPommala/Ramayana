@@ -1,0 +1,2518 @@
+{
+  "version": "1.51",
+  "rate": "67/62",
+  "wedding_moon": [
+    "440/3",
+    "160"
+  ],
+  "exit_full_moon": [
+    "520/3",
+    "200"
+  ],
+  "assumptions": "Completed residence treated as nominal calendar-year block plus up to 11 ordinary month offsets; anonymous intercalations, regular months, named full-moon associations, uniform equal sectors. NOT an exact textual wedding-to-exile interval.",
+  "rows": [
+    {
+      "witness": "VAL_CE",
+      "month": "Caitra",
+      "ordinary_slots": 12,
+      "full_band": [
+        "520/3",
+        "200"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "26260/201",
+            "33700/201"
+          ],
+          "tithis": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "180",
+            "39100/201"
+          ],
+          "tithis": [
+            1,
+            2
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 12,
+          "schedules": 4320,
+          "drift": "10800/31",
+          "branches": [
+            {
+              "full_moon": [
+                "17200/93",
+                "200"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "26260/201",
+                "31540/201"
+              ],
+              "tithis": [
+                11,
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "full_moon": [
+                "17200/93",
+                "200"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "180",
+                "36940/201"
+              ],
+              "tithis": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "k": 13,
+          "schedules": 2880,
+          "drift": "540/31",
+          "branches": [
+            {
+              "full_moon": [
+                "520/3",
+                "5660/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "29500/201",
+                "33700/201"
+              ],
+              "tithis": [
+                13,
+                14
+              ]
+            },
+            {
+              "full_moon": [
+                "520/3",
+                "5660/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "180",
+                "39100/201"
+              ],
+              "tithis": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Vaisakha",
+      "ordinary_slots": 23,
+      "full_band": [
+        "200",
+        "640/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "23780/201",
+            "9580/67"
+          ],
+          "tithis": [
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 23,
+          "schedules": 2340,
+          "drift": "9540/31",
+          "branches": []
+        },
+        {
+          "k": 24,
+          "schedules": 4200,
+          "drift": "10440/31",
+          "branches": [
+            {
+              "full_moon": [
+                "200",
+                "640/3"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "23780/201",
+                "9580/67"
+              ],
+              "tithis": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "k": 25,
+          "schedules": 660,
+          "drift": "180/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Jyestha",
+      "ordinary_slots": 22,
+      "full_band": [
+        "680/3",
+        "240"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "18820/201",
+            "23780/201"
+          ],
+          "tithis": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 22,
+          "schedules": 2520,
+          "drift": "8640/31",
+          "branches": []
+        },
+        {
+          "k": 23,
+          "schedules": 4080,
+          "drift": "9540/31",
+          "branches": [
+            {
+              "full_moon": [
+                "680/3",
+                "240"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "18820/201",
+                "23780/201"
+              ],
+              "tithis": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "k": 24,
+          "schedules": 600,
+          "drift": "10440/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Asadha",
+      "ordinary_slots": 21,
+      "full_band": [
+        "760/3",
+        "280"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "11380/201",
+            "18820/201"
+          ],
+          "tithis": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 21,
+          "schedules": 2700,
+          "drift": "7740/31",
+          "branches": []
+        },
+        {
+          "k": 22,
+          "schedules": 3960,
+          "drift": "8640/31",
+          "branches": [
+            {
+              "full_moon": [
+                "23680/93",
+                "280"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "11380/201",
+                "18580/201"
+              ],
+              "tithis": [
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "k": 23,
+          "schedules": 540,
+          "drift": "9540/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Sravana",
+      "ordinary_slots": 20,
+      "full_band": [
+        "280",
+        "880/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "8900/201",
+            "4620/67"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 20,
+          "schedules": 2880,
+          "drift": "6840/31",
+          "branches": []
+        },
+        {
+          "k": 21,
+          "schedules": 3840,
+          "drift": "7740/31",
+          "branches": [
+            {
+              "full_moon": [
+                "26380/93",
+                "880/3"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "8900/201",
+                "13180/201"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "k": 22,
+          "schedules": 480,
+          "drift": "8640/31",
+          "branches": [
+            {
+              "full_moon": [
+                "280",
+                "8720/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "11140/201",
+                "4620/67"
+              ],
+              "tithis": [
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Bhadrapada",
+      "ordinary_slots": 19,
+      "full_band": [
+        "320",
+        "1040/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "0",
+            "2140/67"
+          ],
+          "tithis": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": -1,
+          "elongation": [
+            "21980/67",
+            "360"
+          ],
+          "tithis": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 0,
+          "elongation": [
+            "23780/67",
+            "360"
+          ],
+          "tithis": [
+            15
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 19,
+          "schedules": 3060,
+          "drift": "5940/31",
+          "branches": [
+            {
+              "full_moon": [
+                "31780/93",
+                "1040/3"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "0",
+                "2380/201"
+              ],
+              "tithis": [
+                1
+              ]
+            },
+            {
+              "full_moon": [
+                "31780/93",
+                "1040/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": -1,
+              "elongation": [
+                "21980/67",
+                "69340/201"
+              ],
+              "tithis": [
+                13,
+                14
+              ]
+            },
+            {
+              "full_moon": [
+                "31780/93",
+                "1040/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 0,
+              "elongation": [
+                "23780/67",
+                "360"
+              ],
+              "tithis": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "k": 20,
+          "schedules": 3720,
+          "drift": "6840/31",
+          "branches": [
+            {
+              "full_moon": [
+                "320",
+                "10520/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "340/201",
+                "2140/67"
+              ],
+              "tithis": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "320",
+                "10520/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": -1,
+              "elongation": [
+                "67300/201",
+                "360"
+              ],
+              "tithis": [
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "k": 21,
+          "schedules": 420,
+          "drift": "7740/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Asvina",
+      "ordinary_slots": 18,
+      "full_band": [
+        "0",
+        "40/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "60980/201",
+            "21980/67"
+          ],
+          "tithis": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "66380/201",
+            "23780/67"
+          ],
+          "tithis": [
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 18,
+          "schedules": 3240,
+          "drift": "5040/31",
+          "branches": [
+            {
+              "full_moon": [
+                "1000/93",
+                "40/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "60980/201",
+                "63940/201"
+              ],
+              "tithis": [
+                11,
+                12
+              ]
+            },
+            {
+              "full_moon": [
+                "1000/93",
+                "40/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "66380/201",
+                "69340/201"
+              ],
+              "tithis": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "k": 19,
+          "schedules": 3600,
+          "drift": "5940/31",
+          "branches": [
+            {
+              "full_moon": [
+                "0",
+                "260/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "61900/201",
+                "21980/67"
+              ],
+              "tithis": [
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "full_moon": [
+                "0",
+                "260/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "67300/201",
+                "23780/67"
+              ],
+              "tithis": [
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "k": 20,
+          "schedules": 360,
+          "drift": "6840/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Karttika",
+      "ordinary_slots": 17,
+      "full_band": [
+        "80/3",
+        "40"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "56020/201",
+            "60980/201"
+          ],
+          "tithis": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "61420/201",
+            "66380/201"
+          ],
+          "tithis": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 17,
+          "schedules": 3420,
+          "drift": "4140/31",
+          "branches": [
+            {
+              "full_moon": [
+                "3700/93",
+                "40"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "56020/201",
+                "58540/201"
+              ],
+              "tithis": [
+                9,
+                10
+              ]
+            },
+            {
+              "full_moon": [
+                "3700/93",
+                "40"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "61420/201",
+                "63940/201"
+              ],
+              "tithis": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "k": 18,
+          "schedules": 3480,
+          "drift": "5040/31",
+          "branches": [
+            {
+              "full_moon": [
+                "80/3",
+                "1160/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "56500/201",
+                "60980/201"
+              ],
+              "tithis": [
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "full_moon": [
+                "80/3",
+                "1160/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "61900/201",
+                "66380/201"
+              ],
+              "tithis": [
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "k": 19,
+          "schedules": 300,
+          "drift": "5940/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Margasirsa",
+      "ordinary_slots": 16,
+      "full_band": [
+        "160/3",
+        "200/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "17020/67",
+            "56020/201"
+          ],
+          "tithis": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "18820/67",
+            "61420/201"
+          ],
+          "tithis": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 16,
+          "schedules": 3600,
+          "drift": "3240/31",
+          "branches": []
+        },
+        {
+          "k": 17,
+          "schedules": 3360,
+          "drift": "4140/31",
+          "branches": [
+            {
+              "full_moon": [
+                "160/3",
+                "2060/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "51100/201",
+                "56020/201"
+              ],
+              "tithis": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "full_moon": [
+                "160/3",
+                "2060/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "56500/201",
+                "61420/201"
+              ],
+              "tithis": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "k": 18,
+          "schedules": 240,
+          "drift": "5040/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Pausa",
+      "ordinary_slots": 15,
+      "full_band": [
+        "280/3",
+        "320/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "14540/67",
+            "48580/201"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "16340/67",
+            "53980/201"
+          ],
+          "tithis": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 15,
+          "schedules": 3780,
+          "drift": "2340/31",
+          "branches": [
+            {
+              "full_moon": [
+                "9100/93",
+                "320/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "14540/67",
+                "47740/201"
+              ],
+              "tithis": [
+                4,
+                5
+              ]
+            },
+            {
+              "full_moon": [
+                "9100/93",
+                "320/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "16340/67",
+                "53140/201"
+              ],
+              "tithis": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "k": 16,
+          "schedules": 3240,
+          "drift": "3240/31",
+          "branches": [
+            {
+              "full_moon": [
+                "280/3",
+                "2960/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "45700/201",
+                "48580/201"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "full_moon": [
+                "280/3",
+                "2960/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "51100/201",
+                "53980/201"
+              ],
+              "tithis": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "k": 17,
+          "schedules": 180,
+          "drift": "4140/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Magha",
+      "ordinary_slots": 14,
+      "full_band": [
+        "120",
+        "400/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "38660/201",
+            "14540/67"
+          ],
+          "tithis": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "44060/201",
+            "16340/67"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 14,
+          "schedules": 3960,
+          "drift": "1440/31",
+          "branches": [
+            {
+              "full_moon": [
+                "11800/93",
+                "400/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "38660/201",
+                "42340/201"
+              ],
+              "tithis": [
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "11800/93",
+                "400/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "44060/201",
+                "47740/201"
+              ],
+              "tithis": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "k": 15,
+          "schedules": 3120,
+          "drift": "2340/31",
+          "branches": [
+            {
+              "full_moon": [
+                "120",
+                "3860/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "40300/201",
+                "14540/67"
+              ],
+              "tithis": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "full_moon": [
+                "120",
+                "3860/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "45700/201",
+                "16340/67"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "k": 16,
+          "schedules": 120,
+          "drift": "3240/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_CE",
+      "month": "Phalguna",
+      "ordinary_slots": 13,
+      "full_band": [
+        "400/3",
+        "160"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "33700/201",
+            "180"
+          ],
+          "tithis": [
+            14,
+            15
+          ]
+        },
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "180",
+            "41140/201"
+          ],
+          "tithis": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "39100/201",
+            "46540/201"
+          ],
+          "tithis": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 13,
+          "schedules": 4140,
+          "drift": "540/31",
+          "branches": [
+            {
+              "full_moon": [
+                "14500/93",
+                "160"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "33700/201",
+                "180"
+              ],
+              "tithis": [
+                14,
+                15
+              ]
+            },
+            {
+              "full_moon": [
+                "14500/93",
+                "160"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "180",
+                "36940/201"
+              ],
+              "tithis": [
+                1
+              ]
+            },
+            {
+              "full_moon": [
+                "14500/93",
+                "160"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "39100/201",
+                "42340/201"
+              ],
+              "tithis": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "k": 14,
+          "schedules": 3000,
+          "drift": "1440/31",
+          "branches": [
+            {
+              "full_moon": [
+                "400/3",
+                "4760/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "34900/201",
+                "180"
+              ],
+              "tithis": [
+                15
+              ]
+            },
+            {
+              "full_moon": [
+                "400/3",
+                "4760/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "180",
+                "41140/201"
+              ],
+              "tithis": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "400/3",
+                "4760/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "40300/201",
+                "46540/201"
+              ],
+              "tithis": [
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "k": 15,
+          "schedules": 60,
+          "drift": "2340/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Caitra",
+      "ordinary_slots": 144,
+      "full_band": [
+        "520/3",
+        "200"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "26260/201",
+            "33700/201"
+          ],
+          "tithis": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "180",
+            "39100/201"
+          ],
+          "tithis": [
+            1,
+            2
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 148,
+          "schedules": 2160,
+          "drift": "10440/31",
+          "branches": [
+            {
+              "full_moon": [
+                "18280/93",
+                "200"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "26260/201",
+                "29380/201"
+              ],
+              "tithis": [
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "k": 149,
+          "schedules": 4320,
+          "drift": "180/31",
+          "branches": [
+            {
+              "full_moon": [
+                "520/3",
+                "6020/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "27340/201",
+                "33700/201"
+              ],
+              "tithis": [
+                12,
+                13,
+                14
+              ]
+            },
+            {
+              "full_moon": [
+                "520/3",
+                "6020/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "180",
+                "39100/201"
+              ],
+              "tithis": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "k": 150,
+          "schedules": 720,
+          "drift": "1080/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Vaisakha",
+      "ordinary_slots": 155,
+      "full_band": [
+        "200",
+        "640/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "23780/201",
+            "9580/67"
+          ],
+          "tithis": [
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 159,
+          "schedules": 840,
+          "drift": "9180/31",
+          "branches": []
+        },
+        {
+          "k": 160,
+          "schedules": 4320,
+          "drift": "10080/31",
+          "branches": [
+            {
+              "full_moon": [
+                "19360/93",
+                "640/3"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "23780/201",
+                "27220/201"
+              ],
+              "tithis": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "k": 161,
+          "schedules": 2040,
+          "drift": "10980/31",
+          "branches": [
+            {
+              "full_moon": [
+                "200",
+                "6380/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "25180/201",
+                "9580/67"
+              ],
+              "tithis": [
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Jyestha",
+      "ordinary_slots": 154,
+      "full_band": [
+        "680/3",
+        "240"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "18820/201",
+            "23780/201"
+          ],
+          "tithis": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 158,
+          "schedules": 960,
+          "drift": "8280/31",
+          "branches": []
+        },
+        {
+          "k": 159,
+          "schedules": 4320,
+          "drift": "9180/31",
+          "branches": [
+            {
+              "full_moon": [
+                "22060/93",
+                "240"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "18820/201",
+                "21820/201"
+              ],
+              "tithis": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "k": 160,
+          "schedules": 1920,
+          "drift": "10080/31",
+          "branches": [
+            {
+              "full_moon": [
+                "680/3",
+                "7280/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "19780/201",
+                "23780/201"
+              ],
+              "tithis": [
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Asadha",
+      "ordinary_slots": 153,
+      "full_band": [
+        "760/3",
+        "280"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "11380/201",
+            "18820/201"
+          ],
+          "tithis": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 157,
+          "schedules": 1080,
+          "drift": "7380/31",
+          "branches": []
+        },
+        {
+          "k": 158,
+          "schedules": 4320,
+          "drift": "8280/31",
+          "branches": [
+            {
+              "full_moon": [
+                "24760/93",
+                "280"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "11380/201",
+                "16420/201"
+              ],
+              "tithis": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "k": 159,
+          "schedules": 1800,
+          "drift": "9180/31",
+          "branches": [
+            {
+              "full_moon": [
+                "760/3",
+                "8180/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "14380/201",
+                "18820/201"
+              ],
+              "tithis": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Sravana",
+      "ordinary_slots": 152,
+      "full_band": [
+        "280",
+        "880/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "8900/201",
+            "4620/67"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 156,
+          "schedules": 1200,
+          "drift": "6480/31",
+          "branches": []
+        },
+        {
+          "k": 157,
+          "schedules": 4320,
+          "drift": "7380/31",
+          "branches": []
+        },
+        {
+          "k": 158,
+          "schedules": 1680,
+          "drift": "8280/31",
+          "branches": [
+            {
+              "full_moon": [
+                "280",
+                "9080/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "8980/201",
+                "4620/67"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Bhadrapada",
+      "ordinary_slots": 151,
+      "full_band": [
+        "320",
+        "1040/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "0",
+            "2140/67"
+          ],
+          "tithis": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": -1,
+          "elongation": [
+            "21980/67",
+            "360"
+          ],
+          "tithis": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 0,
+          "elongation": [
+            "23780/67",
+            "360"
+          ],
+          "tithis": [
+            15
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 155,
+          "schedules": 1320,
+          "drift": "180",
+          "branches": []
+        },
+        {
+          "k": 156,
+          "schedules": 4320,
+          "drift": "6480/31",
+          "branches": [
+            {
+              "full_moon": [
+                "30160/93",
+                "1040/3"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "0",
+                "5620/201"
+              ],
+              "tithis": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "30160/93",
+                "1040/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": -1,
+              "elongation": [
+                "21980/67",
+                "360"
+              ],
+              "tithis": [
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "full_moon": [
+                "30160/93",
+                "1040/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 0,
+              "elongation": [
+                "23780/67",
+                "360"
+              ],
+              "tithis": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "k": 157,
+          "schedules": 1560,
+          "drift": "7380/31",
+          "branches": [
+            {
+              "full_moon": [
+                "320",
+                "9980/31"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "3580/201",
+                "2140/67"
+              ],
+              "tithis": [
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "320",
+                "9980/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": -1,
+              "elongation": [
+                "70540/201",
+                "360"
+              ],
+              "tithis": [
+                15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Asvina",
+      "ordinary_slots": 150,
+      "full_band": [
+        "0",
+        "40/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "60980/201",
+            "21980/67"
+          ],
+          "tithis": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "66380/201",
+            "23780/67"
+          ],
+          "tithis": [
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 154,
+          "schedules": 1440,
+          "drift": "4680/31",
+          "branches": []
+        },
+        {
+          "k": 155,
+          "schedules": 4320,
+          "drift": "180",
+          "branches": [
+            {
+              "full_moon": [
+                "0",
+                "40/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "60980/201",
+                "21980/67"
+              ],
+              "tithis": [
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "full_moon": [
+                "0",
+                "40/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "66380/201",
+                "23780/67"
+              ],
+              "tithis": [
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "k": 156,
+          "schedules": 1440,
+          "drift": "6480/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Karttika",
+      "ordinary_slots": 149,
+      "full_band": [
+        "80/3",
+        "40"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "56020/201",
+            "60980/201"
+          ],
+          "tithis": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "61420/201",
+            "66380/201"
+          ],
+          "tithis": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 153,
+          "schedules": 1560,
+          "drift": "3780/31",
+          "branches": []
+        },
+        {
+          "k": 154,
+          "schedules": 4320,
+          "drift": "4680/31",
+          "branches": [
+            {
+              "full_moon": [
+                "80/3",
+                "40"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "56020/201",
+                "60980/201"
+              ],
+              "tithis": [
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "full_moon": [
+                "80/3",
+                "40"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "61420/201",
+                "66380/201"
+              ],
+              "tithis": [
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "k": 155,
+          "schedules": 1320,
+          "drift": "180",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Margasirsa",
+      "ordinary_slots": 148,
+      "full_band": [
+        "160/3",
+        "200/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "17020/67",
+            "56020/201"
+          ],
+          "tithis": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "18820/67",
+            "61420/201"
+          ],
+          "tithis": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 152,
+          "schedules": 1680,
+          "drift": "2880/31",
+          "branches": []
+        },
+        {
+          "k": 153,
+          "schedules": 4320,
+          "drift": "3780/31",
+          "branches": [
+            {
+              "full_moon": [
+                "160/3",
+                "200/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "17020/67",
+                "56020/201"
+              ],
+              "tithis": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "full_moon": [
+                "160/3",
+                "200/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "18820/67",
+                "61420/201"
+              ],
+              "tithis": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "k": 154,
+          "schedules": 1200,
+          "drift": "4680/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Pausa",
+      "ordinary_slots": 147,
+      "full_band": [
+        "280/3",
+        "320/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "14540/67",
+            "48580/201"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "16340/67",
+            "53980/201"
+          ],
+          "tithis": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 151,
+          "schedules": 1800,
+          "drift": "1980/31",
+          "branches": []
+        },
+        {
+          "k": 152,
+          "schedules": 4320,
+          "drift": "2880/31",
+          "branches": [
+            {
+              "full_moon": [
+                "280/3",
+                "320/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "14540/67",
+                "48580/201"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "full_moon": [
+                "280/3",
+                "320/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "16340/67",
+                "53980/201"
+              ],
+              "tithis": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "k": 153,
+          "schedules": 1080,
+          "drift": "3780/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Magha",
+      "ordinary_slots": 146,
+      "full_band": [
+        "120",
+        "400/3"
+      ],
+      "standalone": [
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "38660/201",
+            "14540/67"
+          ],
+          "tithis": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "44060/201",
+            "16340/67"
+          ],
+          "tithis": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 150,
+          "schedules": 1920,
+          "drift": "1080/31",
+          "branches": []
+        },
+        {
+          "k": 151,
+          "schedules": 4320,
+          "drift": "1980/31",
+          "branches": [
+            {
+              "full_moon": [
+                "120",
+                "400/3"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "38660/201",
+                "14540/67"
+              ],
+              "tithis": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "full_moon": [
+                "120",
+                "400/3"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "44060/201",
+                "16340/67"
+              ],
+              "tithis": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "k": 152,
+          "schedules": 960,
+          "drift": "2880/31",
+          "branches": []
+        }
+      ]
+    },
+    {
+      "witness": "VAL_REC",
+      "month": "Phalguna",
+      "ordinary_slots": 145,
+      "full_band": [
+        "400/3",
+        "160"
+      ],
+      "standalone": [
+        {
+          "fortnight": "bright",
+          "full_winding": 0,
+          "elongation": [
+            "33700/201",
+            "180"
+          ],
+          "tithis": [
+            14,
+            15
+          ]
+        },
+        {
+          "fortnight": "dark_amanta",
+          "full_winding": 0,
+          "elongation": [
+            "180",
+            "41140/201"
+          ],
+          "tithis": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "fortnight": "dark_purnimanta",
+          "full_winding": 1,
+          "elongation": [
+            "39100/201",
+            "46540/201"
+          ],
+          "tithis": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "tests": [
+        {
+          "k": 149,
+          "schedules": 2040,
+          "drift": "180/31",
+          "branches": []
+        },
+        {
+          "k": 150,
+          "schedules": 4320,
+          "drift": "1080/31",
+          "branches": [
+            {
+              "full_moon": [
+                "12880/93",
+                "160"
+              ],
+              "fortnight": "bright",
+              "full_winding": 0,
+              "elongation": [
+                "33700/201",
+                "180"
+              ],
+              "tithis": [
+                14,
+                15
+              ]
+            },
+            {
+              "full_moon": [
+                "12880/93",
+                "160"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "180",
+                "40180/201"
+              ],
+              "tithis": [
+                1,
+                2
+              ]
+            },
+            {
+              "full_moon": [
+                "12880/93",
+                "160"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "39100/201",
+                "45580/201"
+              ],
+              "tithis": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "k": 151,
+          "schedules": 840,
+          "drift": "1980/31",
+          "branches": [
+            {
+              "full_moon": [
+                "400/3",
+                "4220/31"
+              ],
+              "fortnight": "dark_amanta",
+              "full_winding": 0,
+              "elongation": [
+                "38140/201",
+                "41140/201"
+              ],
+              "tithis": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "full_moon": [
+                "400/3",
+                "4220/31"
+              ],
+              "fortnight": "dark_purnimanta",
+              "full_winding": 1,
+              "elongation": [
+                "43540/201",
+                "46540/201"
+              ],
+              "tithis": [
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "margasirsa_pancami": [
+    {
+      "stars": [
+        4
+      ],
+      "full_moon_required": [
+        "25700/93",
+        "9382/31"
+      ],
+      "month_band": [
+        "160/3",
+        "200/3"
+      ],
+      "compatible": false
+    },
+    {
+      "stars": [
+        4,
+        5
+      ],
+      "full_moon_required": [
+        "25700/93",
+        "9382/31"
+      ],
+      "month_band": [
+        "160/3",
+        "80"
+      ],
+      "compatible": false
+    }
+  ],
+  "changed": 0,
+  "errors": 0
+}

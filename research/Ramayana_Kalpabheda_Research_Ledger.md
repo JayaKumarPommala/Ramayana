@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.50 • 27 December 2026  
+**Version:** 1.51 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3634,3 +3634,35 @@ No named marriage month in the Vālmīki passages. If **counterfactually** marri
 ### 60.5 Integrity
 
 36 context records, 8 patterns P169–P176. Exact fraction calculation and branch assertions, deliberate error fixture and structured log; independent natal chart rows unchanged. New Astronomical research → Marriage & exile inverse. Source provenance CE GRETIL, received indexed roots with IITK verification, Adhyātma indexed root, Ānanda [SAT Sāra 1.3](https://satsangdhara.net/anand/anand-01-03.htm), [Pramāṇa 4](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.4), [Pramāṇa 5](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.5), [Pramāṇa 7](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.7). Digital source readings, not fresh manuscript collation. No actual obliquity or node position. Next: independently authenticate Vālmīki wedding month/tithi or Ānanda wedding nakṣatra and exact travel interval.
+
+
+## 61. Wedding-month inverse across all twelve regular months (v1.51)
+
+### 61.1 Source status (no newly authenticated date)
+Reused original source-local records ME01–ME36 (§60). CE 1.70.24 and received 1.71.24 **maghā hy adya ... tṛtīye divase ... phalgunyām uttare ... vaivāhikaṃ kuru** name the wedding star, not the month or tithi. CE 3.45.4–5 one year residence and received 3.47.4–5 twelve years / thirteenth year differ. Original received [1.71.24](https://heritage.iitk.ac.in/VRAM/1.71.24); [Ānanda Sāra 1.3 full SAT](https://satsangdhara.net/anand/anand-01-03.htm): **कृत्वा ज्योतिर्विदा लग्न - दिवसस्य विनिश्चयम्** and **तदेव लग्नं सुदिनं तदेव ताराबलं चम्द्रबलं तदेव** (digital transcription, OCR retained) do not name a wedding star. Adhyātma auspicious timing unnamed. No root Mārgaśīrṣa Śukla Pañcamī marriage claim authenticated in the checked passages; no later festival or poetic material promoted into the epic. No new event register records or manuscript collation.
+
+### 61.2 Exact conditional calculation
+Wedding lunar sector W=[440/3,160), associated Caitra coronation full-moon sector F_e=[520/3,200). Fixed diagnostic r=67/62; anonymous named full moon gap k, F_w = F_e − 360 r k (mod 360). Intersect with a conventional equal-sector named full-moon association band (model hypothesis; not a statement of the epic). For winding j, E_w = H − (F_w+360j−W)/r; H=180 for bright and amānta dark, 540 for pūrṇimānta dark. Intersect with relevant phase and each 12° tithi. Run separately for CE one-year and received twelve-year residence, using completion of nominal named-year block plus 0–11 ordinary slots to Caitra (NOT actual elapsed interval); residence starts after arrival and the text does not fix arrival-to-wedding offset. All five possible intercalation cycle positions and 1,440 placements of two intercalations in distinct ordinary-year blocks, 7,200 schedule tests per witness/month, 172,800 total; no selection of absolute era, historical calendar or actual intercalation. Regular months only. Band assumptions: Caitra Citrā/Svātī; Vaiśākha Viśākhā; Jyeṣṭha Jyeṣṭhā; Āṣāḍha both Āṣāḍhās; Śrāvaṇa Śravaṇa; Bhādrapada both Bhādrapadās; Āśvina Aśvinī; Kārttika Kṛttikā; Mārgaśīrṣa Mṛgaśiras; Pauṣa Puṣya; Māgha Maghā; Phālguna both Phalgunīs. This is a fixed diagnostic clock rather than identification of the text's historical Jyotiṣa system.
+
+| Named month | CE | Received |
+|---|---|---|
+| Caitra | 12 → Ś:11,12,13,14, K(p):1; 13 → Ś:13,14, K(p):1,2 | 148 → Ś:11,12,13; 149 → Ś:12,13,14, K(p):1,2 |
+| Vaisakha | 24 → Ś:10,11,12 | 160 → Ś:10,11,12; 161 → Ś:11,12 |
+| Jyestha | 23 → Ś:8,9,10 | 159 → Ś:8,9,10; 160 → Ś:9,10 |
+| Asadha | 22 → Ś:5,6,7,8 | 158 → Ś:5,6,7; 159 → Ś:6,7,8 |
+| Sravana | 21 → Ś:4,5,6; 22 → Ś:5,6 | 158 → Ś:4,5,6 |
+| Bhadrapada | 19 → Ś:1, K(a):13,14, K(p):15; 20 → Ś:1,2,3, K(a):13,14,15 | 156 → Ś:1,2,3, K(a):13,14,15, K(p):15; 157 → Ś:2,3, K(a):15 |
+| Asvina | 18 → K(a):11,12, K(p):13,14; 19 → K(a):11,12,13, K(p):13,14,15 | 155 → K(a):11,12,13, K(p):13,14,15 |
+| Karttika | 17 → K(a):9,10, K(p):11,12; 18 → K(a):9,10,11, K(p):11,12,13 | 154 → K(a):9,10,11, K(p):11,12,13 |
+| Margasirsa | 17 → K(a):7,8,9, K(p):9,10,11 | 153 → K(a):7,8,9, K(p):9,10,11 |
+| Pausa | 15 → K(a):4,5, K(p):6,7,8; 16 → K(a):4,5,6, K(p):7,8 | 152 → K(a):4,5,6, K(p):6,7,8 |
+| Magha | 14 → K(a):2,3, K(p):4,5; 15 → K(a):2,3,4, K(p):4,5,6 | 151 → K(a):2,3,4, K(p):4,5,6 |
+| Phalguna | 13 → Ś:14,15, K(a):1, K(p):2,3; 14 → Ś:15, K(a):1,2,3, K(p):2,3,4,5 | 150 → Ś:14,15, K(a):1,2, K(p):2,3,4; 151 → K(a):1,2,3, K(p):4,5 |
+
+Entries show surviving associated full-moon gaps and tithi ordinal candidates; Ś = bright; K(a) = amānta dark; K(p) = pūrṇimānta dark. All twelve month families remain possible in both witnesses. No unique wedding date, and no chronological assumption adopted as a textual fact. Dark branches are not excluded merely because the bright Caitra scenario in §60 was narrower.
+
+### 61.3 Specific bright Pañcamī challenge
+If wedding W is Uttarā Phalgunī and E∈[48°,60°), the next full Moon must lie within (25700/93°,9382/31°) ≈(276.344086°,302.645161°). Mārgaśīrṣa under the tested eponym model is Mṛgaśiras [53⅓°,66⅔°); even widening through Ārdrā to 80° cannot intersect modulo 360. Thus the conjunction **Mārgaśīrṣa + bright Pañcamī + Uttarā Phalgunī** is incompatible under these particular assumptions; this is not a refutation of the religious observance or a claim about the actual ancient ephemeris. Mārgaśīrṣa dark candidates survive: 7–9 amānta, 9–11 pūrṇimānta, in both residence scenarios.
+
+### 61.4 Chart and logging delta
+No new accepted natal or physical graha coordinates, no obliquity or nodes; no cross-work propagation. Adhyātma and Ānanda not eligible for this inversion absent their own named wedding star. Four Vālmīki couples use same calendar-day event, not same exact wedding instant. P177–P180; exact executable/result/log and specialist route Wedding month inverse. Expected rejection distinguished from error, isolated failure fixture, no new source-local fact (658 retained). All 50 natal records unchanged.

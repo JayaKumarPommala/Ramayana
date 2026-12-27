@@ -626,3 +626,12 @@ See §59 and exact JSON. The 172-lunation exile case corrects prior boundary-ali
 | Adhyātma | Unnamed auspicious lagna/muhūrta | Dawn then departure; tithi/star unknown | None |
 | Ānanda | Sāra election and unnamed lagna; Āśvina later visit | Māgha Śukla Pañcamī, eighteenth year reached | None |
 Full conditional longitude/tithi and offset ranges in §60; all 50 actual natal rows frozen.
+
+### v1.51 — independent wedding-month chart delta
+| Witness | Conditional month/tithi result | Actual natal change |
+|---|---|---|
+| CE | All 12 months survive; Mārgaśīrṣa dark 7–9 (amānta), 9–11 (pūrṇimānta) | None |
+| Received | All 12 survive independently; same Mārgaśīrṣa dark intervals under this model | None |
+| Adhyātma | No own named wedding star; inverse unavailable | None |
+| Ānanda | No own named wedding star; inverse unavailable | None |
+See §61 for all phase families, exact interval chart and assumptions. No physical stellar zero, obliquity or node established; no birth year or constant changes.

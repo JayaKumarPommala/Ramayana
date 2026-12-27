@@ -3021,5 +3021,78 @@
       "60"
     ],
     "formula": ""
+  },
+  {
+    "id": "P177",
+    "category": "conditional",
+    "topic": "Wedding month inverse",
+    "title": "CE wedding-month inverse",
+    "claim": "All twelve tested month families survive CE one-year nominal residence scenario.",
+    "limit": "Calendar and residence assumptions; no date selected.",
+    "refs": [
+      "ME01",
+      "ME04",
+      "ME05",
+      "ME06",
+      "ME07"
+    ],
+    "sections": [
+      "61"
+    ],
+    "formula": "F_w=F_e−360rk mod 360"
+  },
+  {
+    "id": "P178",
+    "category": "conditional",
+    "topic": "Wedding month inverse",
+    "title": "Received wedding-month inverse",
+    "claim": "All twelve month families survive received twelve-year nominal residence scenario.",
+    "limit": "Do not merge with CE; no actual interval authenticated.",
+    "refs": [
+      "ME10",
+      "ME12",
+      "ME13",
+      "ME15",
+      "ME16"
+    ],
+    "sections": [
+      "61"
+    ],
+    "formula": "E_w=H−(F_w−W)/r"
+  },
+  {
+    "id": "P179",
+    "category": "excluded",
+    "topic": "Wedding month inverse",
+    "title": "Mārgaśīrṣa bright Pañcamī challenge",
+    "claim": "Full Moon interval 276.344–302.645° cannot intersect Mṛgaśiras or widened Ārdrā (53⅓–80°).",
+    "limit": "Only diagnostic rejection; not root festival date or physical ephemeris.",
+    "refs": [
+      "ME01",
+      "ME10"
+    ],
+    "sections": [
+      "61"
+    ],
+    "formula": "W+r(180−E)"
+  },
+  {
+    "id": "P180",
+    "category": "unresolved",
+    "topic": "Wedding month inverse",
+    "title": "Independent unnamed wedding stars",
+    "claim": "Adhyātma and Ānanda wedding timing is not numerically invertible from named lunar star.",
+    "limit": "No Vālmīki star transferred.",
+    "refs": [
+      "ME19",
+      "ME20",
+      "ME23",
+      "ME24",
+      "ME25"
+    ],
+    "sections": [
+      "61"
+    ],
+    "formula": ""
   }
 ]

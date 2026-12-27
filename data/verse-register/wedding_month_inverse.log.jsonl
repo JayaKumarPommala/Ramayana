@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "REUSED", "detail": "ME01/04/05/06/07/08 and ME10/12/13/15/16/17; no new root observation"}
+{"stage": "inverse", "level": "INFO", "event": "PASS", "detail": "24 independent witness/month rows, 7200 anonymous schedules per row; exact fractions, both month conventions"}
+{"stage": "gate", "level": "INFO", "event": "EXPECTED_REJECTION", "detail": "Margasirsa bright Pancami fails even with adjacent Ardra included; not an authenticated root date"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "No natal fields or constants changed"}
