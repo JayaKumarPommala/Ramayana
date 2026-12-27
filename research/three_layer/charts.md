@@ -404,3 +404,13 @@ The simultaneous-horizon counterexamples and paired-star polar-axis family are s
 | Ānanda Manohara natal alternatives | No new natal scalar | None |
 
 No cross-work conversion, light speed identification, numerical obliquity, absolute graha/star coordinates or natal mutation. See §40.
+
+## v1.32 — native geometry / five-topic delta
+
+| Independent work | New source-local constraints | Natal delta |
+|---|---|---|
+| Vālmīki CE / received separately | Udaya and Saumanasa local extents; northern Jambūdvīpa route, Meru→Asta segment, time-unit names; no solar radius | None |
+| Adhyātma | Half prahara; three ahorātras; Meru simile | None |
+| Ānanda | Rājyakāṇḍa ring centreline candidate 15,750,000 yojanas; interval 15,741,000; 9,000 edge-gap identity conditional; circuit 22,470.519661 nimeṣas only if solar path and constant rate | None |
+
+No chart field is promoted. Geometry remains a cosmographic model, separate from physical celestial frame. See §42.

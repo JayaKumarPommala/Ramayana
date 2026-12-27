@@ -1,0 +1,103 @@
+{
+  "coverage": {
+    "VAL_CE": {
+      "units": 18761,
+      "collections": 7,
+      "candidate_units": 1819,
+      "families": {
+        "orbit": 1019,
+        "period": 173,
+        "time": 437,
+        "geometry": 178,
+        "limits": 85
+      }
+    },
+    "VAL_REC": {
+      "units": 23359,
+      "collections": 10,
+      "candidate_units": 4041,
+      "families": {
+        "time": 2293,
+        "orbit": 1536,
+        "period": 134,
+        "geometry": 150,
+        "limits": 168
+      }
+    },
+    "ADH": {
+      "units": 4249,
+      "collections": 7,
+      "candidate_units": 796,
+      "families": {
+        "time": 488,
+        "period": 29,
+        "orbit": 267,
+        "limits": 30,
+        "geometry": 28
+      }
+    },
+    "AN_SAT": {
+      "units": 5948,
+      "collections": 6,
+      "candidate_units": 1166,
+      "families": {
+        "time": 804,
+        "limits": 68,
+        "orbit": 304,
+        "period": 34,
+        "geometry": 62
+      }
+    },
+    "AN_PR": {
+      "units": 11387,
+      "collections": 9,
+      "candidate_units": 980,
+      "families": {
+        "time": 304,
+        "orbit": 457,
+        "geometry": 202,
+        "limits": 59,
+        "period": 78
+      }
+    }
+  },
+  "reviewed": 77,
+  "new_event_records": 63,
+  "ring": {
+    "component_widths": [
+      50000,
+      100000,
+      200000,
+      200000,
+      400000,
+      400000,
+      800000,
+      800000,
+      1600000,
+      1600000,
+      3200000,
+      3200000,
+      3200000
+    ],
+    "centerline_candidate": 15750000,
+    "stated_interval": 15741000,
+    "difference": 9000,
+    "base_half_width": 8000,
+    "boundary_half_width": 1000,
+    "diameter_if_centerline": 31500000,
+    "circumference_if_circle": 98960168.58807848,
+    "nimesa_per_circuit_if_constant_speed_and_solar_path": 22470.519661234895,
+    "gap_as_radius_alternative": {
+      "diameter": 31482000,
+      "circumference": 98903619.92031386,
+      "nimesa_per_circuit": 22457.679364285617
+    }
+  },
+  "limitations": [
+    "Full lexical screen of available indexed units, not exhaustive manuscript or semantic coverage.",
+    "Mānasottara solar-path identification not explicit in passage. Ring dimensions are cosmographic.",
+    "Gap interpretation assumes Meru base edge and ring inner edge; width on Mānasottara conditional.",
+    "Meru circumambulation and rate in distinct Ānanda Sanskrit OCR passages; same-work modelling only, not natal.",
+    "No day-to-nimeṣa or yāma/prahara conversion, exact stellar/planet orbital period, inclination or obliquity."
+  ]
+}

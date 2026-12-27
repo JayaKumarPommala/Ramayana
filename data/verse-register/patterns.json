@@ -754,5 +754,284 @@
       "36"
     ],
     "formula": ""
+  },
+  {
+    "id": "P046",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Vālmīki Udaya and Saumanasa",
+    "claim": "100-yojana Udaya koṭi and 1×10 yojana Saumanasa summit",
+    "limit": "Local extent, not solar diameter; received extractor partial.",
+    "refs": [
+      "NG01",
+      "NG02",
+      "NG12",
+      "NG13"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P047",
+    "category": "observed",
+    "topic": "Celestial frame",
+    "title": "Northward circuit and Meru–Asta sequence",
+    "claim": "Sun rounds Jambūdvīpa by north; a tree stands between Meru and Asta.",
+    "limit": "No chord or seasonal declination.",
+    "refs": [
+      "NG04",
+      "NG08",
+      "NG15",
+      "NG19"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P048",
+    "category": "observed",
+    "topic": "Native metrology",
+    "title": "Vālmīki time-unit lists",
+    "claim": "CE lists periods up to years; received includes six seasons, kalā and kāṣṭhā.",
+    "limit": "No arithmetic unit hierarchy.",
+    "refs": [
+      "NG23",
+      "NG24",
+      "NG25"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P049",
+    "category": "observed",
+    "topic": "Native metrology",
+    "title": "Adhyātma half-prahara and three days",
+    "claim": "Narrative durations of half prahara and three ahorātras.",
+    "limit": "No ratio between units.",
+    "refs": [
+      "NG26",
+      "NG27"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P050",
+    "category": "excluded",
+    "topic": "Geometry",
+    "title": "Adhyātma Meru comparison",
+    "claim": "Sun at Meru compared with Rāma in aerial vehicle.",
+    "limit": "Simile is not measured orbit.",
+    "refs": [
+      "NG28"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P051",
+    "category": "observed",
+    "topic": "Native metrology",
+    "title": "Ānanda yāma and muhūrta scheduling",
+    "claim": "First-yāma muhūrta; 1.5 yāmas of night.",
+    "limit": "No numeric relation.",
+    "refs": [
+      "NG29",
+      "NG30"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P052",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Ānanda six seasons and sixty years",
+    "claim": "Nine grahas, six seasons and sixty saṃvatsaras invoked.",
+    "limit": "No Jupiter or revolution period derived.",
+    "refs": [
+      "NG31",
+      "NG32"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P053",
+    "category": "excluded",
+    "topic": "Celestial frame",
+    "title": "Makara saṅkrānti ritual",
+    "claim": "Makara ingress among observances.",
+    "limit": "No equating with measured solstice.",
+    "refs": [
+      "NG33",
+      "NG34"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P054",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Ānanda Meru dimensions (OCR)",
+    "claim": "100,000 total height; summit 32,000, base 16,000, 16,000 below and 84,000 above.",
+    "limit": "Cosmographic width, not graha diameter; print collation pending.",
+    "refs": [
+      "NG38"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P055",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Ānanda ring and directional cities (OCR)",
+    "claim": "Mānasottara in middle of Puṣkara; four directional cities.",
+    "limit": "Solar motion around these cities not explicit here.",
+    "refs": [
+      "NG51",
+      "NG52",
+      "NG53",
+      "NG54",
+      "NG55"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P056",
+    "category": "observed",
+    "topic": "Geometry",
+    "title": "Meru–Mānasottara interval (OCR)",
+    "claim": "15,741,000 yojanas explicitly in source OCR.",
+    "limit": "Endpoints unspecified; verify scan.",
+    "refs": [
+      "NG59"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P057",
+    "category": "derived",
+    "topic": "Geometry",
+    "title": "Radial ring sum",
+    "claim": "Add concentric radial widths up to middle of Puṣkara to obtain 15,750,000 yojanas.",
+    "limit": "Ring widths and centreline interpretation conditional.",
+    "refs": [
+      "NG35",
+      "NG40",
+      "NG41",
+      "NG42",
+      "NG43",
+      "NG44",
+      "NG45",
+      "NG46",
+      "NG47",
+      "NG48",
+      "NG49",
+      "NG50",
+      "NG51",
+      "NG52"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": "R = 15,750,000"
+  },
+  {
+    "id": "P058",
+    "category": "conditional",
+    "topic": "Geometry",
+    "title": "9,000-yojana edge-gap identity",
+    "claim": "Difference between radius candidate and reported gap equals Meru basal half-width plus generic boundary mountain half-width.",
+    "limit": "Requires ring width applicability and base-to-inner-edge endpoints; not proof.",
+    "refs": [
+      "NG38",
+      "NG56",
+      "NG59"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": "15,750,000 − 15,741,000 = 8,000 + 1,000"
+  },
+  {
+    "id": "P059",
+    "category": "conditional",
+    "topic": "Geometry",
+    "title": "Mānasottara circumference and diameter",
+    "claim": "If centreline circle hypothesis holds, diameter 31,500,000 and circumference 98,960,168.588 yojanas.",
+    "limit": "Cosmographic circle, not authenticated solar orbit.",
+    "refs": [
+      "NG51",
+      "NG52",
+      "NG59"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": "D = 2R; C = 2πR"
+  },
+  {
+    "id": "P060",
+    "category": "conditional",
+    "topic": "Graha motion",
+    "title": "Native solar circuit time",
+    "claim": "Conditional ring circumference divided by Ānanda Sun native rate yields 22,470.519661 nimeṣas.",
+    "limit": "Requires solar route on ring and constant speed, not a measured period or day calibration.",
+    "refs": [
+      "NG51",
+      "NG59",
+      "QM22"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": "T = 2π × 15,750,000 / 4,404"
+  },
+  {
+    "id": "P061",
+    "category": "unresolved",
+    "topic": "Celestial frame",
+    "title": "Solar path and orbital geometry",
+    "claim": "No explicit solar-path equation to Mānasottara or individual graha distance/inclination.",
+    "limit": "Need direct Sanskrit clause and calibrated angle; no natal propagation.",
+    "refs": [
+      "NG52",
+      "NG53",
+      "NG54",
+      "NG55",
+      "NG59"
+    ],
+    "sections": [
+      "42"
+    ],
+    "formula": ""
   }
 ]

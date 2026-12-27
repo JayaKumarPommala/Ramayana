@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.31 • 26 December 2026  
+**Version:** 1.32 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2722,3 +2722,77 @@ A dedicated Patterns menu now exposes 45 curated patterns from the existing sour
 The work/witness filters show matching provenance without changing the full claim's original scope. Cross-work contrasts are comparison only. Every source link leads to the corresponding reviewed Sanskrit key and locator; complete mūla remains in the existing source reader. The build rejects missing evidence links and ledger sections. No new astronomical claims, constants, birth years, changes to independent charts or new source authentication in this presentation-only run. All 50 natal records and 452 reviewed event records remain unchanged.
 
 For subsequent research, update the canonical data/verse-register/patterns.json for each new or revised pattern, maintaining original witness boundaries, finding grade, explicit limitations and stable IDs. The Patterns sidebar follows the existing collapsed/exclusive menu rule.
+
+## 42. Meru–Udaya–Asta, native time and planetary geometry — v1.32
+
+**Scope and authentication:** Mūla-only review, no birth year, no commentary or imported Siddhānta constants. The reproducible lexical inventory scans every available indexed unit (39 collections, 63,704 units), including homonyms and surrounding same-chapter units. It is exhaustive for the declared lexical rules on that snapshot, not an exhaustive manuscript or semantic inventory. 8,802 candidate units, 77 targeted contextual adjudications, 63 additional reviewed records (some are explicit context or exclusions, not distinct astronomical observations). Unreviewed candidates remain lexical candidates. Ānanda's Pramāṇa OCR is incomplete (e.g. 86.67 missing) and its digits and textual readings are provisional until print-image collation. A second online printed-text OCR locator confirms the Rājyakāṇḍa sargas but has damaged number strings; it is not an independent manuscript authentication. No existing natal chart field has changed.
+
+| Witness | Indexed units | Lexical candidates |
+|---|---:|---:|
+| Vālmīki CE | 18,761 | 1,819 |
+| Vālmīki received | 23,359 | 4,041 |
+| Adhyātma | 4,249 | 796 |
+| Ānanda Sanskrit | 5,948 | 1,166 |
+| Ānanda print/OCR | 11,387 | 980 |
+
+### 42.1 Vālmīki Rāmāyaṇa — CE and received kept separate
+
+- CE 4.39.48–58: Udayaparvata, 100-yojana extent of its koṭi; Saumanasa summit width 1, height 10. At 4.39.53, *uttareṇa parikramya jambūdvīpaṃ divākaraḥ* — Sun goes around Jambūdvīpa by the north, in summit visibility context. This is spatial route wording, not a measured northern seasonal extremum. CE 4.41.30–44: 60,000 golden mountains (count, not yojanas), Meru in their midst, evening Meru → Asta; the solar segment is 10,000 yojanas in half muhūrta. A tree is between Meru and Asta, not an axis or chord measurement. No Udaya–Asta separation, full circumference, radius or full revolution duration specified.
+- Received 4.40.54–62, 4.42.36–50 contain parallel claims independently. Several east-route lines are truncated in the local extract; preserve partial reading, not silently reconstruct missing pādas. Received 4.42.43 independently states the 10,000/half-muhūrta interval. The 20,000 yojana/muhūrta rate does not determine C or R without a total time or an independent radius. A constant-speed circular hypothesis would give C = 20,000 T_muhūrta, R = C/(2π); T is unknown, not set to 30 by assumption.
+- CE 2.22.3 names seasons, pakṣas, months, years, nights, days, muhūrtas; received 2.25.14–15 adds day-night, twilights, six seasons, kalā and kāṣṭhā. A list is not an arithmetic conversion hierarchy. Nimeṣāntaramātreṇa usages (e.g. CE 2.110.46) indicate a short interval; deity's eye/night simile at CE 6.105.22/received 6.120.25 is not ordinary terrestrial unit calibration. No complete ladder for five requested units established.
+- CE 3.15.8–9 and received 3.16.8–9: Hemanta Sun serves southern quarter, distant Sun and cold. CE 4.42.55–59/received 4.43.57–61: northern sunless region with mountain radiance, limit of expedition. Neither gives measured latitude, seasonal declination maximum or polar-day interval. The northern route around Jambūdvīpa and Hemanta southern direction are different contexts, not a paired ±ε.
+- Graha approach and star contacts already in §§31–38; no orbital distance or inclination from such wording. No quantified solar or stellar revolution period in the reviewed evidence.
+
+### 42.2 Adhyātma Rāmāyaṇa
+
+3.5.35 explicitly uses half a prahara (*praharārdhena*); 6.9.57 uses three ahorātras; 4.3.27 ghaṭīyantra is a repeated-rebirth simile. No ratio links these sizes. 6.14.82 compares Rāma in the aerial palace to the Sun situated on Meru (*merustham iva bhāskaram*); not an orbital radius, travel time or daily circuit. Śarad and the birth Sun in Meṣa provide named season/sign only. No measured Meru–Udaya–Asta geometry, full native unit ladder, solar/stellar period, graha orbital distances or inclinations, or numbered north/south extrema established in this corpus. No Vālmīki or Ānanda value transferred.
+
+### 42.3 Ānanda Rāmāyaṇa — new Rājyakāṇḍa geometry, source-local
+
+Pramāṇa 85 colophon identifies Rājyakāṇḍa pūrvārdha sarga 8; 86 is sarga 9. Printed OCR locator pages 434–440 (page numerals inconsistent in OCR; use sarga and verse). 85.31 describes Jambūdvīpa as circular and 100,000 yojanas in length and breadth; 85.34 Meru total height 100,000, summit width 32,000, base width 16,000, 16,000 below ground, 84,000 above. 85.32–35 eight directional cities each 2,500 wide and long; Brahmā city 10,000. These are cosmographic dimensions, not planet diameters.
+
+86.58–59: Puṣkara 6,400,000 yojanas, a bracelet-shaped ring mountain in its middle named Mānasottara. 86.64–66 explicitly place Devadhānī east (Indra), Saṃyamanī south (Yama), Nimlocanī west (Varuṇa), Vibhāvarī north (Kubera). The root text here names cities, not dates, sunset angles or a measured solar circuit. 86.68 general boundary mountains 2,000 wide, 86.69 height 10,000; whether width applies to Mānasottara is an assumption. 86.73 in the Sanskrit OCR gives *saikacatvāriṃśatsahasrasaptalakṣottaraṃ sārddhakoṭi* plus digits 15741000, followed by Meru–Mānasottara interval language; = 15,000,000 + 700,000 + 41,000. This is a specific interval, **not expressly a center-to-center or solar radius**.
+
+| Component (radially interpreted) | Yojanas | Pramāṇa locator |
+|---|---:|---|
+| Jambūdvīpa half of diameter | 50,000 | 85.31 |
+| Salt ocean / ditch around Jambūdvīpa | 100,000 | 85.49; 86.3 |
+| Plakṣa and sugarcane ocean, each | 200,000 | 86.1,19 |
+| Śālmalī and Suroda, each | 400,000 | 86.20,28 |
+| Kuśa and Ghṛta, each | 800,000 | 86.29,37 |
+| Krauñca and milk ocean, each | 1,600,000 | 86.38,47 |
+| Śāka and Dadhimanda, each | 3,200,000 | 86.48,57 |
+| Half of Puṣkara width | 3,200,000 | 86.58–59 |
+| **Meru-centre to Mānasottara centreline candidate** | **15,750,000** | Sum |
+
+**New derived internal consistency:** 15,750,000 − 15,741,000 = 9,000. Meru basal half-width = 8,000; half of generic boundary mountain width = 1,000. Thus the recorded interval is reproduced exactly as an edge-to-edge gap if the concentric radial interpretation, Meru basal endpoint and application of 2,000 width to Mānasottara are correct. No constant tuning. This is a strong candidate for the meaning of the interval, not proof. The number 15,750,000 also appears in 86.71 but refers to outer land, so do not use it independently as an observed radius. At summit endpoint the half-width would be 16,000, giving a different gap; this is a falsifiable distinction.
+
+| Quantity | Conditional centreline model | Gap-as-radius alternative |
+|---|---:|---:|
+| R (yojanas) | 15,750,000 | 15,741,000 |
+| D = 2R | 31,500,000 | 31,482,000 |
+| C = 2πR (yojanas) | 98,960,168.588 | 98,903,619.920 |
+| C / 4,404 (nimeṣas) | 22,470.519661 | 22,457.679364 |
+
+The last row is a new conditional **circuit time in native units**, not an authenticated solar revolution period. It uses the separate Ānanda Sāra/print solar motion (2,202 yojanas per half nimeṣa, 4,404/nimeṣa) at Sāra 1.10.4@1:103 / Pramāṇa 13.104, and assumes circular motion at that constant rate on Mānasottara. The Mānasottara solar-path identification is not explicit in 85–86. Do not equate circuit time with solar day, year, stellar day or an actual orbital period. Distinct Ānanda passages remain separately sourced. 86.74–80 describes further cosmographic outer extents (83,900,000 golden land, 125,000,000 Lokāloka, 500,000,000 Bhūgola and 250,000,000 interior; last two not explicit diameter or units in the OCR clause). These cannot be planetary orbit radii.
+
+### 42.4 Ānanda time and frame
+
+Sāra 1.10.1@1:100 / Pramāṇa 13.101 states habitual Meru pradakṣiṇā by Sun with a graha/ṛkṣa entourage. This is not a table of distinct revolution periods; nityam can mean continual/habitual. The next obstruction story describes differing regional visibility, not a calibrated angle. Yātrā 2.4.6 places a muhūrta in pūrvayāma, 2.4.57 uses two night yāmas; Vilāsa 4.6.43 uses one and a half yāmas; Yāga 3.6.48/50 uses fourth prahara and two night praharas. No text equates a yāma and prahara numerically. Yāga 3.4.23 / print 33.23 invokes nine grahas, six seasons and sixty saṃvatsaras: counts, not a Jupiter period or rate. Print 100.55 provisional thirty ghaṭī night in future Kṛṣṇa narrative; 120.24 six ghaṭikās from sunrise ritual. No complete ladder or exact revolutions. Vivāha 6.4.45@1:44 / print 69.45 lists Makara saṅkrānti and Rathasaptamī as meritorious occasions; no equality to a solstice, no solar angle. Southern rising in Vindhya obstruction narrative is not a numerical extreme. No graha-specific orbit radius or inclination established.
+
+### 42.5 Remaining problems and next authentication step
+
+| Required quantity | Vālmīki | Adhyātma | Ānanda |
+|---|---|---|---|
+| Meru–Udaya–Asta geometry | Local lengths, solar segment | Simile only | New concentric cosmographic model; solar path identification open |
+| Native time hierarchy | Unit list, no ratios | Native prahara and day intervals | Mixed native units, no full calibration |
+| Solar/stellar period | No numerical full period | No | Conditional native circuit time; separate star periods unknown |
+| Graha distances/inclinations | Unknown | Unknown | Unknown; cosmographic distances not graha orbits |
+| Solar north/south extremes | Direction/season clues | Named season/sign | Route and ritual clues; no angle |
+| Numeric celestial equator and obliquity | Unknown | Unknown | Unknown |
+
+No numerical obliquity, equator, plane inclination, orbital distance or natal coordinate is fixed. Next authenticate the actual scan of Rājyakāṇḍa pūrvārdha 9.67–73 and alternate printed editions, especially whether 2,000 applies to Mānasottara and whether the missing/split verse directly connects Sun to the four cities; repeat the strong terms screen on missing Ānanda chapters. The gap result is separable from the solar hypothesis.
+
+Sources: local GRETIL CE, IITK received text, independent Adhyātma Sanskrit, SAT Ānanda and Pramāṇa Sanskrit OCR; inspect the full [Rājyakāṇḍa sarga 8](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.85) and [sarga 9](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.86). Alternate OCR source: SarvaKosh/BharatKosha, Śrīmad Ānanda Rāmāyaṇa Hindi edition, Rājyakāṇḍa pūrvārdha sarga 9 (printed p.435 onward); OCR not used to replace Sanskrit numerals. No commentaries or translation used as evidence.
+
+Artifacts: native_geometry.py, native_geometry_candidates.tsv.gz, native_geometry_reviewed.tsv, native_geometry_results.json. Astronomical research → Native geometry & periods. Patterns updated with the directly attested OCR geometry, conditional edges/circle/period, native hierarchy and explicit unresolved states.

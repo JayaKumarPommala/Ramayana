@@ -40,3 +40,5 @@ elem('patWork').value='adh';elem('patWork').onchange();assert(elem('patRows').in
 call("patterns('derived')");assert.equal(elem('patCount').textContent,pats.filter(p=>p.category==='derived').length+' / '+pats.length+' patterns');elem('patQuery').value='4,404';elem('patQuery').oninput();assert(elem('patCount').textContent.startsWith('1 /'));
 call("astroVerses('R03')");assert.equal(elem('astroEvSearch').value,'R03');assert(elem('astroEvPager').innerHTML.includes('1 / '+D.facts.length));
 console.log('Patterns menu, classification, evidence links, work filter and source deep links passed.');
+
+call("research('native-geometry')");assert(content().includes('15,750,000')&&content().includes('22,470.519661'));elem('ngWitness').value='ADH';elem('ngWitness').onchange();assert(elem('ngRows').innerHTML.includes('प्रहरार्धेन')&&!elem('ngRows').innerHTML.includes('NG59'));console.log('Native geometry evidence and conditional circuit checks passed.');
