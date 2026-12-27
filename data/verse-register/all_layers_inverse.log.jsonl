@@ -1,0 +1,38 @@
+{"stage": "RUN", "event": "START", "level": "INFO", "detail": {"inputs": {"event_facts.tsv": "c0dbc9847f3e3b7f79ea5760835761cf5ea49eb07b8b7fe3e9a297e0ebf84c4d", "individual_birth_register.tsv": "c1ea2cffa047396cd42e8d9797eed19034def0f90fc654f502805d66cf20fcfd", "graha_frame_inverse_results.json": "ef920608e1e7c45ca2e36ed81a26913b61cab08116e1e024fe9a9ed62494ee5a", "node_inverse_results.json": "f2b1609d84c5561261c91a3c0f4f8e1ffc2094e371acf7e069f08c9badaadc07"}}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "adh_bright_mesha joint ray fixture Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "adh_bright_mesha two distinct tilts and node axes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "PROJECTION", "event": "PROJECTED", "level": "INFO", "detail": {"case": "adh_bright_mesha", "branches": 1}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "an_manohara9_bright_mesha joint ray fixture Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "an_manohara9_bright_mesha two distinct tilts and node axes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "PROJECTION", "event": "PROJECTED", "level": "INFO", "detail": {"case": "an_manohara9_bright_mesha", "branches": 1}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset joint ray fixture Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset two distinct tilts and node axes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset joint ray fixture Moon,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset two distinct tilts and node axes Moon,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset joint ray fixture Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_bright_free_offset two distinct tilts and node axes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "PROJECTION", "event": "PROJECTED", "level": "INFO", "detail": {"case": "received_bright_free_offset", "branches": 3}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset joint ray fixture Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset two distinct tilts and node axes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset joint ray fixture Moon,Mars,Mercury,Jupiter,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset two distinct tilts and node axes Moon,Mars,Mercury,Jupiter,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset joint ray fixture Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "received_dark_free_offset two distinct tilts and node axes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "PROJECTION", "event": "PROJECTED", "level": "INFO", "detail": {"case": "received_dark_free_offset", "branches": 3}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset joint ray fixture Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset two distinct tilts and node axes Sun,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset joint ray fixture Moon,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset two distinct tilts and node axes Moon,Mars,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset joint ray fixture Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "manohara12_bright_free_offset two distinct tilts and node axes Mars,Mercury,Jupiter,Venus,Saturn"}}
+{"stage": "PROJECTION", "event": "PROJECTED", "level": "INFO", "detail": {"case": "manohara12_bright_free_offset", "branches": 3}}
+{"stage": "PROJECTION", "event": "EXPECTED_REJECTION", "level": "INFO", "detail": {"case": "received_bright_shared_grid", "branches": 0}}
+{"stage": "PROJECTION", "event": "EXPECTED_REJECTION", "level": "INFO", "detail": {"case": "received_dark_shared_grid", "branches": 0}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Eleven surviving prior membership branches independently integrated"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Bright Punarvasu solar stellar arc"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Dark Punarvasu solar stellar arc"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Extra zero-latitude Moon rising Karka removes dark comparator and two bright branches"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Sanskrit refs resolve"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "Input hashes unchanged"}}
+{"stage": "TEST", "event": "PASS", "level": "INFO", "detail": {"name": "All 50 natal rows retained"}}
+{"stage": "RUN", "event": "COMPLETE", "level": "INFO", "detail": {"checks": 29, "branches": 11, "frames": 22, "node_axes": 22, "errors": 0, "expected_rejections": 2}}

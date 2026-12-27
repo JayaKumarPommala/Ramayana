@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.46 • 27 December 2026  
+**Version:** 1.47 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3463,3 +3463,39 @@ At birth, even if the seven graha longitudes or a conditional lunar longitude ar
 34 assertions, 72 synthetic natal-plane configurations, 3240 latitude-band checks, 24 solar/lunar ideal-axis fixtures; expected two disjoint natal phase comparisons; zero unexpected production errors. Input hashes and all 50 natal rows preserved. 10 reviewed Sanskrit records added (569 total); 361 lexical matches retained separately. Patterns P140–P146. Node chart diagram and dedicated Astronomical research → Rāhu–Ketu inverse include source-local evidence, calculations, node-axis schematic, logs, phase comparisons and separate birth-chart deltas. Next meaningful input: named solar/lunar eclipse star or solar longitude in a securely dated *relative* event and measured lunar latitude/crossing direction, or a native node definition; no birth year search. 
 
 Regression correction: adding NR03 exposed an evidence deep-link substring collision with R03. Website now matches an existing fact ID exactly (case-insensitive) while retaining ordinary substring search for other inputs. Both R03 and NR03 deep links independently validated; no evidence rows deleted.
+
+## 57. Integrated Earth–graha–stellar–Rāhu/Ketu inverse — v1.47
+
+Reuse original Sanskrit source register; no year/date search, adjusted constants, modern ephemeris, fixed stellar zero or inter-work/event propagation. A single Earth-centred unit ray is now transformed through every layer. Radii in diagrams are arbitrary schematic shells, not physical distances or orbits. Integrate the prior seven-graha exact-five **sign comparator**, relative stellar grid and conditional node-plane model without asserting their historical validity.
+
+### 57.1 Coordinate pipeline
+
+Earth-centred sign-frame ray v=(cos β cos λ, cos β sin λ, sin β). Stellar-frame ray is v rotated about ecliptic normal by −d, where d=λ_sign−λ_stellar. Dot products invariant; boxes/sector labels rotate, not distinct physical sightlines. No assignment to a physical yogatārā from a sector interval alone. Earth equator normal P; ecliptic normal E=(0,0,1); obliquity ε=acos(P·E). Choose equatorial x=(E×P)/|E×P|, y=P×x (a diagnostic oriented line of intersection, not astronomically identified equinox); RA=atan2(v·y,v·x), dec=asin(v·P). Zenith n in same frame; site φ=asin(P·n); east=e=(P×n)/|P×n|, north=n×e, altitude asin(v·n), azimuth atan2(v·e,v·north). Rising requires v·n=0 and (P×n)·v>0. No measured site, refraction or horizon correction assumed.
+
+Conditional lunar orbital plane: tan β_M=tan i sin(λ_M−Ω); node rays v(Ω,0), v(Ω+180°,0) are transformed by the same rotations and Earth basis. Rāhu/Ketu identification with these physical crossings is not supplied by any current Sanskrit root. For a chosen synthetic i and β, Ω=λ_M−asin(tanβ/tani) or λ_M−180°+asin(tanβ/tani) modulo full circle when |β|≤i. In general two distinct **unlabelled axes**, not just a swapped label. No numerical physical tilt, lunar inclination or actual node longitude adopted.
+
+### 57.2 New stellar-coordinate solar envelopes
+
+If Punarvasu supplies the Moon's longitude on the frozen equal 27-fold stellar grid, λ_M,star∈[80°,93°20′), and tithi Navamī is interpreted in the conventional 12° grid, λ_S,star=λ_M,star−phase modulo 360. The bound is independent of sign/stellar offset d and does not assign a physical solar sign.
+
+| Independent source scenario | Tithi phase | Solar stellar-coordinate limiting arc |
+|---|---|---|
+| Vālmīki received bright branch | 96–108° | 332°–357°20′ |
+| Vālmīki received dark branch | 276–288° | 152°–177°20′ |
+| Adhyātma bright | 96–108° | 332°–357°20′ |
+| Ānanda Manohara 9 (bright conditional) | 96–108° | 332°–357°20′ |
+| Ānanda Manohara 12 bright | 96–108° | 332°–357°20′ |
+
+These are open limiting bounds from subtraction of half-open bins; no native stellar zero or physical star position. For each exact-five branch, compute offset modulo 360 from Moon sign interval minus Punarvasu. Also project each planet's earlier sign envelope into a **conservative** stellar interval via λ_g,star=λ_M,star+λ_g,sign−λ_M,sign; except the solar phase formula, this uses marginal intervals rather than exact correlated extrema. The results do not imply every combination is simultaneously feasible. The actual sign coordinates, star-ray matches, latitude and distances remain unknown. Both received shared-zero extra-premise rejected cases stay rejected. Vālmīki CE main natal and Ānanda Sāra natal remain unconstrained.
+
+### 57.3 Earth-horizon / node-plane joint witnesses and sensitivity
+
+All 11 surviving prior membership branches have executable interior sample points, exact sign-ucca count, Sun–Moon phase, inner Mercury/Venus longitudinal elongation <90° (synthetic zero-latitude inner planets), and Moon in the diagnostic Punarvasu sector after selecting a test-only d. Each sample is a **geometric witness**, not a dynamically consistent historical planetary configuration, nor an adopted rate/constant. For received and Manohara 9/Adhyātma (latter two co-rise/lagna conditions are extra tests, not authenticated), take L=105°, n ∝ 0.1(−sin L,cos L,0)+(0,0,1); Jupiter lies at L, β_J=0; choose β_M=atan(−0.1 sin(λ_M−L)). Moon, Jupiter and lagna lie on horizon. Define e_test as normalized sum of the L and Moon rays and P ∝ k n+n×e_test, k=1 or 3. Both altitude derivatives positive. For Manohara 12 alone use true-noon synthetic site with n=Sun direction and two distinct poles; no Manohara 9 lagna imported. For each of the 11 fixtures, two Earth pole choices and two distinct node axes (test-only i=12°, not an adopted inclination) preserve the phase and all admitted geometric relations. Transform both nodes into equatorial, stellar and horizon coordinates; opposite node declinations/altitudes check antipodal symmetry. Pairwise dot products preserved under frame changes. The 22 Earth frames and 22 node-axis alternatives demonstrate non-uniqueness of this restricted geometry. They do not prove a full native Jyotiṣa model, real location, dynamic orbit solutions or historical simultaneity.
+
+**Conditional discrimination:** If the received natal Moon rises exactly on the horizon, has β_M=0, and Karka lagna is the rising ecliptic intersection, then its longitude must equal L∈[90°,120°) (opposite point is setting). Intersect previous phase-filtered Moon sign envelopes with Karka: only the first bright free-offset subset survives (Sun/Mars/Jupiter/Venus/Saturn); all three dark and two other bright subsets excluded under this EXTRA zero-latitude premise. Allow free nonzero lunar latitude and all six original branches have synthetic simultaneous Moon/Jupiter rising witnesses. The text does not specify β_M=0; do not freeze the bright or five-member choice. This establishes precisely why the lunar latitude measurement matters.
+
+Separate later events retained: CE and received battle Mercury/Rohiṇī, Mars/Viśākhā, conditional Sun region and Sun–Mars separation; Ānanda Hanumān phase/Darśa and node event groups. No propagation to natal charts. No initial solar position or node orientation inferred from ritual diagrams.
+
+### 57.4 Integrity and presentation
+
+29 assertions, 11 independent geometric branch witnesses with two Earth frames/two node alternatives each. A variable-shadowing error in initial fixture execution was caught in the logger and corrected; separate failure fixture exercises exception logs/nonzero exit. Deterministic results and production log; all 50 natal rows unchanged. 569 prior reviewed facts retained, 63,704 indexed units unchanged; no new source search or facts. P147–P152 and dedicated Astronomical research → All layers inverse. Site includes interactive branch/fixture selection, four-layer schematic, conditional sign/stellar domains, test-only ray projection and node axes, Earth horizon/RA/dec table, separate Sanskrit evidence and logs. Actual physical graha positions, Earth site, ecliptic/equator registration, distances and node identities remain unresolved.

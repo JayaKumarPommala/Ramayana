@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 395" role="img" aria-label="Earth-centred four-layer inverse schematic">
+<rect width="720" height="395" rx="14" fill="#f6f3ea"/>
+<g transform="translate(202 199)"><circle r="170" fill="#e5e9d9" stroke="#677e68" stroke-width="2"/><circle r="115" fill="#f8efd6" stroke="#b69b62" stroke-width="2"/><circle r="31" fill="#315b48"/>
+<ellipse rx="115" ry="36" transform="rotate(-25)" fill="none" stroke="#b46734" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M-170 0H170" transform="rotate(-25)" stroke="#b46734" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="-104.2" cy="48.6" r="6" fill="#b46734"/><circle cx="104.2" cy="-48.6" r="6" fill="#b46734"/>
+<path d="M0 0L-142 -93 M0 0L118 -122" stroke="#375f76" stroke-width="2"/><circle cx="-96" cy="-63" r="6" fill="#dca83e"/><circle cx="80" cy="-83" r="6" fill="#375f76"/>
+<path d="M-70 0H70" transform="rotate(12)" stroke="#315b48" stroke-width="2"/>
+<text x="0" y="4" font-size="13" text-anchor="middle" fill="white">Earth</text>
+<text x="0" y="-145" font-size="13" text-anchor="middle" fill="#254135">Nakṣatra shell</text>
+<text x="0" y="105" font-size="13" text-anchor="middle" fill="#254135">Graha shell</text>
+<text x="-85" y="65" font-size="11" fill="#a05824">Node A</text><text x="64" y="-62" font-size="11" fill="#a05824">Node B</text>
+</g>
+<g fill="#254135"><text x="402" y="35" font-size="17" font-weight="bold">One angular direction, four layers</text>
+<text x="402" y="66" font-size="13" font-weight="bold">1 · Earth</text><text x="402" y="86" font-size="12">Horizon, latitude, equator and pole.</text>
+<text x="402" y="121" font-size="13" font-weight="bold">2 · Grahas</text><text x="402" y="141" font-size="12">Sign domains and relative longitudes.</text>
+<text x="402" y="176" font-size="13" font-weight="bold">3 · Stars</text><text x="402" y="196" font-size="12">Same rays; stellar zero remains free.</text>
+<text x="402" y="231" font-size="13" font-weight="bold">4 · Node plane</text><text x="402" y="251" font-size="12">Lunar plane crossing axis; labels unknown.</text>
+<text x="402" y="290" font-size="12">Radius sizes are illustrative only.</text><text x="402" y="310" font-size="12">No measured ray or distance invented.</text>
+<text x="402" y="348" font-size="13" font-weight="bold">Actual historical frame: unresolved</text></g>
+</svg>

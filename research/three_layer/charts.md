@@ -581,3 +581,16 @@ All 50 natal rows preserved; no Rāhu/Ketu, actual longitude, latitude, historic
 | Ānanda Hanumān B | Pūrṇimā and Darśa phase disjoint; no longitude | Unknown / unknown |
 
 All 50 birth rows unchanged. Under hypothetical paired orbital-plane node model only, relation is antipodal and both marginal domains full circle. No true eclipse position, physical inclination or obliquity assumed. §56.
+
+## v1.47 — Integrated four-layer inverse
+| Independent chart | Conditional angular result | Physical natal delta |
+|---|---|---|
+| Vālmīki CE | No natal angular inference; battle geometric constraints separate | None |
+| Vālmīki received bright/dark | Solar stellar-coordinate arcs 332°–357°20′ or 152°–177°20′; all six free-offset branches have joint geometric fixtures | None |
+| Adhyātma | Bright solar stellar arc 332°–357°20′; unique comparison set; Earth/stellar/node geometry nonunique | None |
+| Ānanda Sāra | No named Rāma birth star; no transfer | None |
+| Ānanda Manohara 9 | Bright conditional solar stellar arc 332°–357°20′; no actual calibrated offset or node | None |
+| Ānanda Manohara 12 | Bright solar stellar arc 332°–357°20′; separate noon witnesses for three branches | None |
+| Ānanda Hanumān A/B | Prior distinct Maghā/Ekādaśī and Pūrṇimā/Darśa phase tests preserved | None |
+
+Earth-centred rays now map through sign frame, stellar frame, equator/horizon, and paired-node hypothesis with no assumed physical orbital distances. All 50 actual natal rows unchanged. Additional zero-latitude rising Moon premise alone leaves only first received bright comparator; not a textual conclusion. §57.

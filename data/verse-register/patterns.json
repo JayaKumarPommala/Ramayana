@@ -2466,5 +2466,113 @@
       "56"
     ],
     "formula": ""
+  },
+  {
+    "id": "P147",
+    "category": "derived",
+    "topic": "All layers inverse",
+    "title": "Unified angular ray transformation",
+    "claim": "One Earth-centred unit direction rotates between sign and stellar frames while preserving pairwise angles.",
+    "limit": "No physical radius or star-point correspondence inferred.",
+    "refs": [
+      "R03",
+      "G35",
+      "G36",
+      "G55",
+      "G56"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": "v⋅w invariant"
+  },
+  {
+    "id": "P148",
+    "category": "conditional",
+    "topic": "All layers inverse",
+    "title": "Punarvasu–Navamī stellar Sun bounds",
+    "claim": "Bright Sun 332°–357°20′ and dark 152°–177°20′ in diagnostic stellar grid.",
+    "limit": "Equal sectors, conventional tithi and lunar birth-star mapping; no fixed zero. Dark branch received only.",
+    "refs": [
+      "R03",
+      "G35",
+      "G36",
+      "G55",
+      "G56"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": "λ_S,star=λ_M,star−phase"
+  },
+  {
+    "id": "P149",
+    "category": "conditional",
+    "topic": "All layers inverse",
+    "title": "Zero-latitude Moon rising sensitivity",
+    "claim": "Extra β_M=0 and rising Moon in Karka leaves only first received bright branch.",
+    "limit": "Source does not give zero latitude or exact simultaneous crossing.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": "v_M⋅n=0 and β_M=0 ⇒ λ_M=L"
+  },
+  {
+    "id": "P150",
+    "category": "unresolved",
+    "topic": "All layers inverse",
+    "title": "Integrated Earth horizon degeneracy",
+    "claim": "All eleven comparator branches have two test Earth tilts and two test node axes.",
+    "limit": "Synthetic geometric witnesses, not orbital dynamics or real location.",
+    "refs": [
+      "R03",
+      "G35",
+      "G55",
+      "G57"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": "P ∝ k n+n×e"
+  },
+  {
+    "id": "P151",
+    "category": "conditional",
+    "topic": "All layers inverse",
+    "title": "Node rays transform with grahas",
+    "claim": "Antipodal node vectors preserve opposite declination and altitude through all rotations.",
+    "limit": "Physical paired-node hypothesis only; names and historical positions unknown.",
+    "refs": [
+      "G37",
+      "NR03",
+      "NR04"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": "v(Ω+180°)=−v(Ω)"
+  },
+  {
+    "id": "P152",
+    "category": "excluded",
+    "topic": "All layers inverse",
+    "title": "Separate battle and natal layer events",
+    "claim": "Battle Mercury/Rohiṇī and Mars/Viśākhā remain separate from birth and Hanumān phase constraints.",
+    "limit": "No rates or intervals to propagate between events.",
+    "refs": [
+      "G22",
+      "G24",
+      "G49",
+      "G51",
+      "A17",
+      "G61"
+    ],
+    "sections": [
+      "57"
+    ],
+    "formula": ""
   }
 ]
