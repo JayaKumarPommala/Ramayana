@@ -122,3 +122,10 @@ assert.deepEqual(nb.brothers[1].tithis,[9,10]);assert.deepEqual(nb.brothers[2].t
 assert(elem('nbPlot').innerHTML.includes('80.9254')&&elem('nbPlot').innerHTML.includes('<svg'));
 elem('nbK').value='310';elem('nbK').onchange();assert(elem('nbPlot').innerHTML.includes('91.6716'));
 assert(JSON.parse(D.audits['natal_backtrack.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Natal backtrack joint calendars, sibling ranges and graha selector passed');
+call("research('planet-motion')");
+const pm=JSON.parse(D.audits['planet_motion_bridge_results.json']);
+assert.equal(pm.contexts.length,12);assert.deepEqual(pm.families[0].tests.map(t=>t.exact_mercury_moon_possible),[true,true,false,false]);assert.deepEqual(pm.families[0].tests[1].birth.padas,[4]);
+assert(elem('pmPlot').innerHTML.includes('<svg')&&elem('pmPlot').innerHTML.includes('91.4994'));
+elem('pmK').value='310';elem('pmK').onchange();assert(elem('pmPlot').innerHTML.includes('64.2009'));
+elem('pmW').value='VAL_REC';elem('pmW').onchange();assert(elem('pmVerses').innerHTML.includes('2.41.11'));
+assert(JSON.parse(D.audits['planet_motion_bridge.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Planet motion bridge exact contact, co-rise geometry and source selector passed');

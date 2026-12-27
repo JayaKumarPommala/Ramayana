@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.52 • 27 December 2026  
+**Version:** 1.53 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3722,3 +3722,47 @@ These differences are endpoint constraints modulo 360, NOT net motion, rates or 
 
 ### 62.5 Independent status and integrity
 CE main natal horoscope absent; no backtrack from CE battle to received birth. Adhyātma has bright Navamī, Punarvasu, Meṣa at birth (G35–36) but no timed later planet-star bridge. Ānanda Sāra march Śravaṇa/Daśamī with Māgha endpoints, §59 remains only conditional Sāra inverse; Manohara 12 internal reconciliation not asserted. No transfer of Vālmīki Rohiṇī/Viśākhā. All 50 actual birth records and 658 event facts retained, no new original observations. Patterns P181–P185. Structured logger, exact assertions, deliberate error fixture, specialist HTML route Natal backtrack with natal/battle interval comparison. No birth year or constant changed.
+
+## 63. Departure Mercury–Moon contact sensitivity and natal co-rise gate (v1.53)
+
+### 63.1 Narrative admission and repeated grahas
+Original indexed Sanskrit CE 2.36.1–14 through 2.37.1, received 2.41.1–18 read in sequence, including cries of the women, cessation of ordinary acts, solar disappearance, smoke-like Viśākhā, loss of lustre, and the king following departure dust. CE 2.36.10 **triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ**, received 2.41.11 **त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि। दारुणा स्सोममभ्येत्य ग्रहास्सर्वे व्यवस्थिताः**. This is departure omen narration, not a measured conjunction or station. CE 2.36.9 **nāgnihotrāṇy ahūyanta sūryaś cāntaradhīyata / vyasṛjan kavalān nāgā gāvo vatsān na pāyayan**, received 2.41.9 solar disappearance amid city-wide disruption; neither says solar eclipse. CE 2.36.11/received 2.41.12 Viśākhā smoky, NOT Mars placed there. Received 2.41.14 says no graha or star shone. The work gives no measured number of hours from Puṣya morning to departure omen. Same-day timing is a sensitivity hypothesis only. No independent later star angle for Saturn/Venus found in these reviewed groups; no new planetary rate.
+
+| Graha | Earlier episode | Later episode | Admitted motion information |
+|---|---|---|---|
+| Mercury | Departure approaches Soma, CE 2.36.10 / received 2.41.11 | Rohiṇī association CE 6.90.27 / received 6.103.29–30 | Two episode-local associations, earlier star unspecified, no quantified time/rate |
+| Mars | Affliction of Daśaratha's unnamed star (2.4.18), approach to Soma in departure | Viśākhā association CE 6.90.30 / received 6.103.33 | No timed displacement or retrograde, smoky Viśākhā not a Mars position |
+| Jupiter | Received natal rising with Moon; departure approaches Soma | No later measured position in reviewed groups | Bārhaspatya Puṣya priestly report CE 2.23.8 / received 2.26.9 has na/anu variants, not Jupiter longitude |
+| Venus/Saturn | Conditional birth dignity comparison only | No timed later named-star position admitted | Unknown |
+| Rāhu | Affliction of unnamed star; infant eclipse narrative elsewhere | No quantified node contact | Unknown |
+CE and received data evaluated independently; Adhyātma and Ānanda have no equivalent quantified Mercury/star bridge. Lexical **vyavasthitāḥ** / **tasthau** does not by itself imply zero angular speed. Rohiṇī beloved-of-Moon epithet and Sītā–Rohiṇī simile excluded. No winding count or orbital period established.
+
+### 63.2 Novel exact-contact sensitivity (not a textual identification)
+Frozen diagnostic r=67/62 and relative Sun–Moon rate Ω=12×62/61=744/61°/day. Let t be elapsed uniform diagnostic days from Puṣya coronation anchor; use only trial t=0,¼,½,1. Elongation E(t)=E_c+Ωt in tested interval. Conditional interior Mercury geometric assumption implies shortest difference from solar longitude strictly <90° (not a measured actual maximum). If **abhyetya** hypothetically meant exact longitudinal Mercury–Moon conjunction, then E(t)<90° in the tested waxing interval. Minimal required longitude separation between Mercury/Moon has infimum max(0,E_min−90°); bound strict if at positive limit. Does not establish spherical angle or physical eclipse, latitude unknown. Earlier qualitative term has no stated separation tolerance.
+
+Independent CE and received generic Caitra/Puṣya model (§60) E_c∈(81.2935°,118.3085°); exact solar conjunction cannot occur during the modeled next 0–1 day. The actual text's disappearance does not demand conjunction. No CE natal result; all following numbers received age/calendar sensitivity only. With associated birth→coronation lunations k and δ=(360rk mod 360) on §62 branches, F_c=F_b+δ; E_c=180+(M_c−F_c)/r. Since M_c≥280/3, exact contact demands F_b>280/3+r(90+Ωt)−δ. Intersect this with prior birth full-Moon family, then exact polygon F_b,M_b with E_b=180+(M_b−F_b)/r∈[96,108). No actual Mercury–Moon conjunction assumed, and no birth month/pakṣa selected from this test.
+
+| k | t days | Departure E ° | Minimum Mercury–Moon longitude gap infimum ° | Exact contact branch | Natal Moon if exact ° | Punarvasu pādas |
+|---|---|---|---|---|---|---|
+| 298 | 0 | 85.2537–107.5622 | 0.0000 | Compatible | 88.2043–93.3333 | 3,4 |
+| 298 | 1/4 | 88.3029–110.6114 | 0.0000 | Compatible | 91.4994–93.3333 | 4 |
+| 298 | 1/2 | 91.3521–113.6605 | 1.3521 | Rejected | — | — |
+| 298 | 1 | 97.4505–119.7589 | 7.4505 | Rejected | — | — |
+| 310 | 0 | 96.0000–118.3085 | 6.0000 | Rejected | — | — |
+| 310 | 1/4 | 99.0492–121.3576 | 9.0492 | Rejected | — | — |
+| 310 | 1/2 | 102.0984–124.4068 | 12.0984 | Rejected | — | — |
+| 310 | 1 | 108.1967–130.5052 | 18.1967 | Rejected | — | — |
+
+For k=298 exact contact permits t strictly less than 3233/8308 days (about 0.3891 diagnostic days, 9.34 h); at t=¼ day confines natal Moon to fourth pāda. k=310 exact contact impossible even at t=0 because E_c≥96°, but qualitative approach permits nonzero separation. **Do not discard k=310 as actual chronology.** The generic CE/received model has no genuine eclipse proof and neither witness supplies the exact conjunction premise. Relative motion between the unspecified Daśaratha star and departure/battle cannot be quantified without contact tolerance, time and winding. No new rate determined.
+
+### 63.3 Additional natal co-rise geometric gate
+Independently re-project exact 3D (F_b,M_b,d) cell of §62 surviving conventional dignity/exact-geometric-sunrise/fixed-offset comparison, Sun sign [60,90), Moon sign [156,198), Guru sign [90,120). The sign Moon and Moon–Guru longitude difference are correlated rather than subtracting incompatible marginals.
+| k | Conditional Moon sign longitude ° | Moon−Guru ° |
+|---|---|---|
+| 298 | 173.4547–195.9701 | 53.4547–105.9701 |
+| 310 | 184.2009–195.9701 | 64.2009–105.9701 |
+
+Received natal R03 refers to Guru with Moon rising. If both have zero ecliptic latitude and horizon and ecliptic planes are distinct, their intersection has only two antipodal directions; the non-antipodal differences above cannot simultaneously lie on horizon. This rejects the additional **zero-latitude exact simultaneous co-rise** interpretation of §62 comparison, not the source's rising wording or the underlying two calendar branches. If horizon plane coincides with ecliptic plane the simple intersection argument is degenerate; not asserted to be actual. Nonzero latitudes, non-exact timing, different sign/stellar registration, alternative dignity definitions etc. remain possibilities. No obliquity identified.
+
+### 63.4 Integrity
+12 original context verses in JSON (eight separate added context records PM01–PM08, four already indexed), no new measured planet/star fact. 666 reviewed records, 50 birth rows unchanged; P186–P190. Exact rational time/phase and coordinate gate, explicit failed-hypothesis vs actual error logging, isolated failure fixture, test route Astronomical research → Planet motion bridge. User's frozen constants, separate witnesses and no birth-year rule preserved. Actual birth chart stays unchanged.

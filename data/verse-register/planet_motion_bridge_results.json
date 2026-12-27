@@ -1,0 +1,593 @@
+{
+  "version": "1.53",
+  "rate": "744/61",
+  "ratio": "67/62",
+  "contexts": [
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.036.001",
+      "sanskrit": "tasmiṃs tu puruṣavyāghre niṣkrāmati kṛtāñjalau / ārtaśabdo hi saṃjajñe strīṇām antaḥpure mahān",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.036.009",
+      "sanskrit": "nāgnihotrāṇy ahūyanta sūryaś cāntaradhīyata / vyasṛjan kavalān nāgā gāvo vatsān na pāyayan",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.036.010",
+      "sanskrit": "triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.036.011",
+      "sanskrit": "nakṣatrāṇi gatārcīṃṣi grahāś ca gatatejasaḥ / viśākhāś ca sadhūmāś ca nabhasi pracakāśire",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.036.014",
+      "sanskrit": "na vāti pavanaḥ śīto na śaśī saumyadarśanaḥ / na sūryas tapate lokaṃ sarvaṃ paryākulaṃ jagat",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_CE",
+      "source": "ce-2",
+      "ref": "R_2.037.001",
+      "sanskrit": "yāvat tu niryatas tasya rajorūpam adṛśyata / naivekṣvākuvaras tāvat saṃjahārātmacakṣuṣī",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.1",
+      "sanskrit": "तस्मिन्स्तु पुरुषव्याघ्रे विनिर्याति कृताञ्जलौ। आर्तशब्दोऽहि सञ्जज्ञे स्त्रीणामन्त:पुरे महान्",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.9",
+      "sanskrit": "नाग्निहोत्राण्यहूयन्त नापचन् गृहमेधिनः अकुर्वन्न प्रजाः कार्यं सूर्यश्चान्तरधीयत",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.11",
+      "sanskrit": "त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि। दारुणा स्सोममभ्येत्य ग्रहास्सर्वे व्यवस्थिताः",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.12",
+      "sanskrit": "नक्षत्राणि गतार्चींषि ग्रहाश्च गततेजसः। विशाखास्तु सधूमाश्च नभसि प्रचकाशिरे",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.14",
+      "sanskrit": "दिशः पर्याकुलास्सर्वा स्तिमिरेणेव संवृताः। न ग्रहो नापि नक्षत्रं प्रचकाशे नकिञ्चन",
+      "status": "departure lament / omen; not timed angular observation"
+    },
+    {
+      "witness": "VAL_REC",
+      "source": "val-rec-2",
+      "ref": "2.41.18",
+      "sanskrit": "न वाति पवन श्शीतो न शशी सौम्यदर्शनः। न सूर्यस्तपते लोकं सर्वं पर्याकुलं जगत्",
+      "status": "departure lament / omen; not timed angular observation"
+    }
+  ],
+  "refs": [
+    {
+      "fact_id": "R03",
+      "witness": "VAL_REC",
+      "native_ref": "1.18.8–10",
+      "event_id": "rama_birth",
+      "characters": "rama_dasharathi;kausalya;dasharatha",
+      "category": "birth_calendar",
+      "original_sanskrit_key": "चैत्रे नावमिके तिथौ; नक्षत्रेऽदितिदैवत्ये; कर्कटे लग्ने",
+      "interpretation": "month Caitra, Navami, paksha unspecified; Aditi star Punarvasu by Vedic mapping; Karkata, count five; Guru-Moon rising relation",
+      "status": "direct_plus_mapping"
+    },
+    {
+      "fact_id": "G07",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.036.010",
+      "event_id": "VAL_CE_exile",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ",
+      "interpretation": "Lohitāṅga, Bṛhaspati, Budha and Triśaṅku approach Soma; all grahas stand ominously. Qualitative approach, not common longitude or observed speed.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G08",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.036.011",
+      "event_id": "VAL_CE_exile",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "nakṣatrāṇi gatārcīṃṣi grahāś ca gatatejasaḥ / viśākhāś ca sadhūmāś ca nabhasi pracakāśire",
+      "interpretation": "Stars/grahas lose lustre, Viśākhā smoky. Not a planet coordinate.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "G10",
+      "witness": "VAL_REC",
+      "native_ref": "2.41.12",
+      "event_id": "VAL_REC_exile",
+      "characters": "rama_dasharathi;dasharatha",
+      "category": "outer_layer_omen",
+      "original_sanskrit_key": "नक्षत्राणि गतार्चींषि ग्रहाश्च गततेजसः। विशाखास्तु सधूमाश्च नभसि प्रचकाशिरे",
+      "interpretation": "Received parallel smoky Viśākhā.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "SF16",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.036.010",
+      "event_id": "exile_omen",
+      "characters": "rama_dasharathi;trishanku",
+      "category": "four_clues_pole",
+      "original_sanskrit_key": "triśaṅkur lohitāṅgaś ca bṛhaspatibudhāv api / dāruṇāḥ somam abhyetya grahāḥ sarve vyavasthitāḥ",
+      "interpretation": "Triśaṅku, Mars, Jupiter, Mercury named with approaching Soma; no angular tolerance; collective graha wording does not establish physical stellar class.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "SF17",
+      "witness": "VAL_REC",
+      "native_ref": "2.41.11",
+      "event_id": "exile_omen",
+      "characters": "rama_dasharathi;trishanku",
+      "category": "four_clues_pole",
+      "original_sanskrit_key": "त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि। दारुणा स्सोममभ्येत्य ग्रहास्सर्वे व्यवस्थिताः",
+      "interpretation": "Triśaṅku, Mars, Jupiter, Mercury named with approaching Soma; no angular tolerance; collective graha wording does not establish physical stellar class.",
+      "status": "omen"
+    },
+    {
+      "fact_id": "SF65",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.004.018",
+      "event_id": "dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "avaṣṭabdhaṃ ca me rāma nakṣatraṃ dāruṇair grahaiḥ / āvedayanti daivajñāḥ sūryāṅgārakarāhubhiḥ",
+      "interpretation": "Sun, Mars, Rāhu afflict unnamed Daśaratha star per astrologers. No exact common longitude or natal placement.",
+      "status": "reported_omen"
+    },
+    {
+      "fact_id": "SF66",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.18",
+      "event_id": "dasaratha_omen",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "अवष्टब्धं च मे राम नक्षत्रं दारुणैर्ग्रहैः। आवेदयन्ति दैवज्ञाः सूर्याङ्गारकराहुभिः",
+      "interpretation": "Sun, Mars, Rāhu afflict unnamed Daśaratha star per astrologers. No exact common longitude or natal placement.",
+      "status": "reported_omen"
+    },
+    {
+      "fact_id": "ST11",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.023.008",
+      "event_id": "coronation_election",
+      "characters": "sita;rama_dasharathi",
+      "category": "stellar_sequence_reported_calendar_variant",
+      "original_sanskrit_key": "adya bārhaspataḥ śrīmān yuktaḥ puṣyo na rāghava / procyate brāhmaṇaiḥ prājñaiḥ kena tvam asi durmanāḥ",
+      "interpretation": "CE na / received anu reading; priestly report, not a direct timed Moon sighting or unambiguous Jupiter placement.",
+      "status": "reported calendar variant"
+    },
+    {
+      "fact_id": "ST22",
+      "witness": "VAL_REC",
+      "native_ref": "2.26.9",
+      "event_id": "coronation_election",
+      "characters": "sita;rama_dasharathi",
+      "category": "stellar_sequence_reported_calendar_variant",
+      "original_sanskrit_key": "अद्य बार्हस्पत श्श्रीमान्युक्तः पुष्योऽनु राघव। प्रोच्यते ब्राह्मणैः प्राज्ञैः केन त्वमसि दुर्मनाः",
+      "interpretation": "CE na / received anu reading; priestly report, not a direct timed Moon sighting or unambiguous Jupiter placement.",
+      "status": "reported calendar variant"
+    },
+    {
+      "fact_id": "LC01",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.004.021",
+      "event_id": "CE_coronation_eve",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "lunar_event_clock_context",
+      "original_sanskrit_key": "adya candro 'bhyupagataḥ puṣyāt pūrvaṃ punar vasum / śvaḥ puṣya yogaṃ niyataṃ vakṣyante daivacintakāḥ",
+      "interpretation": "Moon Punarvasu today; Puṣya tomorrow predicted",
+      "status": "reported"
+    },
+    {
+      "fact_id": "LC02",
+      "witness": "VAL_CE",
+      "native_ref": "R_2.013.003",
+      "event_id": "CE_coronation_dawn",
+      "characters": "rama_dasharathi;vasistha",
+      "category": "lunar_event_clock_context",
+      "original_sanskrit_key": "udite vimale sūrye puṣye cābhyāgate 'hani / abhiṣekāya rāmasya dvijendrair upakalpitam",
+      "interpretation": "Narrator confirms Puṣya at sunrise; no separate measured Moon position",
+      "status": "direct calendar"
+    },
+    {
+      "fact_id": "LC07",
+      "witness": "VAL_REC",
+      "native_ref": "2.4.21",
+      "event_id": "REC_coronation_eve",
+      "characters": "dasharatha;rama_dasharathi",
+      "category": "lunar_event_clock_context",
+      "original_sanskrit_key": "अद्य चन्द्रोऽभ्युपगतः पुष्यात्पूर्वं पुनर्वसू। श्वः पुष्ययोगं नियतं वक्ष्यन्ते दैवचिन्तकाः",
+      "interpretation": "Moon Punarvasu today; Puṣya tomorrow predicted",
+      "status": "reported"
+    },
+    {
+      "fact_id": "LC08",
+      "witness": "VAL_REC",
+      "native_ref": "2.15.3",
+      "event_id": "REC_coronation_dawn",
+      "characters": "rama_dasharathi;vasistha",
+      "category": "lunar_event_clock_context",
+      "original_sanskrit_key": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते",
+      "interpretation": "Puṣya and sunrise; received-only additional Cancer lagna and birth wording",
+      "status": "direct calendar"
+    },
+    {
+      "fact_id": "ME17",
+      "witness": "VAL_REC",
+      "native_ref": "2.15.3",
+      "event_id": "coronation_dawn",
+      "characters": "rama_dasharathi",
+      "category": "marriage_exile_inverse_context",
+      "original_sanskrit_key": "उदिते विमले सूर्ये पुष्ये चाभ्यागतेऽहनि। लग्ने कर्कटके प्राप्ते जन्म रामस्य च स्थिते",
+      "interpretation": "Risen Sun, Puṣya and Karka lagna; not exact sunrise measurement",
+      "status": "source context"
+    },
+    {
+      "fact_id": "G22",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.027",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "prājāpatyaṃ ca nakṣatraṃ rohiṇīṃ śaśinaḥ priyām / samākramya budhas tasthau prajānām aśubhāvahaḥ",
+      "interpretation": "Budha stands after encroaching on Rohiṇī. Moon beloved epithet not a Moon placement.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G24",
+      "witness": "VAL_CE",
+      "native_ref": "R_6.090.030",
+      "event_id": "VAL_CE_battle",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "kosalānāṃ ca nakṣatraṃ vyaktam indrāgnidaivatam / ākramyāṅgārakas tasthau viśākhām api cāmbare",
+      "interpretation": "Aṅgāraka encroaches on Viśākhā in sky, deity Indra-Agni named. No pāda or retrograde stated.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G49",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.30",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः",
+      "interpretation": "Following previous pāda: Budha encroaches and stands; independent received witness.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "G51",
+      "witness": "VAL_REC",
+      "native_ref": "6.103.33",
+      "event_id": "VAL_REC_battle_full",
+      "characters": "rama_dasharathi;ravana",
+      "category": "outer_layer_direct_placement",
+      "original_sanskrit_key": "कोसलानां च नक्षत्रं व्यक्तमिन्द्राग्निदैवतम् । आक्रम्याङ्गारकस्तस्थौ विशाखामपि चाम्बरे",
+      "interpretation": "Aṅgāraka stands after encroaching on Viśākhā, independently checked received root.",
+      "status": "direct_placement"
+    },
+    {
+      "fact_id": "SF60",
+      "witness": "VAL_CE",
+      "native_ref": "R_5.013.021",
+      "event_id": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "vrīḍitāṃ duḥkhasaṃtaptāṃ parimlānāṃ tapasvinīm / graheṇāṅgārakeṇaiva pīḍitām iva rohiṇīm",
+      "interpretation": "Sītā compared with Rohiṇī afflicted by Aṅgāraka; no actual Mars position.",
+      "status": "simile"
+    },
+    {
+      "fact_id": "SF63",
+      "witness": "VAL_REC",
+      "native_ref": "5.15.22",
+      "event_id": "hanuman_sita_simile",
+      "characters": "hanuman;sita",
+      "category": "four_clues_contact",
+      "original_sanskrit_key": "व्रीडितां दुःखसन्तप्तां परिम्लानां तपस्विनीम्। ग्रहेणाङ्गारकेणेव पीडितामिव रोहिणीम्",
+      "interpretation": "Sītā compared with Rohiṇī afflicted by Aṅgāraka; no actual Mars position.",
+      "status": "simile"
+    },
+    {
+      "fact_id": "G35",
+      "witness": "ADH",
+      "native_ref": "1.3.14",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके",
+      "interpretation": "Bright Navamī, Punarvasu, Karkaṭa, five ucca unnamed; no explicit Moon noun.",
+      "status": "natal_label"
+    },
+    {
+      "fact_id": "G36",
+      "witness": "ADH",
+      "native_ref": "1.3.15",
+      "event_id": "ADH_birth",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः",
+      "interpretation": "Pūṣan enters Meṣa; named sign, not numeric angle.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "CI20",
+      "witness": "AN_PR",
+      "native_ref": "13.15",
+      "event_id": "march",
+      "characters": "rama_dasharathi;hanuman;sugriva",
+      "category": "chronology_inverse_context",
+      "original_sanskrit_key": "āśvinī śukladaśamī śravaṇarkṣasamanvitā | śubhā'dya vānaraśreṣṭha gacchāmo lavaṇārṇavam",
+      "interpretation": "Āśvinī bright Daśamī Śravaṇa. Month Āśvina interpretation conditional",
+      "status": "source context"
+    },
+    {
+      "fact_id": "G55",
+      "witness": "AN_PR",
+      "native_ref": "118.97",
+      "event_id": "AN_manohara_9",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_direct_sign",
+      "original_sanskrit_key": "udaye gurugaurāṃgyoḥ svoccasthe grahapaṃcake | meṣe pūṣaṇi saṃprāpte lagne karkaṭakāhvaye",
+      "interpretation": "Meṣa Sun, Karkaṭaka lagna, five ucca; Guru + gaurāṃgyoḥ OCR uncertain, white-rayed body not confirmed.",
+      "status": "direct_sign"
+    },
+    {
+      "fact_id": "G56",
+      "witness": "AN_PR",
+      "native_ref": "121.4",
+      "event_id": "AN_manohara_12",
+      "characters": "rama_dasharathi;kausalya",
+      "category": "outer_layer_natal_label",
+      "original_sanskrit_key": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake",
+      "interpretation": "Caitra bright Navamī, Punarvasu, five ucca unnamed.",
+      "status": "natal_label"
+    }
+  ],
+  "generic": [
+    {
+      "witness": "VAL_CE",
+      "coronation_phase": [
+        "16340/201",
+        "23780/201"
+      ],
+      "max_elapsed_days_exact_mercury": "53375/74772",
+      "no_exact_solar_conjunction": true
+    },
+    {
+      "witness": "VAL_REC",
+      "coronation_phase": [
+        "16340/201",
+        "23780/201"
+      ],
+      "max_elapsed_days_exact_mercury": "53375/74772",
+      "no_exact_solar_conjunction": true
+    }
+  ],
+  "families": [
+    {
+      "k_birth": 298,
+      "coronation_phase": [
+        "5712/67",
+        "21620/201"
+      ],
+      "max_elapsed_days_exact_mercury": "3233/8308",
+      "tests": [
+        {
+          "t_days": "0",
+          "departure_phase": [
+            "5712/67",
+            "21620/201"
+          ],
+          "min_longitude_gap_infimum": "0",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": true,
+          "birth_full": [
+            "16645/93",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "8203/93",
+              "280/3"
+            ],
+            "phase": [
+              "96",
+              "6750/67"
+            ],
+            "sun_signed": [
+              "-725/93",
+              "-8/3"
+            ],
+            "padas": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "t_days": "1/4",
+          "departure_phase": [
+            "360894/4087",
+            "1356206/12261"
+          ],
+          "min_longitude_gap_infimum": "0",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": true,
+          "birth_full": [
+            "1034038/5673",
+            "17122/93"
+          ],
+          "birth": {
+            "moon": [
+              "519076/5673",
+              "280/3"
+            ],
+            "phase": [
+              "96",
+              "399288/4087"
+            ],
+            "sun_signed": [
+              "-25532/5673",
+              "-8/3"
+            ],
+            "padas": [
+              4
+            ]
+          }
+        },
+        {
+          "t_days": "1/2",
+          "departure_phase": [
+            "373356/4087",
+            "1393592/12261"
+          ],
+          "min_longitude_gap_infimum": "5526/4087",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        },
+        {
+          "t_days": "1",
+          "departure_phase": [
+            "398280/4087",
+            "1468364/12261"
+          ],
+          "min_longitude_gap_infimum": "30450/4087",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        }
+      ],
+      "corise": {
+        "moon_sign": [
+          "1080796/6231",
+          "13130/67"
+        ],
+        "offset": [
+          "5422/67",
+          "9620/93"
+        ],
+        "moon_minus_jupiter": [
+          "333076/6231",
+          "7100/67"
+        ],
+        "zero_latitude_corise_nondegenerate": false
+      }
+    },
+    {
+      "k_birth": 310,
+      "coronation_phase": [
+        "96",
+        "23780/201"
+      ],
+      "max_elapsed_days_exact_mercury": null,
+      "tests": [
+        {
+          "t_days": "0",
+          "departure_phase": [
+            "96",
+            "23780/201"
+          ],
+          "min_longitude_gap_infimum": "6",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        },
+        {
+          "t_days": "1/4",
+          "departure_phase": [
+            "6042/61",
+            "1487966/12261"
+          ],
+          "min_longitude_gap_infimum": "552/61",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        },
+        {
+          "t_days": "1/2",
+          "departure_phase": [
+            "6228/61",
+            "1525352/12261"
+          ],
+          "min_longitude_gap_infimum": "738/61",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        },
+        {
+          "t_days": "1",
+          "departure_phase": [
+            "6600/61",
+            "1600124/12261"
+          ],
+          "min_longitude_gap_infimum": "1110/61",
+          "solar_conjunction_possible": false,
+          "exact_mercury_moon_possible": false,
+          "birth_full": null,
+          "birth": null
+        }
+      ],
+      "corise": {
+        "moon_sign": [
+          "1147756/6231",
+          "13130/67"
+        ],
+        "offset": [
+          "6142/67",
+          "9620/93"
+        ],
+        "moon_minus_jupiter": [
+          "400036/6231",
+          "7100/67"
+        ],
+        "zero_latitude_corise_nondegenerate": false
+      }
+    }
+  ],
+  "blocked": {
+    "VAL_CE": "No natal anchor in constituted main text; only conditional departure phase.",
+    "ADH": "No timed later planet-star bridge.",
+    "ANANDA": "No equivalent exile Mercury-Moon observation; earlier Śravaṇa anchor only within own narrative."
+  },
+  "changed": 0,
+  "errors": 0
+}

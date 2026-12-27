@@ -3188,5 +3188,97 @@
       "62"
     ],
     "formula": ""
+  },
+  {
+    "id": "P186",
+    "category": "observed",
+    "topic": "Planet motion bridge",
+    "title": "Departure omen context",
+    "claim": "Mercury, Mars and Jupiter approach Soma within whole-city lament, dim sky and smoke-like Viśākhā.",
+    "limit": "No angular tolerance, station, observed eclipse or elapsed hours.",
+    "refs": [
+      "G07",
+      "G08",
+      "SF17",
+      "G10",
+      "PM02",
+      "PM06",
+      "PM07"
+    ],
+    "sections": [
+      "63"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P187",
+    "category": "conditional",
+    "topic": "Planet motion bridge",
+    "title": "Mercury contact gate",
+    "claim": "In k=298 exact longitude contact could occur only t<3233/8308 diagnostic days; k=310 fails.",
+    "limit": "Exact contact not stated; qualitative approach does not reject actual chronology.",
+    "refs": [
+      "R03",
+      "LC08",
+      "SF17",
+      "ME17"
+    ],
+    "sections": [
+      "63"
+    ],
+    "formula": "E(t)=E_c+(744/61)t<90°"
+  },
+  {
+    "id": "P188",
+    "category": "conditional",
+    "topic": "Planet motion bridge",
+    "title": "Punarvasu pāda inverse",
+    "claim": "If exact Mercury Moon contact at t=0, k=298 birth falls third/fourth pādas; t=¼ day fourth only.",
+    "limit": "No actual contact or time authenticated.",
+    "refs": [
+      "R03",
+      "SF17",
+      "LC08"
+    ],
+    "sections": [
+      "63"
+    ],
+    "formula": "F_b>C_min+r(90+Ωt)−δ"
+  },
+  {
+    "id": "P189",
+    "category": "excluded",
+    "topic": "Planet motion bridge",
+    "title": "Zero-latitude co-rise extra premise",
+    "claim": "Under §62 comparator, birth Moon−Guru 53.4547–105.9701° or 64.2009–105.9701° cannot both be on distinct-plane horizon at zero latitude.",
+    "limit": "Coincident-plane degeneracy or nonzero latitude not excluded; no textual refutation.",
+    "refs": [
+      "R03",
+      "ME17"
+    ],
+    "sections": [
+      "63"
+    ],
+    "formula": "Horizon ∩ ecliptic = antipodal directions (distinct planes)"
+  },
+  {
+    "id": "P190",
+    "category": "unresolved",
+    "topic": "Planet motion bridge",
+    "title": "Repeated graha motion rates",
+    "claim": "Mercury/Mars have departure and later battle associations but no shared precise angle/time or winding.",
+    "limit": "No planetary revolution, epoch, obliquity or new natal field.",
+    "refs": [
+      "G07",
+      "G22",
+      "G24",
+      "SF17",
+      "G49",
+      "G51"
+    ],
+    "sections": [
+      "63"
+    ],
+    "formula": "Δλ=λ₂−λ₁+360n"
   }
 ]

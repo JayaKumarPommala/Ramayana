@@ -1,0 +1,4 @@
+{"stage": "source", "level": "INFO", "event": "REVIEWED", "detail": "12 original departure context verses; no new quantitative observation"}
+{"stage": "inverse", "level": "INFO", "event": "PASS", "detail": "Exact time/phase, inner-Mercury boundary and natal projection; 298 partial, 310 exact-contact rejected"}
+{"stage": "geometry", "level": "INFO", "event": "EXPECTED_REJECTION", "detail": "Zero-ecliptic-latitude birth co-rise in noncoincident planes incompatible with surviving optional sunrise/dignity cell; no physical latitude assumed"}
+{"stage": "run", "level": "INFO", "event": "COMPLETE", "detail": "No actual planetary rate, natal value or constant changed"}

@@ -644,3 +644,12 @@ See §61 for all phase families, exact interval chart and assumptions. No physic
 | Adhyātma | No timed later graha/star bridge | None |
 | Ānanda | Sāra §59 conditional lunar branch; Manohara separate | None |
 Exact-sunrise + dignity comparator yields §62 separate 298/310 stellar graha envelopes; no physically observed ray, rate, node axis, obliquity or actual natal positions.
+
+### v1.53 — timed Mercury-contact and co-rise sensitivity
+| Witness | New conditional result | Actual natal change |
+|---|---|---|
+| Vālmīki CE | Generic Puṣya departure phase only; no natal anchor | None |
+| Vālmīki received | Exact Mercury–Moon longitude contact would reject k=310, k=298 survives only t<3233/8308 days; at t=¼ day Punarvasu fourth pāda | None |
+| Adhyātma | No equivalent timed later observation | None |
+| Ānanda | No equivalent Mercury departure observation; independent lunar data only | None |
+Exact-contact assumption not authenticated; §62 longitude comparator also fails exact zero-lat co-rise in noncoincident horizon/ecliptic planes. No actual graha, obliquity or node fields solved.
