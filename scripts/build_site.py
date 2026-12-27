@@ -41,10 +41,17 @@ for i,part in enumerate(re.split(r'(?=^## )',ledger_text,flags=re.M)):
  if m:sections.append({'number':int(m[1]),'title':m[2],'index':i})
 assert len({x['number'] for x in sections})==len(sections), 'duplicate ledger section'
 assert len({r['fact_id'] for r in facts})==len(facts),'duplicate evidence ids'
+patterns=json.loads((reg/'patterns.json').read_text(encoding='utf-8'))
+assert len({p['id'] for p in patterns})==len(patterns),'duplicate pattern IDs'
+for p in patterns:
+ assert p['category'] in {'observed','derived','conditional','variants','excluded','unresolved'},p['id']
+ assert p['refs'] and set(p['refs'])<={f['fact_id'] for f in facts},(p['id'],p['refs'])
+ assert p['sections'] and set(map(int,p['sections']))<={s['number'] for s in sections},p['id']
+ assert all(p[k] for k in ['topic','title','claim','limit']),p['id']
 assert all((dest/s['file']).is_file() for s in sources),'source data missing'
 version=re.search(r'\*\*Version:\*\*\s*([\d.]+)',ledger_text)
 assert version,'ledger version missing'
-manifest={'version':version[1],'sections':sections,'counts':{'births':len(births),'facts':len(facts),'sources':len(sources),'units':sum(s['count'] for s in sources),'audit_texts':len(files),'compressed_registers':sum(x['kind']=='compressed register' for x in inventory)},'fact_categories':dict(sorted(Counter(r['category'] for r in facts).items())),'inventory':inventory,'ledger_sha256':hashlib.sha256(ledger_text.encode()).hexdigest(),'chart_sha256':hashlib.sha256(chart_text.encode()).hexdigest(),'frozen_rule':'Every research run updates the Astronomical research hub from canonical source-local ledger, records, charts, calculations and unresolved findings.'}
+manifest={'version':version[1],'sections':sections,'counts':{'births':len(births),'patterns':len(patterns),'facts':len(facts),'sources':len(sources),'units':sum(s['count'] for s in sources),'audit_texts':len(files),'compressed_registers':sum(x['kind']=='compressed register' for x in inventory)},'fact_categories':dict(sorted(Counter(r['category'] for r in facts).items())),'inventory':inventory,'ledger_sha256':hashlib.sha256(ledger_text.encode()).hexdigest(),'chart_sha256':hashlib.sha256(chart_text.encode()).hexdigest(),'frozen_rule':'Every research run updates the Astronomical research hub from canonical source-local ledger, records, charts, calculations and unresolved findings.'}
 assert 'Astronomical research' in (ROOT/'docs/index.html').read_text()
 data={'births':births,'facts':facts,'aliases':aliases,'ledger':ledger_text,'charts':chart_text,'audits':files,'astronomy':manifest}
 (dest/'research.json.gz').write_bytes(gzip.compress(json.dumps(data,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))

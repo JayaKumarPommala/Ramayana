@@ -1,0 +1,758 @@
+[
+  {
+    "id": "P001",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Vālmīki received: Rāma natal cluster",
+    "claim": "Caitra, Navamī, Aditi-star, Karkaṭa, five elevated grahas and Guru–Moon rising relation.",
+    "limit": "Pakṣa and five identities not explicit; Punarvasu identification requires a separate mapping.",
+    "refs": [
+      "R03"
+    ],
+    "sections": [
+      "12",
+      "16",
+      "21"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P002",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Adhyātma: Rāma natal cluster",
+    "claim": "Madhu, bright Navamī, Punarvasu, Sun in Meṣa and five ucca; Karkaṭa expression.",
+    "limit": "No numerical longitude, five identities or tropical zero.",
+    "refs": [
+      "D02",
+      "O19",
+      "O20"
+    ],
+    "sections": [
+      "16",
+      "21",
+      "30"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P003",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Ānanda Sāra: Rāma natal anchor",
+    "claim": "Caitra Navamī is stated.",
+    "limit": "Solar reading uncertain; neither star nor pakṣa supplied in this passage.",
+    "refs": [
+      "A01"
+    ],
+    "sections": [
+      "16",
+      "20"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P004",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Ānanda Manohara 9: natal cluster",
+    "claim": "Punarvasu, Meṣa Sun, Karkaṭaka lagna, five grahas, prākpakṣa.",
+    "limit": "Rising-pair reading unresolved; keep passage distinct.",
+    "refs": [
+      "M01"
+    ],
+    "sections": [
+      "18",
+      "20",
+      "21"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P005",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Ānanda Manohara 12: natal clock",
+    "claim": "Caitra bright Navamī and midday.",
+    "limit": "Do not silently substitute other Manohara passage details.",
+    "refs": [
+      "M02"
+    ],
+    "sections": [
+      "18",
+      "20"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P006",
+    "category": "observed",
+    "topic": "Birth charts",
+    "title": "Vālmīki received: brothers",
+    "claim": "Bharata: Puṣya and Mīna lagna; Lakṣmaṇa and Śatrughna: serpent-star, Cancer and risen Sun.",
+    "limit": "No exact interval; Āśleṣā identification via separate mapping.",
+    "refs": [
+      "R04",
+      "R05"
+    ],
+    "sections": [
+      "16",
+      "25"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P007",
+    "category": "variants",
+    "topic": "Genealogy",
+    "title": "Maternal twin assignments differ",
+    "claim": "Vālmīki CE and Adhyātma assign Lakṣmaṇa and Śatrughna to Sumitrā; Ānanda Sāra assigns Bharata and Śatrughna as Kaikeyī’s twins.",
+    "limit": "Cross-work comparison only. Each family chart retains its own account.",
+    "refs": [
+      "C05",
+      "D03",
+      "A02"
+    ],
+    "sections": [
+      "19",
+      "20",
+      "25"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P008",
+    "category": "variants",
+    "topic": "Birth charts",
+    "title": "Two Hanumān birth accounts",
+    "claim": "Ānanda Sāra gives Caitra bright fortnight, Haridina, Maghā; alternative Caitrī full moon is explicitly associated with Kalpabheda.",
+    "limit": "Do not merge the accounts or identify Haridina with a numerical tithi without proof.",
+    "refs": [
+      "A15",
+      "A16"
+    ],
+    "sections": [
+      "20",
+      "25"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P009",
+    "category": "excluded",
+    "topic": "Birth charts",
+    "title": "Infancy eclipse is not a birth",
+    "claim": "Ānanda describes the infant Hanumān approaching the risen Sun around Darśa and Rāhu.",
+    "limit": "Separate event; no birth tithi follows.",
+    "refs": [
+      "A17"
+    ],
+    "sections": [
+      "25"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P010",
+    "category": "excluded",
+    "topic": "Birth charts",
+    "title": "Sītā land-grant eclipse is not natal",
+    "claim": "The eclipse belongs to a land-grant narrative; later recovery of the box is distinct.",
+    "limit": "No natal eclipse assignment.",
+    "refs": [
+      "A04"
+    ],
+    "sections": [
+      "20"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P011",
+    "category": "observed",
+    "topic": "Calendar",
+    "title": "Ānanda exile boundary sequence",
+    "claim": "Māgha bright Pañcamī departure in eighteenth ordinal year; bright Caturthī at completed fourteenth exile year, followed by bright Pañcamī return.",
+    "limit": "Ordinal age and elapsed years are different; no exact civil-day count.",
+    "refs": [
+      "A08",
+      "A10",
+      "A11"
+    ],
+    "sections": [
+      "25"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P012",
+    "category": "observed",
+    "topic": "Genealogy",
+    "title": "Kuśa and Lava differ in origin and timing",
+    "claim": "Ānanda Janma places Kuśa’s natural birth at night; Lava’s creation episode in Āśvina on Sunday.",
+    "limit": "No joint birth chart; no precise tithi for either.",
+    "refs": [
+      "J04",
+      "J06"
+    ],
+    "sections": [
+      "27"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P013",
+    "category": "excluded",
+    "topic": "Calendar",
+    "title": "Ordinal eleventh naming day",
+    "claim": "Kuśa’s naming follows ten days of protection.",
+    "limit": "Day eleven is not necessarily lunar Ekādaśī.",
+    "refs": [
+      "J05"
+    ],
+    "sections": [
+      "27"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P014",
+    "category": "derived",
+    "topic": "Calendar",
+    "title": "Manohara pūrṇimānta tithi arithmetic",
+    "claim": "Bright Māgha 5 to dark Vaiśākha 5 gives 75 tithi steps; dark Māgha 4 to bright Caitra 9 gives 81 inclusive labels.",
+    "limit": "Named-month convention is passage-local; not civil-day elapsed time.",
+    "refs": [
+      "M06"
+    ],
+    "sections": [
+      "26"
+    ],
+    "formula": "75 steps; 81 inclusive labels"
+  },
+  {
+    "id": "P015",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Vivāha month convention",
+    "claim": "Ānanda’s ordered bright-then-dark wedding pairs fit amānta if a regular chronological month is intended.",
+    "limit": "Pūrṇimānta remains possible for nonchronological enumeration; no transfer to natal month.",
+    "refs": [
+      "V05",
+      "V06"
+    ],
+    "sections": [
+      "28"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P016",
+    "category": "excluded",
+    "topic": "Birth charts",
+    "title": "Ritual weekdays are not birth weekdays",
+    "claim": "Manohara ritual Aṣṭamī–Punarvasu–Budha and Sunday preference concern worship.",
+    "limit": "Do not populate Rāma’s birth weekday.",
+    "refs": [
+      "M07",
+      "M08"
+    ],
+    "sections": [
+      "26"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P017",
+    "category": "observed",
+    "topic": "Stellar sequence",
+    "title": "Wedding nakṣatra order",
+    "claim": "Vālmīki CE and received: Maghā today, Uttara Phalgunī on ordinal third day; four marriages same day.",
+    "limit": "Separate witnesses; no measured angular rate.",
+    "refs": [
+      "C13",
+      "R12"
+    ],
+    "sections": [
+      "24",
+      "37"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P018",
+    "category": "observed",
+    "topic": "Stellar sequence",
+    "title": "Punarvasu → Puṣya",
+    "claim": "Vālmīki CE and received: Moon linked to Punarvasu today, Puṣya yoga tomorrow.",
+    "limit": "Reported order; prediction not an independently observed rate.",
+    "refs": [
+      "G03",
+      "G04"
+    ],
+    "sections": [
+      "31",
+      "37"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P019",
+    "category": "conditional",
+    "topic": "Stellar sequence",
+    "title": "Uttara Phalgunī → Hasta",
+    "claim": "Today/tomorrow sequence in Vālmīki CE and received.",
+    "limit": "Lunar agent is implicit; not measured angular speed.",
+    "refs": [
+      "G64",
+      "G16"
+    ],
+    "sections": [
+      "37"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P020",
+    "category": "variants",
+    "topic": "Stellar sequence",
+    "title": "Priestly report reading differs",
+    "claim": "Vālmīki CE na versus received anu.",
+    "limit": "Neither witness establishes a timed Moon sighting or unambiguous Jupiter position.",
+    "refs": [
+      "ST11",
+      "ST22"
+    ],
+    "sections": [
+      "37"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P021",
+    "category": "conditional",
+    "topic": "Calendar",
+    "title": "Ānanda Daśamī–Śravaṇa sector",
+    "claim": "Conditional solar longitude envelope follows from the equal-sector model and lunar/tithi assumptions.",
+    "limit": "Āśvinī month qualifier remains ambiguous; not two simultaneous stars; no absolute frame.",
+    "refs": [
+      "ST30",
+      "ST31"
+    ],
+    "sections": [
+      "37"
+    ],
+    "formula": "160°00′–185°20′ (conditional)"
+  },
+  {
+    "id": "P022",
+    "category": "observed",
+    "topic": "Horizon & motion",
+    "title": "Suvela sunset → full-Moon night → next dawn",
+    "claim": "Vālmīki CE gives an event-local phase and diurnal sequence.",
+    "limit": "Visual fullness not exact 180°; no named stellar sector or numbered war day.",
+    "refs": [
+      "G66",
+      "G67",
+      "G68"
+    ],
+    "sections": [
+      "32",
+      "39"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P023",
+    "category": "variants",
+    "topic": "Horizon & motion",
+    "title": "Received Suvela corpus gap",
+    "claim": "Full Moon in printed received text is absent in truncated local snapshot; verse numbering differs.",
+    "limit": "Retain both locators rather than silently filling the extract.",
+    "refs": [
+      "G69",
+      "G70",
+      "G71"
+    ],
+    "sections": [
+      "32"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P024",
+    "category": "conditional",
+    "topic": "Stellar sequence",
+    "title": "Full-Moon sector pairs",
+    "claim": "For an exact opposition and an equal 27-sector grid, opposite sectors can be i+13 or i+14 modulo 27.",
+    "limit": "54 ordered pairs are a geometrical model, not measured coordinates or proof of exact opposition.",
+    "refs": [
+      "G66",
+      "G69"
+    ],
+    "sections": [
+      "32"
+    ],
+    "formula": "j=(i+13) or (i+14) mod 27"
+  },
+  {
+    "id": "P025",
+    "category": "observed",
+    "topic": "Celestial frame",
+    "title": "Southern solar direction and winter nights",
+    "claim": "Vālmīki CE and received describe Sun toward south and longer watches in Puṣya-associated winter.",
+    "limit": "Qualitative direction/duration, not signed declination or solstice moment.",
+    "refs": [
+      "O02",
+      "O03",
+      "O04",
+      "O05"
+    ],
+    "sections": [
+      "30",
+      "36"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P026",
+    "category": "observed",
+    "topic": "Celestial frame",
+    "title": "Dhruva and surrounding sages",
+    "claim": "Vālmīki CE and received describe sages shining around Dhruva.",
+    "limit": "No measured angular radius, seven-star count in this clause, or precise pole location.",
+    "refs": [
+      "O08",
+      "O09"
+    ],
+    "sections": [
+      "34",
+      "36",
+      "38"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P027",
+    "category": "excluded",
+    "topic": "Celestial frame",
+    "title": "Southern creation is not observed stellar motion",
+    "claim": "Creation of seven sages, another nakṣatra series and stars outside the vaiśvānarapatha occurs in cosmographic narrative.",
+    "limit": "No observed latitude or demonstrated ecliptic identity.",
+    "refs": [
+      "O10",
+      "O11",
+      "O12"
+    ],
+    "sections": [
+      "30",
+      "34"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P028",
+    "category": "derived",
+    "topic": "Geometry",
+    "title": "Hanumān water-shadow aspect ratio",
+    "claim": "Breadth 10 and length 30 yojanas in Vālmīki CE and received.",
+    "limit": "Two horizontal extents, not a known vertical gnomon height.",
+    "refs": [
+      "O17",
+      "O18"
+    ],
+    "sections": [
+      "30",
+      "40"
+    ],
+    "formula": "30/10 = 3"
+  },
+  {
+    "id": "P029",
+    "category": "conditional",
+    "topic": "Celestial frame",
+    "title": "Svātīpatha and bridge shape",
+    "claim": "Vālmīki compares the bridge to Svātīpatha; parting-line imagery supports elongated shape.",
+    "limit": "No measured bearing or equation with ecliptic/equator.",
+    "refs": [
+      "ST05",
+      "ST16",
+      "FC39",
+      "FC40"
+    ],
+    "sections": [
+      "38"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P030",
+    "category": "unresolved",
+    "topic": "Celestial frame",
+    "title": "Abhijit direction",
+    "claim": "Abhijidabhimukhāṃ diśam is attested in both Vālmīki witnesses.",
+    "limit": "Star, time or victory sense not resolved; no measured bearing.",
+    "refs": [
+      "ST06",
+      "ST17"
+    ],
+    "sections": [
+      "38"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P031",
+    "category": "excluded",
+    "topic": "Stellar sequence",
+    "title": "Paired-star similes",
+    "claim": "Full Moon in Punarvasu and between the Viśākhās used in comparisons.",
+    "limit": "No observational conjunction or measured binary separation.",
+    "refs": [
+      "ST04",
+      "ST15",
+      "ST23"
+    ],
+    "sections": [
+      "37",
+      "38"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P032",
+    "category": "observed",
+    "topic": "Graha motion",
+    "title": "Grahas approach Soma",
+    "claim": "Vālmīki describes Lohitāṅga, Bṛhaspati, Budha and Triśaṅku approaching Soma.",
+    "limit": "No common longitude or speed measurement.",
+    "refs": [
+      "G07",
+      "G09"
+    ],
+    "sections": [
+      "31"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P033",
+    "category": "excluded",
+    "topic": "Graha motion",
+    "title": "Dhūmaketu not automatically Ketu",
+    "claim": "Mūla is afflicted by Dhūmaketu.",
+    "limit": "Do not equate the named phenomenon with the descending lunar node.",
+    "refs": [
+      "G15"
+    ],
+    "sections": [
+      "31"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P034",
+    "category": "excluded",
+    "topic": "Graha motion",
+    "title": "Adhyātma Rāhu comparison",
+    "claim": "Rāhu approaching the Moon occurs as a simile.",
+    "limit": "Not a measured eclipse.",
+    "refs": [
+      "SF74"
+    ],
+    "sections": [
+      "34"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P035",
+    "category": "observed",
+    "topic": "Horizon & motion",
+    "title": "Adhyātma and Ānanda night entry",
+    "claim": "Night entry/search described separately in each work.",
+    "limit": "No lunar phase, rise azimuth or meridian inferred.",
+    "refs": [
+      "HM33",
+      "HM34",
+      "HM35",
+      "HM36"
+    ],
+    "sections": [
+      "39"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P036",
+    "category": "unresolved",
+    "topic": "Horizon & motion",
+    "title": "Moon at madhya",
+    "claim": "Vālmīki CE and received indicate Moon reached middle.",
+    "limit": "Meridian, zenith and numerical altitude not explicitly named.",
+    "refs": [
+      "HM13",
+      "HM14",
+      "HM20",
+      "HM21"
+    ],
+    "sections": [
+      "39"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P037",
+    "category": "observed",
+    "topic": "Horizon & motion",
+    "title": "Twilight visibility sequence",
+    "claim": "Received Vālmīki: fading red twilight, visible stars, dawn with sparse stars and red east.",
+    "limit": "Visibility changes are not individual horizon crossings.",
+    "refs": [
+      "HM23",
+      "HM24"
+    ],
+    "sections": [
+      "39"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P038",
+    "category": "derived",
+    "topic": "Native metrology",
+    "title": "Vālmīki native solar distance rate",
+    "claim": "10,000 yojanas per half muhūrta.",
+    "limit": "Linear native rate; no angular speed or common orbit radius supplied.",
+    "refs": [
+      "QM07"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": "20,000 yojanas/muhūrta"
+  },
+  {
+    "id": "P039",
+    "category": "derived",
+    "topic": "Native metrology",
+    "title": "Ānanda native solar distance rate",
+    "claim": "2,202 yojanas per half nimeṣa, Sun in context in Sanskrit and print OCR witnesses.",
+    "limit": "Native linear motion; no ray-speed or angular-rate identification.",
+    "refs": [
+      "QM12",
+      "QM22"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": "4,404 yojanas/nimeṣa"
+  },
+  {
+    "id": "P040",
+    "category": "observed",
+    "topic": "Native metrology",
+    "title": "Ānanda subdivisions of night",
+    "claim": "Two yāmas elapsed; fourth prahara assembly and two praharas in narration.",
+    "limit": "No total night duration or conversion ladder.",
+    "refs": [
+      "QM43",
+      "QM44",
+      "QM45",
+      "QM46"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P041",
+    "category": "excluded",
+    "topic": "Native metrology",
+    "title": "Clock names and mixed durations",
+    "claim": "Adhyātma ghaṭīyantra simile; Ānanda entertainment device and additive ghaṭikā/pala durations.",
+    "limit": "No instrument calibration, day length or conversion ratio.",
+    "refs": [
+      "QM39",
+      "QM49",
+      "QM55",
+      "QM56"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P042",
+    "category": "observed",
+    "topic": "Native metrology",
+    "title": "Six ghaṭikās after sunrise",
+    "claim": "Ānanda ritual window counted from sunrise.",
+    "limit": "No day length or end azimuth.",
+    "refs": [
+      "QM54"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P043",
+    "category": "conditional",
+    "topic": "Native metrology",
+    "title": "Provisional 30-ghaṭī night",
+    "claim": "Ānanda print OCR has apparent 30-ghaṭī night in future Kṛṣṇa narrative.",
+    "limit": "Reading and full day total G unresolved; no Rāma-lifetime seasonal angle.",
+    "refs": [
+      "QM93",
+      "QM95",
+      "QM96"
+    ],
+    "sections": [
+      "40"
+    ],
+    "formula": "H₀ = π(1−30/G), if calibrated"
+  },
+  {
+    "id": "P044",
+    "category": "unresolved",
+    "topic": "Celestial frame",
+    "title": "Numerical obliquity is not identifiable",
+    "claim": "Dhruva, southern Sun, longer nights and water-shadow evidence provide qualitative constraints.",
+    "limit": "Need calibrated equator and solar path, known angles or signed seasonal observations.",
+    "refs": [
+      "O02",
+      "O04",
+      "O08",
+      "O17"
+    ],
+    "sections": [
+      "36",
+      "38",
+      "40"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P045",
+    "category": "unresolved",
+    "topic": "Birth charts",
+    "title": "Five exalted identities and absolute frame",
+    "claim": "Count of five attested in selected natal passages, but membership not enumerated.",
+    "limit": "No cross-work union, modern exaltation table, year search or forced coordinates.",
+    "refs": [
+      "R03",
+      "D02",
+      "M01"
+    ],
+    "sections": [
+      "14",
+      "21",
+      "36"
+    ],
+    "formula": ""
+  }
+]

@@ -9,8 +9,8 @@ function elem(id){const x=get(id);if(!Object.getOwnPropertyDescriptor(x,'innerHT
 let ctx={document:{getElementById:elem,querySelectorAll:()=>[]},location:{hash:''},window:{scrollTo(){}},console,Dseed:D,Sseed:S,loadGz:file=>JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/'+file)))};
 vm.createContext(ctx);vm.runInContext(js.slice(0,js.indexOf("$('menu').onclick"))+'\nD=Dseed;S=Sseed;gz=async file=>loadGz(file);',ctx);
 const call=x=>vm.runInContext(x,ctx),content=()=>elem('content').innerHTML;
-call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,4);
-const groupsMock=[{open:true},{open:false},{open:true},{open:false}];
+call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,5);
+const groupsMock=[{open:true},{open:false},{open:true},{open:false},{open:false}];
 elem('nav').querySelectorAll=()=>groupsMock;
 const summary={closest:()=>groupsMock[1]};
 ctx.testEvent={target:{closest:q=>q==='summary'?summary:null}};
@@ -32,3 +32,11 @@ call("research('frame-context')");assert(content().includes('Four-lead frame geo
 call("research('horizon-motion')");assert(content().includes('Horizon &amp; diurnal motion')&&content().includes('140°'));elem('hmWitness').value='Adhyātma';elem('hmWitness').onchange();assert(elem('hmRows').innerHTML.includes('रात्रौ')&&!elem('hmRows').innerHTML.includes('Vālmīki CE'));
 call("research('quantitative-motion')");assert(content().includes('Quantitative motion &amp; native clock')&&content().includes('4,404')&&content().includes('30 ghaṭīs'));elem('qmWitness').value='Ānanda SAT';elem('qmWitness').onchange();assert(elem('qmRows').innerHTML.includes('योजनानां सहस्रे')&&!elem('qmRows').innerHTML.includes('Vālmīki CE'));
 console.log('Accordion, inverse chart and VM checks: 17 nav routes, overview, findings, independent birth filters, verse search, artifact search, seven retained specialist handlers passed.');
+
+const pats=JSON.parse(D.audits['patterns.json']);
+assert.equal((elem('nav').innerHTML.match(/href="#patterns\//g)||[]).length,7);
+call("patterns('overview')");assert.equal(elem('patCount').textContent,pats.length+' / '+pats.length+' patterns');assert(elem('patRows').innerHTML.includes('#astronomy/verses/R03'));
+elem('patWork').value='adh';elem('patWork').onchange();assert(elem('patRows').innerHTML.includes('Adhyātma'));assert(!elem('patRows').innerHTML.includes('#astronomy/verses/R03'));assert(elem('patRows').innerHTML.includes('Filtered provenance shown'));
+call("patterns('derived')");assert.equal(elem('patCount').textContent,pats.filter(p=>p.category==='derived').length+' / '+pats.length+' patterns');elem('patQuery').value='4,404';elem('patQuery').oninput();assert(elem('patCount').textContent.startsWith('1 /'));
+call("astroVerses('R03')");assert.equal(elem('astroEvSearch').value,'R03');assert(elem('astroEvPager').innerHTML.includes('1 / '+D.facts.length));
+console.log('Patterns menu, classification, evidence links, work filter and source deep links passed.');

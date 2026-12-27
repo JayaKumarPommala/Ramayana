@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.30 • 26 December 2026  
+**Version:** 1.31 • 26 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -2713,3 +2713,12 @@ CE 5.1.69 / received 5.1.76 state 10×30 yojana water-shadow of flying Hanumān:
 Two independently authenticated native solar distance–duration statements, a provisional 30-ghaṭī night and six-ghaṭikā sunrise ritual clock are preserved with witness boundaries. These materially expand native metrology, but do not supply numeric celestial direction, common reference frame, seasonal angular calibration, obliquity or natal graha coordinates. Six-stage dependency remains open at celestial equator. All 50 birth records unchanged. Next prioritize source scan of Ānanda print 100.55 and look for explicit circumference/radius, full-day time ladder, and paired angle/interval in each text separately. No year search or changed constants.
 
 Artifacts: quantitative_motion.py, quantitative_motion_candidates.tsv.gz, quantitative_motion_reviewed.tsv, quantitative_motion_results.json. Astronomical research → Quantitative motion & native clock.
+
+
+## 41. Patterns register and atlas navigation (v1.31)
+
+A dedicated Patterns menu now exposes 45 curated patterns from the existing source-local research, indexed by stable pattern ID, category, topic, reviewed fact IDs, ledger sections, claim, condition/limit and optional formula. Categories: observed & textual, derived, conditional, variants & contradictions, excluded, unresolved. The observed category denotes explicit textual statements, not automatically physical measurements. The register is an index of existing findings, not a second independent source or exhaustive catalog.
+
+The work/witness filters show matching provenance without changing the full claim's original scope. Cross-work contrasts are comparison only. Every source link leads to the corresponding reviewed Sanskrit key and locator; complete mūla remains in the existing source reader. The build rejects missing evidence links and ledger sections. No new astronomical claims, constants, birth years, changes to independent charts or new source authentication in this presentation-only run. All 50 natal records and 452 reviewed event records remain unchanged.
+
+For subsequent research, update the canonical data/verse-register/patterns.json for each new or revised pattern, maintaining original witness boundaries, finding grade, explicit limitations and stable IDs. The Patterns sidebar follows the existing collapsed/exclusive menu rule.

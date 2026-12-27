@@ -11,3 +11,5 @@ For every future astronomical research run, even if a hypothesis fails or no nat
 An event fact is a reviewed record, not necessarily a distinct observation. Lexical candidates are not authenticated facts. Original-source browsing stays Sanskrit-only.
 
 Frozen navigation rule (v1.26): all main sidebar menu groups start collapsed, including on a direct deep link. Opening a group closes all other groups; its own summary toggles closed; standalone Overview/Complete research ledger close all groups. Selecting a submenu keeps its parent open. Preserve the exclusive accordion and test it on every HTML update.
+
+Permanent Patterns menu (v1.31): maintain data/verse-register/patterns.json alongside the canonical ledger on future research runs. Record observed/textual, derived, conditional, variant/contradiction, excluded and unresolved patterns with stable IDs, topic, claim, limitation, source-local reviewed fact IDs, ledger section links and optional formula. Keep cross-work contrasts non-propagating. The build validates references; test menu and filters with the existing atlas tests.
