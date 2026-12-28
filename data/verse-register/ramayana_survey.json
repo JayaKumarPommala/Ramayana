@@ -1,0 +1,2517 @@
+{
+ "sources": [
+  {
+   "name": "rigveda",
+   "source": "https://codeload.github.com/vedicscriptures/rigveda/tar.gz/refs/heads/main",
+   "sha256": "3680c009e3158dbf192b2dd585b4bd9789e6fcdd036c927c90873465f651d456",
+   "works": {
+    "rigveda": {
+     "units": 10552,
+     "title_hits": [],
+     "context_hits": [
+      "1/126/4",
+      "3/22/4",
+      "5/33/10"
+     ]
+    }
+   }
+  },
+  {
+   "name": "yajurveda",
+   "source": "https://codeload.github.com/vedicscriptures/yajurveda/tar.gz/refs/heads/main",
+   "sha256": "3aff94d3f6b608995446f19200945caa74d7dd6ce57453f5f5220251e5c30492",
+   "works": {
+    "yajurveda": {
+     "units": 1975,
+     "title_hits": [],
+     "context_hits": [
+      "madhyandina/12/50"
+     ]
+    }
+   }
+  },
+  {
+   "name": "samaveda",
+   "source": "https://codeload.github.com/vedicscriptures/samaveda/tar.gz/refs/heads/main",
+   "sha256": "30e7a0000af3f4ed98a682bdb1a0d5d230e55d1add6355b6f4a87c5e5020aa22",
+   "works": {
+    "samaveda": {
+     "units": 1875,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "atharvaveda",
+   "source": "https://codeload.github.com/vedicscriptures/atharvaveda/tar.gz/refs/heads/main",
+   "sha256": "97bdbd138f3def6057c44741ab98ba942d3abacc802580bb40d1589957f64c7f",
+   "works": {
+    "atharvaveda": {
+     "units": 5933,
+     "title_hits": [
+      "shaunaka/6/83/3"
+     ],
+     "context_hits": [
+      "shaunaka/1/15/2",
+      "shaunaka/19/1/2"
+     ]
+    }
+   }
+  },
+  {
+   "name": "upanishads",
+   "source": "https://codeload.github.com/vedicscriptures/upanishads/tar.gz/refs/heads/main",
+   "sha256": "0fb451817677036d4bc18db1052a25d80cd370e28f72062875d13709051e7d8b",
+   "works": {
+    "adhyatma": {
+     "units": 74,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "advayataraka": {
+     "units": 2,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "aitareya": {
+     "units": 33,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "akshamalika": {
+     "units": 4,
+     "title_hits": [],
+     "context_hits": [
+      "akshamalika/1"
+     ]
+    },
+    "akshi": {
+     "units": 52,
+     "title_hits": [],
+     "context_hits": [
+      "akshi/1"
+     ]
+    },
+    "amritabindu": {
+     "units": 24,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "amritanada": {
+     "units": 42,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "annapurna": {
+     "units": 347,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "aruneya": {
+     "units": 8,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "atharvashikha": {
+     "units": 5,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "atharvashiras": {
+     "units": 43,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "atma": {
+     "units": 33,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "atmabodha": {
+     "units": 44,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "avadhuta": {
+     "units": 36,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "avyakta": {
+     "units": 8,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "bahvricha": {
+     "units": 11,
+     "title_hits": [],
+     "context_hits": [
+      "bahvricha/1"
+     ]
+    },
+    "bhasma-jabala": {
+     "units": 5,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "bhavana": {
+     "units": 39,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "bhikshuka": {
+     "units": 1,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "brahma": {
+     "units": 6,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "brahmavidya": {
+     "units": 112,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "brihadaranyaka": {
+     "units": 442,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "brihajjabala": {
+     "units": 155,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "chandogya": {
+     "units": 631,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "dakshinamurti": {
+     "units": 36,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "darshana": {
+     "units": 243,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "dattatreya": {
+     "units": 1,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "devi": {
+     "units": 36,
+     "title_hits": [],
+     "context_hits": [
+      "devi/1"
+     ]
+    },
+    "dhyanabindu": {
+     "units": 121,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "ekakshara": {
+     "units": 15,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "ganapati": {
+     "units": 20,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "garbha": {
+     "units": 9,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "garuda": {
+     "units": 37,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "gopala-tapani": {
+     "units": 108,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "hamsa": {
+     "units": 24,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "hayagriva": {
+     "units": 17,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "isha": {
+     "units": 18,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "jabala": {
+     "units": 15,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "jabali": {
+     "units": 3,
+     "title_hits": [],
+     "context_hits": [
+      "jabali/1"
+     ]
+    },
+    "kaivalya": {
+     "units": 31,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "kalagnirudra": {
+     "units": 13,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "kali-santarana": {
+     "units": 10,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "katha": {
+     "units": 120,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "katharudra": {
+     "units": 49,
+     "title_hits": [],
+     "context_hits": [
+      "katharudra/1"
+     ]
+    },
+    "kaushitaki-brahmana": {
+     "units": 57,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "kena": {
+     "units": 35,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "krishna": {
+     "units": 58,
+     "title_hits": [],
+     "context_hits": [
+      "krishna/6"
+     ]
+    },
+    "kshurika": {
+     "units": 28,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "kundika": {
+     "units": 34,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "maha": {
+     "units": 548,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "mahavakya": {
+     "units": 3,
+     "title_hits": [],
+     "context_hits": [
+      "mahavakya/1"
+     ]
+    },
+    "maitrayani": {
+     "units": 104,
+     "title_hits": [],
+     "context_hits": [
+      "maitrayani/79"
+     ]
+    },
+    "maitreyi": {
+     "units": 80,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "mandala-brahmana": {
+     "units": 97,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "mandukya": {
+     "units": 12,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "mantrika": {
+     "units": 22,
+     "title_hits": [],
+     "context_hits": [
+      "mantrika/1"
+     ]
+    },
+    "mudgala": {
+     "units": 38,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "muktika": {
+     "units": 142,
+     "title_hits": [],
+     "context_hits": [
+      "muktika/1",
+      "muktika/11",
+      "muktika/54",
+      "muktika/62",
+      "muktika/9"
+     ]
+    },
+    "mundaka": {
+     "units": 64,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "nadabindu": {
+     "units": 59,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "narada-parivrajaka": {
+     "units": 246,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "narayana": {
+     "units": 6,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "niralamba": {
+     "units": 44,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "nirvana": {
+     "units": 11,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "nrisimha-tapani": {
+     "units": 125,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "paingala": {
+     "units": 32,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "panchabrahma": {
+     "units": 42,
+     "title_hits": [],
+     "context_hits": [
+      "panchabrahma/1"
+     ]
+    },
+    "parabrahma": {
+     "units": 18,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "paramahamsa": {
+     "units": 7,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "paramahamsa-parivrajaka": {
+     "units": 1,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "pashupatabrahma": {
+     "units": 51,
+     "title_hits": [],
+     "context_hits": [
+      "pashupatabrahma/1"
+     ]
+    },
+    "pranagnihotra": {
+     "units": 16,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "prashna": {
+     "units": 67,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "rama-rahasya": {
+     "units": 156,
+     "title_hits": [],
+     "context_hits": [
+      "rama-rahasya/104",
+      "rama-rahasya/109",
+      "rama-rahasya/11",
+      "rama-rahasya/110",
+      "rama-rahasya/118",
+      "rama-rahasya/119",
+      "rama-rahasya/12",
+      "rama-rahasya/123",
+      "rama-rahasya/124",
+      "rama-rahasya/137",
+      "rama-rahasya/139",
+      "rama-rahasya/15",
+      "rama-rahasya/155",
+      "rama-rahasya/24",
+      "rama-rahasya/25",
+      "rama-rahasya/35",
+      "rama-rahasya/4",
+      "rama-rahasya/42",
+      "rama-rahasya/46",
+      "rama-rahasya/51",
+      "rama-rahasya/56",
+      "rama-rahasya/57",
+      "rama-rahasya/65",
+      "rama-rahasya/7",
+      "rama-rahasya/78",
+      "rama-rahasya/83",
+      "rama-rahasya/86",
+      "rama-rahasya/9",
+      "rama-rahasya/96",
+      "rama-rahasya/97"
+     ]
+    },
+    "rama-tapani": {
+     "units": 247,
+     "title_hits": [],
+     "context_hits": [
+      "rama-tapani/102",
+      "rama-tapani/104",
+      "rama-tapani/135",
+      "rama-tapani/159",
+      "rama-tapani/162",
+      "rama-tapani/163",
+      "rama-tapani/164",
+      "rama-tapani/165",
+      "rama-tapani/166",
+      "rama-tapani/167",
+      "rama-tapani/168",
+      "rama-tapani/169",
+      "rama-tapani/170",
+      "rama-tapani/171",
+      "rama-tapani/172",
+      "rama-tapani/173",
+      "rama-tapani/174",
+      "rama-tapani/175",
+      "rama-tapani/176",
+      "rama-tapani/177",
+      "rama-tapani/178",
+      "rama-tapani/179",
+      "rama-tapani/180",
+      "rama-tapani/181",
+      "rama-tapani/182",
+      "rama-tapani/183",
+      "rama-tapani/184",
+      "rama-tapani/185",
+      "rama-tapani/186",
+      "rama-tapani/187",
+      "rama-tapani/188",
+      "rama-tapani/189",
+      "rama-tapani/190",
+      "rama-tapani/191",
+      "rama-tapani/192",
+      "rama-tapani/193",
+      "rama-tapani/194",
+      "rama-tapani/195",
+      "rama-tapani/196",
+      "rama-tapani/197",
+      "rama-tapani/198",
+      "rama-tapani/199",
+      "rama-tapani/200",
+      "rama-tapani/201",
+      "rama-tapani/202",
+      "rama-tapani/203",
+      "rama-tapani/204",
+      "rama-tapani/205",
+      "rama-tapani/206",
+      "rama-tapani/207",
+      "rama-tapani/208",
+      "rama-tapani/209",
+      "rama-tapani/213",
+      "rama-tapani/216",
+      "rama-tapani/3",
+      "rama-tapani/36",
+      "rama-tapani/40",
+      "rama-tapani/43",
+      "rama-tapani/44",
+      "rama-tapani/46",
+      "rama-tapani/48",
+      "rama-tapani/50",
+      "rama-tapani/51",
+      "rama-tapani/58",
+      "rama-tapani/59",
+      "rama-tapani/62"
+     ]
+    },
+    "rudra-hridaya": {
+     "units": 54,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "rudraksha-jabala": {
+     "units": 47,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "sannyasa": {
+     "units": 111,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "sarasvati-rahasya": {
+     "units": 57,
+     "title_hits": [],
+     "context_hits": [
+      "sarasvati-rahasya/1"
+     ]
+    },
+    "sarvasara": {
+     "units": 24,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "saubhagyalakshmi": {
+     "units": 32,
+     "title_hits": [],
+     "context_hits": [
+      "saubhagyalakshmi/1"
+     ]
+    },
+    "savitri": {
+     "units": 22,
+     "title_hits": [],
+     "context_hits": [
+      "savitri/1"
+     ]
+    },
+    "shandilya": {
+     "units": 83,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "sharabha": {
+     "units": 37,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "shariraka": {
+     "units": 13,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "shatyayaniya": {
+     "units": 45,
+     "title_hits": [],
+     "context_hits": [
+      "shatyayaniya/1"
+     ]
+    },
+    "shuka-rahasya": {
+     "units": 60,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "shvetashvatara": {
+     "units": 113,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "sita": {
+     "units": 39,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "skanda": {
+     "units": 19,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "subala": {
+     "units": 86,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "surya": {
+     "units": 7,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "taittiriya": {
+     "units": 31,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "tarasara": {
+     "units": 19,
+     "title_hits": [],
+     "context_hits": [
+      "tarasara/10",
+      "tarasara/16",
+      "tarasara/4"
+     ]
+    },
+    "tejobindu": {
+     "units": 479,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "tripadvibhuti-mahanarayana": {
+     "units": 18,
+     "title_hits": [],
+     "context_hits": [
+      "tripadvibhuti-mahanarayana/15"
+     ]
+    },
+    "tripura": {
+     "units": 19,
+     "title_hits": [],
+     "context_hits": [
+      "tripura/1"
+     ]
+    },
+    "tripura-tapini": {
+     "units": 32,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "trishikhi-brahmana": {
+     "units": 180,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "turiyatita-avadhuta": {
+     "units": 3,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "vajrasuchika": {
+     "units": 13,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "varaha": {
+     "units": 269,
+     "title_hits": [],
+     "context_hits": [
+      "varaha/1"
+     ]
+    },
+    "vasudeva": {
+     "units": 3,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "yajnavalkya": {
+     "units": 36,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "yoga-chudamani": {
+     "units": 124,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "yoga-kundalini": {
+     "units": 177,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "yoga-shikha": {
+     "units": 396,
+     "title_hits": [],
+     "context_hits": []
+    },
+    "yogatattva": {
+     "units": 147,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "agnipurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_agnipurANa.xml",
+   "sha256": "abcb2122785ae33f97c45392e53b0153b715c3cdac204be770e871076499596e",
+   "works": {
+    "agnipurANa": {
+     "units": 31863,
+     "title_hits": [
+      713,
+      747,
+      904,
+      911,
+      979,
+      1135,
+      1227,
+      1269,
+      1272,
+      22141,
+      38242
+     ],
+     "context_hits": [
+      720,
+      721,
+      722,
+      723,
+      727,
+      740,
+      769,
+      776,
+      802,
+      803,
+      813,
+      840,
+      858,
+      860,
+      863,
+      896,
+      934,
+      937,
+      944,
+      945,
+      947,
+      949,
+      959,
+      960,
+      961,
+      964,
+      966,
+      967,
+      970,
+      974,
+      975,
+      1001,
+      1010,
+      1022,
+      1032,
+      1035,
+      1036,
+      1038,
+      1040,
+      1044,
+      1059,
+      1072,
+      1073,
+      1074,
+      1075,
+      1076,
+      1083,
+      1095,
+      1097,
+      1098,
+      1099,
+      1103,
+      1104,
+      1105,
+      1107,
+      1116,
+      1118,
+      1122,
+      1125,
+      1145,
+      1146,
+      1147,
+      1150,
+      1161,
+      1163,
+      1165,
+      1168,
+      1182,
+      1187,
+      1188,
+      1190,
+      1193,
+      1194,
+      1198,
+      1201,
+      1203,
+      1237,
+      1241,
+      1250,
+      1251,
+      1252,
+      1259,
+      5238,
+      5790,
+      10773,
+      11249,
+      15383,
+      15388,
+      15715,
+      15716,
+      22945,
+      24733,
+      25438,
+      25439,
+      28446,
+      28448,
+      28698,
+      29943,
+      31696,
+      33029,
+      33108,
+      34471,
+      35489,
+      36537,
+      38587
+     ]
+    }
+   }
+  },
+  {
+   "name": "bhAgavatapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhAgavatapurANa.xml",
+   "sha256": "5b4271b0703cb1ad21c97142e7366a61de608988c6073464eef0749bcfa20d43",
+   "works": {
+    "bhAgavatapurANa": {
+     "units": 29866,
+     "title_hits": [
+      36881
+     ],
+     "context_hits": [
+      2374,
+      5344,
+      13188,
+      17032,
+      21525,
+      21540,
+      21545,
+      23640,
+      24458,
+      26378,
+      26382,
+      35873,
+      36485,
+      36532,
+      36538,
+      36550,
+      36579,
+      36580,
+      36584,
+      36593,
+      36596,
+      36612,
+      36617,
+      36648,
+      36693,
+      36724,
+      36830,
+      38981,
+      38995,
+      39163,
+      47163,
+      51574,
+      53437,
+      53646,
+      54681,
+      56647,
+      56695,
+      61165,
+      62025,
+      65994
+     ]
+    }
+   }
+  },
+  {
+   "name": "brahmANDapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmANDapurANa.xml",
+   "sha256": "1d815d9e41138eb05152ee090e0d3418ff681696fd6924ecec634175bae3b983",
+   "works": {
+    "brahmANDapurANa": {
+     "units": 28446,
+     "title_hits": [
+      34728,
+      42503
+     ],
+     "context_hits": [
+      11177,
+      21019,
+      21611,
+      21781,
+      22701,
+      22706,
+      22711,
+      22716,
+      22816,
+      22826,
+      22906,
+      24188,
+      24213,
+      24228,
+      24229,
+      24233,
+      24243,
+      24248,
+      24249,
+      33058,
+      34383,
+      34384,
+      41466,
+      42020,
+      42024,
+      42025,
+      42039,
+      42080,
+      42085,
+      44277,
+      47175,
+      62343,
+      62354,
+      62363,
+      65798,
+      66800,
+      68000
+     ]
+    }
+   }
+  },
+  {
+   "name": "brahmapurANa-1-246",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmapurANa-1-246.xml",
+   "sha256": "8e36d9872e5c830e32588632cd16a1c788a883466e670f7273f455a7e1e0956d",
+   "works": {
+    "brahmapurANa-1-246": {
+     "units": 28000,
+     "title_hits": [
+      44366
+     ],
+     "context_hits": [
+      975,
+      3462,
+      3466,
+      4817,
+      4822,
+      5545,
+      5550,
+      6105,
+      27102,
+      27123,
+      27127,
+      27138,
+      28899,
+      28909,
+      29673,
+      29683,
+      29723,
+      36513,
+      36574,
+      36588,
+      36598,
+      36608,
+      36672,
+      36857,
+      36948,
+      36955,
+      36968,
+      36978,
+      37000,
+      37012,
+      37029,
+      37044,
+      37069,
+      37074,
+      37099,
+      37105,
+      37154,
+      37237,
+      37262,
+      37263,
+      37273,
+      37279,
+      37296,
+      37305,
+      37309,
+      37315,
+      37320,
+      37337,
+      37345,
+      37404,
+      37411,
+      37440,
+      37444,
+      37494,
+      37558,
+      37646,
+      37685,
+      37691,
+      39882,
+      39921,
+      39927,
+      42785,
+      42815,
+      44295,
+      44296,
+      44305,
+      44310,
+      44326,
+      44351,
+      44395,
+      44401,
+      44596,
+      44627,
+      44644,
+      44682,
+      44703,
+      44704,
+      44733,
+      47887,
+      49438,
+      49459,
+      49483,
+      49527,
+      49532,
+      49537,
+      49562,
+      49582,
+      51372,
+      51376,
+      55843,
+      56675,
+      59164,
+      59183,
+      59184,
+      59198,
+      59203,
+      59208,
+      59214,
+      59219,
+      59324,
+      59329,
+      59334
+     ]
+    }
+   }
+  },
+  {
+   "name": "garuDapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garuDapurANa.xml",
+   "sha256": "ec4b6c76120e209d425be1636efa213711e2e831fed84d2807a56ede7348c24b",
+   "works": {
+    "garuDapurANa": {
+     "units": 26346,
+     "title_hits": [
+      21330,
+      21584
+     ],
+     "context_hits": [
+      2356,
+      2603,
+      4156,
+      8435,
+      11200,
+      11249,
+      13020,
+      17507,
+      17527,
+      17531,
+      20366,
+      20375,
+      20376,
+      20381,
+      20799,
+      21228,
+      21232,
+      21243,
+      21252,
+      21262,
+      21263,
+      21340,
+      21346,
+      21356,
+      21360,
+      21376,
+      21416,
+      21425,
+      21426,
+      21431,
+      21446,
+      21465,
+      21470,
+      21471,
+      21476,
+      21480,
+      21481,
+      21491,
+      21496,
+      21501,
+      21505,
+      21520,
+      21521,
+      21525,
+      21541,
+      21555,
+      21556,
+      21570,
+      25481,
+      27356,
+      30568,
+      31966,
+      36836,
+      36860,
+      43242,
+      43263,
+      43272,
+      53262,
+      57535,
+      57540,
+      57541,
+      57917,
+      58035,
+      58385,
+      59534,
+      59547,
+      59548,
+      59557,
+      59562,
+      59662,
+      59699,
+      59778,
+      59951,
+      59957,
+      59961,
+      59965,
+      60367,
+      61141,
+      61142,
+      62208
+     ]
+    }
+   }
+  },
+  {
+   "name": "kUrmapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kUrmapurANa.xml",
+   "sha256": "708d8987ddbeaa7e58fb883ac2815219100018893c346b9b021b5d254dd3e886",
+   "works": {
+    "kUrmapurANa": {
+     "units": 12529,
+     "title_hits": [],
+     "context_hits": [
+      7808,
+      8378,
+      8379,
+      8383,
+      8385,
+      8395,
+      8424,
+      8444,
+      8450,
+      8454,
+      8459,
+      8469,
+      8480,
+      8490,
+      8510,
+      8514,
+      8515,
+      8520,
+      8530,
+      8559,
+      9387,
+      26050,
+      26054,
+      26064,
+      26124,
+      26129,
+      26134,
+      26155,
+      26165,
+      26175,
+      26180,
+      26184,
+      26189,
+      26195
+     ]
+    }
+   }
+  },
+  {
+   "name": "liGgapurANa1-108",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_liGgapurANa1-108.xml",
+   "sha256": "dc73ac08f7a263c3b7dba4f4dbccedd092c45e19a776d6ff61364132723d06fe",
+   "works": {
+    "liGgapurANa1-108": {
+     "units": 13842,
+     "title_hits": [],
+     "context_hits": [
+      7420,
+      15525,
+      16546,
+      17380,
+      17384,
+      17385,
+      17390
+     ]
+    }
+   }
+  },
+  {
+   "name": "mArkaNDeyapurANa1-93",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mArkaNDeyapurANa1-93.xml",
+   "sha256": "7f2db461e724c675317130c653258a4b277e647e938b946b40687decd535111e",
+   "works": {
+    "mArkaNDeyapurANa1-93": {
+     "units": 9983,
+     "title_hits": [],
+     "context_hits": [
+      17049,
+      22103
+     ]
+    }
+   }
+  },
+  {
+   "name": "matsyapurANa1-176",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_matsyapurANa1-176.xml",
+   "sha256": "42bec78847d769f3bf0270a1371b5c3228cdff1e39dadf10ec651c6ada3a1ecf",
+   "works": {
+    "matsyapurANa1-176": {
+     "units": 17792,
+     "title_hits": [
+      13375
+     ],
+     "context_hits": [
+      1187,
+      2709,
+      2714,
+      5022,
+      8930,
+      9866,
+      11059,
+      11652,
+      11657,
+      13754,
+      25027,
+      33078
+     ]
+    }
+   }
+  },
+  {
+   "name": "nAradapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAradapurANa.xml",
+   "sha256": "2c67303140b8643805b8fb48f358c45c71028880777b69f9ee54a88f4bf88a40",
+   "works": {
+    "nAradapurANa": {
+     "units": 31837,
+     "title_hits": [
+      58743,
+      59971
+     ],
+     "context_hits": [
+      215,
+      4510,
+      27150,
+      32938,
+      39761,
+      39767,
+      39771,
+      39772,
+      39777,
+      39841,
+      39882,
+      39992,
+      40011,
+      40031,
+      40037,
+      40106,
+      40112,
+      40177,
+      40217,
+      40332,
+      40362,
+      40371,
+      40376,
+      40396,
+      40401,
+      40419,
+      40420,
+      40424,
+      40429,
+      40430,
+      40435,
+      40454,
+      40510,
+      40577,
+      40593,
+      40602,
+      40717,
+      40782,
+      40833,
+      40884,
+      40933,
+      40953,
+      40969,
+      41061,
+      41066,
+      41071,
+      41092,
+      41137,
+      41142,
+      41156,
+      41162,
+      41167,
+      41187,
+      41196,
+      41226,
+      41281,
+      41282,
+      41286,
+      41352,
+      41396,
+      41487,
+      41567,
+      41574,
+      41695,
+      41706,
+      41719,
+      41724,
+      41757,
+      41777,
+      41827,
+      41847,
+      41882,
+      41968,
+      41997,
+      42013,
+      42027,
+      42048,
+      42057,
+      42062,
+      42087,
+      42690,
+      43394,
+      43409,
+      43529,
+      43540,
+      43560,
+      43630,
+      43642,
+      43643,
+      43667,
+      43677,
+      43738,
+      43753,
+      43758,
+      44225,
+      44235,
+      44236,
+      44260,
+      44261,
+      44276,
+      44287,
+      44288,
+      44301,
+      44305,
+      44315,
+      44400,
+      44409,
+      44641,
+      44646,
+      44651,
+      44760,
+      44775,
+      44806,
+      45112,
+      45192,
+      45344,
+      45345,
+      45365,
+      45385,
+      45394,
+      45414,
+      45418,
+      45430,
+      45437,
+      45732,
+      46337,
+      48180,
+      53829,
+      56530,
+      56561,
+      57041,
+      57757,
+      57848,
+      58698,
+      58927,
+      59045,
+      59192,
+      63204,
+      66011,
+      73497,
+      73561
+     ]
+    }
+   }
+  },
+  {
+   "name": "narasiMhapurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_narasiMhapurANa.xml",
+   "sha256": "e6c910f10ac7986d48418e6465bf6dba2b774ab0f0b56161e6a83c9dc276d274",
+   "works": {
+    "narasiMhapurANa": {
+     "units": 7119,
+     "title_hits": [
+      10474
+     ],
+     "context_hits": [
+      1872,
+      3943,
+      3944,
+      4838,
+      4839,
+      4843,
+      7183,
+      9754,
+      9763,
+      9778,
+      9865,
+      9886,
+      9896,
+      9907,
+      9911,
+      9916,
+      9926,
+      9951,
+      9956,
+      9962,
+      9982,
+      9987,
+      9996,
+      10002,
+      10006,
+      10061,
+      10071,
+      10072,
+      10087,
+      10092,
+      10121,
+      10132,
+      10162,
+      10196,
+      10207,
+      10217,
+      10257,
+      10292,
+      10301,
+      10317,
+      10332,
+      10368,
+      10377,
+      10387,
+      10403,
+      10414,
+      10428,
+      10448,
+      10484,
+      10519,
+      10534,
+      10538,
+      10565,
+      10609,
+      10625,
+      10699,
+      10724,
+      10825,
+      10859,
+      10880,
+      10884,
+      10885,
+      10894,
+      10895,
+      10915,
+      10944,
+      10949,
+      10950,
+      10959,
+      10969,
+      10995,
+      11024,
+      11029,
+      11044,
+      11054,
+      11055,
+      11099,
+      11109,
+      11114,
+      11134,
+      11154,
+      11174,
+      11259,
+      11269,
+      11284,
+      11289,
+      11299,
+      11309,
+      11329,
+      11373,
+      11394,
+      11399,
+      11443,
+      11469,
+      11504,
+      11508,
+      11554,
+      11563,
+      11573,
+      11588,
+      11594,
+      11603,
+      11614,
+      11618,
+      11644,
+      11653,
+      11659,
+      11664,
+      11683,
+      11684,
+      11708,
+      11718,
+      11724,
+      11728,
+      11753,
+      11763,
+      11768,
+      11769,
+      11778,
+      11784,
+      11794,
+      11818,
+      11833,
+      11843,
+      11853,
+      11859,
+      11883,
+      11914,
+      11939,
+      11948,
+      11949,
+      11953,
+      11954,
+      11964,
+      11973,
+      11998,
+      12053,
+      12069,
+      12104,
+      12113,
+      12123,
+      12128,
+      12153,
+      12154,
+      12173,
+      12213,
+      12224,
+      12234,
+      12238,
+      12248,
+      12249,
+      12254,
+      12258,
+      12283,
+      12350,
+      12354,
+      12355,
+      12380,
+      12389,
+      12390,
+      12405,
+      12409,
+      12414,
+      12429,
+      12439,
+      12465,
+      12495,
+      12519,
+      12529,
+      12544,
+      12559,
+      12579,
+      12620,
+      12639,
+      12650,
+      12679,
+      12680,
+      12684,
+      12735,
+      12750,
+      12755,
+      12759,
+      12760,
+      12795,
+      12820,
+      12870,
+      12889,
+      12905,
+      12909,
+      12925,
+      12931,
+      12980,
+      12990,
+      12991,
+      13001,
+      13026,
+      13036,
+      13040,
+      13051,
+      13056,
+      13060,
+      13061,
+      13076,
+      13080,
+      13081,
+      13096,
+      13105,
+      13106,
+      13141,
+      13146,
+      13151,
+      13156,
+      13160,
+      13166,
+      13170,
+      13210,
+      13241,
+      13272,
+      13282,
+      13302,
+      13311,
+      13316,
+      13321,
+      13331,
+      13332,
+      13340,
+      13346,
+      13367,
+      13384,
+      13400,
+      13415,
+      13425,
+      13451,
+      13460,
+      13465,
+      13470,
+      13471,
+      13475,
+      13476,
+      13481,
+      13485,
+      13486,
+      13491,
+      13521,
+      13530,
+      13551,
+      13580,
+      13585,
+      13596,
+      13616,
+      13620,
+      13625,
+      13626,
+      13635,
+      13636,
+      13640,
+      13651,
+      13656,
+      13660,
+      13661,
+      13666,
+      13680,
+      13681,
+      13686,
+      13696,
+      13705,
+      13726,
+      13730,
+      13741,
+      13750,
+      13756,
+      13775,
+      13786,
+      13790,
+      13801,
+      13807,
+      13817,
+      13822
+     ]
+    }
+   }
+  },
+  {
+   "name": "revAkhANDa-of-the-vAyupurANa-rkv",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_revAkhANDa-of-the-vAyupurANa-rkv.xml",
+   "sha256": "9f64f9cc5d6b5d91eb38e54fe8ce9d5f5b0804d4b083de95c28a21676f682291",
+   "works": {
+    "revAkhANDa-of-the-vAyupurANa-rkv": {
+     "units": 16944,
+     "title_hits": [
+      16727
+     ],
+     "context_hits": [
+      8259,
+      8295,
+      8306,
+      8315,
+      8366,
+      16664,
+      16669,
+      16681,
+      16686,
+      16705,
+      16712,
+      16722,
+      16728,
+      16742,
+      16784,
+      16789,
+      16800,
+      16817,
+      16823,
+      16828,
+      16839,
+      16869,
+      16899,
+      16904,
+      16944,
+      16950,
+      16989,
+      17031,
+      17072,
+      17099,
+      17155,
+      17255,
+      17269,
+      17275,
+      17287,
+      17299,
+      17304,
+      17324,
+      17347,
+      17367,
+      17381,
+      17393,
+      17398,
+      17402,
+      17404,
+      17503,
+      17538,
+      21392,
+      21398,
+      21402,
+      21412,
+      25083,
+      25363,
+      25364,
+      26634,
+      26685,
+      29132,
+      39576
+     ]
+    }
+   }
+  },
+  {
+   "name": "skandapurANa-revAkhaNDa-rks",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_skandapurANa-revAkhaNDa-rks.xml",
+   "sha256": "2cc2cc97b7d6d7ede7e428c1f8711ffd04ed81a076f391a6fb1470f027ba4ce9",
+   "works": {
+    "skandapurANa-revAkhaNDa-rks": {
+     "units": 14251,
+     "title_hits": [
+      30221
+     ],
+     "context_hits": [
+      22957,
+      22974,
+      22988,
+      24383,
+      24936,
+      30179,
+      30191,
+      30196,
+      30220,
+      30225,
+      30236,
+      30270,
+      30287,
+      30301,
+      30312,
+      30377,
+      30386,
+      30421,
+      30452,
+      30491,
+      30513,
+      30649,
+      30663,
+      30669
+     ]
+    }
+   }
+  },
+  {
+   "name": "vAmanapurANa1-69",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanapurANa1-69.xml",
+   "sha256": "842802e7e63e02a26116dfb92f2cd8648c4b9d7332b26cbc56bbaca37bc0b38d",
+   "works": {
+    "vAmanapurANa1-69": {
+     "units": 9633,
+     "title_hits": [],
+     "context_hits": [
+      6015,
+      19057
+     ]
+    }
+   }
+  },
+  {
+   "name": "vAmanapurANasaromAhAtmya",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAmanapurANasaromAhAtmya.xml",
+   "sha256": "55d96a0f625c814565231a57651a89ebb5f237d4dc781903e671d79bb593fdc0",
+   "works": {
+    "vAmanapurANasaromAhAtmya": {
+     "units": 2532,
+     "title_hits": [],
+     "context_hits": [
+      2979,
+      3008,
+      3018,
+      3019,
+      3316,
+      4936,
+      5071
+     ]
+    }
+   }
+  },
+  {
+   "name": "viSNupurANa-crit",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNupurANa-crit.xml",
+   "sha256": "9b5c0f2ba2f3b8f725cf3244dffe5b4f785e698461edefae836fa102de6af01b",
+   "works": {
+    "viSNupurANa-crit": {
+     "units": 12540,
+     "title_hits": [],
+     "context_hits": [
+      2925,
+      17408,
+      17578,
+      17603,
+      17619,
+      17624,
+      17628,
+      18131,
+      18223,
+      18547,
+      18561,
+      18583,
+      18716,
+      18717,
+      19023,
+      19057,
+      19337,
+      19347,
+      25475,
+      26409
+     ]
+    }
+   }
+  },
+  {
+   "name": "viSNupurANa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNupurANa.xml",
+   "sha256": "cd5711094dda7edff88bc68e8f935e9700f2fa63615aebb8d1a16519d10040fd",
+   "works": {
+    "viSNupurANa": {
+     "units": 12308,
+     "title_hits": [],
+     "context_hits": [
+      2631,
+      16274,
+      16490,
+      16518,
+      16520,
+      16544,
+      16554,
+      17324,
+      17773,
+      17790,
+      17815,
+      17978,
+      17980,
+      18477,
+      18529,
+      18847,
+      18857,
+      24084
+     ]
+    }
+   }
+  },
+  {
+   "name": "zivapurANabooks-1-and-7",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivapurANabooks-1-and-7.xml",
+   "sha256": "7f6ec5c5ddfd763e383ccd501d3d3448b1db709e0c21a4af37a202c81b7f7861",
+   "works": {
+    "zivapurANabooks-1-and-7": {
+     "units": 12114,
+     "title_hits": [],
+     "context_hits": [
+      4468,
+      5063,
+      6427,
+      6943
+     ]
+    }
+   }
+  },
+  {
+   "name": "harivaMza",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_harivaMza.xml",
+   "sha256": "a4ac3526cdf59799d546461fbf7ee62f5d65561c3672116ad8acdd5c3bfd7db7",
+   "works": {
+    "harivaMza": {
+     "units": 18975,
+     "title_hits": [
+      37305
+     ],
+     "context_hits": [
+      1091,
+      3446,
+      4065,
+      4066,
+      7318,
+      7323,
+      8125,
+      8127,
+      8782,
+      10482,
+      10514,
+      10523,
+      10528,
+      10545,
+      10550,
+      10559,
+      10568,
+      10643,
+      10648,
+      10653,
+      14477,
+      14517,
+      14532,
+      14543,
+      14552,
+      14573,
+      14605,
+      17286,
+      20375,
+      20376,
+      23754,
+      27706,
+      29353,
+      30179,
+      30395,
+      30442,
+      35219
+     ]
+    }
+   }
+  },
+  {
+   "name": "viSNudharma",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNudharma.xml",
+   "sha256": "5baaee02f0f910c8d9fd13ead32511121fb08bff3887c7694e0708ec3aa42fd4",
+   "works": {
+    "viSNudharma": {
+     "units": 18297,
+     "title_hits": [],
+     "context_hits": [
+      3208,
+      4861,
+      8816,
+      8817,
+      8822,
+      8826,
+      14745
+     ]
+    }
+   }
+  },
+  {
+   "name": "atharvavedapariziSTas",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_atharvavedapariziSTas.xml",
+   "sha256": "ea7d591ccf1787c02c797662390e08a56e46fe1687ea2b28b40a14f426445c48",
+   "works": {
+    "atharvavedapariziSTas": {
+     "units": 3796,
+     "title_hits": [],
+     "context_hits": [
+      4163,
+      7030
+     ]
+    }
+   }
+  },
+  {
+   "name": "gopathabrAhmaNa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+   "sha256": "94d4e75d9db5ae513f189fe820f9bf2919c6dc09ecfa34cc2451ce0182641c69",
+   "works": {
+    "gopathabrAhmaNa": {
+     "units": 5244,
+     "title_hits": [],
+     "context_hits": [
+      5744,
+      5749
+     ]
+    }
+   }
+  },
+  {
+   "name": "kauSItakibrAhmaNa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+   "sha256": "59e97f03edd6c49b4a5fdd267acae74943bc88b318199d428b0b7a71c325bcf0",
+   "works": {
+    "kauSItakibrAhmaNa": {
+     "units": 6915,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "paJcaviMzabrAhmaNa",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+   "sha256": "18848e67df62dad3d63ce569cafd2afe3082dc651f2c2322d5b7f3af8f3e7499",
+   "works": {
+    "paJcaviMzabrAhmaNa": {
+     "units": 3564,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "zaGkhAyana-AraNyaka",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zaGkhAyana-AraNyaka.xml",
+   "sha256": "f8d2c5d27b7aa5ac12b22610aaad3d1cea1296a4ed2855554871aa5ef17a0e81",
+   "works": {
+    "zaGkhAyana-AraNyaka": {
+     "units": 335,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "paippalAdasaMhitA",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml",
+   "sha256": "c6ffd9e8bae027999794ce90051213888d3b587125af630a7983a496ed657f1d",
+   "works": {
+    "paippalAdasaMhitA": {
+     "units": 29997,
+     "title_hits": [
+      610
+     ],
+     "context_hits": [
+      699,
+      45020
+     ]
+    }
+   }
+  },
+  {
+   "name": "RgvedakhilAni",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_RgvedakhilAni.xml",
+   "sha256": "5c1f2a480dc9a4193f531a23b07169584adb8024ca2e7924d1a84226d24f2932",
+   "works": {
+    "RgvedakhilAni": {
+     "units": 1567,
+     "title_hits": [],
+     "context_hits": []
+    }
+   }
+  },
+  {
+   "name": "Wikisource Sanskrit Purāṇas via CLTK",
+   "source": "https://codeload.github.com/cltk/sanskrit_text_wikisource/tar.gz/refs/heads/master",
+   "sha256": "bbb8e27d899a6f3c0f3e513040bc52e873d79bb78012229b96a1d4e100c1c8a6",
+   "works": {
+    "अग्निपुराणम्": {
+     "units": 282,
+     "title_hits": [
+      "अग्निपुराणम्/अध्यायः १०.txt",
+      "अग्निपुराणम्/अध्यायः ११.txt",
+      "अग्निपुराणम्/अध्यायः २११.txt",
+      "अग्निपुराणम्/अध्यायः ३८३.txt",
+      "अग्निपुराणम्/अध्यायः ५.txt",
+      "अग्निपुराणम्/अध्यायः ६.txt",
+      "अग्निपुराणम्/अध्यायः ७.txt",
+      "अग्निपुराणम्/अध्यायः ८.txt",
+      "अग्निपुराणम्/अध्यायः ९.txt"
+     ],
+     "context_hits": [
+      "अग्निपुराणम्/अध्यायः १०.txt",
+      "अग्निपुराणम्/अध्यायः ११.txt",
+      "अग्निपुराणम्/अध्यायः १७७.txt",
+      "अग्निपुराणम्/अध्यायः १९१.txt",
+      "अग्निपुराणम्/अध्यायः १९६.txt",
+      "अग्निपुराणम्/अध्यायः २०९.txt",
+      "अग्निपुराणम्/अध्यायः २१२.txt",
+      "अग्निपुराणम्/अध्यायः २१९.txt",
+      "अग्निपुराणम्/अध्यायः २३८.txt",
+      "अग्निपुराणम्/अध्यायः २४२.txt",
+      "अग्निपुराणम्/अध्यायः २६८.txt",
+      "अग्निपुराणम्/अध्यायः २७२.txt",
+      "अग्निपुराणम्/अध्यायः २७३.txt",
+      "अग्निपुराणम्/अध्यायः २७६.txt",
+      "अग्निपुराणम्/अध्यायः २८७.txt",
+      "अग्निपुराणम्/अध्यायः २९१.txt",
+      "अग्निपुराणम्/अध्यायः ३०५.txt",
+      "अग्निपुराणम्/अध्यायः ३१३.txt",
+      "अग्निपुराणम्/अध्यायः ३२.txt",
+      "अग्निपुराणम्/अध्यायः ३२२.txt",
+      "अग्निपुराणम्/अध्यायः ३२३.txt",
+      "अग्निपुराणम्/अध्यायः ३४३.txt",
+      "अग्निपुराणम्/अध्यायः ३५६.txt",
+      "अग्निपुराणम्/अध्यायः ३६०.txt",
+      "अग्निपुराणम्/अध्यायः ३६७.txt",
+      "अग्निपुराणम्/अध्यायः ३७६.txt",
+      "अग्निपुराणम्/अध्यायः ५.txt",
+      "अग्निपुराणम्/अध्यायः ५१.txt",
+      "अग्निपुराणम्/अध्यायः ५७.txt",
+      "अग्निपुराणम्/अध्यायः ६.txt",
+      "अग्निपुराणम्/अध्यायः ७.txt",
+      "अग्निपुराणम्/अध्यायः ७८.txt",
+      "अग्निपुराणम्/अध्यायः ८.txt",
+      "अग्निपुराणम्/अध्यायः ९.txt",
+      "अग्निपुराणम्/अध्यायः ९५.txt",
+      "अग्निपुराणम्/अध्यायः ९६.txt"
+     ]
+    },
+    "गरुडपुराणम्": {
+     "units": 328,
+     "title_hits": [
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १४३.txt"
+     ],
+     "context_hits": [
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ११३.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ११७.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ११८.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १२०.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १२९.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १३८.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १३९.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १४२.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १४३.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १५.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १६६.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १७२.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १८७.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः १९४.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः २०४.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः २३४.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः २८.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ४२.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ५२.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ७०.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ८६.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ८९.txt",
+      "गरुडपुराणम्/आचारकाण्डः/अध्यायः ९६.txt",
+      "गरुडपुराणम्/प्रेतकाण्डः_(धर्मकाण्डः)/अध्यायः १०.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः १.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः १५.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः १६.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः १८.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः २१.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः २२.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः २४.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः २५.txt",
+      "गरुडपुराणम्/ब्रह्मकाण्डः_(मोक्षकाण्डः)/अध्यायः २८.txt"
+     ]
+    },
+    "नारदपुराणम्": {
+     "units": 207,
+     "title_hits": [
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ७५.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ७६.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १०४.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १०८.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९३.txt"
+     ],
+     "context_hits": [
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ११.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः २८.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ४६.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ४९.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ५०.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ६५.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ७५.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ७६.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ७८.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ८१.txt",
+      "नारदपुराणम्/नारदपुराणम्- उत्तरार्धः/अध्यायः ८२.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १०४.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११३.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११४.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११६.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११८.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ११९.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १२०.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १२४.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १२५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः १७.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः २.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः २२.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः २५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ५५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ५६.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ६२.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७३.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७४.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७६.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७७.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७८.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ७९.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ८०.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ८२.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ८९.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९०.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९१.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९५.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९७.txt",
+      "नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९८.txt"
+     ]
+    },
+    "ब्रह्मपुराणम्": {
+     "units": 246,
+     "title_hits": [
+      "ब्रह्मपुराणम्/अध्यायः १५४.txt"
+     ],
+     "context_hits": [
+      "ब्रह्मपुराणम्/अध्यायः १२३.txt",
+      "ब्रह्मपुराणम्/अध्यायः १२९.txt",
+      "ब्रह्मपुराणम्/अध्यायः १३.txt",
+      "ब्रह्मपुराणम्/अध्यायः १४३.txt",
+      "ब्रह्मपुराणम्/अध्यायः १५.txt",
+      "ब्रह्मपुराणम्/अध्यायः १५४.txt",
+      "ब्रह्मपुराणम्/अध्यायः १५७.txt",
+      "ब्रह्मपुराणम्/अध्यायः १७०.txt",
+      "ब्रह्मपुराणम्/अध्यायः १७६.txt",
+      "ब्रह्मपुराणम्/अध्यायः १८०.txt",
+      "ब्रह्मपुराणम्/अध्यायः २०१.txt",
+      "ब्रह्मपुराणम्/अध्यायः २०५.txt",
+      "ब्रह्मपुराणम्/अध्यायः २१३.txt",
+      "ब्रह्मपुराणम्/अध्यायः ३.txt",
+      "ब्रह्मपुराणम्/अध्यायः ३१.txt",
+      "ब्रह्मपुराणम्/अध्यायः ८.txt",
+      "ब्रह्मपुराणम्/अध्यायः ८४.txt",
+      "ब्रह्मपुराणम्/अध्यायः ९३.txt",
+      "ब्रह्मपुराणम्/अध्यायः ९७.txt"
+     ]
+    },
+    "ब्रह्मवैवर्तपुराणम्": {
+     "units": 74,
+     "title_hits": [
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ६२.txt"
+     ],
+     "context_hits": [
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ११२.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ११५.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ११६.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ११८.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ५५.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ५६.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ६२.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ७२.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ७३.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ८७.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ९२.txt",
+      "ब्रह्मवैवर्तपुराणम्/अध्यायः ९६.txt"
+     ]
+    },
+    "मत्स्यपुराणम्": {
+     "units": 291,
+     "title_hits": [
+      "मत्स्यपुराणम्/अध्यायः ५३.txt"
+     ],
+     "context_hits": [
+      "मत्स्यपुराणम्/अध्यायः १२.txt",
+      "मत्स्यपुराणम्/अध्यायः १२१.txt",
+      "मत्स्यपुराणम्/अध्यायः १२४.txt",
+      "मत्स्यपुराणम्/अध्यायः १४५.txt",
+      "मत्स्यपुराणम्/अध्यायः १५४.txt",
+      "मत्स्यपुराणम्/अध्यायः १७.txt",
+      "मत्स्यपुराणम्/अध्यायः १९१.txt",
+      "मत्स्यपुराणम्/अध्यायः १९३.txt",
+      "मत्स्यपुराणम्/अध्यायः २२.txt",
+      "मत्स्यपुराणम्/अध्यायः २५३.txt",
+      "मत्स्यपुराणम्/अध्यायः २६६.txt",
+      "मत्स्यपुराणम्/अध्यायः २७२.txt",
+      "मत्स्यपुराणम्/अध्यायः ४३.txt",
+      "मत्स्यपुराणम्/अध्यायः ४७.txt",
+      "मत्स्यपुराणम्/अध्यायः ४८.txt",
+      "मत्स्यपुराणम्/अध्यायः ५३.txt",
+      "मत्स्यपुराणम्/अध्यायः ५६.txt",
+      "मत्स्यपुराणम्/अध्यायः ५७.txt",
+      "मत्स्यपुराणम्/अध्यायः ६.txt",
+      "मत्स्यपुराणम्/अध्यायः ६०.txt",
+      "मत्स्यपुराणम्/अध्यायः ६२.txt",
+      "मत्स्यपुराणम्/अध्यायः ६३.txt",
+      "मत्स्यपुराणम्/अध्यायः ७१.txt"
+     ]
+    },
+    "लिङ्गपुराणम्": {
+     "units": 163,
+     "title_hits": [],
+     "context_hits": [
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः ११.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः ४.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः ५.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_उत्तरभागः/अध्यायः ९.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः २९.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ६३.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ६५.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ६६.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ८१.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ८३.txt",
+      "लिङ्गपुराणम्/लिङ्गपुराणम्_-_पूर्वभागः/अध्यायः ८४.txt"
+     ]
+    },
+    "वराहपुराणम्": {
+     "units": 98,
+     "title_hits": [],
+     "context_hits": [
+      "वराहपुराणम्/अध्यायः १.txt",
+      "वराहपुराणम्/अध्यायः १/पृष्ठम्.txt",
+      "वराहपुराणम्/अध्यायः ३६.txt",
+      "वराहपुराणम्/अध्यायः ४५.txt",
+      "वराहपुराणम्/अध्यायः ४७.txt",
+      "वराहपुराणम्/अध्यायः ४८.txt",
+      "वराहपुराणम्/अध्यायः ५५.txt",
+      "वराहपुराणम्/अध्यायः ५६.txt"
+     ]
+    },
+    "वामनपुराणम्": {
+     "units": 96,
+     "title_hits": [],
+     "context_hits": [
+      "वामनपुराणम्/एकषष्टितमोऽध्यायः.txt",
+      "वामनपुराणम्/त्रिपञ्चाषत्तमोऽध्यायः.txt",
+      "वामनपुराणम्/द्व्यशीतितमोऽध्यायः.txt",
+      "वामनपुराणम्/पञ्चनवतितमोऽध्यायः.txt",
+      "वामनपुराणम्/षण्णवतितमोऽध्यायः.txt",
+      "वामनपुराणम्/षोडशोऽध्यायः.txt",
+      "वामनपुराणम्/सप्तविंशतितमोऽध्यायः.txt"
+     ]
+    },
+    "वायुपुराणम्": {
+     "units": 111,
+     "title_hits": [],
+     "context_hits": [
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः २६.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ३२.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ३३.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ३४.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ३६.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ४६.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ४९.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ६.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ८.txt",
+      "वायुपुराणम्/उत्तरार्धम्/अध्यायः ९.txt",
+      "वायुपुराणम्/पूर्वार्धम्/अध्यायः २३.txt",
+      "वायुपुराणम्/पूर्वार्धम्/अध्यायः ६०.txt",
+      "वायुपुराणम्/पूर्वार्धम्/अध्यायः ९.txt"
+     ]
+    },
+    "श्रीविष्णुपुराणम्": {
+     "units": 126,
+     "title_hits": [],
+     "context_hits": [
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः ११.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः १२.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः १४.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः १५.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः १८.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः २४.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः ३.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-चतुर्थांशः/अध्यायः ४.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-पञ्चमांशः/अध्यायः ३२.txt",
+      "श्रीविष्णुपुराणम्/श्रीविष्णुपुराणम्-प्रथमांशः/अध्यायः ९.txt"
+     ]
+    }
+   }
+  },
+  {
+   "name": "Bhaviṣya • Brāhmaparvan",
+   "source": "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AE%E0%A5%AE",
+   "urls": [
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AE%E0%A5%AE",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%A6",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%A7",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%A8",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%A9",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AA",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AB",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AC",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AD",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AE",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A7%E0%A5%AF%E0%A5%AF",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%A6",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%A7",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%A8",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%A9",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AA",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AB",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AC",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AD",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AE",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A6%E0%A5%AF",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A7%E0%A5%A6",
+    "https://sa.wikisource.org/wiki/%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D_/%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5_%E0%A5%A7_(%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5)/%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A8%E0%A5%A7%E0%A5%A7"
+   ],
+   "sha256": "9215c17fc51a9cb9d983e5ebae4eb5db02012a55bf694cefea1775bee57ae671",
+   "works": {
+    "Bhaviṣya": {
+     "units": 23,
+     "title_hits": [],
+     "context_hits": [
+      "196",
+      "209"
+     ]
+    }
+   }
+  }
+ ],
+ "pattern_title": "रामायण|रामोपाख्यान|रामकथा|रामचरित|रामाख्यान|रामगाथा|rāmāyaṇ|rāmopākhyān|rāmakath|rāmacarit|rāmākhyān|rāmagāth",
+ "pattern_context": "दाशरथ|दशरथ|राघव|हनु[मू]|हनूम|रावण|जानकी|लक्ष्मण|रामचन्द्र|सीतायाः|dāśarath|daśarath|rāghav|hanum|hanūm|(?<![śi])rāvaṇ|jānakī|lakṣmaṇ|rāmacandra|sītāyāḥ",
+ "scope": "Lexical screen. XML locators are body line numbers. JSON locators are data paths. An occurrence may be an invocation or homonym. No automatic identification."
+}

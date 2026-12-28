@@ -726,3 +726,15 @@ No numerical obliquity, epoch, stellar zero, changed constants or graha/rāhu/ke
 | Cosmic | Sārasvata; 22nd and 30th Tretā separate prophetic loci | Manu and counter origin unknown |
 
 No sign assignments, fixed coordinates, ephemeris, year or adjusted constants. No other chart changed.
+
+## v1.60 · Rāmāyaṇa index and source coverage
+
+| Group | Natal register | Chart effect |
+|---|---|---|
+| Vālmīki | CE and received separate | Unchanged |
+| Adhyātma | Independent | Unchanged |
+| Ānanda | Sāra and both Manohara passages retained | Catalogue names supply no chart coordinates |
+| Bhūśuṇḍi | Independent | Both ordinal passages retained |
+| Additional index entries | Evidence and bibliographic leads | No angular assignments |
+
+All 51 natal records retained. The coverage chart counts indexed records by class. It cannot measure the number of Rāma manifestations. No new astronomical calculation applies.

@@ -9,7 +9,7 @@ function elem(id){const x=get(id);if(!Object.getOwnPropertyDescriptor(x,'innerHT
 let ctx={document:{getElementById:elem,querySelectorAll:()=>[]},location:{hash:''},window:{scrollTo(){}},console,Dseed:D,Sseed:S,loadGz:file=>JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/'+file)))};
 vm.createContext(ctx);vm.runInContext(js.slice(0,js.indexOf("$('menu').onclick"))+'\nD=Dseed;S=Sseed;gz=async file=>loadGz(file);',ctx);
 const call=x=>vm.runInContext(x,ctx),content=()=>elem('content').innerHTML;
-call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,6);
+call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,7);
 const groupsMock=[{open:true},{open:false},{open:true},{open:false},{open:false}];
 elem('nav').querySelectorAll=()=>groupsMock;
 const summary={closest:()=>groupsMock[1]};
@@ -166,3 +166,20 @@ assert.equal(JSON.parse(D.audits['kalpa_coordinate_audit.log.jsonl'].trim().spli
 console.log('Independent Kalpa coordinate audit, unknowns, Sārasvata distinction and witness filters passed');
 
 call("research('bhusundi-authentication')"); assert(content().includes("22")&&content().includes("30")&&content().includes("पुनर्वसौ")&&content().includes("<svg")); assert.equal(S.filter(s=>s.id.startsWith("bhu-")).length,29); console.log("Bhūśuṇḍi source coverage and independent chart passed");
+const catalog=JSON.parse(D.audits['ramayana_index.json']).entries;
+assert.equal(new Set(catalog.map(x=>x.id)).size,catalog.length);
+assert(catalog.every(x=>/^(https:\/\/|#)/.test(x.url)));
+assert.equal(catalog.filter(x=>x.chart).length,4);
+for(const [k] of call('indexTopics')){call('ramayanaIndex('+JSON.stringify(k)+')');assert(elem('riRows').innerHTML.length>70,k)}
+call("ramayanaIndex('all')");elem('riQuery').value='Bhusundi';elem('riQuery').oninput();assert(elem('riRows').innerHTML.includes('#bhu/births'));
+elem('riReset').onclick();assert(elem('riCount').textContent.startsWith('122 '));
+call("ramayanaIndex('names')");assert(elem('riCount').textContent.startsWith('30 ')&&elem('riRows').innerHTML.includes('116.70'));
+call("ramayanaIndex('coverage')");assert(elem('riCount').textContent.startsWith('151 '));
+call("ramayanaIndex('purana')");elem('riStatus').value='Embedded narrative';elem('riStatus').onchange();assert(elem('riRows').innerHTML.includes('Garuḍa')&&!elem('riRows').innerHTML.includes('Mārkaṇḍeya'));
+console.log('Rāmāyaṇa index, Sanskrit catalogue, search, filters and coverage passed');
+
+call("ramayanaIndex('all')");for(const q of ['adbhuta ramayana','अद्भुतरामायणम्']){elem('riQuery').value=q;elem('riQuery').oninput();assert(elem('riCount').textContent.startsWith('1 '));}
+const survey=JSON.parse(D.audits['ramayana_survey.json']).sources;
+assert.equal(Object.keys(survey[4].works).length,108);
+assert.equal(survey.slice(0,4).reduce((n,g)=>n+Object.values(g.works)[0].units,0),20335);
+assert(D.births.length>=51);

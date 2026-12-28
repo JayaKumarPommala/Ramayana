@@ -3902,5 +3902,104 @@
       "69"
     ],
     "formula": ""
+  },
+  {
+    "id": "P228",
+    "category": "observed",
+    "topic": "Rāmāyaṇa index",
+    "title": "Rāmāyaṇa within a host text",
+    "claim": "Agni, Garuḍa and Nārada explicitly describe a Rāmāyaṇa. The Mahābhārata has its own embedded narrative.",
+    "limit": "Each passage remains attached to its host.",
+    "refs": [
+      "IDX01",
+      "IDX02",
+      "IDX03",
+      "IDX07"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P229",
+    "category": "variants",
+    "topic": "Rāmāyaṇa index",
+    "title": "Nārada’s notice of Padma",
+    "claim": "A Devanāgarī source reads rāmakathā, where GRETIL reads rānakathā.",
+    "limit": "Textual collation remains open. Neither supplies a Kalpa name.",
+    "refs": [
+      "IDX04"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P230",
+    "category": "excluded",
+    "topic": "Rāmāyaṇa index",
+    "title": "Atharvaveda title false positive",
+    "claim": "The shared string rāmāyaṇy occurs with apacit in both recensions.",
+    "limit": "A substring alone cannot establish the epic.",
+    "refs": [
+      "IDX08",
+      "IDX09"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P231",
+    "category": "observed",
+    "topic": "Rāmāyaṇa index",
+    "title": "Upaniṣadic narrative contexts",
+    "claim": "Rāma Tāpanīya and Muktikā place Rāma in distinct contexts.",
+    "limit": "No transfer to the four birth registers.",
+    "refs": [
+      "IDX10",
+      "IDX11"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P232",
+    "category": "variants",
+    "topic": "Rāmāyaṇa index",
+    "title": "Terrestrial extent in two digital readings",
+    "claim": "Adbhuta reads 25,000 and Ānanda’s catalogue gives 24,000. Both use śatakoṭi language.",
+    "limit": "These are textual claims. The OCR and identity of the counted works remain open.",
+    "refs": [
+      "SM12",
+      "IDX06",
+      "IDX05"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P233",
+    "category": "observed",
+    "topic": "Rāmāyaṇa index",
+    "title": "Rāma births in Purāṇic material",
+    "claim": "Vāyu gives a yuga ordinal. Varāha and Brahmavaivarta preserve birth narratives.",
+    "limit": "Shared names alone cannot synchronize their events.",
+    "refs": [
+      "IDX12",
+      "IDX13",
+      "IDX14"
+    ],
+    "sections": [
+      "70"
+    ],
+    "formula": ""
   }
 ]
