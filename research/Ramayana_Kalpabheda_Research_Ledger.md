@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.65 • 28 December 2026
+**Version:** 1.66 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -5087,3 +5087,131 @@ All four narrower matches were inspected. The digital Ānanda window actually cr
 Search texts included the [Sanskrit Wikisource main namespace dump](https://dumps.wikimedia.org/sawikisource/20261201/) with title filters, the [Rāmāyaṇa collection](https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a), [Purāṇas and related works](https://github.com/vishvAsa/purANam/tree/694a77b2e44f965231be37ef503c31fcd6460980) and the §74 inputs. The Wikimedia download was from the December 2026 latest snapshot, compressed SHA-256 `c73e87be59e49072ff81bc9280e5fae4c3ebebb0fd1a3e3ac94c677503fdb23b`. The optional corpus script uses Sanskrit root-text fields where available. Mixed files, repeated pages, OCR, headings, spelling variants, split scenes and incomplete corpora limit recall and precision. Only identifiable Sanskrit passages enter the evidence tables. No complete census of all manuscripts or regional tellings is claimed.
 
 From the repository root run `python research/three_layer/patala.py` for the episode and actor tests, and add `--error-fixture` for an isolated swapped-traveler failure. The optional lexical screen has its own preparation instructions in `research/three_layer/patala_screen.py`. Its aggregate output is `patala_screen.json`. See Patterns P279–P291, HX01–HX34 and the [interactive comparison](https://jayakumarpommala.github.io/Ramayana/#astronomy/patala).
+
+## 76. How many Kalpas have elapsed, and how often does Rāma descend?
+
+**v1.66 · 28 December 2026** · [Interactive calculation and Sanskrit](https://jayakumarpommala.github.io/Ramayana/#astronomy/kalpa-counts) · Patterns P292–P303
+
+**18,000 daytime Kalpas** have elapsed at the first parārdha boundary in the 100-year reckoning. With Vārāha first in the next half, it is Kalpa 18,001 in progress. The Sanskrit readings differ on its place. For Rāma the sources give recurrence by interval. Neither gives an exact census.
+
+### A. Which count is elapsed?
+
+* **Kūrma, Pūrva 5.2–3, 11–16, 22–23 (TK01–03).** The GRETIL text supplies the arithmetic within one work. An equal night follows a Kalpa. A year counts 300 + 60 Kalpas. A lifetime of 100 such years is divided into two. One half has passed. Thus 50 × 360 = 18,000 creation days and as many nights. In this reading Pādma is seventh and Vārāha eighth. **If** these ordinals restart at the midpoint, a further seven have ended. The result is 18,007 completed and 18,008 in progress. The variant in TK04 has *agrataḥ* and *antimaḥ*, and a different term in 5.16. Neither digital text establishes manuscript priority.
+* **Viṣṇu 1.3.5, 25–28 (TK05).** Pādma ends the first half and Vārāha is *prathamaḥ* in the second. Applying the separately attested 360 gives 18,000 completed. **Bhāgavata 3.11.32–36 (TK09)** supports the elapsed half and the names. The explicit first position comes from Viṣṇu.
+* **Kālikā 24.67–71 (TK15–16).** Its own 14 × 71, 2,000 per day plus night, 360 days and century for two halves agree with the main arithmetic. Verse 70 reads *pañcaśatā* in the checked transcription. The half-century inference uses division of the century in 71, pending collation of 70. Chapter 60 supplies the separate recurrence claim.
+* **Brahmavaivarta, Brahma 5.6–9 (TK17).** Here 108 × 360 gives 38,880 days per lifespan. Its hypothetical midpoint is 19,440 days. The passage neither locates us there nor uses Kalpa consistently with the preceding calculation. Do not substitute this lifespan or its unit definitions.
+
+### B. Two separate sets of transitions
+
+Viṣṇu 1.3.11–14 gives the internal sandhyā, core and sandhyāṃśa. Independently, Viṣṇudharmottara 1.73.17–18 multiplies the 1,200-year Tiṣya by 4, 3, 2, 1. All durations in the table are in divine years.
+
+| Age | Opening | Core | Closing | Total by Tiṣya multiple |
+| --- | --- | --- | --- | --- |
+| Kṛta | 400 | 4,000 | 400 | 4,800 |
+| Tretā | 300 | 3,000 | 300 | 3,600 |
+| Dvāpara | 200 | 2,000 | 200 | 2,400 |
+| Tiṣya | 100 | 1,000 | 100 | 1,200 |
+
+
+One four-age cycle totals 12,000. Each has one Tretā. Counting the two internal flanks a second time would exceed that total. Viṣṇu 1.3.18–21 distinguishes *sādhikā* from *adhikaṃ vinā*. Its 852,000 divine years equal 71 × 12,000. Bhāgavata 3.11.24 also retains the surplus.
+
+**Viṣṇudharmottara 1.73.34b–38, print image n135 (TK13–14).** With 14 Manus of 71 cycles, there are 994 complete cycles. A daytime Kalpa lasts 1,000 cycle lengths. A junction lasts as long as a Kṛta, or 4,800. These statements give the number of junctions by subtraction.
+
+* Junctions = (1,000 × 12,000 − 14 × 852,000) / 4,800 = 72,000 / 4,800 = **15**.
+* One opening + 13 intervening + one closing is the symmetric arrangement that fits the remainder. The number 15 is derived. The words *ādimadhyāntarāleṣu* do not by themselves enumerate the ends.
+* Closure = 14 × 852,000 + 15 × 4,800 = 12,000,000 divine years. The junctions occupy six cycle lengths. They contain no separately enumerated Tretās.
+* Even the earlier estimate of “up to 18 million” needs correction. **18,000,000 measures elapsed daytime in cycle lengths.** Of these, 108,000 are occupied by junctions. That leaves 17,892,000 actual Tretā intervals on this calendar. The estimate sets no ceiling on manifestations.
+
+### C. Two independent readings of recurrence
+
+**Kālikā 60.38–42 (HX33–34)** associates Rāma and Rāvaṇa with every Kalpa and counts thousands across past and future. If the statement is universal, each completed Kalpa has at least one such occurrence. The text gives no distribution within the 71 cycles of an individual Manu. A former episode involving the ten-armed goddess supplies no rate. **Bhūśuṇḍi Pūrva 99.94–96 (TR02)** has Daśaratha specify every Kalpa and every Tretā. Taken literally as one or more descents each Tretā, the minimum is one in each interval. Under the external 71-cycle calendar that yields 71 per Manu and 994 per Kalpa. The calendar conversion is conditional. The two universal statements can both hold.
+
+| Span | Daytimes | Manus | Junctions | Cycle lengths | If one per Kalpa | If one per Tretā |
+| --- | --- | --- | --- | --- | --- | --- |
+| One daytime Kalpa | 1 | 14 | 15 | 1,000 | 1 | 994 |
+| One year | 360 | 5,040 | 5,400 | 360,000 | 360 | 357,840 |
+| Completed half | 18,000 | 252,000 | 270,000 | 18,000,000 | 18,000 | 17,892,000 |
+| Before an eighth Kalpa¹ | 18,007 | 252,098 | 270,105 | 18,007,000 | 18,007 | 17,898,958 |
+| Full lifetime | 36,000 | 504,000 | 540,000 | 36,000,000 | 36,000 | 35,784,000 |
+
+
+¹ Only if the GRETIL Kūrma eighth is counted from the second half. The final row includes future intervals. Both right columns assume exactly one occurrence per stated unit, or give minima under an unrestricted literal reading. Neither Sanskrit clause limits the number to one. Do not add the columns. Do not count any portion of the current daytime in the completed-day rows.
+
+**Local check.** In Viṣṇudharmottara 1.81.22–25 and 1.82.5–7 (HX23, HX25), seventh Manu and local Tretā 24 yield 6 × 71 + 24 = **450th Tretā**, with 449 preceding it in each respective Kalpa. The second account depends on the reference back. This is an ordinal for a battle context. It supplies neither an incarnation serial number nor Vālmīki’s birth date.
+
+**Independent constraints.** Ānanda Pūrṇa 7.27–29 and Sāra 9.289–298, 312–315 give *koṭiśaḥ* and an unfinished ring count. No Kalpa labels are attached to rings. The Sārasvata promises (BH01, SP01, BH02) do not establish a four-Tretā repetition law. The middle promise concerns attainment. No finite list of previous Kalpas follows.
+
+### D. Independent charts and observed time markers
+
+| Work | Evidence retained | Effect on birth chart |
+| --- | --- | --- |
+| Vālmīki | CE and received kept separate | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No recurrence multiplier. |
+
+
+All 55 natal records retain their prior fields, uncertainties and witness distinctions. No birth year, Siddhānta parameters or new graha positions enter. TK10–11 record changing daylight, Meṣa and Tulā equality, seasons and the two six-sign divisions for the gods. Varuṇa addresses Bhārgava Rāma. Nothing here fixes a Daśarathi observation or obliquity.
+
+### E. Sanskrit register and verification
+
+The keys below are excerpts. Ellipses separate selected phrases. TK12–14 were checked against the printed image, with spacing normalized. For the line between 34 and 36 use the Sanskrit words because [the electronic text](https://sa.wikisource.org/w/index.php?oldid=333906) labels it 39. Digital variants remain unresolved at manuscript level. No commentary is used.
+
+#### Year and midpoint
+
+| Record | Source and locator | Sanskrit | Reading |
+| --- | --- | --- | --- |
+| [TK01](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.2–3 · GRETIL | kālasaṃkhyā samāsena parārdhadvayakalpitā … nijena tasya mānena āyurvarṣaśataṃ smṛtam / tat parākhyaṃ tadardhaṃ ca parārdhamabhidīyate | A hundred of his own years make the para. Half is a parārdha. |
+| [TK02](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.11–12, 15–16 · GRETIL | tadekasaptatiguṇaṃ manorantaramucyate … manavaḥ syuścaturdaśa … brāhmamekamahaḥ kalpastāvatī rātririṣyate / caturyugasahastraṃ tu kalpamāhurmanīṣiṇaḥ // trīṇi kalpaśatāni syuḥ tathā ṣaṣṭirdvijottamāḥ / brahmaṇaḥ kathitaṃ varṣaṃ parākhyaṃ tacchataṃ viduḥ | Fourteen Manus. A daytime Kalpa equals a thousand cycles in duration. Night lasts as long. Three hundred plus sixty Kalpas make a year. |
+| [TK03](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.22–23 · GRETIL | ekamatra vyatītaṃ tu parārdhaṃ brahmaṇo dvijāḥ / sāṃprataṃ vartate tadvat tasya kalpo 'yamaṣṭamaḥ // yo 'tītaḥ saptamaḥ kalpaḥ pādma ityucyate budhaiḥ / vārāho vartate kalpaḥ | One half has passed. This reading calls Pādma seventh and the present Vārāha eighth. The arithmetic depends on where the ordinal starts. |
+| [TK04](https://sa.wikisource.org/w/index.php?oldid=46788) | KURMA Pūrva 5.16, 22–23 · revision 46788 | त्रीणि कल्पशतानि स्युः तथा षष्टिर्द्विजोत्तमाः । ब्रह्मणः कथितं वर्षं परार्द्धं तच्छतं विदुः … सांप्रतं वर्त्तते त्वर्द्धं तस्य कल्पोऽयमग्रतः … योऽतीतः सोऽन्तिमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्त्तते कल्पः | Agrataḥ and antimaḥ replace the two ordinals. The website also has parārddhaṃ in 16 where GRETIL has parākhyaṃ. No silent correction. |
+| [TK05](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.5, 25–28 | āyurvarṣaśataṃ smṛtam / tatparākhyaṃ tadarddha ca parārdhamabhidhiyate … ekamasya vyatītaṃ tu parārdhaṃ brahmaṇo 'nagha / tasyāntebhūnmahākalpaḥ pādma ityabhiviśrutaḥ // dvitīyasya parārdhasya vartamānasya vai dvija / vārāha iti kalpoyaḥ prathamaḥ parikīrtitaḥ | Pādma ends the elapsed half. Vārāha is expressly first in the second. The 360 multiplier is supplied separately. |
+| [TK09](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm) | BHAGAVATA_PUR 3.11.32–36 | paramāyur vayaḥ-śatam … yad ardham āyuṣas tasya parārdham abhidhīyate / pūrvaḥ parārdho 'pakrānto hy aparo 'dya pravartate … brāhmo nāma … yaṃ pādmam abhicakṣate … vārāha iti vikhyāto | Brāhma at the beginning of the first half, Pādma at its end, Vārāha in the second. Distinguish the explicit prathamaḥ in Viṣṇu. |
+| [TK15](https://sa.wikisource.org/w/index.php?oldid=410058) | KALIKA_PUR 24.67–69 | दैविकैरेकसप्तत्या युगैर्मन्वन्तरं भवेत् … चतुर्युगसहस्त्रे द्वे … एकस्मिन् ब्राह्मदिवसे मनवः स्युश्चतुर्दश … दिवसैस्तु त्रिभिः शतैः … षष्टिभिर्वत्सरः स्याद् ब्राह्मो | 71, fourteen, 2,000 per day and night, 300 plus 60 days per year. Same work as HX34. |
+| [TK16](https://sa.wikisource.org/w/index.php?oldid=410058) | KALIKA_PUR 24.70–71 | ब्राह्मैः पञ्चशता वर्षैः परार्धः परिकीर्तितः … शतेन ब्रह्मणो वर्षो कालः स्याद्विपरार्धकः | The reading pañcaśatā in 70 is problematic beside the century for two halves in 71. Do not cite 70 as an unambiguous fifty. |
+| [TK17](https://sa.wikisource.org/w/index.php?oldid=400024) | BRAHMAVAIVARTA_PUR Brahma 5.6–9 | त्रिशतैश्च षष्ट्यधिकैर्युगैर्दिव्यं युगं स्मृतम् … त्रिशतैश्च षष्ट्यधिकैर्दिनैर्वर्षं च ब्रह्मणः ।। अष्टोत्तरं वर्षशतं विधेरायुर्निरूपितम् … ब्रह्मणश्चायुषा कल्पः | 360 days per year, 108 years of life. This passage also uses Kalpa for Brahmā’s entire lifetime. Keep its definitions separate. |
+
+#### Manus and transitions
+
+| Record | Source and locator | Sanskrit | Reading |
+| --- | --- | --- | --- |
+| [TK06](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.11–14 | caturyugaṃ dvādaśabhis … catvāritrīṇi dve caikaṃ … tatpramāṇaiḥ śataiḥ saṃdhyā pūrvā tatrābhidhīyate / sandhyāṃśaścaiva tattulyo yugasyānantaro hi saḥ | Four cores in thousands, two flanks apiece in the corresponding hundreds. Both flanks are included in each four-age total. |
+| [TK07](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.18–21 | sādhikā hyekasaptatiḥ … aṣṭau śata sahasrāṇi divyayā saṃkhyayā smṛtam / dvipañcāśattathānyāni sahasrāṇyadhikāni tu … kāloyamadhikaṃ vinā | Seventy-one with surplus. The 852,000 divine years match 71 cycles. Verse 21 expressly distinguishes time without the surplus. |
+| [SP25](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA Viṣṇu 1.3.15–18 | kṛtaṃ tretā dvāparaś ca kaliścaiva caturyugam … brahmaṇo divase brahmanmanavastu caturdaśa … caturyugāṇāṃ saṃkhyātā sādhikā hyekasaptatiḥ / manvantaraṃ manoḥ kālaḥ | An external scale for testing possible origins. Four ages per cycle, fourteen Manus in a day and seventy-one cycles with an additional portion per Manu. No mapping to Bhūśuṇḍi supplied. |
+| [TK08](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm) | BHAGAVATA_PUR 3.11.22–24 | tri-lokyā yuga-sāhasraṃ … tāvaty eva niśā … manūn bhuñjaṃś catur-daśa … svaṃ svaṃ kālaṃ manur bhuṅkte sādhikāṃ hy eka-saptatim | Equal night, fourteen Manus and seventy-one plus. No count of Rāmas. |
+| [TK12](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up) | VISNUDHARMOTTARA 1.73.17–18 · scan n135 | समा शतैर्द्वादशभिर्दिव्यैस्तिष्ययुगं स्मृतम् … द्विगुणं द्वापरं ज्ञेयं त्रेता त्रिगुणमुच्यते … चतुर्गुणं कृतं प्रोक्तं … चतुर्युगं सहस्राणि राम द्वादश कीर्तितम् | Tiṣya supplies the 1,200 divine year unit. The four ages together take 12,000. |
+| [TK13](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up) | VISNUDHARMOTTARA 1.73.34b–36 · scan n135 | चतुर्युगैकसप्तत्या मन्वन्तरमिहोच्यते … कल्पस्तु राम विज्ञेयो मनवस्तु चतुर्दश … आदिमध्यान्तरालेषु मनूनां … कृतमानप्रमाणेन सन्धिर्भवति मानद … चतुर्युगसहस्रं तु कल्पमाहुर्मनीषिणः | 71 cycles per Manu, 14 Manus, a Kṛta-length junction, 1,000 cycle lengths per Kalpa. The number of junctions follows by subtraction. Locate the intervening line by words as the online numbering jumps to 39. |
+| [TK14](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up) | VISNUDHARMOTTARA 1.73.37–38 · scan n135 | कल्पश्च दिवसः प्रोक्तो ब्रह्मणः परमेष्ठिनः … तावती च निशा तस्य … पूर्णं वर्षशतं सर्वं ब्रह्मा भार्गव जीवति | Daytime Kalpa, equal night, one hundred years. The addressee is Bhārgava. |
+
+#### Recurrence and rings
+
+| Record | Source and locator | Sanskrit | Reading |
+| --- | --- | --- | --- |
+| [HX33](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | KALIKA_PUR 60.38–39 | इतिवृत्तं पुराकल्पे मनोः स्वायम्भुवेऽन्तरे । प्रादुर्भूता दशभुजा देवी देवहिताय वै … नृणां त्रेतायुगस्यादौ | The former-Kalpa episode explicitly names Svāyambhuva’s interval. The manifestation is the ten-armed goddess’s, in a Tretā-opening context. No ordinal or natal statement for Rāma. |
+| [HX34](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | KALIKA_PUR 60.39–42 | पुराकल्पे यथावृत्तं प्रतिकल्पं तथा तथा … प्रतिकल्पं भवेद्रामो रावणश्चापि राक्षसः … एवं रामसहस्राणि रावणानां सहस्रशः … भवितव्यानि भूतानि | Rāma and Rāvaṇa occur in every Kalpa. Thousands are spoken of across past and future. The passage does not count rings. |
+| [TR02](https://archive.org/details/wg632/page/n595/mode/1up) | BHUSUNDI Pūrva 99.94–96, p. 464 | नाधुनैवावतीर्णोऽसि मम गेहे जनार्दन ॥ ९४ ॥ प्रतिकल्पं प्रतित्रेतमेवमेव जगत्पते । ममालयेऽवतीर्य त्वं हंसि भूभारकारिणः ॥ ९५ ॥ … श्रुत्वेत्थं रघुराजस्य पितुर्वाक्यं महार्थकम् | Daśaratha says that Rāma descends in his home in every Kalpa, in every Tretā, and slays those who burden the earth. Verse 96 identifies the father’s speech. |
+| [SE10](https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up) | AN_PR Pūrṇa 7.27–29, digital 149.27–29, print p.783 | पुनः पुनः कल्पभेदाज्जाताः श्रीराघवस्य च । अवताराः कोटिशोऽत्र तेषु भेदः क्वचित्क्वचित् | Viṣṇudāsa asks why accounts differ. Rāmadāsa explicitly describes repeated Rāghava manifestations by crores across Kalpas. He does not enumerate them. |
+| [TR11](https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up) | AN_PR Sāra 9.289–294, p. 97 | श्रीराममुद्रिकाः … दृष्ट्वा सहस्रशस्तत्र … यदा यदा वायुपुत्रः … तदा तदा … कियंतो राघवाश्चात्र समायाता मुनीश्वर । मुनिस्तं प्राह निष्कास्य गणयस्वाद्य मुद्रिकाम् | Thousands of rings. Hanumān asks how many Rāghavas have come. The sage tells him to take the rings out and count. |
+| [TR12](https://archive.org/details/srimad-ananda-ramayana/page/n113/mode/1up) | AN_PR Sāra 9.295–298, p. 98 | बहिः क्षिपन्मारुतिः स नांतं तासां ददर्श सः … मादृशैः शतशः पुरा … गतगर्वस्तदा कपिः | He sees no end and reflects on hundreds like himself who brought news of Sītā. His pride subsides. |
+| [TR13](https://archive.org/details/srimad-ananda-ramayana/page/n114/mode/1up) | AN_PR Sāra 9.312–315, p. 99 | मयैव दर्शितं मार्गे कौतुकं मुनिरूपिणा । त्वद्गर्वपरिहारार्थं … कनिष्ठिकायां त्वं पश्य … तां राममुद्रिकां दृष्ट्वा | Rāma says he showed the marvel as the sage to dispel Hanumān’s pride. He points to the ring on his own little finger. |
+
+#### Local ordinals
+
+| Record | Source and locator | Sanskrit | Reading |
+| --- | --- | --- | --- |
+| [HX22](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n143/mode/1up) | VISNUDHARMOTTARA 1.81.6–10 | एत एव महाराज मनवस्तु चतुर्दश … कल्पेकल्पे त्वया ज्ञेया … क्वचित्किंचिद्विभिन्नाश्च | Vajra asks whether the Manus recur. Mārkaṇḍeya affirms the fourteen across Kalpas while allowing differences. The preceding printed list is abbreviated or defective. |
+| [HX23](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | VISNUDHARMOTTARA 1.81.22–25a | समतीते यथा कल्पे षष्ठे मन्वन्तरे गते ॥ २३ ॥ सप्तमस्य चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ यदा रामेण समरे सगणो रावणो हतः ॥ २४ ॥ रामेणैव तदा राजन्कुम्भकर्णो निपातितः | A past Kalpa after the sixth Manvantara, the 24th Tretā of the seventh. Rāma kills Rāvaṇa and explicitly fells Kumbhakarṇa. |
+| [HX25](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | VISNUDHARMOTTARA 1.82.5–7 | वर्तमाने तथा कल्पे षष्ठे मन्वन्तरे गते ॥ तस्यैव च चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ ६ ॥ यदा रामेण समरे सगणो रावणो हतः ॥ लक्ष्मणेन तथा राजन्कुम्भकर्णो निपातितः | Present Kalpa, after six, same 24th Tretā. The seventh is inferred from tasyaiva and 1.81.24. Rāma kills Rāvaṇa, Lakṣmaṇa fells Kumbhakarṇa. Preserve the unusual location between year lists. |
+| [HX26](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n280/mode/1up) | VISNUDHARMOTTARA 1.182 colophon | सप्तमवैवस्वतमन्वन्तरवर्णन | The chapter colophon identifies the seventh as Vaivasvata. This is an internal cross-reference, distinct from the numeral in the battle passage. |
+
+#### Solar calendar
+
+| Record | Source and locator | Sanskrit | Reading |
+| --- | --- | --- | --- |
+| [TK10](https://sa.wikisource.org/w/index.php?oldid=333906) | VISNUDHARMOTTARA 1.73.3–10 | त्रिंशन्मुहूर्ताश्च तथा … उत्तरां तु यदा काष्ठां क्रमादाक्रमते रविः … दक्षिणां च … दिवसस्य तदा हानिर्ज्ञातव्या … यदा मेषं सहस्रांशुस्तुलां च प्रतिपद्यते ॥ समरात्रिर्दिनः कालो विषुवच्छब्दवाचकः | Varuṇa addresses Bhārgava. Thirty muhūrtas, daylight changes with direction, equal day and night at Meṣa and Tulā. No measured angle. |
+| [TK11](https://sa.wikisource.org/w/index.php?oldid=333906) | VISNUDHARMOTTARA 1.73.11–13 | सौरमासद्वयं राम ऋतुरित्यभिधीयते … ऋतुत्रयं चायनं स्यात्तद्द्वयं च समा स्मृता … मेषादिषट्कगे सूर्ये तेषां दिवस उच्यते … तुलादिषट्कगे सूर्ये तेषां रात्रिः | Two solar months per season, three seasons per ayana, two ayanas per year. The gods’ day and night have six signs each. No Rāma event here. |
+
+Run `python research/three_layer/kalpa_counts.py` to reproduce the two calendars, closure, ordinal check and projections. The sibling `kalpa_counts_results.json` and `kalpa_counts_log.jsonl` preserve the results and rejected overcounts. `--error-fixture` tests an invalid 1,000-Tretā input and must exit nonzero before writing output. The 29 indexed passages include 17 new records. The recurrence claims and arithmetic are graded separately in Patterns.

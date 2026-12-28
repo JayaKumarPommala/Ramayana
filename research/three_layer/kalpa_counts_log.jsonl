@@ -1,0 +1,6 @@
+{"stage": "input", "level": "INFO", "event": "passages", "detail": 29}
+{"stage": "calendar", "level": "INFO", "event": "complete_cycles_and_junctions", "detail": [994, 15]}
+{"stage": "scope", "level": "INFO", "event": "local_ordinal", "detail": 450}
+{"stage": "scope", "level": "EXPECTED_REJECTION", "event": "night_as_creation", "detail": 36000}
+{"stage": "scope", "level": "EXPECTED_REJECTION", "event": "all_lengths_as_tretas", "detail": 18000000}
+{"stage": "output", "level": "INFO", "event": "checked", "detail": 5}

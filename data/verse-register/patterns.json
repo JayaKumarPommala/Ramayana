@@ -5008,5 +5008,217 @@
       "75"
     ],
     "formula": ""
+  },
+  {
+    "id": "P292",
+    "category": "observed",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Three hundred and sixty Kalpas",
+    "claim": "Kūrma gives the year in Kalpas. Kālikā gives the same sum in days.",
+    "limit": "Equal nights do not double the number of creation days.",
+    "refs": [
+      "TK02",
+      "TK15",
+      "TK14"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "300 + 60 = 360"
+  },
+  {
+    "id": "P293",
+    "category": "derived",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "The completed half",
+    "claim": "A hundred-year lifetime places the halfway point at 18,000 completed daytimes.",
+    "limit": "This is the boundary. An ordinal is needed for the present.",
+    "refs": [
+      "TK01",
+      "TK02",
+      "TK03",
+      "TK05",
+      "TK09"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "(100 / 2) × 360 = 18,000"
+  },
+  {
+    "id": "P294",
+    "category": "variants",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "First or eighth Vārāha",
+    "claim": "Viṣṇu gives first. The GRETIL Kūrma has seventh Pādma and eighth Vārāha.",
+    "limit": "The alternate Kūrma text lacks both ordinals. Counting eight from the second half is conditional.",
+    "refs": [
+      "TK03",
+      "TK04",
+      "TK05"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "18,000 + (8 − 1) = 18,007"
+  },
+  {
+    "id": "P295",
+    "category": "variants",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "A different lifespan",
+    "claim": "Brahmavaivarta gives 108 years and another use of Kalpa. Kālikā 24.70 also needs collation.",
+    "limit": "Keep these readings separate from the hundred-year calculation.",
+    "refs": [
+      "TK17",
+      "TK16",
+      "TK01"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P296",
+    "category": "observed",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Two kinds of twilight",
+    "claim": "The flanking hundreds already belong to their respective ages. Between Manus the junction lasts a Kṛta.",
+    "limit": "A duration equal to a Kṛta supplies no additional Tretā.",
+    "refs": [
+      "TK06",
+      "TK12",
+      "TK13"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "300 + 3,000 + 300 = 3,600"
+  },
+  {
+    "id": "P297",
+    "category": "derived",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Fifteen junction lengths",
+    "claim": "Fourteen blocks of 71 leave six four-age durations for the junctions.",
+    "limit": "The count follows from closure. The layout of the two ends is reconstructed.",
+    "refs": [
+      "TK12",
+      "TK13",
+      "TK07",
+      "SP25",
+      "TK08"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "(1,000 − 14 × 71) × 12,000 / 4,800 = 15"
+  },
+  {
+    "id": "P298",
+    "category": "conditional",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "One per Kalpa",
+    "claim": "Kālikā names Rāma and Rāvaṇa in each Kalpa. One per day gives 18,000 at halfway.",
+    "limit": "No exclusive once or Tretā allocation is specified.",
+    "refs": [
+      "HX33",
+      "HX34",
+      "TK15",
+      "TK16"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P299",
+    "category": "conditional",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "One per Tretā",
+    "claim": "Bhūśuṇḍi names every Tretā. The Viṣṇudharmottara calendar supplies 994 complete Tretās per Kalpa.",
+    "limit": "Applying the calendar and choosing one descent per Tretā are extra steps. Do not add the Kalpa projection.",
+    "refs": [
+      "TR02",
+      "TK12",
+      "TK13"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "18,000 × 14 × 71 = 17,892,000"
+  },
+  {
+    "id": "P300",
+    "category": "excluded",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "The excess 108,000",
+    "claim": "Counting elapsed duration in cycle units would also count the junctions.",
+    "limit": "Neither an observation nor an upper limit on manifestations.",
+    "refs": [
+      "TK13",
+      "TK12",
+      "TK02"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "18,000 × (1,000 − 994) = 108,000"
+  },
+  {
+    "id": "P301",
+    "category": "derived",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Seventh Manu and Tretā 24",
+    "claim": "The Tretā is the 450th in that Kalpa when the ordinals are local to Manu seven.",
+    "limit": "Two battle accounts. No inference that 450 births took place.",
+    "refs": [
+      "HX22",
+      "HX23",
+      "HX25",
+      "TK13"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": "6 × 71 + 24 = 450"
+  },
+  {
+    "id": "P302",
+    "category": "observed",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Varuṇa’s solar divisions",
+    "claim": "Meṣa and Tulā mark equal day and night. Six signs per divine half-day.",
+    "limit": "The addressee is Bhārgava. No new measured obliquity or natal longitudes.",
+    "refs": [
+      "TK10",
+      "TK11"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P303",
+    "category": "unresolved",
+    "topic": "Kalpas and Rāmāvatāras",
+    "title": "Multiplicity per interval",
+    "claim": "Thousands, crores and the display of rings do not supply a one-to-one census.",
+    "limit": "The number of distinct descents in each interval remains undetermined.",
+    "refs": [
+      "HX34",
+      "TR02",
+      "SE10",
+      "TR11",
+      "TR12",
+      "TR13"
+    ],
+    "sections": [
+      "76"
+    ],
+    "formula": ""
   }
 ]

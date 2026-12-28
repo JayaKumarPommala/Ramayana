@@ -334,3 +334,23 @@ elem('hxGroup').value='0';elem('hxGroup').onchange();elem('hxFind').value='ब�
 assert(elem('hxCount').textContent.startsWith('1 of 58')&&elem('hxSources').innerHTML.includes('HX02'));
 call("astroFindings('75')");assert.equal(elem('astroSection').value,'75');
 console.log('§75 five-element chart, actor comparison, Sanskrit search and evidence links passed.');
+
+// §76. Calendar closure and two independent recurrence readings.
+const tk=JSON.parse(D.audits['three_layer/kalpa_counts_results.json']);
+assert.equal(tk.exact_incarnations,null);
+assert.equal(tk.local_ordinal,450);
+assert.equal(tk.slots*tk.cycle+tk.junctions*tk.ages[0][4],12000000);
+assert.deepStrictEqual(tk.rows[2].slice(1),[18000,252000,270000,18000000,18000,17892000]);
+call("research('kalpa-counts')");
+assert(elem('tkCount').textContent.startsWith('29 of 29'));
+assert(elem('tkResults').innerHTML.includes('17,892,000'));
+for(const [i,n] of ['994','357,840','17,892,000','17,898,958','35,784,000'].entries()){
+ elem('tkSpan').value=String(i);elem('tkSpan').onchange();
+ assert(elem('tkResults').innerHTML.includes(n));
+}
+elem('tkGroup').value='2';elem('tkGroup').onchange();
+assert(elem('tkCount').textContent.startsWith('7 of 29'));
+elem('tkFind').value='प्रतित्रेत';elem('tkFind').oninput();
+assert(elem('tkCount').textContent.startsWith('1 of 29')&&elem('tkSources').innerHTML.includes('TR02'));
+call("astroFindings('76')");assert.equal(elem('astroSection').value,'76');
+console.log('§76 calendar closure, scenarios, Sanskrit filters and ledger passed.');

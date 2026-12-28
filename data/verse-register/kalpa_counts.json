@@ -1,0 +1,126 @@
+{
+  "links": {
+    "TK01": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
+    "TK02": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
+    "TK03": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
+    "TK04": "https://sa.wikisource.org/w/index.php?oldid=46788",
+    "TK05": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "TK09": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+    "TK15": "https://sa.wikisource.org/w/index.php?oldid=410058",
+    "TK16": "https://sa.wikisource.org/w/index.php?oldid=410058",
+    "TK17": "https://sa.wikisource.org/w/index.php?oldid=400024",
+    "TK06": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "TK07": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "SP25": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "TK08": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+    "TK12": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up",
+    "TK13": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up",
+    "TK14": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up",
+    "HX33": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md",
+    "HX34": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md",
+    "TR02": "https://archive.org/details/wg632/page/n595/mode/1up",
+    "SE10": "https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up",
+    "TR11": "https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up",
+    "TR12": "https://archive.org/details/srimad-ananda-ramayana/page/n113/mode/1up",
+    "TR13": "https://archive.org/details/srimad-ananda-ramayana/page/n114/mode/1up",
+    "HX22": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n143/mode/1up",
+    "HX23": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up",
+    "HX25": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up",
+    "HX26": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n280/mode/1up",
+    "TK10": "https://sa.wikisource.org/w/index.php?oldid=333906",
+    "TK11": "https://sa.wikisource.org/w/index.php?oldid=333906"
+  },
+  "groups": [
+    [
+      "Year and midpoint",
+      [
+        "TK01",
+        "TK02",
+        "TK03",
+        "TK04",
+        "TK05",
+        "TK09",
+        "TK15",
+        "TK16",
+        "TK17"
+      ]
+    ],
+    [
+      "Manus and transitions",
+      [
+        "TK06",
+        "TK07",
+        "SP25",
+        "TK08",
+        "TK12",
+        "TK13",
+        "TK14"
+      ]
+    ],
+    [
+      "Recurrence and rings",
+      [
+        "HX33",
+        "HX34",
+        "TR02",
+        "SE10",
+        "TR11",
+        "TR12",
+        "TR13"
+      ]
+    ],
+    [
+      "Local ordinals",
+      [
+        "HX22",
+        "HX23",
+        "HX25",
+        "HX26"
+      ]
+    ],
+    [
+      "Solar calendar",
+      [
+        "TK10",
+        "TK11"
+      ]
+    ]
+  ],
+  "natal": [
+    [
+      "Vālmīki",
+      "CE and received kept separate",
+      "No ordinal from a Purāṇic battle transfers to the birth."
+    ],
+    [
+      "Adhyātma",
+      "Tretā opening",
+      "No multiplier for descents."
+    ],
+    [
+      "Ānanda",
+      "Sāra, Manohara 9 and 12 kept distinct",
+      "Rings and koṭiśaḥ lack a rate."
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Daśaratha’s speech",
+      "Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified."
+    ],
+    [
+      "Adbhuta",
+      "Second battle",
+      "A further adversary gives no further birth."
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Eleventh Rāma birth",
+      "No interval for converting this ordinal into Kalpas."
+    ],
+    [
+      "Vedānta",
+      "No new time marker",
+      "No recurrence multiplier."
+    ]
+  ]
+}
