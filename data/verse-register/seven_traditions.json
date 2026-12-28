@@ -1,0 +1,290 @@
+{
+  "rows": [
+    {
+      "id": "RC001",
+      "title": "Vālmīki",
+      "grade": "One narrative",
+      "phase": "Tretā through Sītā",
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "No cycle number",
+      "reason": "The CE and received text preserve the same meeting of Jāmadagnya and Dāśarathi. The patronymics distinguish two contemporaries. Kāla’s message concerns the term of a human life. The synopsis concerns the reign.",
+      "limit": "Uttara 7.17 places Sītā in Tretā. The Śambūka discourse invokes Dvāpara rules (CE 7.65.21–23, received 7.74.27). It leaves a tension, without marking a second birth. Vaivasvata is an ancestor. No 24th cycle follows internally.",
+      "refs": [
+        "SE01",
+        "SE02",
+        "SE03",
+        "SE04",
+        "KC03",
+        "KC04",
+        "KC01"
+      ],
+      "alias": "CE and received readings"
+    },
+    {
+      "id": "RC002",
+      "title": "Adhyātma",
+      "grade": "One linked descent",
+      "phase": "Opening of Tretā",
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "28th paryāya",
+      "reason": "Bhārgava quotes a promise and identifies the Rāma before him as its fulfilment. Kabandha, Laṅkā and the speech to Rāvaṇa refer to the same Daśarathi through the father, exile and encounter sequence.",
+      "limit": "Tretāmukhe gives a qualitative position. Aṣṭāviṃśatiparyaye counts a recurrence without naming its starting point or unit as caturyuga. A day of Brahmā is Bhārgava’s term of penance. Vaivasvata appears in the Matsya account.",
+      "refs": [
+        "SE05",
+        "SE06",
+        "SE07",
+        "KC05",
+        "SE08",
+        "KC06"
+      ],
+      "alias": ""
+    },
+    {
+      "id": "RC003",
+      "title": "Ānanda",
+      "grade": "Explicit recurrence",
+      "phase": "Tretā",
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "Repeated across Kalpas",
+      "reason": "Viṣṇudāsa asks why a Rāmāyaṇa he heard differs from this one. Rāmadāsa expressly answers that Rāghava manifests repeatedly across Kalpas. He then discusses the multiplicity of texts.",
+      "limit": "Koṭiśaḥ expresses vast plurality. No named series or one-to-one mapping to the reign variants in Janma 8.94–98 is given. The next chapter begins with the family narrative. Vaivasvata is genealogical.",
+      "refs": [
+        "SE10",
+        "SE11",
+        "SE09",
+        "KL04",
+        "KC12",
+        "KC13"
+      ],
+      "alias": "Sāra, Janma, Manohara and Pūrṇa are divisions of this work"
+    },
+    {
+      "id": "RC004",
+      "title": "Bhūśuṇḍi",
+      "grade": "Two ordinal reports",
+      "phase": "Tretā",
+      "kalpa": "Sārasvata",
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "22nd and 30th yuga",
+      "reason": "Pūrva 81–83 ties the 22nd-yuga promise to release of Brahmā’s daughters. Paścima 8 links the 30th-yuga promise to Triyugā. Sārasvata is explicit in both.",
+      "limit": "The two settings are distinct. Their counters lack a shared stated starting point. Neither number can be assigned to the general birth description in chapter 10. Brāhma is the composition setting at 7.32. The family founder at 102.8 does not establish the ruling Manu.",
+      "refs": [
+        "BH01",
+        "SE12",
+        "SE13",
+        "SE14",
+        "BH02",
+        "SE15",
+        "KC22",
+        "KC23",
+        "KC24",
+        "BH03",
+        "SE16"
+      ],
+      "alias": "Ādi Rāmāyaṇa is a self-designation here"
+    },
+    {
+      "id": "RC005",
+      "title": "Adbhuta",
+      "grade": "One continuing story",
+      "phase": null,
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "No Rāma ordinal",
+      "reason": "Sītā distinguishes the elder thousand-faced Rāvaṇa of Puṣkara from his younger brother of Laṅkā. She recalls her husband’s victory over the younger. Rāma hears her and calls for a new expedition.",
+      "limit": "Two adversaries give no evidence of two births. Kauśika’s Tretā in 5.1 and the Vaivasvata 28th-yuga Yadu prophecy at the end of Dvāpara in 7.31 concern other subjects.",
+      "refs": [
+        "SE17",
+        "SE18",
+        "IC06",
+        "IC07",
+        "IC32"
+      ],
+      "alias": "Adbhutottarakāṇḍa is the colophon designation"
+    },
+    {
+      "id": "RC006",
+      "title": "Yogavāsiṣṭha",
+      "grade": "Explicit recurrence",
+      "phase": "Within this Tretā",
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "11th birth called Rāma",
+      "reason": "The speaker recalls a Rāmāyaṇa and a Bhārata before counting Viṣṇu’s births under the name Rāma. The two textual witnesses agree on the objects counted. Vasiṣṭha later addresses Rāma directly about his birth in this Tretā.",
+      "limit": "The passage does not identify ten earlier lives individually. Madhye allows “in the midst of” without fixing a numerical midpoint. The separate date at MU 6.150.2 belongs to Bala. The Tretās with Rāghavas at MU 6.217.30 provide no personal ordinal for the listener.",
+      "refs": [
+        "SE21",
+        "SE22",
+        "SE23",
+        "SE24",
+        "IC01",
+        "IC02",
+        "IC04",
+        "IC05"
+      ],
+      "alias": "Vāsiṣṭha Rāmāyaṇa, with Mokṣopāya (RC119) as a separately cited parallel witness"
+    },
+    {
+      "id": "RC007",
+      "title": "Vedānta",
+      "grade": "Allegorical account",
+      "phase": null,
+      "kalpa": null,
+      "manvantara": null,
+      "mahayuga": null,
+      "mention": "No cycle number",
+      "reason": "The speaker equates Ayodhyā with right understanding and Daśaratha with self-knowledge. Kausalyā’s birth scene leads to Rāma as liberating discernment, viveka. The closing formula explicitly calls this a narration of the Rāma descent.",
+      "limit": "Keep the text’s own symbolic setting. Noon and equanimity appear together in 7.12. The fused wording around navamī and the qualities listed in 7.11–12 need collation before any natal assignment.",
+      "refs": [
+        "SE19",
+        "SE20",
+        "IC08"
+      ],
+      "alias": ""
+    }
+  ],
+  "cases": [
+    {
+      "label": "Pūrva · Brahmā’s daughters",
+      "ordinal": 22,
+      "unit": "yuga",
+      "phase": "Tretā",
+      "kalpa": "Sārasvata",
+      "steps": [
+        "81.14–17 · Promise near the Sarayū. Rāma’s foot dust will release the women.",
+        "81.22–23 · Brahmā asks Rāma to act now.",
+        "82.27–28 · The women leave their vine form.",
+        "83.10–12 · They identify their release in Sārasvata."
+      ],
+      "refs": [
+        "BH01",
+        "SE12",
+        "SE13",
+        "SE14"
+      ]
+    },
+    {
+      "label": "Paścima · Triyugā",
+      "ordinal": 30,
+      "unit": "yuga",
+      "phase": "Tretā",
+      "kalpa": "Sārasvata",
+      "steps": [
+        "8.19–20 · Viṣṇu promises fulfilment during a Rāmāvatāra.",
+        "8.21–23 · The promise concerns companionship with Lakṣmī.",
+        "8.24 · The speaker identifies herself as Triyugā."
+      ],
+      "refs": [
+        "BH02",
+        "SE15"
+      ]
+    }
+  ],
+  "counts": [
+    [
+      "12",
+      "vāra · making a Rāmāyaṇa",
+      "6.1.22.22–25",
+      "6.23.22–25"
+    ],
+    [
+      "7",
+      "vāra · making the Bhārata",
+      "6.1.22.26–27",
+      "6.23.26–27"
+    ],
+    [
+      "11",
+      "janma · birth under the name Rāma",
+      "6.1.22.30",
+      "6.23.30"
+    ]
+  ],
+  "coverage": [
+    [
+      "Vālmīki",
+      "18,761 CE and 23,359 received or supplemental text units, including overlaps"
+    ],
+    [
+      "Adhyātma",
+      "4,249 stored units across seven books"
+    ],
+    [
+      "Ānanda",
+      "12,565 numbered digital blocks across 32 files. Pūrṇa 7.27–31 compared with printed pp. 783–784"
+    ],
+    [
+      "Bhūśuṇḍi",
+      "11,297 Pūrva digital units. Selected printed Pūrva pp. 346, 349–351 and Paścima pp. 24–25. The rest of Paścima was not completely collated"
+    ],
+    [
+      "Adbhuta",
+      "1,362 digital blocks in parts 01–04"
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Nirvāṇa Pūrva 22 and 27 with adjacent sargas. Separate MU XML screen of 24,202 numbered blocks"
+    ],
+    [
+      "Vedānta",
+      "960 digital blocks in parts 01–03"
+    ]
+  ],
+  "links": {
+    "BH01": "https://archive.org/details/wg632/page/n477/mode/1up",
+    "BH02": "https://archive.org/details/wg634/page/n37/mode/1up",
+    "BH03": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/14/",
+    "IC01": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२७",
+    "IC02": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC04": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC05": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC06": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md",
+    "IC07": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md",
+    "IC08": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md",
+    "IC32": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/04.md",
+    "KC01": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+    "KC03": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+    "KC04": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas",
+    "KC05": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex",
+    "KC06": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex",
+    "KC12": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.62",
+    "KC13": "https://satsangdhara.net/anand/anand-01-03.htm",
+    "KC22": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/",
+    "KC23": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/",
+    "KC24": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11/",
+    "KL04": "https://satsangdhara.net/anand/anand-01-06.htm",
+    "SE01": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+    "SE02": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas",
+    "SE03": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+    "SE04": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas",
+    "SE05": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex#L1604-L1626",
+    "SE06": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex",
+    "SE07": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AranyaKanda.tex",
+    "SE08": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex",
+    "SE09": "https://satsangdhara.net/anand/anand-01-03.htm",
+    "SE10": "https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up",
+    "SE11": "https://archive.org/details/srimad-ananda-ramayana/page/n800/mode/1up",
+    "SE12": "https://archive.org/details/wg632/page/n477/mode/1up",
+    "SE13": "https://archive.org/details/wg632/page/n480/mode/1up",
+    "SE14": "https://archive.org/details/wg632/page/n482/mode/1up",
+    "SE15": "https://archive.org/details/wg634/page/n38/mode/1up",
+    "SE16": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/03/",
+    "SE17": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md#L5210-L5250",
+    "SE18": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md",
+    "SE19": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md",
+    "SE20": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md#L3380-L3480",
+    "SE21": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२",
+    "SE22": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "SE23": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२",
+    "SE24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+  }
+}

@@ -220,3 +220,41 @@ assert(elem('icRows').innerHTML.includes('रविभौमगुरु')&&!ele
 console.log('Supplementary literary charts and cross-work isolation passed');
 ctx.location.hash='#astronomy/independent-ramayanas/literary';call('independentRamayanas()');assert(elem('icCharts').innerHTML.includes('Ketu in Mithuna'));
 ctx.location.hash='#astronomy/independent-ramayanas/24';call('independentRamayanas()');assert(elem('icCount').textContent.startsWith('5 records'));
+
+// §72 keeps works, witnesses, recurrences and text counts at different levels.
+const seven=JSON.parse(D.audits['seven_traditions.json']);
+assert.deepStrictEqual(seven.rows.map(r=>r.id),catalog.slice(0,7).map(r=>r.id));
+assert.deepStrictEqual(seven.rows.filter(r=>r.kalpa).map(r=>r.kalpa),['Sārasvata']);
+assert(seven.rows.every(r=>r.mahayuga===null && r.manvantara===null));
+const allowedWitnesses=[['VAL_CE','VAL_REC'],['ADH'],['AN_SAT','AN_PR'],['BHUSUNDI'],['ADBHUTA_RAM'],['YV','MOKSOPAYA'],['VEDANTA_RAM']];
+const refSet=new Set();
+for(const [i,r] of seven.rows.entries()){
+ for(const id of r.refs){
+  const f=D.facts.find(f=>f.fact_id===id);
+  assert(f&&allowedWitnesses[i].includes(f.witness),r.id+' '+id);
+  assert(!refSet.has(id)&&seven.links[id].startsWith('https://'),id);
+  refSet.add(id);
+ }
+}
+assert.equal(refSet.size,46);
+assert.equal([...refSet].filter(k=>/^SE\d\d$/.test(k)).length,24);
+assert.deepStrictEqual(seven.cases.map(c=>c.ordinal),[22,30]);
+assert(seven.cases.every(c=>c.refs.every(id=>seven.rows[3].refs.includes(id))));
+assert.deepStrictEqual(seven.counts.map(c=>c[0]),['12','7','11']);
+ctx.location.hash='#astronomy/seven-traditions';
+call("research('seven-traditions')");
+assert.equal(elem('svCount').textContent,'7 of 7 traditions · 46 evidence records');
+assert(content().includes('Triyugā')&&content().includes('30 − 22'));
+for(const [n,r] of seven.rows.entries()){
+ elem('svSelect').value=r.id;elem('svSelect').onchange();
+ const out=elem('svCards').innerHTML;
+ assert.equal((out.match(/<article/g)||[]).length,1);
+ assert(r.refs.every(k=>out.includes('#astronomy/verses/'+k)));
+ assert(allowedWitnesses[n].length);
+}
+elem('svClear').onclick();elem('svQuery').value='Moksopaya';elem('svQuery').oninput();
+assert(elem('svCount').textContent.startsWith('1 of 7')&&elem('svCards').innerHTML.includes('RC006'));
+ctx.location.hash='#astronomy/seven-traditions/RC003';call("sevenTraditions()");
+assert(elem('svCards').innerHTML.includes('कल्पभेदाज्जाताः')&&!elem('svCards').innerHTML.includes('त्रेतामुखे'));
+call("astroFindings('72')");assert.equal(elem('astroSection').value,'72');
+console.log('Seven traditions, evidence isolation, local numbers and chapter links passed');

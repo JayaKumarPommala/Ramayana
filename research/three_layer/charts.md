@@ -798,3 +798,50 @@ These rows preserve separate Sanskrit retellings outside the four principal nata
 | Adbhuta and Vedānta | No natal data added | Yadu and Kauśika data remain outside Rāma’s chart. |
 
 All 51 natal rows preserved. No astronomical calculation. The diagram on the site counts records by class and the event table keeps independent coordinates.
+
+## v1.62 · Seven principal traditions — chronology and identity
+
+[View the evidence](https://jayakumarpommala.github.io/Ramayana/#astronomy/seven-traditions) · Ledger §72
+
+| Tradition | Kalpa | Ruling Manvantara | Numbered Mahāyuga | Phase | Local wording or count |
+| --- | --- | --- | --- | --- | --- |
+| Vālmīki | Open | Open | Open | Tretā through Sītā | No cycle number |
+| Adhyātma | Open | Open | Open | Opening of Tretā | 28th paryāya |
+| Ānanda | Open | Open | Open | Tretā | Repeated across Kalpas |
+| Bhūśuṇḍi | Sārasvata | Open | Open | Tretā | 22nd and 30th yuga |
+| Adbhuta | Open | Open | Open | Open | No Rāma ordinal |
+| Yogavāsiṣṭha | Open | Open | Open | Within this Tretā | 11th birth called Rāma |
+| Vedānta | Open | Open | Open | Open | No cycle number |
+
+Open cells have no secure event-specific assignment. Mokṣopāya remains a separate witness in the Yogavāsiṣṭha comparison. The seven rows count traditions only.
+
+### Bhūśuṇḍi · separate reports
+
+| Sārasvata Tretā | Report | Sequence |
+| --- | --- | --- |
+| 22 | Pūrva · Brahmā’s daughters | 81.14–17 · Promise near the Sarayū. Rāma’s foot dust will release the women. → 81.22–23 · Brahmā asks Rāma to act now. → 82.27–28 · The women leave their vine form. → 83.10–12 · They identify their release in Sārasvata. |
+| 30 | Paścima · Triyugā | 8.19–20 · Viṣṇu promises fulfilment during a Rāmāvatāra. → 8.21–23 · The promise concerns companionship with Lakṣmī. → 8.24 · The speaker identifies herself as Triyugā. |
+
+A common origin would give 30 − 22 = 8 ordinal steps. The text has not established that assumption. Keep both reports separate from the natal chart.
+
+### Yogavāsiṣṭha · parallel witnesses
+
+| Count | Object counted | Yogavāsiṣṭha | Mokṣopāya |
+| --- | --- | --- | --- |
+| 12 | vāra · making a Rāmāyaṇa | 6.1.22.22–25 | 6.23.22–25 |
+| 7 | vāra · making the Bhārata | 6.1.22.26–27 | 6.23.26–27 |
+| 11 | janma · birth under the name Rāma | 6.1.22.30 | 6.23.30 |
+
+### Natal chart changes
+
+| Tradition | Result | Boundary |
+| --- | --- | --- |
+| Vālmīki | One narrative | Uttara 7.17 places Sītā in Tretā. The Śambūka discourse invokes Dvāpara rules (CE 7.65.21–23, received 7.74.27). It leaves a tension, without marking a second birth. Vaivasvata is an ancestor. No 24th cycle follows internally. |
+| Adhyātma | One linked descent | Tretāmukhe gives a qualitative position. Aṣṭāviṃśatiparyaye counts a recurrence without naming its starting point or unit as caturyuga. A day of Brahmā is Bhārgava’s term of penance. Vaivasvata appears in the Matsya account. |
+| Ānanda | Explicit recurrence | Koṭiśaḥ expresses vast plurality. No named series or one-to-one mapping to the reign variants in Janma 8.94–98 is given. The next chapter begins with the family narrative. Vaivasvata is genealogical. |
+| Bhūśuṇḍi | Two ordinal reports | The two settings are distinct. Their counters lack a shared stated starting point. Neither number can be assigned to the general birth description in chapter 10. Brāhma is the composition setting at 7.32. The family founder at 102.8 does not establish the ruling Manu. |
+| Adbhuta | One continuing story | Two adversaries give no evidence of two births. Kauśika’s Tretā in 5.1 and the Vaivasvata 28th-yuga Yadu prophecy at the end of Dvāpara in 7.31 concern other subjects. |
+| Yogavāsiṣṭha | Explicit recurrence | The passage does not identify ten earlier lives individually. Madhye allows “in the midst of” without fixing a numerical midpoint. The separate date at MU 6.150.2 belongs to Bala. The Tretās with Rāghavas at MU 6.217.30 provide no personal ordinal for the listener. |
+| Vedānta | Allegorical account | Keep the text’s own symbolic setting. Noon and equanimity appear together in 7.12. The fused wording around navamī and the qualities listed in 7.11–12 need collation before any natal assignment. |
+
+No additional graha positions or natal angles. The principal 51 records and ten supplemental rows are retained without changes.

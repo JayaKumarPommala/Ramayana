@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.61 • 28 December 2026  
+**Version:** 1.62 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -4431,3 +4431,162 @@ These are excerpts. Ellipses mark gaps. The site links each IC record to its cha
 ### 71.5 Chart and validation delta
 
 All 51 natal records remain unchanged. The supplementary literary charts record textual signs and a separate node pair. They do not revise the principal registers. The classification chart uses record counts only. Validation checks one classification per ID, work and event boundaries, five 24th-yuga sources, the two explicit Tretā parallels, the three Bhūśuṇḍi rows and the unchanged birth file. Rebuild with `python scripts/build_site.py` and test with `node scripts/test_astronomy_hub.js`.
+
+## 72. Seven Rāmāyaṇa traditions and the evidence for recurring Rāma births
+
+[Interactive comparison and Sanskrit evidence](https://jayakumarpommala.github.io/Ramayana/#astronomy/seven-traditions) · v1.62 · 28 December 2026
+
+**The number of distinct Daśarathi births across these texts cannot be determined.** Ānanda explicitly teaches recurrence across Kalpas. Bhūśuṇḍi supplies two local ordinal reports within Sārasvata. The Yogavāsiṣṭha tradition counts an eleventh birth under the name Rāma. The three statements count different things. No text here supplies a key for matching one work’s event to another’s.
+
+### 72.1 Chronology by tradition
+
+| Tradition | Kalpa | Ruling Manvantara | Numbered Mahāyuga | Phase | Local wording or count |
+| --- | --- | --- | --- | --- | --- |
+| Vālmīki | Open | Open | Open | Tretā through Sītā | No cycle number |
+| Adhyātma | Open | Open | Open | Opening of Tretā | 28th paryāya |
+| Ānanda | Open | Open | Open | Tretā | Repeated across Kalpas |
+| Bhūśuṇḍi | Sārasvata | Open | Open | Tretā | 22nd and 30th yuga |
+| Adbhuta | Open | Open | Open | Open | No Rāma ordinal |
+| Yogavāsiṣṭha | Open | Open | Open | Within this Tretā | 11th birth called Rāma |
+| Vedānta | Open | Open | Open | Open | No cycle number |
+
+“Open” means the reviewed Sanskrit does not securely establish that coordinate for the specific manifestation. The catalogue retains all 122 source entries. RC001–007 are the seven principal records. RC119 is retained as a parallel witness for RC006, without deciding textual priority. The earlier grouping in §71 used six narrative works plus a separate philosophical category. This chart includes that philosophical tradition once. It makes no claim about the total number of Rāmāyaṇas in existence.
+
+A numbered Tretā can be interpreted as a cycle ordinal if the counting rule is one Tretā per four-age cycle from a defined origin. Even on that reading, a ruling Manu and the counter origin remain open. The 24th-yuga readings compared in §71 are independent external evidence. No such number was transferred into these seven records.
+
+### 72.2 Two reports within Sārasvata
+
+| Sārasvata Tretā | Report | Sequence |
+| --- | --- | --- |
+| 22 | Pūrva · Brahmā’s daughters | 81.14–17 · Promise near the Sarayū. Rāma’s foot dust will release the women. → 81.22–23 · Brahmā asks Rāma to act now. → 82.27–28 · The women leave their vine form. → 83.10–12 · They identify their release in Sārasvata. |
+| 30 | Paścima · Triyugā | 8.19–20 · Viṣṇu promises fulfilment during a Rāmāvatāra. → 8.21–23 · The promise concerns companionship with Lakṣmī. → 8.24 · The speaker identifies herself as Triyugā. |
+
+**New connection.** The condition predicted in Pūrva 81.17 is realised in 82.28 and recalled by the same speakers in 83.10–12. This makes the 22nd-yuga association strong for this particular rescue. The 30th-yuga promise has a different recipient and objective. The 30 yojanas in Pūrva 81.14 refer to a region. Only Paścima 8.19 uses 30 as the yuga ordinal. If both counts start at the same point and run continuously, 30 − 22 = 8 ordinal steps. This conditional difference cannot determine how many intervening descents occurred. Without that shared origin one cannot order the two reports on a single timeline.
+
+### 72.3 Count the noun in each clause
+
+| Count | Object counted | Yogavāsiṣṭha | Mokṣopāya |
+| --- | --- | --- | --- |
+| 12 | vāra · making a Rāmāyaṇa | 6.1.22.22–25 | 6.23.22–25 |
+| 7 | vāra · making the Bhārata | 6.1.22.26–27 | 6.23.26–27 |
+| 11 | janma · birth under the name Rāma | 6.1.22.30 | 6.23.30 |
+
+The two witnesses preserve the same progression. The digital Yogavāsiṣṭha page has an irregular verse label between 23 and 25. The key twelfth-count clause is numbered 25. The prospective wording bhaviṣyati in the remembered speech and the later address jātas tvam occupy different narrative moments. Neither supplies a list of earlier births. Likewise the 11,000 in Vālmīki is a duration (10 × 1,000 + 10 × 100), not the birth count of eleven. No durations were added.
+
+### 72.4 Evidence by work
+
+Sanskrit excerpts below preserve the cited wording, with punctuation and spacing normalized where needed. Ellipses mark gaps. The source links point to the edition or scan. All SE entries also have person records in the event register.
+
+
+#### RC001 · Vālmīki
+
+CE and received readings. The CE and received text preserve the same meeting of Jāmadagnya and Dāśarathi. The patronymics distinguish two contemporaries. Kāla’s message concerns the term of a human life. The synopsis concerns the reign. Uttara 7.17 places Sītā in Tretā. The Śambūka discourse invokes Dvāpara rules (CE 7.65.21–23, received 7.74.27). It leaves a tension, without marking a second birth. Vaivasvata is an ancestor. No 24th cycle follows internally.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE01 · Bāla 1.73.22, 1.75.23](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | rāmaṃ dāśarathiṃ rāmo jāmadagnyo 'bhyabhāṣata … rāmaṃ dāśarathiṃ rāmo jāmadagnyaḥ praśasya ca | The two patronymics identify simultaneous interlocutors. One is Daśaratha’s son and the other Jamadagni’s son. |
+| [SE02 · Bāla 1.74.25, 1.76.24](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas) | रामं दाशरथिं रामो जामदग्न्योऽभ्यभाषत … ततः प्रदक्षिणी कृत्य जगामात्मगतिं प्रभु: | The received numbering differs. The meeting and departure agree with the CE sequence. |
+| [SE03 · Bāla 1.1.76 and Uttara 7.94.11–14](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | daśavarṣasahasrāṇi daśavarṣaśatāni ca rāmo rājyam upāsitvā … kṛtvā vāsasya niyatiṃ svayam evātmanaḥ purā | The synopsis counts rule and Kāla recalls a term of human residence. Both use 10,000 plus 1,000. Do not add them or derive a second descent. |
+| [SE04 · 1.1.97, 7.51.23 and 7.104.11–14](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas) | दशवर्षसहस्राणि दशवर्षशतानि च । रामो राज्यमुपासित्वा … कृत्वा वासस्य नियतिं स्वयमेवात्मना पुरा | The same duration recurs with different predicates. Whether the intervals start together is left open. |
+| [KC03 · R_7.017.031;R_7.065.019;R_7.065.020;R_7.065.023;R_7.067.018;R_7.068.001](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | eṣā vedavatī nāma pūrvam āsīt kṛte yuge / tretāyugam anuprāpya vadhārthaṃ tasya rakṣasaḥ / sītotpanneti sītaiṣā mānuṣaiḥ punar ucyate | Tretā Sītā; Dvāpara language in Śambūka debate and earlier Tretā story are contextual tensions, not a numbered date. |
+
+Register links — [SE01](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE01), [SE02](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE02), [SE03](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE03), [SE04](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE04), [KC03](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC03), [KC04](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC04), [KC01](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC01).
+
+#### RC002 · Adhyātma
+
+Bhārgava quotes a promise and identifies the Rāma before him as its fulfilment. Kabandha, Laṅkā and the speech to Rāvaṇa refer to the same Daśarathi through the father, exile and encounter sequence. Tretāmukhe gives a qualitative position. Aṣṭāviṃśatiparyaye counts a recurrence without naming its starting point or unit as caturyuga. A day of Brahmā is Bhārgava’s term of penance. Vaivasvata appears in the Matsya account.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE05 · Bāla 1.7.22–29, especially 26–27](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex#L1604-L1626) | त्रेतामुखे दाशरथिर्भूत्वा रामोऽहमव्ययः । उत्पत्स्ये परया शक्त्या तदा द्रक्ष्यसि मां ततः | The earlier promise to Bhārgava places the future birth of Daśarathi at the opening of Tretā. No numerical fraction is specified. |
+| [SE06 · Bāla 1.7.27–29](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex) | तदा तपश्चरँल्लोके तिष्ठ त्वं ब्रह्मणो दिनम् … स एव विष्णुस्त्वं राम जातोऽसि ब्रह्मणार्थितः | The instruction to remain in penance for a day of Brahmā addresses Bhārgava. The recognition identifies the Rāma being addressed. |
+| [SE07 · Araṇya 3.9.3, 18–20](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AranyaKanda.tex) | त्रेतायुगे दाशरथिर्भूत्वा नारायणः स्वयम् आगमिष्यति ते बाहू छिद्येते योजनायतौ | Kabandha recounts a Tretā prophecy about the severance of his arms. It belongs to his encounter with Daśarathi. |
+| [KC05 · 5.1.48;5.1.49;5.1.50;5.1.51;5.1.52;5.1.53](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex) | पुराहं ब्रह्मणा प्रोक्ता ह्यष्टाविंशतिपर्यये त्रेतायुगे दाशरथी रामो नारायणोऽव्ययः | 28th recurrence explicitly applies to this Daśaratha Rāma, Sītā, abduction and Hanumān event; no named Kalpa or ruling Manu. |
+| [SE08 · Uttara 7.3.54–57](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex) | त्रेतायुगे स देवेशो भविता नृपविग्रहः … रामो दाशरथिर्भूत्वा … पितुर्नियोगात् स भ्रात्रा भार्यया दण्डके वने | The speech to Rāvaṇa identifies the father and describes exile to Daṇḍaka with wife and brother. These markers connect the internal prophecies. |
+
+Register links — [SE05](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE05), [SE06](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE06), [SE07](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE07), [KC05](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC05), [SE08](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE08), [KC06](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC06).
+
+#### RC003 · Ānanda
+
+Sāra, Janma, Manohara and Pūrṇa are divisions of this work. Viṣṇudāsa asks why a Rāmāyaṇa he heard differs from this one. Rāmadāsa expressly answers that Rāghava manifests repeatedly across Kalpas. He then discusses the multiplicity of texts. Koṭiśaḥ expresses vast plurality. No named series or one-to-one mapping to the reign variants in Janma 8.94–98 is given. The next chapter begins with the family narrative. Vaivasvata is genealogical.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE10 · Pūrṇa 7.27–29, digital 149.27–29, print p.783](https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up) | पुनः पुनः कल्पभेदाज्जाताः श्रीराघवस्य च । अवताराः कोटिशोऽत्र तेषु भेदः क्वचित्क्वचित् | Viṣṇudāsa asks why accounts differ. Rāmadāsa explicitly describes repeated Rāghava manifestations by crores across Kalpas. He does not enumerate them. |
+| [SE11 · Pūrṇa 7.30–31, digital 149.30–31, print p.784](https://archive.org/details/srimad-ananda-ramayana/page/n800/mode/1up) | न सर्वे सदृशाः कृताः । रामायणान्यपि तथा पुरा वाल्मीकिनैव हि … शतकोटिमिता तेषां सर्वेषां गणना कृता | The grammar turns to multiple Rāmāyaṇas attributed to Vālmīki. The following count cannot safely serve as a census of incarnations. |
+| [SE09 · Sāra 1.3.68–71, segment 360–363, compare digital 3.368–371](https://satsangdhara.net/anand/anand-01-03.htm) | त्रेतायुगे दाशरथिः भूत्वा रामोऽहमव्ययः … तदा द्रक्ष्यसि मां पुनः | The meeting promise in this witness says in Tretā. Its wording gives no finer placement. |
+| [KL04 · 1.1.8@1:8;1.6.1@1:1](https://satsangdhara.net/anand/anand-01-06.htm) | सूर्यपुत्रः श्राद्धदेवो मनुर्वैवस्वतस्त्विति । स एव प्रोच्यते तस्य ईक्ष्वाकुः पुत्रः प्रतापवान् / एवं त्रेतायुगे रामं नगर्यां सीतया सुखम् । क्रीडंतं नारदोऽर्केब्दे ययावाकाशवर्त्मना | Vaivasvata lineage and Tretā; ordinal and named Kalpa unknown. |
+
+Register links — [SE10](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE10), [SE11](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE11), [SE09](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE09), [KL04](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KL04), [KC12](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC12), [KC13](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC13).
+
+#### RC004 · Bhūśuṇḍi
+
+Ādi Rāmāyaṇa is a self-designation here. Pūrva 81–83 ties the 22nd-yuga promise to release of Brahmā’s daughters. Paścima 8 links the 30th-yuga promise to Triyugā. Sārasvata is explicit in both. The two settings are distinct. Their counters lack a shared stated starting point. Neither number can be assigned to the general birth description in chapter 10. Brāhma is the composition setting at 7.32. The family founder at 102.8 does not establish the ruling Manu.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [BH01 · 81.14-3–15-3](https://archive.org/details/wg632/page/n477/mode/1up) | प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति | Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified |
+| [SE12 · Pūrva 81.16–17, 22–23, print p.346, digital suffix -3](https://archive.org/details/wg632/page/n477/mode/1up) | राम एव स्वयं स्वामी शापं वो मोचयिष्यति … तत्पादपद्मरजसा धूतशापा भविष्यथ … तासां समुद्धृति राम इदानीं कर्तुमर्हसि | The prediction specifies foot dust. The speaker then requests action now from Rāma himself. This connects the preceding ordinal to the vine episode. |
+| [SE13 · Pūrva 82.27–28, print p.349](https://archive.org/details/wg632/page/n480/mode/1up) | श्रीरामचन्द्रचरणाम्बुजधूलिपुञ्ज … सद्यो विहाय लतिकात्वम् | The women leave their vine state through contact with Rāma’s foot dust, fulfilling the distinctive condition. |
+| [SE14 · Pūrva 83.1, 10–12, print p.351](https://archive.org/details/wg632/page/n482/mode/1up) | ब्रह्मकल्पं समारभ्य यावदद्य वयं स्थिताः । प्राप्ते सारस्वते कल्पे मुक्तशापा इहाधुना … लतारूपं परित्यज्य वयं जाता यथास्थिताः | The same daughters identify their release in Sārasvata. Brahmakalpa begins their waiting interval. |
+| [BH02 · Paścima 8.19–20, print p24](https://archive.org/details/wg634/page/n37/mode/1up) | तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि | Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved |
+| [SE15 · Paścima 8.21–24, print p.25](https://archive.org/details/wg634/page/n38/mode/1up) | अस्याः सख्यं परिप्राप्य … त्रियुगा नाम | The boon concerns companionship with Lakṣmī. Triyugā identifies herself. The promise does not repeat the vine episode. |
+| [SE16 · Pūrva 25.16–23](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/03/) | पञ्चेमाः संहितास्तत्र … समुच्चयस्तु पञ्चानां … प्रतिकल्पं प्रतियुगं अन्यदन्यद् विभाव्यताम् | Five collections and variation by Kalpa and yuga occur together. The five are textual collections. |
+
+Register links — [BH01](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/BH01), [SE12](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE12), [SE13](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE13), [SE14](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE14), [BH02](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/BH02), [SE15](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE15), [KC22](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC22), [KC23](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC23), [KC24](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/KC24), [BH03](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/BH03), [SE16](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE16).
+
+#### RC005 · Adbhuta
+
+Adbhutottarakāṇḍa is the colophon designation. Sītā distinguishes the elder thousand-faced Rāvaṇa of Puṣkara from his younger brother of Laṅkā. She recalls her husband’s victory over the younger. Rāma hears her and calls for a new expedition. Two adversaries give no evidence of two births. Kauśika’s Tretā in 5.1 and the Vaivasvata 28th-yuga Yadu prophecy at the end of Dvāpara in 7.31 concern other subjects.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE17 · 17.66–68, Sītā’s report](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md#L5210-L5250) | एवं स रावणो देवि सहस्र वदनो महान् ॥ पुष्करद्वीपमासाद्य वर्तते जनकात्मजे । तस्यानुजो दशास्योऽयं लंकायां जानकि स्थितः | Sītā reports the distinction between the thousand-faced figure of Puṣkara and his younger brother at Laṅkā. Anuja is a kinship term. |
+| [SE18 · 18.1–4, 8–11](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md) | पत्या मे बाहुवीर्येण दशास्यो रावणो हतः … राघवो वचनं श्रुत्वा सीताया … मुनयोऽद्यैव गंतव्यं रावणस्य जयाय वै | Sītā remembers her husband’s earlier victory. Rāghava hears her and calls for a new expedition today. The scene continues without a new birth. |
+| [IC07 · 7.31](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md) | मनोर्वैवस्वतस्याहमष्टाविंशतिमे युगे ॥ द्वापरांते भविष्यामि यदुवंशकुलोद्भवः | Vaivasvata 28, end of Dvāpara, applies to the Yadu manifestation. |
+
+Register links — [SE17](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE17), [SE18](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE18), [IC06](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC06), [IC07](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC07), [IC32](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC32).
+
+#### RC006 · Yogavāsiṣṭha
+
+Vāsiṣṭha Rāmāyaṇa, with Mokṣopāya (RC119) as a separately cited parallel witness. The speaker recalls a Rāmāyaṇa and a Bhārata before counting Viṣṇu’s births under the name Rāma. The two textual witnesses agree on the objects counted. Vasiṣṭha later addresses Rāma directly about his birth in this Tretā. The passage does not identify ten earlier lives individually. Madhye allows “in the midst of” without fixing a numerical midpoint. The separate date at MU 6.150.2 belongs to Bala. The Tretās with Rāghavas at MU 6.217.30 provide no personal ordinal for the listener.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE21 · Nirvāṇa Pūrva 6.1.22.22–25](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_%28निर्वाणप्रकरणस्य_पूर्वार्धम्%29/सर्गः_०२२) | वाल्मीकिनाम्ना जीवेन तेनैवान्येन वा कृतम् । एतच्च द्वादशं वारं क्रियते विस्मृतिं गतम् | The twelfth occurrence concerns making the work. The preceding Rāmāyaṇa designation supplies the antecedent. Retain the anomalous printed web numbering before 25. |
+| [SE22 · MU 6.23.22–25](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | itihāsaṃ mahāścaryam anyaṃ rāmāyaṇābhidham … etat tad dvādaśaṃ vāraṃ kriyate vismṛtiṃ gatam | The parallel description of a Rāmāyaṇa concerns transmission and composition. It has separate numbering from Yogavāsiṣṭha. |
+| [SE23 · Nirvāṇa Pūrva 6.1.22.26–30](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_%28निर्वाणप्रकरणस्य_पूर्वार्धम्%29/सर्गः_०२२) | द्वितीयमेतस्य समं भारतं नाम नामतः … एतत्तु सप्तमं वारं क्रियते … अधुनैकादशं जन्म रामनाम्नो भविष्यति | The intervening seventh occurrence belongs to the Bhārata. The eleventh counts the birth under the name Rāma, not an eleventh Manu. |
+| [SE24 · MU 6.23.26–30](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | etat tu saptamaṃ vāraṃ kriyate vismṛtiṃ gatam … rākṣasakṣataye viṣṇor mahīm avatariṣyataḥ / adhunaikādaśaṃ janma rāmanāmno bhaviṣyati | Parallel seventh composition and eleventh birth. The text itself does not give dates or names for ten earlier lives here. |
+| [IC01 · Nirvāṇa Pūrva 6.1.27.18–19](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_%28निर्वाणप्रकरणस्य_पूर्वार्धम्%29/सर्गः_०२७) | अद्य राम कृते क्षीणे त्रेता संप्रति वर्तते ।। १८ मध्ये त्रेतायुगस्यास्य जातस्त्वं रिपुमर्दन । | Vasiṣṭha addresses Rāma directly. Birth within this Tretā. Madhye does not specify an exact midpoint. |
+| [IC02 · MU 6.28.20–22, esp. 21](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | adya rāma kṛte kṣīṇe tretā samparivartate / madhye tretāyugasyāsya jātas tvaṃ ripusūdana | Separate reading of the Tretā birth address. The Kṛta interval belongs to the meeting with Bhusuṇḍa. |
+
+Register links — [SE21](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE21), [SE22](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE22), [SE23](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE23), [SE24](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE24), [IC01](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC01), [IC02](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC02), [IC04](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC04), [IC05](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC05).
+
+#### RC007 · Vedānta
+
+The speaker equates Ayodhyā with right understanding and Daśaratha with self-knowledge. Kausalyā’s birth scene leads to Rāma as liberating discernment, viveka. The closing formula explicitly calls this a narration of the Rāma descent. Keep the text’s own symbolic setting. Noon and equanimity appear together in 7.12. The fused wording around navamī and the qualities listed in 7.11–12 need collation before any natal assignment.
+
+| Evidence | Sanskrit | Reading |
+| --- | --- | --- |
+| [SE19 · Bāla, sopāna 7.1–3](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md) | अयोध्या सुमतिः प्रोक्ता सरयूः सा सुवासना … आत्मज्ञानं सुनिर्मलम् स वै दशरथः प्रोक्तः | Varatantu maps Ayodhyā, Sarayū and Daśaratha to inner qualities. The passage supplies its own interpretive frame. |
+| [SE20 · Bāla, sopāna 7.10–17 and 7.42.p1](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md#L3380-L3480) | मध्याह्ने समभावं च तस्मिन् जातो रमापतिः । कौशल्यायां जगत्स्वामी … स राम इति विख्यातो विवेको मोक्षदायकः | Birth language accompanies the identification of Rāma as liberating discernment. The text names noon and equanimity together. No literal clock time or separate event is imposed. |
+
+Register links — [SE19](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE19), [SE20](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/SE20), [IC08](https://jayakumarpommala.github.io/Ramayana/#astronomy/verses/IC08).
+
+### 72.5 Source limits and chart changes
+
+| Tradition | Material screened or checked |
+| --- | --- |
+| Vālmīki | 18,761 CE and 23,359 received or supplemental text units, including overlaps |
+| Adhyātma | 4,249 stored units across seven books |
+| Ānanda | 12,565 numbered digital blocks across 32 files. Pūrṇa 7.27–31 compared with printed pp. 783–784 |
+| Bhūśuṇḍi | 11,297 Pūrva digital units. Selected printed Pūrva pp. 346, 349–351 and Paścima pp. 24–25. The rest of Paścima was not completely collated |
+| Adbhuta | 1,362 digital blocks in parts 01–04 |
+| Yogavāsiṣṭha | Nirvāṇa Pūrva 22 and 27 with adjacent sargas. Separate MU XML screen of 24,202 numbered blocks |
+| Vedānta | 960 digital blocks in parts 01–03 |
+
+The totals are digital units, including overlapping editions, headings or mixed-language blocks. They measure search scope only. We checked selected passages in context, using Sanskrit for the findings. No commentary, translation, astronomical constant or birth-year calculation enters the results. The images consulted are printed editions. This is not a collation of handwritten manuscripts.
+
+**Chart changes.** Adhyātma gains a qualitative phase at the opening of Tretā. Ānanda gains explicit recurrence evidence. Bhūśuṇḍi’s Pūrva link is stronger for one episode. Vedānta 7.11–15 supplies an interpretive birth passage. All 51 principal natal records and the ten supplementary literary chart rows are unchanged. The two counts, the chronology chart and the two paths of fulfilment are textual diagrams. No new angular position was established.
+
+Rebuild with `python scripts/build_site.py` and test with `node scripts/test_astronomy_hub.js`. The comparison data is in `data/verse-register/seven_traditions.json`. Source facts SE01–SE24 and patterns P248–P257 are linked to this section.

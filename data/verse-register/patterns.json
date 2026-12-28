@@ -4239,5 +4239,172 @@
       "71"
     ],
     "formula": ""
+  },
+  {
+    "id": "P248",
+    "category": "observed",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Rāghava recurs across Kalpas",
+    "claim": "Pūrṇa 7.29 explicitly attributes repeated manifestations to Kalpa differences. Verses 30–31 discuss texts.",
+    "limit": "No named sequence of those descents is given.",
+    "refs": [
+      "SE10",
+      "SE11"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P249",
+    "category": "observed",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "The opening of Tretā",
+    "claim": "Bhārgava quotes tretāmukhe and then recognizes Rāma in Adhyātma.",
+    "limit": "The 28th paryāya remains locally numbered.",
+    "refs": [
+      "SE05",
+      "SE06",
+      "KC05"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P250",
+    "category": "variants",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Two readings of the meeting promise",
+    "claim": "Adhyātma has tretāmukhe. Ānanda says tretāyuge.",
+    "limit": "Do not narrow the latter by the former.",
+    "refs": [
+      "SE05",
+      "SE09"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P251",
+    "category": "derived",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "A distinctive condition links a promise to its fulfilment",
+    "claim": "The Pūrva stories share Brahmā’s daughters, the vine form, foot dust and release in Sārasvata.",
+    "limit": "The 22nd yuga stays with that episode.",
+    "refs": [
+      "BH01",
+      "SE12",
+      "SE13",
+      "SE14"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P252",
+    "category": "unresolved",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Two Sārasvata promises",
+    "claim": "The 30th-yuga boon concerns Triyugā. Its narrative setting differs from the Pūrva vine episode.",
+    "limit": "Neither a common counter nor two independently dated births follows.",
+    "refs": [
+      "BH02",
+      "SE15",
+      "BH01",
+      "SE14"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P253",
+    "category": "excluded",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "One Rāma encounters two Rāvaṇas",
+    "claim": "Adbhuta calls the ten-faced figure the younger brother of the thousand-faced one.",
+    "limit": "The second expedition does not require a second birth.",
+    "refs": [
+      "SE17",
+      "SE18"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P254",
+    "category": "observed",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Vedānta explains its own birth vocabulary",
+    "claim": "The text links Daśaratha with self-knowledge and Rāma with discernment.",
+    "limit": "No numerical birth data derived from allegory.",
+    "refs": [
+      "SE19",
+      "SE20"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P255",
+    "category": "derived",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "What eleven counts",
+    "claim": "Two parallel accounts distinguish a twelfth Rāmāyaṇa composition, a seventh Bhārata composition and an eleventh birth called Rāma.",
+    "limit": "No addition across witnesses or conversion to a Mahāyuga.",
+    "refs": [
+      "SE21",
+      "SE22",
+      "SE23",
+      "SE24"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P256",
+    "category": "excluded",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Two Rāmas at one meeting",
+    "claim": "The patronymics identify the sons of Daśaratha and Jamadagni.",
+    "limit": "Two interlocutors are not successive Daśarathi births.",
+    "refs": [
+      "SE01",
+      "SE02"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P257",
+    "category": "derived",
+    "topic": "Seven Rāmāyaṇa traditions",
+    "title": "Rule and residence",
+    "claim": "The synopsis and Kāla’s message use the same duration.",
+    "limit": "The predicates differ. No addition or common start inferred.",
+    "refs": [
+      "SE03",
+      "SE04"
+    ],
+    "sections": [
+      "72"
+    ],
+    "formula": "10 × 1,000 + 10 × 100 = 11,000"
   }
 ]
