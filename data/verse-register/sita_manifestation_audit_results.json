@@ -1,0 +1,923 @@
+{
+  "version": "1.57",
+  "records": [
+    {
+      "id": "SM01",
+      "source": "ce-7",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_7.017.007",
+        "R_7.017.008",
+        "R_7.017.025",
+        "R_7.017.026",
+        "R_7.017.027",
+        "R_7.017.028",
+        "R_7.017.029",
+        "R_7.017.030",
+        "R_7.017.031"
+      ],
+      "verses": [
+        {
+          "ref": "R_7.017.007",
+          "sanskrit": "kuśadhvajo nāma pitā brahmarṣir mama dhārmikaḥ\nbṛhaspatisutaḥ śrīmān buddhyā tulyo bṛhaspateḥ"
+        },
+        {
+          "ref": "R_7.017.008",
+          "sanskrit": "tasyāhaṃ kurvato nityaṃ vedābhyāsaṃ mahātmanaḥ\nsaṃbhūtā vānmayī kanyā nāmnā vedavatī smṛtā"
+        },
+        {
+          "ref": "R_7.017.025",
+          "sanskrit": "yasmāt tu dharṣitā cāham apāpā cāpy anāthavat\ntasmāt tava vadhārthaṃ vai samutpatsyāmy ahaṃ punaḥ"
+        },
+        {
+          "ref": "R_7.017.026",
+          "sanskrit": "na hi śakyaḥ striyā pāpa hantuṃ tvaṃ tu viśeṣataḥ\nśāpe tvayi mayotsṛṣṭe tapasaś ca vyayo bhavet"
+        },
+        {
+          "ref": "R_7.017.027",
+          "sanskrit": "yadi tv asti mayā kiṃ cit kṛtaṃ dattaṃ hutaṃ tathā\ntena hy ayonijā sādhvī bhaveyaṃ dharmiṇaḥ sutā"
+        },
+        {
+          "ref": "R_7.017.028",
+          "sanskrit": "evam uktvā praviṣṭā sā jvalantaṃ vai hutāśanam\npapāta ca divo divyā puṣpavṛṣṭiḥ samantataḥ"
+        },
+        {
+          "ref": "R_7.017.029",
+          "sanskrit": "pūrvaṃ krodhahataḥ śatrur yayāsau nihatas tvayā\nsamupāśritya śailābhaṃ tava vīryam amānuṣam"
+        },
+        {
+          "ref": "R_7.017.030",
+          "sanskrit": "evam eṣā mahābhāgā martyeṣūtpadyate punaḥ\nkṣetre halamukhagraste vedyām agniśikhopamā"
+        },
+        {
+          "ref": "R_7.017.031",
+          "sanskrit": "eṣā vedavatī nāma pūrvam āsīt kṛte yuge\ntretāyugam anuprāpya vadhārthaṃ tasya rakṣasaḥ\nsītotpanneti sītaiṣā mānuṣaiḥ punar ucyate"
+        }
+      ],
+      "claim": "Vedavatī → Sītā; Kṛta → Tretā; Kuśadhvaja son of Bṛhaspati. No named Kalpa or cycle ordinal.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM02",
+      "source": "val-rec-7",
+      "witness": "VAL_REC",
+      "refs": [
+        "7.17.7",
+        "7.17.8",
+        "7.17.25",
+        "7.17.26",
+        "7.17.27",
+        "7.17.28",
+        "7.17.35",
+        "7.17.36",
+        "7.17.37",
+        "7.17.38",
+        "7.17.39",
+        "7.17.42",
+        "7.17.43"
+      ],
+      "verses": [
+        {
+          "ref": "7.17.7",
+          "sanskrit": "पृच्छतः शंस मे सर्वं कस्य हेतोः परिश्रमः । एवमुक्ता तु सा कन्या रावणेन यशस्विनी"
+        },
+        {
+          "ref": "7.17.8",
+          "sanskrit": "कुशध्वजो मम पिता ब्रह्मर्षिरमितप्रभः । बृहस्पतिसुतः श्रीमान्बुद्ध्या तुल्यो बृहस्पतेः"
+        },
+        {
+          "ref": "7.17.25",
+          "sanskrit": "इत्युक्तवति तस्मिंस्तु वेदवत्यथ सा ऽब्रवीत्"
+        },
+        {
+          "ref": "7.17.26",
+          "sanskrit": "वै भोगेन च बलेन च ।। मा मैवमिति सा कन्या तमुवाच निशाचरम् । त्रैलोक्याधिपति विष्णुं सर्वलोकनमस्कृतम् । त्वदृते राक्षसेन्द्रान्यः को ऽवमन्येत बुद्धिमान्"
+        },
+        {
+          "ref": "7.17.27",
+          "sanskrit": "एवमुक्तस्तया तत्र वेदवत्या निशाचरः । मूर्धजेषु तदा कन्यां कराग्रेण परामृशत्"
+        },
+        {
+          "ref": "7.17.28",
+          "sanskrit": "ततो वेदवती क्रुद्धा केशान्हस्तेन सा ऽच्छिनत् । असिर्भूत्वा करस्तस्याः केशांश्छिन्नांस्तदा ऽकरोत्"
+        },
+        {
+          "ref": "7.17.35",
+          "sanskrit": "पुनरेव समुद्भूता पद्मे पद्मसमप्रभा । तस्मादपि पुनः प्राप्ता पूर्ववत्तेन रक्षसा"
+        },
+        {
+          "ref": "7.17.36",
+          "sanskrit": "कन्यां कमलगर्भाभां प्रगृह्य स्वगृहं ययौ । प्रगृह्य रावणस्त्वेतां दर्शयामास मन्त्रिणे"
+        },
+        {
+          "ref": "7.17.37",
+          "sanskrit": "लक्षणज्ञो निरीक्ष्यैव रावणं चैवमब्रवीत् । गृहस्थैषां हि सुश्रोणी त्वद्वधायैव दृश्यते"
+        },
+        {
+          "ref": "7.17.38",
+          "sanskrit": "एतच्छ्रुत्वा ऽर्णवे राम तां प्रचिक्षेप रावणः । सा चैव क्षितिमासाद्य यज्ञायतनमध्यगा"
+        },
+        {
+          "ref": "7.17.39",
+          "sanskrit": "राज्ञो हलमुखोत्कृष्टा पुनरप्युत्थिता सती । सैषा जनकराजस्य प्रसूता तनया प्रभो । तव भार्या महाबाहो विष्णुस्त्वं हि सनातनः"
+        },
+        {
+          "ref": "7.17.42",
+          "sanskrit": "एषा वेदवती नाम पूर्वमासीत्कृते युगे । त्रेतायुगमनुप्राप्य वधार्थं तस्य रक्षसः"
+        },
+        {
+          "ref": "7.17.43",
+          "sanskrit": "उत्पन्ना मैथिलकुले जनकस्य महात्मनः । सीतोत्पन्ना तु सीतेति मानुषैः पुनरुच्यते"
+        }
+      ],
+      "claim": "Received lotus-born intermediary and sea episode, absent from CE constituted main text; intermediary Yuga unknown.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM03",
+      "source": "adh-2",
+      "witness": "ADH",
+      "refs": [
+        "2.4.75",
+        "2.4.76",
+        "2.4.77",
+        "2.4.78"
+      ],
+      "verses": [
+        {
+          "ref": "2.4.75",
+          "sanskrit": "अहं त्वां क्लेशये नैव भवेयं कार्यसाधिनी बाल्ये मां वीक्ष्य कश्चिन्मां ज्योतिःशास्त्रविशारदः"
+        },
+        {
+          "ref": "2.4.76",
+          "sanskrit": "प्राह ते विपिने वासः पत्या सह भविष्यति सत्यवादी द्विजो भूयाद् गमिष्यामि त्वया सह"
+        },
+        {
+          "ref": "2.4.77",
+          "sanskrit": "अन्यत् किञ्चित् प्रवक्ष्यामि श्रुत्वा मां नय काननम् रामायणानि बहुशः श्रुतानि बहुभिर्द्विजैः"
+        },
+        {
+          "ref": "2.4.78",
+          "sanskrit": "सीतां विना वनं रामो गतः किं कुत्रचिद्वद अतस्त्वया गमिष्यामि सर्वथा त्वत्सहायिनी"
+        }
+      ],
+      "claim": "Sītā recalls hearing many Rāmāyaṇas repeatedly from Brahmins, not personal memories; no title, Kalpa, count or Yuga for them.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM04",
+      "source": "adh-5",
+      "witness": "ADH",
+      "refs": [
+        "5.1.48",
+        "5.1.49",
+        "5.1.50",
+        "5.1.51",
+        "5.1.52",
+        "5.1.53",
+        "5.1.54"
+      ],
+      "verses": [
+        {
+          "ref": "5.1.48",
+          "sanskrit": "पुराहं ब्रह्मणा प्रोक्ता ह्यष्टाविंशतिपर्यये त्रेतायुगे दाशरथी रामो नारायणोऽव्ययः"
+        },
+        {
+          "ref": "5.1.49",
+          "sanskrit": "जनिष्यते योगमाया सीता जनकवेश्मनि भूभारहरणार्थाय प्रार्थितोऽयं मया क्वचित्"
+        },
+        {
+          "ref": "5.1.50",
+          "sanskrit": "सभार्यो राघवो भ्रात्रा गमिष्यति महावनम् तत्र सीतां महामायां रावणोऽपहरिष्यति"
+        },
+        {
+          "ref": "5.1.51",
+          "sanskrit": "पश्चाद् रामेण साचिव्यं सुग्रीवस्य भविष्यति सुग्रीवो जानकीं द्रष्टुं वानरान् प्रेषयिष्यति"
+        },
+        {
+          "ref": "5.1.52",
+          "sanskrit": "तत्रैको वानरो रात्रावागमिष्यति तेऽन्तिकम् त्वया च भर्त्सितः सोऽपि त्वां हनिष्यति मुष्टिना"
+        },
+        {
+          "ref": "5.1.53",
+          "sanskrit": "तेनाहता त्वं व्यथिता भविष्यसि यदाऽनघे तदैव रावणस्यान्तो भविष्यति न संशयः"
+        },
+        {
+          "ref": "5.1.54",
+          "sanskrit": "तस्मात् त्वया जिता लङ्का जितं सर्वं त्वयाऽनघ रावणान्तःपुरवरे क्रीडाकाननमुत्तमम्"
+        }
+      ],
+      "claim": "Laṅkinī: this Rāma and Yogamāyā Sītā in Tretā of 28th recurrence, named Kalpa/Manu unresolved.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM05",
+      "source": "adh-3",
+      "witness": "ADH",
+      "refs": [
+        "3.7.1",
+        "3.7.2",
+        "3.7.3",
+        "3.7.4",
+        "3.7.5"
+      ],
+      "verses": [
+        {
+          "ref": "3.7.1",
+          "sanskrit": "अथ रामोऽपि तत् सर्वं ज्ञात्वा रावणचेष्टितम् उवाच सीतामेकान्ते शृणु जानकि मे वचः"
+        },
+        {
+          "ref": "3.7.2",
+          "sanskrit": "रावणो भिक्षुरूपेण आगमिष्यति तेऽन्तिकम् त्वं तु छायां त्वदाकारां स्थापयित्वोटजे विश"
+        },
+        {
+          "ref": "3.7.3",
+          "sanskrit": "अग्नावदृश्यरूपेण वर्षं तिष्ठ ममाऽऽज्ञया रावणस्य वधान्ते मां पूर्ववत् प्राप्स्यसे शुभे"
+        },
+        {
+          "ref": "3.7.4",
+          "sanskrit": "श्रुत्वा रामोदितं वाक्यं साऽपि तत्र तथाऽकरोत् मायासीतां बहिः स्थाप्य स्वयमन्तर्दधेऽनले"
+        },
+        {
+          "ref": "3.7.5",
+          "sanskrit": "मायासीता तदाऽपश्यन्मृगं मायाविनिर्मितम् हसन्ती राममभ्येत्य प्रोवाच विनयान्विता"
+        }
+      ],
+      "claim": "Māyā-Sītā substitute and authentic Sītā in Agni for a year; concurrent identities, not two births.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM06",
+      "source": "adh-6",
+      "witness": "ADH",
+      "refs": [
+        "6.12.67",
+        "6.12.75",
+        "6.12.83",
+        "6.12.84"
+      ],
+      "verses": [
+        {
+          "ref": "6.12.67",
+          "sanskrit": "मायासीतां परित्यक्तुं जानकीमनले स्थिताम् आदातुं मनसा ध्यात्वा रामः प्राह विभीषणम्"
+        },
+        {
+          "ref": "6.12.75",
+          "sanskrit": "पादचारेण शनकैरागता रामसन्निधिम् रामोऽपि दृष्ट्वा तां मायासीतां कार्यार्थनिर्मिताम्"
+        },
+        {
+          "ref": "6.12.83",
+          "sanskrit": "विवेश ज्वलनं दीप्तं निर्भयेन हृदा सती"
+        },
+        {
+          "ref": "6.12.84",
+          "sanskrit": "दृष्ट्वा ततो भूतगणाः ससिद्धाः सीतां महावह्निगतां भृशार्ताः परस्परं प्राहुरहो स सीतां रामः श्रियं स्वां कथमत्यजज्ज्ञः"
+        }
+      ],
+      "claim": "Māyā-Sītā made for the task; Agni episode, same narrative.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM07",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.3.88@1:184",
+        "1.3.94@1:190",
+        "1.3.95@1:191",
+        "1.3.96@1:192",
+        "1.3.8@1:204",
+        "1.3.9@1:205",
+        "1.3.18@1:214",
+        "1.3.23@1:219",
+        "1.3.31@1:227",
+        "1.3.44@1:240",
+        "1.3.45@1:241",
+        "1.3.46@1:242",
+        "1.3.52@1:248",
+        "1.3.53@1:249",
+        "1.3.55@1:251",
+        "1.3.56@1:252",
+        "1.3.57@1:253",
+        "1.3.270@1:266",
+        "1.3.74@1:270",
+        "1.3.76@1:272"
+      ],
+      "verses": [
+        {
+          "ref": "1.3.88@1:184",
+          "sanskrit": "शतानंद उवाच - सम्यक् पृष्टं त्वया राजन् श्रुणुष्वैकाग्रमानसः । आसीत् पुरा नृपः कश्चित् पद्माक्ष इति विश्रुतः"
+        },
+        {
+          "ref": "1.3.94@1:190",
+          "sanskrit": "नत्वा तं नृपतिः प्राह देहि कन्यां रमां मम । तद् राजवचनं श्रुत्वा मातुलुंगफलं हरिः"
+        },
+        {
+          "ref": "1.3.95@1:191",
+          "sanskrit": "पद्माक्षाय ददौ श्रेष्ठं स्वयं अंतर्दधे विभुः । तद्‌भित्वा नृपतिः कन्यां ददर्श कनकप्रभाम्"
+        },
+        {
+          "ref": "1.3.96@1:192",
+          "sanskrit": "तां दृष्ट्वा साभिलाषः स कन्यां मेने निजां शुभाम् । पद्माक्षनृपतेः कन्यां पद्मां लोका वदम्ति च"
+        },
+        {
+          "ref": "1.3.8@1:204",
+          "sanskrit": "बभूवुस्तत्र दैत्येश्च पद्माक्षो निहतो रणे । ततस्ते मिलिताः सर्व तां धर्तुं दुद्रुवुर्जवान्"
+        },
+        {
+          "ref": "1.3.9@1:205",
+          "sanskrit": "सा दृष्ट्वा धर्त्तुमुद्युक्तान् जुहावाग्नौ कलेवरम् । ता अदृष्ट्वा नृपाद्यास्ते विचिन्वन् नगरे तदा"
+        },
+        {
+          "ref": "1.3.18@1:214",
+          "sanskrit": "सेयं पद्माक्षनृपतेः कन्या पद्माऽग्निसन्निधौ । तत्सारणवचः श्रुत्वा तां दृष्ट्वा काममोहितः"
+        },
+        {
+          "ref": "1.3.23@1:219",
+          "sanskrit": "पंच रत्‍नानि दिव्यानि गृहित्वा तानि रावणः । करंडिकायां संस्थाप्य विमानेन ययौ पुरीम्"
+        },
+        {
+          "ref": "1.3.31@1:227",
+          "sanskrit": "तावत् ददर्श तस्यां स कन्यां सूर्यप्रभोपमाम् । तत् तेजोहरतेजस्कान् यासंश्चक्षूंषि रक्षसाम्"
+        },
+        {
+          "ref": "1.3.44@1:240",
+          "sanskrit": "यास्याम्यहं पुनर्लंकां राक्षसानां वधाय च । निधनाय दशास्यस्य सपुत्रस्य समंत्रिणः"
+        },
+        {
+          "ref": "1.3.45@1:241",
+          "sanskrit": "अथ तृतीयवेलायां आगत्याहं पुनस्त्विह । निकुम्भजं पौंड्रकं तं शतशीर्षं च रावणम्"
+        },
+        {
+          "ref": "1.3.46@1:242",
+          "sanskrit": "हनिष्यामि पुनर्गत्वा पुनर्यास्यामि तत्पुरीम् । अहं चतुर्थवेलायां अद्‍भुतं मूलकासुरम्"
+        },
+        {
+          "ref": "1.3.52@1:248",
+          "sanskrit": "इति भार्यावचः श्रुत्वा तूष्णीमास दशाननः । ततः सा पेटिका दूतैः नीता यानेन वै जवात्"
+        },
+        {
+          "ref": "1.3.53@1:249",
+          "sanskrit": "पश्यन् वनानि सर्वाणि सीतायै मैथिलस्य च । कृता भूमिगता दूतैः तदा सर्वैः करंडिका"
+        },
+        {
+          "ref": "1.3.55@1:251",
+          "sanskrit": "सा भूमिः सूर्यग्रहणे विदेहेन समर्पिता । ब्राह्मणाय द्विजश्चापि तां कर्षयित्य्मुद्यतः"
+        },
+        {
+          "ref": "1.3.56@1:252",
+          "sanskrit": "पश्यन् मुहूर्तं प्रियः स प्रत्यब्दं वै पुनः पुनः । चिरकालेन दृष्ट्वाऽथ मुहूर्तं परमोदयम्"
+        },
+        {
+          "ref": "1.3.57@1:253",
+          "sanskrit": "शूद्रेण कर्षयामास भूमिं कृष्यर्थमादरात् । तदा हलसिताग्रेण निर्गता सा करंडिका"
+        },
+        {
+          "ref": "1.3.270@1:266",
+          "sanskrit": "तदा मेने निजां कन्यां जनकस्तोषमाप सः । जातकं कारयामास विप्रेस्तश्याः सविस्तरम्"
+        },
+        {
+          "ref": "1.3.74@1:270",
+          "sanskrit": "सीताग्रात् निर्गता यस्मात् सीतेत्यत्र प्रगीयते । पद्माक्षनृपतेः कन्या तस्मात् पद्मेति सा स्मृता"
+        },
+        {
+          "ref": "1.3.76@1:272",
+          "sanskrit": "लब्धा रामेण पद्माक्ष - प्रतिज्ञा सफलीकृता । एवं त्वया यथा पृष्टं तथा त्वां विनिवेदितम्"
+        }
+      ],
+      "claim": "Padmākṣa daughter Padma from citron → fire → jewel box → Mithilā plough discovery → Sītā. Solar eclipse land grant before discovery, jātaka arranged but no chart given. No ordinal.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM08",
+      "source": "pr-1-20",
+      "witness": "AN_PR",
+      "refs": [
+        "3.188",
+        "3.189",
+        "3.190",
+        "3.191",
+        "3.192",
+        "3.193",
+        "3.194",
+        "3.195",
+        "3.196"
+      ],
+      "verses": [
+        {
+          "ref": "3.188",
+          "sanskrit": "śatānaṃda uvāca samyak pṛṣṭaṃ tvayā rājan śṛṇuṣvaikāgramānasaḥ | āsītpurā nṛpaḥ kaścitpadmākṣa iti viśrutaḥ"
+        },
+        {
+          "ref": "3.189",
+          "sanskrit": "sa dṛṣṭvā sakalām̐llokān lakṣmīkāmaikatatparān | ciṃtayāmāsa manasi lakṣmīṃ kanyāṃ karomyaham"
+        },
+        {
+          "ref": "3.190",
+          "sanskrit": "tapasaiva nijāṃke tāṃ raṃjayāmi niraṃtaram iti niścitya sa nṛpastaptvā tīvraṃ mahattapaḥ"
+        },
+        {
+          "ref": "3.191",
+          "sanskrit": "dṛṣṭvā prasannāmagre tu lakṣmīṃ vacanamabravīt | duhitā me bhava tvaṃ hi sā prāha nṛpatiṃ prati"
+        },
+        {
+          "ref": "3.192",
+          "sanskrit": "parataṃtrā'smyahaṃ rājan viṣṇuṃ tvaṃ prārthayādhunā | sa ceddāsyati māṃ te hi tarhyahaṃ duhitā tava"
+        },
+        {
+          "ref": "3.193",
+          "sanskrit": "bhaviṣyāmi na saṃdehastathetyuktvā nṛpaḥ punaḥ | taptvā tīvraṃ tapo viṣṇuṃ cakāra varadonmukham"
+        },
+        {
+          "ref": "3.194",
+          "sanskrit": "natvā taṃ nṛpatiḥ prāha dehi kanyāṃ ramāṃ mama | tadrājavacanaṃ śrutvā mātuluṅgaphalaṃ hariḥ"
+        },
+        {
+          "ref": "3.195",
+          "sanskrit": "padmākṣāya dadau śreṣṭhaṃ svayamaṃtardadhe vibhuḥ | tadbhittvā nṛpatiḥ kanyāṃ dadarśa kanakaprabhām"
+        },
+        {
+          "ref": "3.196",
+          "sanskrit": "tāṃ dṛṣṭvā sābhilāpaḥ sa kanyāṃ mene nijāṃ śubhām | padmākṣanṛpateḥ kanyāṃ padmāṃ lokā vadaṃti ca"
+        }
+      ],
+      "claim": "Print witness corroborates Padmākṣa and citron origin; OCR retained.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM09",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.9.88@1:87",
+        "1.9.89@1:88",
+        "1.9.90@1:89",
+        "1.9.91@1:90",
+        "1.9.92@1:91",
+        "1.9.93@1:92",
+        "1.9.94@1:93",
+        "1.9.95@1:94"
+      ],
+      "verses": [
+        {
+          "ref": "1.9.88@1:87",
+          "sanskrit": "तदा सीता पुनः प्राह वचनं तं दशाननम् । बाल्यत्वेऽहं समानीता पेटिकास्था त्वया पुरा"
+        },
+        {
+          "ref": "1.9.89@1:88",
+          "sanskrit": "तदा मया वचः प्रोक्तं तत्त्वं किं विस्मृतोऽसि हि । अधुनाऽहं गमिष्यामि यास्यामि त्वरितं पुनः"
+        },
+        {
+          "ref": "1.9.90@1:89",
+          "sanskrit": "त्वां बंधुपुत्र सैन्याद्यः निर्हन्तुं च मयेरितम् । त्वत्स्वीयं वचनं सत्यं कर्तृमत्रागताऽस्म्यहम्"
+        },
+        {
+          "ref": "1.9.91@1:90",
+          "sanskrit": "त्वां बंधुपुत्रऐन्याद्यैः निहत्य रामहस्ततः । ततोऽयोध्यापुरीं गत्वा पुनर्यास्यामि त्वत्पुरीम्"
+        },
+        {
+          "ref": "1.9.92@1:91",
+          "sanskrit": "निकुम्भजं पौंड्रकं तं मातामहगृहे स्थितम् । शतशीर्षं रावणं च द्वीपांतरनिवासिनम्"
+        },
+        {
+          "ref": "1.9.93@1:92",
+          "sanskrit": "साहाय्यार्हं पौंड्रकेन लंकायां आगतं पुनः । अहं तृतीयवीलायां संविधिष्यामि तावुभौ"
+        },
+        {
+          "ref": "1.9.94@1:93",
+          "sanskrit": "ततः स्वीयस्थलं गत्वा पुनर्यास्यामहं जवात् । कुंभकर्णोद्‍भवं वीरं मूलकासुरनामकम्"
+        },
+        {
+          "ref": "1.9.95@1:94",
+          "sanskrit": "अत्रैव तुर्यवेलायां आगत्य पुष्पकेण हि । अहं एव हनिष्यामि शितबाणै रणांगणे"
+        }
+      ],
+      "claim": "Sītā herself calls childhood box visit first, abduction second, predicts third and fourth returns to Laṅkā; visit ordinals not avatāra/Kalpa ordinals.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM10",
+      "source": "pr-1-20",
+      "witness": "AN_PR",
+      "refs": [
+        "11.88",
+        "11.89",
+        "11.90",
+        "11.91",
+        "11.92",
+        "11.93",
+        "11.95"
+      ],
+      "verses": [
+        {
+          "ref": "11.88",
+          "sanskrit": "tadā sītā punaḥ prāha vacanaṃ taṃ daśānanam | bālyatve'haṃ samānītā peṭikāsthā tvayā purā"
+        },
+        {
+          "ref": "11.89",
+          "sanskrit": "tadā mayā vacaḥ proktaṃ tattvaṃ kiṃ vismṛto'si hi | adhunā'haṃ gamiṣyāmi yāsyāmi tvaritaṃ punaḥ"
+        },
+        {
+          "ref": "11.90",
+          "sanskrit": "tvāṃ baṃdhuputrasainyādyairnihantuṃ ca mayeritam | tatsvīyaṃ vacanaṃ satyaṃ kartumatrāgatā'smyaham"
+        },
+        {
+          "ref": "11.91",
+          "sanskrit": "tvāṃ bandhuputrasainyādyairnihatya rāmahastataḥ | tato'yodhyāpurīṃ gatvā punaryāsyāmi tvatpurām"
+        },
+        {
+          "ref": "11.92",
+          "sanskrit": "nikumbhajaṃ pauṃḍrakaṃ taṃ mātāmahagṛhe sthitam | śataśīrṣaṃ rāvaṇaṃ ca dvīpāṃtaranivāsinam"
+        },
+        {
+          "ref": "11.93",
+          "sanskrit": "sāhāyyāhārthaṃ pauṃḍrakena laṃkāyāmāgataṃ punaḥ | ahaṃ tṛtīyavelāyāṃ saṃpradhiṣyāmi tāvubhau"
+        },
+        {
+          "ref": "11.95",
+          "sanskrit": "tataḥ svīyasthalaṃ gatvā punaryāsyāmyahaṃ javāt | kumbhakarṇodbhavaṃ vīraṃ mūlakāsuranāmakam |.94 atraiva turyavelāyāmāgatya puṣpakeṇa hi | ahamava haniṣyāmi śitavāṇai raṇāṃgaṇa"
+        }
+      ],
+      "claim": "Print witness of four visits, including prophecy about Pauṇḍraka/hundred-headed Rāvaṇa and Mūlakāsura.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM11",
+      "source": "pr-76-92",
+      "witness": "AN_PR",
+      "refs": [
+        "81.74",
+        "81.78",
+        "82.1",
+        "82.5",
+        "82.6",
+        "82.7",
+        "82.8",
+        "82.9",
+        "82.10"
+      ],
+      "verses": [
+        {
+          "ref": "81.74",
+          "sanskrit": "yatra chatraṃ varaṃ divyaṃ hemadaṃḍaṃ virājate | yasmin śukle cāmare dve yasminkīlādirukmajam 72 taṃ rathaṃ rāghavo dṛṣṭvā jānakīṃ vākyamabravīt | sīte sthitvā syaṃdane'smin jahi tvaṃ mūlakāsuram 73 tatheti rāmavākyācchāyāṃ sītā pracodayat | tāmasī sā'pi taṃ natvā parikramya punaḥ punaḥ"
+        },
+        {
+          "ref": "81.78",
+          "sanskrit": "anivartyāṃsuro garvādyayau raṇabhuvaṃ javāt | sītāchāyā'pi sainyena yayau sālakṣmaṇādibhiḥ"
+        },
+        {
+          "ref": "82.1",
+          "sanskrit": "śrīrāmadāsa uvāca atha chāyā ṭaṇatkṛtya śārṅgaṃ tacca mahaddhanuḥ | yayau raṇabhuvaṃ vegāttāṃ dadarśāsuro'pi saḥ"
+        },
+        {
+          "ref": "82.5",
+          "sanskrit": "yadi jīvitumicchā'sti na me strīṣvasti pauruṣam | atha sā rāmasītābhyāṃ vimānānmuhurīkṣitā"
+        },
+        {
+          "ref": "82.6",
+          "sanskrit": "tamuvāca tadā chāyā girā nirdaratī girīn | mūlakāsura vāṃ sītāṃ caṃḍāṃ māṃ viddhi caṃḍikām"
+        },
+        {
+          "ref": "82.7",
+          "sanskrit": "yannimittātkulaṃ naṣṭaṃ tava laṅkā pradharṣitā | matpakṣapātinaṃ vipraṃ pūrvaṃ tvaṃ hatavānasi"
+        },
+        {
+          "ref": "82.8",
+          "sanskrit": "tasyānṛṇyaṃ gamiṣyāmi tvāṃ hatvā'dya raṇājire ityuktvā cāpamānamya paṃcavāṇairjaghāna tam"
+        },
+        {
+          "ref": "82.9",
+          "sanskrit": "tataḥ so'pi dhanurdhṛtvā chāyāṃ bāṇānmumoca ha | tadyuddhaṃ pārthivādvāste jīvitā ye hanūmatā"
+        },
+        {
+          "ref": "82.10",
+          "sanskrit": "dadṛśurvānarāḥ sarve puṣpakāhvānasaṃsthitāḥ | sītayā raghuvīrastu kalpavṛkṣatale sthitaḥ"
+        }
+      ],
+      "claim": "Sītā projects shadow/Chaṇḍikā against Mūlakāsura; Rāma and Sītā witness from Puṣpaka; distinct local shadow episode.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM12",
+      "source": "pr-manohara",
+      "witness": "AN_MAN_PR",
+      "refs": [
+        "116.61",
+        "116.62",
+        "116.63",
+        "116.64",
+        "116.65",
+        "116.66",
+        "116.67",
+        "116.68",
+        "116.69",
+        "116.70"
+      ],
+      "verses": [
+        {
+          "ref": "116.61",
+          "sanskrit": "pāṭhāttadadhaṃ śravaṇe vyākhyātuśca daśādhikam | vālmīkinā kṛtaṃ yacca śatakoṭipravistaram"
+        },
+        {
+          "ref": "116.62",
+          "sanskrit": "tatsarveṣāmādibhūtaṃ mahāmaṃgalakārakam | rāmāyaṇādeva nānā saṃti rāmāyaṇāni hi"
+        },
+        {
+          "ref": "116.63",
+          "sanskrit": "śeṣabhūtaṃ caturviṃśatsahasraṃ prathamaṃ smṛtam | tathā ca yogavāsiṣṭhamadhyātmāruyaṃ tathāsmṛtam"
+        },
+        {
+          "ref": "116.64",
+          "sanskrit": "vāyuputrakṛtaṃ cāpi nāradoktaṃ tathā punaḥ | laghurāmāyaṇaṃ caiva bṛhadrarāmāyaṇaṃ tathā"
+        },
+        {
+          "ref": "116.65",
+          "sanskrit": "agastyuktaṃ mahāśreṣṭhaṃ sārarāmāyaṇaṃ tathā | deharāmāyaṇaṃ cāpi vṛttarāmāyaṇaṃ punaḥ"
+        },
+        {
+          "ref": "116.66",
+          "sanskrit": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ"
+        },
+        {
+          "ref": "116.67",
+          "sanskrit": "ātmadharmaṃ śvetaketuṛṣeścaiva jaṭāyuṣaḥ"
+        },
+        {
+          "ref": "116.68",
+          "sanskrit": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam"
+        },
+        {
+          "ref": "116.69",
+          "sanskrit": "tathā''naṃdarāmāyaṇametanmaṃgalakārakam | evaṃ sahasraśaḥ saṃti śrīrāmacaritāni hi"
+        },
+        {
+          "ref": "116.70",
+          "sanskrit": "kaḥ samartho'sti teṣāṃ hi saṃkhyāṃ vaktuṃ savistarāt śatakoṭimitādeva vibhaktāni pṛthak pṛthak"
+        }
+      ],
+      "claim": "Catalogue of Rāmāyaṇas and statement thousands of Rāma narratives; not dated and not identified as the ones Sītā heard. OCR segmentation retained.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM13",
+      "source": "pr-manohara",
+      "witness": "AN_MAN_PR",
+      "refs": [
+        "126.6",
+        "126.38"
+      ],
+      "verses": [
+        {
+          "ref": "126.6",
+          "sanskrit": "asya śrīsītākavacastotramaṃtrasya agastyaṛṣiḥ | śrīpotā devatā | anuṣṭupchandaḥ | rāmeti bījam | janakajeti śaktiḥ | avanijeti kīlakam | padmākṣasutetyastram | mātuluṅgīti kavacam mūlakāsuraghātinīti mantraḥ | śrīsītārāmacandraprītyarthaṃ sakalakāmanāsiddhyarthaṃ jape viniyogaḥ atha aṃgulinyāsaḥ || oṃhrāṃ sītāyai aṃguṣṭhābhyāṃ namaḥ | oṃhīṃ rāmāyai tarjanībhyāṃ namaḥ | oṃhūṃ janakajāyai madhyamābhyāṃ namaḥ | oṃhaiṃ avaninnāyai anāmikābhyāṃ namaḥ | oṃhauṃ padmākṣasutāyai kaniṣṭhikābhyāṃ namaḥ | oṃhaḥ mātuluṅgayai karatalakarapṛṣṭhābhyāṃ namaḥ || evaṃ hṛdayādyaṅganyāsaḥ kāryaḥ atha dhyānam sītāṃ kamalapatrākṣīṃ vidyutpuñjasamaprabhām | dvibhujāṃ sukumārāṃgīṃ pītakauśeyavāsinīm"
+        },
+        {
+          "ref": "126.38",
+          "sanskrit": "asya śrīsītānāmāṣṭottaraśatamaṃtrasya agastyaṛṣiḥ | anuṣṭup chandaḥ | rameti bījam mātuluṃgīti śaktiḥ | padmākṣejeti kīlakam | avanijetyaṅgam | janakajeti kavacam | mūlakāsuramarditīti paramo mantraḥ | śrīsītārāmacandraprītyarthaṃ sakalakāmanāsiddhayarthaṃ jape viniyogaḥ athāṃgulinyāsaḥ | oṃsītāyai aṃguṣṭhābhyāṃ namaḥ | oṃramāyai tarjanībhyāṃ namaḥ | oṃmātuluṃgyai madhyamābhyāṃ namaḥ | oṃpadmākṣajāyai anāmikābhyāṃ namaḥ | oṃavanijñāyai kaniṣṭhikābhyāṃ namaḥ oṃjanakajāyai karatalakarapṛṣṭhābhyāṃ namaḥ | atha hṛdayādinyāsaḥ | oṃsītāyai hṛdayāya namaḥ oṃramāyai śirase svāhā | oṃmātuluṅgyai śikhāyai vaṣaṭ | oṃpadmākṣajāyai netratrāya vaṣaṭ oṃjanakātmajāyai astrāya phaṭ | oṃmūlakāsuramardinyai iti digbaṃdhaḥ atha sītā'ṣṭottaraśatanāma stotram vāmāṃge raghunākasya rucire yā saṃsthitā śobhanā yā viprādhipayānaratnanayanā yā viprapālānanā vidyutpuṃjavirājamānavasanā bhaktātisaṃkhaṇḍanā śrīmadrāghavapādapadmayugala nyastekṣaṇā sā'vatu"
+        }
+      ],
+      "claim": "Padmākṣasutā, Mātuluṅgī, Janakajā, Avanijā and Mūlakāsuraghātinī epithets; no independent births.",
+      "evidence": "local digital root"
+    },
+    {
+      "id": "SM14",
+      "source": "https://eternalraga.com/en/scriptures/puranas/devi-bhagavatam/9/16",
+      "witness": "DEVIBHAGAVATA",
+      "refs": [
+        "9.16.52–53"
+      ],
+      "verses": [
+        {
+          "ref": "9.16.52–53",
+          "sanskrit": "कृते युगे वेदवती कुशध्वजसुता शुभा । त्रेतायां रामपत्नी च सीतेति जनकात्मजा ॥ तच्छाया द्रौपदी देवी द्वापरे द्रुपदात्मजा । त्रिहायणी च सा प्रोक्ता विद्यमाना युगत्रये ॥"
+        }
+      ],
+      "claim": "Vedavatī in Kṛta, true Sītā in Tretā, her shadow as Draupadī in Dvāpara; no ordinal or named Kalpa.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM15",
+      "source": "https://eternalraga.com/en/scriptures/puranas/devi-bhagavatam/9/16",
+      "witness": "DEVIBHAGAVATA",
+      "refs": [
+        "9.16.2–5,19,21–23,34,49–51,62"
+      ],
+      "verses": [
+        {
+          "ref": "9.16.2–5,19,21–23,34,49–51,62",
+          "sanskrit": "इत्युक्त्वा सा च योगेन देहत्यागं चकार ह । गङ्गायां तां च संन्यस्य स्वगृहं रावणो ययौ"
+        }
+      ],
+      "claim": "Kuśadhvaja and Mālavati; Vedavatī relinquishes body by yoga, Gaṅgā disposal; Agni shadow, Puṣkara divine 300,000 years, Svargalakṣmī then Draupadī; real Sītā returns to Kamalā.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM16",
+      "source": "https://www.hindi.satsangdhara.net/deviP/deviP-09-15.htm",
+      "witness": "DEVIBHAGAVATA",
+      "refs": [
+        "9.15.7–10,46–50"
+      ],
+      "verses": [
+        {
+          "ref": "9.15.7–10,46–50",
+          "sanskrit": "कालोऽतियातो दैवेन युगानामेकविंशतिः"
+        }
+      ],
+      "claim": "Dakṣa-sāvarṇi to Indra-sāvarṇi paternal genealogy, Vṛṣadhvaja, Ratha-dhvaja, Dharma-dhvaja/Kuśadhvaja; 21 yugas elapsed (class unspecified). Not ruling-Manu assignment.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM17",
+      "source": "https://dharmasthan.in/books/brahma-vaivarta-purana/prakriti-khanda/adhyaya-14",
+      "witness": "BRAHMAVAIVARTA",
+      "refs": [
+        "2.14.3,19,21–22,31–34,48–54,63"
+      ],
+      "verses": [
+        {
+          "ref": "2.14.3,19,21–22,31–34,48–54,63",
+          "sanskrit": "कृते युगे वेदवती कुशध्वजसुता शुभा । त्रेतायां रामपत्नी च सीतेति जनकात्मजा । तच्छाया द्रौपदी देवी द्वापरे द्रुपदात्मजा । त्रिहायणीति सा प्रोक्ता विद्यमाना युगत्रये"
+        }
+      ],
+      "claim": "Parallel Kṛta→Tretā→Dvāpara true/shadow chain; 300,000 divine years and Svargalakṣmī before Draupadī; no ordinal. Parallel wording not independent astronomical observation.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM18",
+      "source": "https://indike.org/pramana/in.purana.brahmavaivarta.4.116",
+      "witness": "BRAHMAVAIVARTA",
+      "refs": [
+        "4.116.15–24"
+      ],
+      "verses": [
+        {
+          "ref": "4.116.15–24",
+          "sanskrit": "kṛtayuge vedavatī tretāyāṃ janakātmajā / dvāpare draupadī chāyā tena kṛṣṇā trihāyaṇī"
+        }
+      ],
+      "claim": "Alternative shadow account: Nārāyaṇasarovara, 100 divine years, present Pāṇḍavas, future Svargalakṣmī. Do not merge with 2.14.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM19",
+      "source": "https://sanskritdocuments.org/doc_z_misc_general/tIrthamAhAtmyamkUrmapurANe.html",
+      "witness": "KURMA",
+      "refs": [
+        "2.34.125–139"
+      ],
+      "verses": [
+        {
+          "ref": "2.34.125–139",
+          "sanskrit": "chāyā"
+        }
+      ],
+      "claim": "Agni substitution; shadow consumed in fire, true Sītā restored. Conflicts with shadow survival in other Purāṇas. No local ordinal.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM20",
+      "source": "https://vedpuran.net/wp-content/uploads/2021/05/adbhut-ramayan-hindi.pdf#page=105",
+      "witness": "ADBHUTA",
+      "refs": [
+        "8.34–39"
+      ],
+      "verses": [
+        {
+          "ref": "8.34–39",
+          "sanskrit": "विमानवरमारुह्य कुरुक्षेत्रं जगाम सा । तत्र गर्भं विनिक्षिप्य निश्चखान भुवस्तले ॥"
+        }
+      ],
+      "claim": "Mandodarī deposits embryo in Kurukṣetra, Janaka plough discovery; different conception narrative, no ordinal or named Kalpa.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM21",
+      "source": "https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html",
+      "witness": "PADMA",
+      "refs": [
+        "5.116 colophon"
+      ],
+      "verses": [
+        {
+          "ref": "5.116 colophon",
+          "sanskrit": "purākalpīyarāmāyaṇakathana"
+        }
+      ],
+      "claim": "Former-Kalpa narrative; no specific name, Manu, Yuga or one-to-one match to Sītā’s heard stories.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    },
+    {
+      "id": "SM22",
+      "source": "https://indike.org/pramana/in.purana.brahmavaivarta.2.13",
+      "witness": "BRAHMAVAIVARTA",
+      "refs": [
+        "2.13.7–10"
+      ],
+      "verses": [
+        {
+          "ref": "2.13.7–10",
+          "sanskrit": "dakṣasāvarṇi"
+        }
+      ],
+      "claim": "Different paternal genealogy from Devībhāgavata; no contemporary Manu assigned to Sītā.",
+      "evidence": "external Sanskrit edition; key excerpt only"
+    }
+  ],
+  "tracks": [
+    [
+      "VAL_CE",
+      "Vedavatī → Janaka’s Sītā",
+      "Kṛta → Tretā",
+      "Unknown",
+      "Unknown",
+      "SM01"
+    ],
+    [
+      "VAL_REC",
+      "Vedavatī → lotus maiden → Janaka’s Sītā",
+      "Kṛta → unknown intermediary → Tretā",
+      "Unknown",
+      "Unknown",
+      "SM02"
+    ],
+    [
+      "ADH",
+      "Sītā ↔ concurrent Māyā-Sītā; earlier heard narratives unassigned",
+      "28th Tretā recurrence (this story only)",
+      "Unknown",
+      "Unknown",
+      "SM03–06"
+    ],
+    [
+      "AN_SAT",
+      "Padma → box → Sītā; four visits to Laṅkā (first two narrated, latter two predicted)",
+      "Tretā (Sāra 1.6.1); ordinal unknown",
+      "Unknown",
+      "Vaivasvata lineage only",
+      "SM07,09"
+    ],
+    [
+      "AN_PR",
+      "Padma → Sītā; projected Chaṇḍikā",
+      "Ordinal unknown",
+      "Unknown",
+      "Unknown",
+      "SM08,10–11"
+    ],
+    [
+      "AN_MAN_PR",
+      "Same-source named epithets and catalogue",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "SM12–13"
+    ],
+    [
+      "DEVIBHAGAVATA",
+      "Vedavatī → true Sītā → Kamalā; shadow → Svargalakṣmī → Draupadī",
+      "Kṛta → Tretā → Dvāpara (shadow)",
+      "Unknown",
+      "Genealogy only",
+      "SM14–16"
+    ],
+    [
+      "BRAHMAVAIVARTA",
+      "2.14: shadow → Svargalakṣmī → Draupadī; 4.116: shadow → Draupadī → future Svargalakṣmī",
+      "Kṛta → Tretā → Dvāpara; ordinal unknown",
+      "Unknown",
+      "Genealogy only",
+      "SM17–18,22"
+    ],
+    [
+      "KURMA",
+      "True Sītā restored; shadow consumed",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "SM19"
+    ],
+    [
+      "ADBHUTA",
+      "Mandodarī embryo → Kurukṣetra → Janaka’s Sītā",
+      "Unknown",
+      "Unknown",
+      "Unknown",
+      "SM20"
+    ],
+    [
+      "PADMA",
+      "Former-Kalpa Rāmāyaṇa",
+      "Unknown",
+      "Former, unnamed",
+      "Unknown",
+      "SM21"
+    ]
+  ],
+  "duration_raw_ratio": 3000,
+  "actual_obliquity": null,
+  "birth_year": null,
+  "natal_changes": 0,
+  "earlier_heard_titles": null,
+  "earlier_heard_kalpas": null
+}

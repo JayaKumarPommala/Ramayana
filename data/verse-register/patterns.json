@@ -3535,5 +3535,141 @@
       "66"
     ],
     "formula": ""
+  },
+  {
+    "id": "P206",
+    "category": "observed",
+    "topic": "Sītā manifestations",
+    "title": "Vālmīki: Kṛta Vedavatī and Tretā Sītā",
+    "claim": "Two explicit Yuga labels. Received adds lotus intermediary.",
+    "limit": "No ordinal; CE does not contain intermediary in constituted main text.",
+    "refs": [
+      "SM01",
+      "SM02"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P207",
+    "category": "observed",
+    "topic": "Sītā manifestations",
+    "title": "Adhyātma: Sītā heard many Rāmāyaṇas",
+    "claim": "Hearing, not autobiography; this narrative 28th Tretā.",
+    "limit": "Earlier titles and cycles unknown.",
+    "refs": [
+      "SM03",
+      "SM04"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P208",
+    "category": "observed",
+    "topic": "Sītā manifestations",
+    "title": "Māyā-Sītā is concurrent",
+    "claim": "Agni substitution within one narrative.",
+    "limit": "Not another natal chart.",
+    "refs": [
+      "SM05",
+      "SM06"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P209",
+    "category": "observed",
+    "topic": "Sītā manifestations",
+    "title": "Ānanda: Padma and four visits",
+    "claim": "Padmākṣa identity, childhood recall, two predicted returns.",
+    "limit": "Visit ordinal ≠ Kalpa ordinal; pre-discovery eclipse ≠ birth eclipse.",
+    "refs": [
+      "SM07",
+      "SM08",
+      "SM09",
+      "SM10",
+      "SM11",
+      "SM13"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P210",
+    "category": "observed",
+    "topic": "Sītā manifestations",
+    "title": "Ānanda catalogue of Rāmāyaṇas",
+    "claim": "Many titles or attributions; thousands of narratives.",
+    "limit": "No exact linkage to Sītā’s heard works.",
+    "refs": [
+      "SM12"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P211",
+    "category": "variants",
+    "topic": "Sītā manifestations",
+    "title": "Purāṇic true vs shadow Sītā",
+    "claim": "Shadow, not true Sītā, becomes Draupadī; Kūrma shadow consumed.",
+    "limit": "Source-local contradiction; no Kalpa names.",
+    "refs": [
+      "SM14",
+      "SM15",
+      "SM17",
+      "SM18",
+      "SM19"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P212",
+    "category": "variants",
+    "topic": "Sītā manifestations",
+    "title": "Two duration and manifestation-order variants",
+    "claim": "300000 vs 100 divine years; Svargalakṣmī before/after Draupadī.",
+    "limit": "Raw ratio only; no dating.",
+    "refs": [
+      "SM17",
+      "SM18"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": "300000 / 100 = 3000 (raw counts)"
+  },
+  {
+    "id": "P213",
+    "category": "unresolved",
+    "topic": "Sītā manifestations",
+    "title": "Named Kalpa and Manu for manifestations",
+    "claim": "Sāvarṇi genealogy and former-Kalpa Padma narrative; Adbhuta distinct origin.",
+    "limit": "Genealogy ≠ contemporaneous Manu; no specific assignment.",
+    "refs": [
+      "SM16",
+      "SM20",
+      "SM21",
+      "SM22"
+    ],
+    "sections": [
+      "67"
+    ],
+    "formula": ""
   }
 ]

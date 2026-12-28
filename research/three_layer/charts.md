@@ -685,3 +685,16 @@ Earth layer adds named locality and route graph, not geodetic coordinates. Plane
 | Ānanda (all passages retained separately) | Explicit unnamed Kalpa alternatives; Vaivasvata genealogy | Ordinal unknown |
 
 No graha latitude, longitude, obliquity or natal fields changed. Location identity does not establish fixed coordinates across Kalpas.
+
+### v1.57 — Sītā manifestation chart (chronological, not a natal sky)
+
+| Witness | Manifestation sequence | Kalpa/Yuga coordinate | Natal delta |
+|---|---|---|---|
+| Vālmīki CE | Vedavatī → Sītā | Kṛta → Tretā; named Kalpa unknown | None |
+| Vālmīki received | Vedavatī → lotus maiden → Sītā | Kṛta → unknown → Tretā; Kalpa unknown | None |
+| Adhyātma | Sītā ↔ concurrent Māyā-Sītā; earlier heard narratives unassigned | This narrative 28th Tretā recurrence; Kalpa unknown | Childhood forest prediction only |
+| Ānanda Sāra | Padma → Sītā; four visits to Laṅkā, not four births | Tretā, ordinal unknown | Pre-discovery solar eclipse, not natal |
+| Ānanda Manohara 9 | Retain separate birth passage and epithets | No new Kalpa assignment | None |
+| Ānanda Manohara 12 | Retain separate birth passage and epithets | No new Kalpa assignment | None |
+
+Additional source-local tracks in §67 for Devībhāgavata, Brahmavaivarta, Kūrma, Adbhuta and Padma; do not import their birth data into the three independent Rāmāyaṇas. Planet, stellar, Rāhu/Ketu and Earth-coordinate layers unchanged.

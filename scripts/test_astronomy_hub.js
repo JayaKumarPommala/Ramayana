@@ -144,3 +144,12 @@ elem('geoWitness').value='ANANDA';elem('geoWitness').onchange();assert(elem('geo
 elem('geoWitness').value='ADH';elem('geoWitness').onchange();assert(elem('geoRoutes').innerHTML.includes('2.5.60')&&!elem('geoRoutes').innerHTML.includes('R_1.005.007'));
 elem('geoCap').value='5';elem('geoCap').onchange();assert(elem('geoPlot').innerHTML.includes('53.9123')&&elem('geoPlot').innerHTML.includes('<svg'));
 assert.equal(JSON.parse(D.audits['site_location_inverse.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');console.log('Location sources, independent route graphs and latitude frontier passed');
+call("research('sita-manifestations')");
+const sm=JSON.parse(D.audits['sita_manifestation_audit_results.json']);
+assert.equal(sm.records.length,22);assert.equal(sm.tracks.length,11);assert.equal(sm.natal_changes,0);assert.equal(sm.earlier_heard_kalpas,null);
+assert(elem('sitaTrack').innerHTML.includes('<svg')&&elem('sitaVerses').innerHTML.includes('R_7.017.031'));
+elem('sitaW').value='ADH';elem('sitaW').onchange();assert(elem('sitaVerses').innerHTML.includes('रामायणानि')&&!elem('sitaVerses').innerHTML.includes('R_7.017.031'));
+elem('sitaW').value='AN_SAT';elem('sitaW').onchange();assert(elem('sitaVerses').innerHTML.includes('तुर्यवेलायां'));
+assert.equal(sm.duration_raw_ratio,3000);
+assert.equal(JSON.parse(D.audits['sita_manifestation_audit.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');
+console.log('Sītā independent timelines, source filtering, Sanskrit verses and unknown chronology checks passed');
