@@ -1,0 +1,3 @@
+{"stage": "source", "level": "INFO", "event": "AUTHENTICATED_DIGITAL_ROOTS", "detail": {"groups": 21, "unique_verse_refs": 86}}
+{"stage": "geometry", "level": "INFO", "event": "CHECKED", "detail": {"city_ratio": 4, "site_fixtures": 6, "conditional_cells": 32}}
+{"stage": "finish", "level": "INFO", "event": "COMPLETE", "detail": {"actual_site": null, "actual_obliquity": null}}

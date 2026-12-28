@@ -136,3 +136,11 @@ assert(elem('clPlot').innerHTML.includes('<svg')&&elem('clPlot').innerHTML.inclu
 elem('clCase').value='298:1/4';elem('clCase').onchange();assert(elem('clPlot').innerHTML.includes('1.6406')&&elem('clPlot').innerHTML.includes('83.9123'));
 assert(cl.cases.filter(r=>r.compatible).every(r=>r.synthetic_fixtures.every(f=>Math.max(...f.residuals.map(Math.abs),Math.abs(f.coronation_sunrise_residual))<1e-12&&Math.min(...f.rising,f.coronation_rising_derivative)>0)));
 assert(JSON.parse(D.audits['corise_latitude_inverse.log.jsonl'].trim().split('\n').at(-1)).event==='COMPLETE');console.log('Correlated co-rise latitude and free obliquity fixtures passed');
+call("research('site-location')");
+const gl=JSON.parse(D.audits['site_location_inverse_results.json']);
+assert.equal(gl.records.length,21);assert.equal(gl.actual_latitude,null);assert.equal(gl.actual_epsilon,null);
+assert(elem('geoRoutes').innerHTML.includes('R_1.005.007')&&elem('geoRoutes').innerHTML.includes('<svg'));
+elem('geoWitness').value='ANANDA';elem('geoWitness').onchange();assert(elem('geoRoutes').innerHTML.includes('23.96')&&elem('geoRoutes').innerHTML.includes('New confluence'));
+elem('geoWitness').value='ADH';elem('geoWitness').onchange();assert(elem('geoRoutes').innerHTML.includes('2.5.60')&&!elem('geoRoutes').innerHTML.includes('R_1.005.007'));
+elem('geoCap').value='5';elem('geoCap').onchange();assert(elem('geoPlot').innerHTML.includes('53.9123')&&elem('geoPlot').innerHTML.includes('<svg'));
+assert.equal(JSON.parse(D.audits['site_location_inverse.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');console.log('Location sources, independent route graphs and latitude frontier passed');

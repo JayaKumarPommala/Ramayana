@@ -1,0 +1,766 @@
+{
+  "version": "1.55",
+  "records": [
+    {
+      "id": "GL01",
+      "source": "ce-1",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_1.005.005",
+        "R_1.005.006",
+        "R_1.005.007",
+        "R_1.005.009",
+        "R_1.005.017"
+      ],
+      "verses": [
+        {
+          "ref": "R_1.005.005",
+          "sanskrit": "kosalo nāma muditaḥ sphīto janapado mahān\nniviṣṭaḥ sarayūtīre prabhūtadhanadhānyavān"
+        },
+        {
+          "ref": "R_1.005.006",
+          "sanskrit": "ayodhyā nāma nagarī tatrāsīl lokaviśrutā\nmanunā mānavendreṇa yā purī nirmitā svayam"
+        },
+        {
+          "ref": "R_1.005.007",
+          "sanskrit": "āyatā daśa ca dve ca yojanāni mahāpurī\nśrīmatī trīṇi vistīrṇā suvibhaktamahāpathā"
+        },
+        {
+          "ref": "R_1.005.009",
+          "sanskrit": "tāṃ tu rājā daśaratho mahārāṣṭravivardhanaḥ\npurīm āvāsayām āsa divi devapatir yathā"
+        },
+        {
+          "ref": "R_1.005.017",
+          "sanskrit": "gṛhagāḍhām avicchidrāṃ samabhūmau niveśitām\nśālitaṇḍulasaṃpūrṇām ikṣukāṇḍarasodakām"
+        }
+      ],
+      "claim": "Kosala on Sarayū; Ayodhyā 12 by 3 yojanas on level ground, Daśaratha residence; no axial bearing or coordinates.",
+      "characters": "dasharatha;manu"
+    },
+    {
+      "id": "GL02",
+      "source": "ce-1",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_1.017.006",
+        "R_1.017.008",
+        "R_1.017.009"
+      ],
+      "verses": [
+        {
+          "ref": "R_1.017.006",
+          "sanskrit": "kausalyājanayad rāmaṃ divyalakṣaṇasaṃyutam\nviṣṇor ardhaṃ mahābhāgaṃ putram ikṣvākunandanam"
+        },
+        {
+          "ref": "R_1.017.008",
+          "sanskrit": "bharato nāma kaikeyyāṃ jajñe satyaparākramaḥ\nsākṣād viṣṇoś caturbhāgaḥ sarvaiḥ samudito guṇaiḥ"
+        },
+        {
+          "ref": "R_1.017.009",
+          "sanskrit": "atha lakṣmaṇaśatrughnau sumitrājanayat sutau\nvīrau sarvāstrakuśalau viṣṇor ardhasamanvitau"
+        }
+      ],
+      "claim": "Births in royal narrative; city implied by residence, no astronomical horizon.",
+      "characters": "rama;bharata;laksmana;satrughna;kausalya;kaikeyi;sumitra"
+    },
+    {
+      "id": "GL03",
+      "source": "ce-1",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_1.023.007",
+        "R_1.023.008"
+      ],
+      "verses": [
+        {
+          "ref": "R_1.023.007",
+          "sanskrit": "kailāsaparvate rāma manasā nirmitaṃ saraḥ\nbrahmaṇā naraśārdūla tenedaṃ mānasaṃ saraḥ"
+        },
+        {
+          "ref": "R_1.023.008",
+          "sanskrit": "tasmāt susrāva sarasaḥ sāyodhyām upagūhate\nsaraḥpravṛttā sarayūḥ puṇyā brahmasaraścyutā"
+        }
+      ],
+      "claim": "Textual Kailāsa–Mānasa–Sarayū–Ayodhyā river connection, no measured coordinates.",
+      "characters": "rama;visvamitra"
+    },
+    {
+      "id": "GL04",
+      "source": "ce-2",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_2.043.007",
+        "R_2.043.008",
+        "R_2.043.009",
+        "R_2.043.010",
+        "R_2.044.001",
+        "R_2.044.002"
+      ],
+      "verses": [
+        {
+          "ref": "R_2.043.007",
+          "sanskrit": "etā vāco manuṣyāṇāṃ grāmasaṃvāsavāsinām\nśṛṇvann atiyayau vīraḥ kosalān kosaleśvaraḥ"
+        },
+        {
+          "ref": "R_2.043.008",
+          "sanskrit": "tato vedaśrutiṃ nāma śivavārivahāṃ nadīm\nuttīryābhimukhaḥ prāyād agastyādhyuṣitāṃ diśam"
+        },
+        {
+          "ref": "R_2.043.009",
+          "sanskrit": "gatvā tu suciraṃ kālaṃ tataḥ śītajalāṃ nadīm\ngomatīṃ goyutānūpām atarat sāgaraṃgamām"
+        },
+        {
+          "ref": "R_2.043.010",
+          "sanskrit": "gomatīṃ cāpy atikramya rāghavaḥ śīghragair hayaiḥ\nmayūrahaṃsābhirutāṃ tatāra syandikāṃ nadīm"
+        },
+        {
+          "ref": "R_2.044.001",
+          "sanskrit": "viśālān kosalān ramyān yātvā lakṣmaṇapūrvajaḥ\nāsasāda mahābāhuḥ śṛṅgaverapuraṃ prati"
+        },
+        {
+          "ref": "R_2.044.002",
+          "sanskrit": "tatra tripathagāṃ divyāṃ śivatoyām aśaivalām\ndadarśa rāghavo gaṅgāṃ puṇyām ṛṣinisevitām"
+        }
+      ],
+      "claim": "Kosala→Vedaśruti→direction inhabited by Agastya→Gomatī→Syandikā→Śṛṅgaverapura/Gaṅgā; direction not observed star altitude.",
+      "characters": "rama;sita;laksmana;sumantra"
+    },
+    {
+      "id": "GL05",
+      "source": "ce-2",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_2.086.035"
+      ],
+      "verses": [
+        {
+          "ref": "R_2.086.035",
+          "sanskrit": "sā prayātā mahāsenā gajavājirathākulā\ndakṣiṇāṃ diśam āvṛtya mahāmegha ivotthitaḥ\nvanāni tu vyatikramya juṣṭāni mṛgapakṣibhiḥ"
+        }
+      ],
+      "claim": "Bharata army travels south; qualitative route bearing, not natal latitude.",
+      "characters": "bharata"
+    },
+    {
+      "id": "GL06",
+      "source": "val_rec",
+      "witness": "VAL_REC",
+      "refs": [
+        "1.5.5",
+        "1.5.6",
+        "1.5.7",
+        "1.5.9",
+        "1.5.17"
+      ],
+      "verses": [
+        {
+          "ref": "1.5.5",
+          "sanskrit": "कोसलो नाम मुदितस्स्फीतो जनपदो महान् । निविष्टस्सरयूतीरे प्रभूतधनधान्यवान्"
+        },
+        {
+          "ref": "1.5.6",
+          "sanskrit": "अयोध्या नाम नगरी तत्रासील्लोकविश्रुता । मनुना मानवेन्द्रेण या पुरी निर्मिता स्वयम्"
+        },
+        {
+          "ref": "1.5.7",
+          "sanskrit": "आयता दश च द्वे च योजनानि महापुरी । श्रीमती त्रीणि विस्तीर्णा सुविभक्तमहापथा"
+        },
+        {
+          "ref": "1.5.9",
+          "sanskrit": "तां तु राजा दशरथो महाराष्ट्रविवर्धन: । पुरीमावासयामास दिवं देवपतिर्यथा"
+        },
+        {
+          "ref": "1.5.17",
+          "sanskrit": "गृहगाढामविच्छिद्रां समभूमौ निवेशिताम् । शालितण्डुलसम्पूर्णामिक्षुकाण्डरसोदकाम्"
+        }
+      ],
+      "claim": "Received independently states same 12:3 yojana geometry, Sarayū and city.",
+      "characters": "dasharatha;manu"
+    },
+    {
+      "id": "GL07",
+      "source": "val_rec",
+      "witness": "VAL_REC",
+      "refs": [
+        "1.18.8",
+        "1.18.9",
+        "1.18.10"
+      ],
+      "verses": [
+        {
+          "ref": "1.18.8",
+          "sanskrit": "ततो यज्ञे समाप्ते तु ऋतूनां षट्समत्ययु:। ततश्च द्वादशे मासे चैत्रे नावमिके तिथौ"
+        },
+        {
+          "ref": "1.18.9",
+          "sanskrit": "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु। ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह"
+        },
+        {
+          "ref": "1.18.10",
+          "sanskrit": "प्रोद्यमाने जगन्नाथं सर्वलोकनमस्कृतम्। कौसल्याऽजनयद्रामं सर्वलक्षणसंयुतम्"
+        }
+      ],
+      "claim": "Birth horizon language; coordinates still absent, exact geometric co-rise only comparator.",
+      "characters": "rama;kausalya"
+    },
+    {
+      "id": "GL08",
+      "source": "val_rec",
+      "witness": "VAL_REC",
+      "refs": [
+        "1.24.8",
+        "1.24.9"
+      ],
+      "verses": [
+        {
+          "ref": "1.24.8",
+          "sanskrit": "कैलासपर्वते राम मनसा निर्मितं सर:। ब्रह्मणा नरशार्दूल तेनेदं मानसं सर:"
+        },
+        {
+          "ref": "1.24.9",
+          "sanskrit": "तस्मात्सुस्राव सरसस्सायोध्यामुपगूहते । सर प्रवृत्ता सरयू: पुण्या ब्रह्मसरश्च्युता"
+        }
+      ],
+      "claim": "Kailāsa–Mānasa–Sarayū flows by Ayodhyā; no observed angle.",
+      "characters": "rama;visvamitra"
+    },
+    {
+      "id": "GL09",
+      "source": "val-rec-2",
+      "witness": "VAL_REC",
+      "refs": [
+        "2.49.10",
+        "2.49.11",
+        "2.49.12",
+        "2.50.1",
+        "2.50.12"
+      ],
+      "verses": [
+        {
+          "ref": "2.49.10",
+          "sanskrit": "ततो वेदश्रुतिं नाम शिववारिवहां नदीम्। उत्तीर्याभिमुखः प्रायादगस्त्याध्युषितां दिशम्"
+        },
+        {
+          "ref": "2.49.11",
+          "sanskrit": "गत्वा तु सुचिरं कालं ततः शीतजलां नदीम्। गोमतीं गोयुतानूपामतरत्सागरङ्गमाम्"
+        },
+        {
+          "ref": "2.49.12",
+          "sanskrit": "गोमतीं चाप्यतिक्रम्य राघवः शीघ्रगैर्हयैः। मयूरहंसाभिरुतां ततार स्यन्दिकां नदीम्"
+        },
+        {
+          "ref": "2.50.1",
+          "sanskrit": "विशालान् कोसलान् रम्यान् यात्वा लक्ष्मणपूर्वजः। अयोध्याभिमुखो धीमान् प्राञ्जलिर्वाक्यमब्रवीत्"
+        },
+        {
+          "ref": "2.50.12",
+          "sanskrit": "तत स्त्रिपथगां दिव्यां शिवतोयामशैवलाम्। ददर्श राघवो गङ्गां पुण्यामृषिनिषेविताम्"
+        }
+      ],
+      "claim": "Vedaśruti→Agastya direction→Gomatī→Syandikā→Gaṅgā, no precise bearings or duration.",
+      "characters": "rama;sita;laksmana;sumantra"
+    },
+    {
+      "id": "GL10",
+      "source": "val-rec-2",
+      "witness": "VAL_REC",
+      "refs": [
+        "2.92.37"
+      ],
+      "verses": [
+        {
+          "ref": "2.92.37",
+          "sanskrit": "सा प्रयाता महासेना गजवाजिरथाकुला। दक्षिणां दिशमावृत्य महामेघ इवोत्थितः"
+        }
+      ],
+      "claim": "Bharata army southward; no latitude.",
+      "characters": "bharata"
+    },
+    {
+      "id": "GL11",
+      "source": "adh",
+      "witness": "ADH",
+      "refs": [
+        "1.3.1",
+        "1.3.13",
+        "1.3.14",
+        "1.3.15"
+      ],
+      "verses": [
+        {
+          "ref": "1.3.1",
+          "sanskrit": "अथ राजा दशरथः श्रीमान् सत्यपरायणः अयोध्याधिपतिर्वीरः सर्वलोकेषु विश्रुतः"
+        },
+        {
+          "ref": "1.3.13",
+          "sanskrit": "देवता इव रेजुस्ताः स्वभासा राजमन्दिरे दशमे मासि कौसल्या सुषुवे पुत्रमद्भुतम्"
+        },
+        {
+          "ref": "1.3.14",
+          "sanskrit": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके"
+        },
+        {
+          "ref": "1.3.15",
+          "sanskrit": "मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले आविरासीज्जगन्नाथः परमात्मा सनातनः"
+        }
+      ],
+      "claim": "Ayodhyā ruler and royal residence, then birth; no geographic latitude or natal solar altitude.",
+      "characters": "dasharatha;rama;kausalya"
+    },
+    {
+      "id": "GL12",
+      "source": "adh-2",
+      "witness": "ADH",
+      "refs": [
+        "2.5.51",
+        "2.5.60",
+        "2.6.21"
+      ],
+      "verses": [
+        {
+          "ref": "2.5.51",
+          "sanskrit": "रामस्तु तमसातीरं गत्वा तत्रावसत्सुखी जलं प्राश्य निराहारो वृक्षमूलेऽस्वपद्विभुः"
+        },
+        {
+          "ref": "2.5.60",
+          "sanskrit": "गङ्गातीरं समागच्छच्छृङ्गवेराविदूरतः गङ्गां दृष्ट्वा नमस्कृत्य स्नात्वा सानन्दमानसः"
+        },
+        {
+          "ref": "2.6.21",
+          "sanskrit": "गुहस्तान् वाहयामास ज्ञातिभिः सहितः स्वयम् गङ्गामध्ये गतां गङ्गां प्रार्थयामास जानकी"
+        }
+      ],
+      "claim": "Tamasā→Gaṅgā near Śṛṅgavera→Guha crossing; no transfer of Vālmīki dimensions.",
+      "characters": "rama;sita;laksmana;guha"
+    },
+    {
+      "id": "GL13",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.1.30@1:29",
+        "1.1.32@1:31",
+        "1.1.35@1:34"
+      ],
+      "verses": [
+        {
+          "ref": "1.1.30@1:29",
+          "sanskrit": "इक्ष्वाकुवंशप्रवरः क्षत्रियो लोकविश्रुतः । बलवान् सरयूतीरे अयोध्यायां पार्थिवोत्तमः"
+        },
+        {
+          "ref": "1.1.32@1:31",
+          "sanskrit": "अयोध्यायास्तु सान्निध्ये देशे श्रीकोसलाह्वये । कोसलायां महापुण्यः कोसलाख्यो नृपो महान्"
+        },
+        {
+          "ref": "1.1.35@1:34",
+          "sanskrit": "तथा दशरथश्चापि साकेते सरयूजले । नौकास्थो जलजां क्रीडां चक्रे वै मंत्रिबंधुभिः"
+        }
+      ],
+      "claim": "Sarayū at Ayodhyā/Sāketa; Kosala situated near Ayodhyā in this account, not automatically identical political geography to Vālmīki.",
+      "characters": "dasharatha;kausalya"
+    },
+    {
+      "id": "GL14",
+      "source": "pr-1-20",
+      "witness": "AN_PR",
+      "refs": [
+        "1.30",
+        "1.32",
+        "2.4",
+        "7.72",
+        "7.73",
+        "7.75"
+      ],
+      "verses": [
+        {
+          "ref": "1.30",
+          "sanskrit": "ikṣvākuvaṃśapravaraḥ kṣatriyo lokaviśrutaḥ | balavān sarayutīre'pyodhyāyāṃ pārthivottamaḥ"
+        },
+        {
+          "ref": "1.32",
+          "sanskrit": "ayodhyāyāstu sānnidhye deśe śrīkosalāhvaye | kosalāyāṃ mahāpuṇyaḥ kosalākhyo nṛpo mahān"
+        },
+        {
+          "ref": "2.4",
+          "sanskrit": "atha viṣṇuścaitramāsi navamyāṃ madhyage ravau | sūtikāgṛhamadhye'tha kausalyāyāḥ puro'bhavat caturbhujaḥ pītavāsā meghaśyāmo mahādyutiḥ"
+        },
+        {
+          "ref": "7.72",
+          "sanskrit": "samāśvāsya janān rāmastamasātīramāyayau | māghamāse site pakṣe paṃcamyāṃ parame'hani"
+        },
+        {
+          "ref": "7.73",
+          "sanskrit": "prāpte hyaṣṭādaśe varṣe rāghavāya mahātmane | āsīnnahūnaprayāṇaṃ hi svapuryāstamasāvaṭam"
+        },
+        {
+          "ref": "7.75",
+          "sanskrit": "uṣitvāaikāṃ niśāṃ tatra śṛṃgaverapuraṃ yayau | guhena mānitaścāpi tatra rātri nināya saḥ"
+        }
+      ],
+      "claim": "Ayodhyā, Sarayū, neighboring Kosala, birth in lying-in chamber at midday, exile Tamasā then Śṛṅgavera; distinct clock retained.",
+      "characters": "dasharatha;rama;kausalya;sita;laksmana;guha"
+    },
+    {
+      "id": "GL15",
+      "source": "pr-manohara",
+      "witness": "AN_MAN_PR",
+      "refs": [
+        "121.3",
+        "121.4",
+        "121.5",
+        "121.23"
+      ],
+      "verses": [
+        {
+          "ref": "121.3",
+          "sanskrit": "ayodhyāpālakasyātha rājño daśarathasya hi | kausalyāyāstu bhāryāyā jaṭharānnirgato bahiḥ"
+        },
+        {
+          "ref": "121.4",
+          "sanskrit": "caitre māsi site pakṣe navamyāṃ parame dine | punarvasvarkṣanakṣatre proccasthe grahapaṃcake"
+        },
+        {
+          "ref": "121.5",
+          "sanskrit": "madhyāhne prakaṭo jātaḥ śrīrāmo rājasadmani | ānandaśca tadā jātaḥ sarvatra jagatītale"
+        },
+        {
+          "ref": "121.23",
+          "sanskrit": "tattīrthaṃ mama nāmnā hi khyātiṃ śreṣṭhāṃ gamiṣyati | ayodhyāyāṃ rāmatīrthe sarayūjalamadhyage"
+        }
+      ],
+      "claim": "Ayodhyā ruler; Rama born in palace at midday; Rāmatīrtha Sarayū separately identified. Noon is time, not measured zenith angle.",
+      "characters": "dasharatha;rama;kausalya"
+    },
+    {
+      "id": "GL16",
+      "source": "pr-21-40",
+      "witness": "AN_PR",
+      "refs": [
+        "22.35",
+        "22.36",
+        "22.39",
+        "22.40",
+        "22.41",
+        "22.58"
+      ],
+      "verses": [
+        {
+          "ref": "22.35",
+          "sanskrit": "tataḥ sītā'bravīdvākyaṃ punaḥ śrīrāmacoditā | yatra gaṅgā ca sarayū saṃgatā'sti raghūdvaha"
+        },
+        {
+          "ref": "22.36",
+          "sanskrit": "tatra gaṅgottare deśe gaṃtumicchati me manaḥ iti sītāvaraḥ śrutvā tathetyuktvā raghūdvahaḥ"
+        },
+        {
+          "ref": "22.39",
+          "sanskrit": "sarayūsaṅgame gaṅgāpūjanārthaṃ tvayā saha | mātṛbhirmantribhiḥ sainyaiḥ suhṛdbhirbharatena ca"
+        },
+        {
+          "ref": "22.40",
+          "sanskrit": "śatrughnena puristhaiśca janairviprairyathāsukham | senāniveśasthānāni yojanādvāntarāṇi ca"
+        },
+        {
+          "ref": "22.41",
+          "sanskrit": "pūritāmannatoyādyaiḥ kalpanīyāni vai pṛthak iti rāmavacaḥ śrutvā sa tatheti tvarānvitaḥ"
+        },
+        {
+          "ref": "22.58",
+          "sanskrit": "senāniveśasthānāni yojanā sarvavistare | kalpanīyāni yuṣmābhiḥ pūritānyannavāribhiḥ"
+        }
+      ],
+      "claim": "Gaṅgā–Sarayū confluence, intended northern locality of Gaṅgā; yojana camp interval/extent wording, no camp count or total mileage.",
+      "characters": "rama;sita;laksmana;bharata;satrughna"
+    },
+    {
+      "id": "GL17",
+      "source": "pr-21-40",
+      "witness": "AN_PR",
+      "refs": [
+        "23.61",
+        "23.62",
+        "23.68",
+        "23.72",
+        "23.73"
+      ],
+      "verses": [
+        {
+          "ref": "23.61",
+          "sanskrit": "kvaciddinamatikramya kvacidve trīṇi rāghavaḥ | sthitvā paśyankautukāni rañjayan janakātmajām60 śanaiḥ śanairyayau mārge māsenaikena rāghavaḥ | āpa jīrṇaṃ mudgalena tyaktamāśramamuttamam"
+        },
+        {
+          "ref": "23.62",
+          "sanskrit": "rāmamāgatamājñāya mudgalo nūtanāśramāt | bhāgīrathyā dakṣiṇataḥ prāpa rāmāṃtikaṃ tadā"
+        },
+        {
+          "ref": "23.68",
+          "sanskrit": "sānnidhyaṃ nātra gaṅgāyāḥ sarayvā api nātra vai iti matvā mayā tyaktaścāśramo'yaṃ mahattamaḥ"
+        },
+        {
+          "ref": "23.72",
+          "sanskrit": "tadrāghavavacanaṃ śrutvā rāghavaṃ prāha mudgalaḥ | yadyatra sarayūnadyāḥ saṃgamo hi bhaviṣyati"
+        },
+        {
+          "ref": "23.73",
+          "sanskrit": "jāhnavyā tarhyahaṃ cātraṃ vatsye rāma yathāsukham | tattasya vacanaṃ śrutvā rāghavaḥ prāha taṃ punaḥ"
+        }
+      ],
+      "claim": "One month slow pilgrimage with one/two/three-day stops; Mudgala arrives from south of Bhāgīrathī; no speed or distance. 23.61 contains 23.60 in digital order.",
+      "characters": "rama;sita;mudgala"
+    },
+    {
+      "id": "GL18",
+      "source": "pr-21-40",
+      "witness": "AN_PR",
+      "refs": [
+        "23.79",
+        "23.80",
+        "23.84",
+        "23.86",
+        "23.87",
+        "23.88",
+        "23.90",
+        "23.91"
+      ],
+      "verses": [
+        {
+          "ref": "23.79",
+          "sanskrit": "tadā harṣeṇa netrātte patitāścāśrubiṃdavaḥ | himālaye tato jātā nadī puṇyā śubhodakā"
+        },
+        {
+          "ref": "23.80",
+          "sanskrit": "sākṣānnārāyaṇasyaiva ānandāśrusamudbhavā | śanairbindusaraḥ prāpa tasmācca mānasaṃ yayau"
+        },
+        {
+          "ref": "23.84",
+          "sanskrit": "yadyatrāvāsti te cittaṃ yaṣṭuṃ nṛpatisattama | ānayasva nadīṃ ramyāṃ mānasātpātakāpahām"
+        },
+        {
+          "ref": "23.86",
+          "sanskrit": "sa śaro mānasaṃ bhittvā tasmānniṣkāsya tāṃ nadīm| ayodhyāmānayāmāsa paṃthānaṃ darśayanniva"
+        },
+        {
+          "ref": "23.87",
+          "sanskrit": "śaramārgānusāreṇāyodhyāyāṃ prāpa vai nadī | mahodadhau pūrvadeśe militā raghunandana"
+        },
+        {
+          "ref": "23.88",
+          "sanskrit": "ānītā sā śareṇeva śarayūśceti kathyate| sarovarātsamudbhūtā sarayūśceti kecana"
+        },
+        {
+          "ref": "23.90",
+          "sanskrit": "bhāgīrathī samānītā tvatpādābjasamudbhavā | tapasā śaṃkaraṃ toṣya sarayvāṃ militā'tha sā"
+        },
+        {
+          "ref": "23.91",
+          "sanskrit": "varadānātkalau śaṃbhorgaṅgā khyātiṃ gamiṣyati | agre sāgaraparyantamenāṃ gaṅgāṃ vadaṃti hi"
+        }
+      ],
+      "claim": "Himalaya→Bindusaras→Mānasa→Ayodhyā→eastern ocean; Bhāgīrathī joins Sarayū. Narrative hydrology, not survey.",
+      "characters": "rama;manu;bhagiratha;mudgala"
+    },
+    {
+      "id": "GL19",
+      "source": "pr-21-40",
+      "witness": "AN_PR",
+      "refs": [
+        "23.95",
+        "23.96",
+        "23.97",
+        "23.98",
+        "23.100",
+        "23.104",
+        "24.2"
+      ],
+      "verses": [
+        {
+          "ref": "23.95",
+          "sanskrit": "sarayūmānayasvātra śaraṃ muktvā mamājñayā | tatheti rāmavacanādgṛhītvā cāpaṃ sa lakṣmaṇaḥ"
+        },
+        {
+          "ref": "23.96",
+          "sanskrit": "śaraṃ muktvā taṭaṃ bhittvā sarayūmānayatkṣaṇāt | sarayū sā dvidhā bhūtvā mudgalāśramamāyayau"
+        },
+        {
+          "ref": "23.97",
+          "sanskrit": "jāhnavyā militā sāpi tāṃ dṛṣṭvā rāghavo'bravīt | atra sthitvā lakṣmaṇena dāriteyaṃ mahānadī"
+        },
+        {
+          "ref": "23.98",
+          "sanskrit": "ato dadrīti nāmnā'tra nagarī khyātimeṣyati | dadrīyaṃ jagatīmadhye badaryāśca yavādhikā"
+        },
+        {
+          "ref": "23.100",
+          "sanskrit": "mudgalasyāśrame'traiva sā nītā sarayūrnadī | paśya saumitriṇā muktvā śaraṃ mannāmacihnitam"
+        },
+        {
+          "ref": "23.104",
+          "sanskrit": "navīnasarayūnadyā bhāgīrathyāstu saṃgame | pūjanaṃ tvaṃ mayā sākaṃ kartumarhasi maithili"
+        },
+        {
+          "ref": "24.2",
+          "sanskrit": "kṣaṇena vṛddhā sarayūryatra sā gaṅgayā śubhā | saṅgatā'sti mahāśreṣṭhā tatra prāpa videhajā"
+        }
+      ],
+      "claim": "Sarayū split into old and new channels; new Dadri/Mudgala confluence distinct from old confluence. No geodetic calibration.",
+      "characters": "rama;sita;laksmana;mudgala"
+    },
+    {
+      "id": "GL20",
+      "source": "an-2",
+      "witness": "AN_SAT_YATRA",
+      "refs": [
+        "2.3.35@1:33",
+        "2.3.39@1:37",
+        "2.4.96@1:96",
+        "2.4.104@1:104",
+        "2.5.2@1:2"
+      ],
+      "verses": [
+        {
+          "ref": "2.3.35@1:33",
+          "sanskrit": "ततः सीताऽब्रवीद्‌वाक्यं पुनः श्रीरामचोदिता । यत्र गङ्‌गा च सरयू संगताऽस्ति रघूद्वह"
+        },
+        {
+          "ref": "2.3.39@1:37",
+          "sanskrit": "सरयूसङ्‌गमे गङ्‌गापूजनार्थं त्वया सह । मातृभिर्मन्त्रिभिः सैन्यैः सुहद्‌भिर्भरतेन च"
+        },
+        {
+          "ref": "2.4.96@1:96",
+          "sanskrit": "शरं मुक्त्वा तटं भित्त्वा सरयूमानयत्क्षणात् । सरयू सा द्विधा भूत्वा मुद्गलाश्रममाययौ"
+        },
+        {
+          "ref": "2.4.104@1:104",
+          "sanskrit": "नवीनसरयूनद्या भागीरथ्यास्तु संगमे । पूजनं त्वं मया साकं कर्तुमर्हसि मैथिलि"
+        },
+        {
+          "ref": "2.5.2@1:2",
+          "sanskrit": "क्षणेन वृद्धा सरयूर्यत्र सा गङ्‌गया शुभा । सङ्‌गताऽस्ति महाश्रेष्ठा तत्र प्राप विदेहजा"
+        }
+      ],
+      "claim": "Separate digital witness independently attests old/new Sarayū confluences.",
+      "characters": "rama;sita;laksmana;mudgala"
+    },
+    {
+      "id": "GL21",
+      "source": "pr-21-40",
+      "witness": "AN_PR",
+      "refs": [
+        "28.6",
+        "28.7"
+      ],
+      "verses": [
+        {
+          "ref": "28.6",
+          "sanskrit": "himādrau devagaṃdharvasevite dhātumaṃḍale | mahāpathaṃ tato gatvā yayau tanmānasaṃ saraḥ"
+        },
+        {
+          "ref": "28.7",
+          "sanskrit": "yasmānnirgatā gaṃgā sarayuḥ pāpanāśinī | kaṃjāni yatra haimāni yatra haṃsāḥ sahasraśaḥ"
+        }
+      ],
+      "claim": "Pilgrimage Mānasa in Himādri; both Gaṅgā and Sarayū said to issue from it, no latitude.",
+      "characters": "rama;sita"
+    }
+  ],
+  "city_ratio": 4,
+  "aspect": [
+    {
+      "phi": 0,
+      "angular_span_ratio": 4.0
+    },
+    {
+      "phi": 20,
+      "angular_span_ratio": 4.256711089903648
+    },
+    {
+      "phi": 30,
+      "angular_span_ratio": 4.618802153517006
+    },
+    {
+      "phi": 45,
+      "angular_span_ratio": 5.65685424949238
+    },
+    {
+      "phi": 60,
+      "angular_span_ratio": 7.999999999999998
+    },
+    {
+      "phi": 80,
+      "angular_span_ratio": 23.035081932574524
+    }
+  ],
+  "trial_site_latitudes": [
+    0,
+    20,
+    25,
+    30,
+    35,
+    45,
+    60,
+    80
+  ],
+  "conditional_received": [
+    {
+      "B": 1,
+      "total_min": 88.78102411899528,
+      "epsilon_min": [
+        88.78102411899528,
+        68.78102411899528,
+        63.781024118995276,
+        58.781024118995276,
+        53.781024118995276,
+        43.781024118995276,
+        28.781024118995276,
+        8.781024118995276
+      ]
+    },
+    {
+      "B": 3,
+      "total_min": 86.34451411129602,
+      "epsilon_min": [
+        86.34451411129602,
+        66.34451411129602,
+        61.34451411129602,
+        56.34451411129602,
+        51.34451411129602,
+        41.34451411129602,
+        26.34451411129602,
+        6.3445141112960215
+      ]
+    },
+    {
+      "B": 5,
+      "total_min": 83.91231216417508,
+      "epsilon_min": [
+        83.91231216417508,
+        63.91231216417508,
+        58.91231216417508,
+        53.91231216417508,
+        48.91231216417508,
+        38.91231216417508,
+        23.912312164175077,
+        3.912312164175077
+      ]
+    },
+    {
+      "B": 10,
+      "total_min": 77.86891593561988,
+      "epsilon_min": [
+        77.86891593561988,
+        57.86891593561988,
+        52.86891593561988,
+        47.86891593561988,
+        42.86891593561988,
+        32.86891593561988,
+        17.86891593561988,
+        0
+      ]
+    }
+  ],
+  "actual_latitude": null,
+  "actual_longitude": null,
+  "actual_epsilon": null,
+  "formula": "D_EW/D_NS≈cos(phi) Δlongitude/Δlatitude; |phi|+epsilon≥90−atan(tan B/c)",
+  "c": 0.8203202950849053
+}

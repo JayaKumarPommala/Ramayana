@@ -3362,5 +3362,112 @@
       "64"
     ],
     "formula": "(P×n)·u>0"
+  },
+  {
+    "id": "P196",
+    "category": "observed",
+    "topic": "Birthplace and location inverse",
+    "title": "Ayodhyā geographic anchors",
+    "claim": "CE and received separately give Sarayū, Kosala and 12 by 3 yojanas.",
+    "limit": "No axes/coordinates; natal locality contextual.",
+    "refs": [
+      "GL01",
+      "GL02",
+      "GL06",
+      "GL07"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": "12/3=4"
+  },
+  {
+    "id": "P197",
+    "category": "observed",
+    "topic": "Birthplace and location inverse",
+    "title": "Distinct southward route",
+    "claim": "Vedaśruti, Gomatī, Syandikā, Gaṅgā and southward travel constrain route topology.",
+    "limit": "Agastya direction is not a stellar altitude.",
+    "refs": [
+      "GL04",
+      "GL05",
+      "GL09",
+      "GL10"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P198",
+    "category": "observed",
+    "topic": "Birthplace and location inverse",
+    "title": "Adhyātma palace and route",
+    "claim": "Ayodhyā ruler, palace, Tamasā and Gaṅgā near Śṛṅgavera.",
+    "limit": "No imported Vālmīki dimensions or co-rise.",
+    "refs": [
+      "GL11",
+      "GL12"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P199",
+    "category": "observed",
+    "topic": "Birthplace and location inverse",
+    "title": "Ānanda old and new Sarayū confluences",
+    "claim": "Northern Gaṅgā locality, Mudgala from south, new and old confluences kept distinct.",
+    "limit": "Narrative hydrology; no modern river identification or survey.",
+    "refs": [
+      "GL13",
+      "GL14",
+      "GL16",
+      "GL17",
+      "GL18",
+      "GL19",
+      "GL20",
+      "GL21"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P200",
+    "category": "derived",
+    "topic": "Birthplace and location inverse",
+    "title": "Noon and city aspect do not fix latitude",
+    "claim": "Midday not zenith; even assumed cardinal city axes leave angular span ratio unknown.",
+    "limit": "No measured altitude, shadow or angular width.",
+    "refs": [
+      "GL01",
+      "GL06",
+      "GL15"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": "h=90−|φ−δ☉|; Δλ/Δφ≈4/cosφ"
+  },
+  {
+    "id": "P201",
+    "category": "conditional",
+    "topic": "Birthplace and location inverse",
+    "title": "Received site–obliquity frontier",
+    "claim": "Given independent site latitude and lunar cap B, §64 comparator imposes minimum ε.",
+    "limit": "Neither input known; no application to other works.",
+    "refs": [
+      "GL07",
+      "R03"
+    ],
+    "sections": [
+      "65"
+    ],
+    "formula": "ε≥max(0,90−atan(tan B/c)−|φ|)"
   }
 ]

@@ -662,3 +662,16 @@ Exact-contact assumption not authenticated; §62 longitude comparator also fails
 | Adhyātma | No explicit Guru–Moon rising pair | None |
 | Ānanda | Manohara compound uncertain; no received family transfer | None |
 No physical latitude or obliquity inferred (§64). Conditional horizon geometry only.
+
+### v1.55 — birthplace and terrestrial reference frame
+
+| Independent witness | Natal location from internal context | Geographic latitude / longitude | Natal sky delta |
+|---|---|---|---|
+| Vālmīki CE | Ayodhyā, Kosala, Sarayū; city 12 × 3 yojanas | Unknown | None; CE horoscope absent |
+| Vālmīki received | Ayodhyā, Kosala, Sarayū; 12 × 3 yojanas | Unknown | Previous conditional co-rise family only |
+| Adhyātma | Ayodhyā ruler and royal palace | Unknown | None; no transfer of dimensions / co-rise |
+| Ānanda Sāra | Ayodhyā/Sāketa, Sarayū; lying-in chamber in narrative | Unknown | None; midday not zenith |
+| Ānanda Manohara 9 | Prior internal birthplace context only; no new site clause in birth passage | Unknown | None |
+| Ānanda Manohara 12 | Ayodhyā ruler, royal palace, midday | Unknown | None |
+
+Earth layer adds named locality and route graph, not geodetic coordinates. Planet, stellar, Rāhu/Ketu layers unchanged. Ānanda old/new river confluences preserved separately. Received-only trial site/cap matrix §65; no physical latitude, ε, birth year or changed constant.

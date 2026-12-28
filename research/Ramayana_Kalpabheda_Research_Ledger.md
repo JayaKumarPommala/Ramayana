@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.54 • 27 December 2026  
+**Version:** 1.55 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3824,3 +3824,35 @@ The analytic construction and verified synthetic examples establish **non-identi
 
 ### 64.5 Integrity
 All 666 reviewed records and 50 independent natal rows remain unchanged, no additional original observation. Patterns P191–P195. New exact inverse script/results/log, deliberate invalid fixture, specialist route Astronomical research → Co-rise latitude inverse. No date search, new constants, modern ephemeris, changed natal field, or cross-work propagation. Source data restored from verified existing branch; publishing workflow regenerates full atlas.
+
+## 65. Birthplace, geographic topology and the local horizon (v1.55)
+
+**Goal:** Independently identify the natal locality in each work and determine whether terrestrial geography supplies the missing geographic latitude in §64. Original Sanskrit digital roots only; no assumed modern Ayodhyā coordinates, birth year, ephemeris, commentary, changed constant or physical stellar zero. Source transcription/OCR limitations retained; not a fresh manuscript collation.
+
+### 65.1 Vālmīki — constituted text and received text separately
+
+CE 1.5.5–7: **kosalo nāma muditaḥ sphīto janapado mahān / niviṣṭaḥ sarayūtīre prabhūtadhanadhānyavān // ayodhyā nāma nagarī tatrāsīl lokaviśrutā / manunā mānavendreṇa yā purī nirmitā svayam // āyatā daśa ca dve ca yojanāni mahāpurī / śrīmatī trīṇi vistīrṇā suvibhaktamahāpathā**. CE 1.5.9 places Daśaratha there, 1.5.17 describes level ground; CE 1.17.6–9 gives births in this royal context. City 12 × 3 yojanas, aspect 4:1; no orientation, longitude or latitude. Received 1.5.5–7,9,17 independently gives the same geography; 1.18.8–10 gives the distinct natal horoscope. Locality is contextually inferred for the birth, not a measured birthplace coordinate in either natal verse.
+
+CE 1.23.7–8 and received 1.24.8–9 connect Kailāsa/Mānasa to Sarayū flowing by Ayodhyā. CE 2.43.7–10 describes leaving Kosala, crossing Vedaśruti, travelling toward Agastya's direction, then Gomatī and Syandikā; CE 2.44.1–2 connects Śṛṅgaverapura to Gaṅgā. Received 2.49.10–12, 2.50.1,12 independently preserve the route sequence. CE 2.86.35 and received 2.92.37 explicitly state **dakṣiṇāṃ diśam** for Bharata's travel. This supports relative southward route geography, not a measurement of Canopus at Ayodhyā; **agastyādhyuṣitāṃ diśam** is a direction inhabited by Agastya, not an observed altitude, heliacal rising or crossing time.
+
+### 65.2 Adhyātma — location independently supported, geometry unknown
+
+Bāla 1.3.1 **अथ राजा दशरथः श्रीमान् सत्यपरायणः अयोध्याधिपतिर्वीरः सर्वलोकेषु विश्रुतः** and 1.3.13 **देवता इव रेजुस्ताः स्वभासा राजमन्दिरे दशमे मासि कौसल्या सुषुवे पुत्रमद्भुतम्** independently link Ayodhyā's ruler and the palace birth context. 1.3.14–15 supplies the calendar and graha terms, not a geographic coordinate. Ayodhyā 2.5.51 (Tamasā), 2.5.60 (Gaṅgā near Śṛṅgavera), 2.6.21 (Guha crossing) constrain the route topology. No transfer of Vālmīki's dimensions, natal co-rise or conditional latitude family.
+
+### 65.3 Ānanda — geographical reconstruction adds old/new river channels
+
+Sāra Satsangdhara 1.1.30,32,35 places Daśaratha at Ayodhyā on Sarayū and describes Kosala near Ayodhyā; unlike Vālmīki's formulation, it gives a neighboring polity in the marriage story. Pramāṇa 1.30,32 and 2.4 (birth in sūtikāgṛha at midday), 7.72–75 (Tamasā then Śṛṅgavera) are independent corroborating print-transcription evidence, with OCR noise retained. Manohara print 121.3–5 independently describes birth of the Ayodhyā ruler's son at midday in the palace. Noon is not directly overhead: at geometric upper culmination altitude h=90°−|φ−δ☉|, and without h or shadow length it supplies no latitude. No assumption of exact meridian instant for broad midday wording; no merger of passages or Vālmīki's co-rise.
+
+Yātrākāṇḍa Pramāṇa 22.35–36 **yatra gaṅgā ca sarayū saṃgatā'sti raghūdvaha / tatra gaṅgottare deśe gaṃtumicchati me manaḥ** identifies confluence and a locality north of Gaṅgā. 22.40–41,58 mention camp spacing/extent in yojanas; 23.60–61 (digital unit 23.61 contains both) describes travel over one month with one, two or three day stops. Number of camps, path length, speed and bearing not given; no mileage multiplication. 23.62 **bhāgīrathyā dakṣiṇataḥ prāpa rāmāṃtikaṃ tadā** describes Mudgala coming from south of Bhāgīrathī, not natal observation.
+
+23.79–91 describes river origin in Himalaya, Bindusaras, Mānasa, then Ayodhyā, and the eastern ocean; 28.6–7 describes Mānasa in Himādri as source of both rivers. Narrated hydrology, not a modern river survey. Especially important: 23.96 **śaraṃ muktvā taṭaṃ bhittvā sarayūmānayatkṣaṇāt / sarayū sā dvidhā bhūtvā mudgalāśramamāyayau**. 23.97–98 identifies new confluence/Dadrī; 23.104 **navīnasarayūnadyā bhāgīrathyāstu saṃgame** distinguishes the new confluence; 24.2 **vṛddhā sarayūr yatra sā gaṅgayā śubhā** the old confluence. Satsangdhara Yātrā 2.4.96,104 and 2.5.2 corroborate the distinction within Ānanda. Do not identify a modern river segment from name alone, nor treat supernatural channel formation as quantitative geodesy. The two confluences must remain separate nodes in the geography graph.
+
+### 65.4 Numerical inverse and explicit information gap
+
+City length/width=12/3=4. Even **if** the long axis were east–west and short axis north–south (not stated), the small-area spherical approximation D_EW/D_NS ≈ cosφ·Δlongitude/Δlatitude gives angular span ratio 4/cosφ. Radius and yojana conversion cancel; φ stays free because no angular spans are supplied. Trial φ=0°,30°,60° gives span ratios 4, 4.6188, 8. No geographic coordinate solved. Relative direction, route ordering and a narrative river connection do not supply a pole altitude or registered global coordinate.
+
+Received-only previous §64 quarter-day contact comparator c=0.820320… retained unchanged. For trial cap B, |φ|+ε ≥ 90°−atan(tan B/c). **Neither B nor φ is authenticated**. At illustrative |φ|=20°,25°,30°,35°, B=5° yields necessary ε≥63.9123°,58.9123°,53.9123°,48.9123° respectively. These are sensitivity cases, not ancient site estimates; do not apply to CE, Adhyātma or Ānanda. Strong conditional rejection diagnostic if an independent site latitude and lunar latitude ceiling are later recovered; no actual planet position/obliquity changed.
+
+### 65.5 Next discriminating evidence and integrity
+
+A text must supply an observed geographic latitude proxy: Dhruva/celestial pole angular elevation at the natal city (not just direction); observed noon śaṅku/chāyā ratio at specified solar phase; quantified length of day/night with independent declination; or a surveyed angular-distance network tied to known celestial/geographic reference. Local noon alone, city dimensions, river names and travel time do not provide this. 21 reviewed geographical groups, 86 unique source-unit locators indexed with full Sanskrit source text (GL01–GL21); some repeat previously known natal context rather than independent astronomical observations. Source-local charts unchanged, no actual new astronomical position, no chronology cross-transfer. Patterns P196–P201; numerical inverse/logs and specialist route Astronomical research → Birthplace & location inverse.
