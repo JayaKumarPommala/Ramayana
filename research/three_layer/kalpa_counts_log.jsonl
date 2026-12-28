@@ -1,5 +1,8 @@
-{"stage": "input", "level": "INFO", "event": "passages", "detail": 29}
+{"stage": "input", "level": "INFO", "event": "passages", "detail": 36}
 {"stage": "calendar", "level": "INFO", "event": "complete_cycles_and_junctions", "detail": [994, 15]}
+{"stage": "chronology", "level": "INFO", "event": "branches", "detail": [["Vi\u1e63\u1e47u \u00b7 first", 0, 18000, 18001, 17892000], ["K\u016brma CE \u00b7 eighth\u00b9", 7, 18007, 18008, 17898958]]}
+{"stage": "calendar", "level": "INFO", "event": "excluded_cycle_lengths", "detail": [6, 2160, 108000, 108042, 216000]}
+{"stage": "calendar", "level": "EXPECTED_REJECTION", "event": "subtract_junctions_twice", "detail": 988}
 {"stage": "scope", "level": "INFO", "event": "local_ordinal", "detail": 450}
 {"stage": "scope", "level": "EXPECTED_REJECTION", "event": "night_as_creation", "detail": 36000}
 {"stage": "scope", "level": "EXPECTED_REJECTION", "event": "all_lengths_as_tretas", "detail": 18000000}

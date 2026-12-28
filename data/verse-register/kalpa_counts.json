@@ -28,7 +28,14 @@
     "HX25": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up",
     "HX26": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n280/mode/1up",
     "TK10": "https://sa.wikisource.org/w/index.php?oldid=333906",
-    "TK11": "https://sa.wikisource.org/w/index.php?oldid=333906"
+    "TK11": "https://sa.wikisource.org/w/index.php?oldid=333906",
+    "TK18": "https://archive.org/details/xjkw-kurma-purana-muhurta-ratna-of-ishvara-dasa-1722-au/page/n21/mode/1up",
+    "TK19": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "TK20": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "TK21": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "TK22": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
+    "TK23": "https://archive.org/details/feRA_vishnu-purana-missing-pages-gurukul-kangri-collection/page/n42/mode/1up",
+    "TK24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
   },
   "groups": [
     [
@@ -84,6 +91,18 @@
         "TK10",
         "TK11"
       ]
+    ],
+    [
+      "Vārāha · scan, apparatus and parallels",
+      [
+        "TK18",
+        "TK19",
+        "TK20",
+        "TK21",
+        "TK22",
+        "TK23",
+        "TK24"
+      ]
     ]
   ],
   "natal": [
@@ -121,6 +140,50 @@
       "Vedānta",
       "No new time marker",
       "No recurrence multiplier."
+    ]
+  ],
+  "readings": [
+    [
+      "Viṣṇu 1.3 · TK05, TK23",
+      "प्रथमः · first of the second half",
+      "Pādma ends the first half",
+      "18,000"
+    ],
+    [
+      "Kūrma 5 · edition and TK03, TK19",
+      "अष्टमः · eighth",
+      "सप्तमः · seventh, Pādma",
+      "18,007 if counted from midpoint"
+    ],
+    [
+      "Kūrma · manuscript n21, TK18",
+      "अग्रतः (?) · in front",
+      "सोऽन्तिमः · the last",
+      "No secure numeral"
+    ],
+    [
+      "Kūrma · reported म₁, TK20–21",
+      "आदिमः · initial",
+      "Variant at the name in 23b",
+      "Supports initial wording only"
+    ],
+    [
+      "Kūrma · reported दे₉, TK20–21",
+      "अग्रजः · first-born",
+      "सोऽन्तिमः · the last",
+      "No explicit numeral"
+    ],
+    [
+      "Bhāgavata 3.11.33–36 · TK09",
+      "Vārāha in second half",
+      "Pādma ends first half",
+      "Compatible with first"
+    ],
+    [
+      "Brahmāṇḍa 1.6.6–7 · TK24",
+      "Present Vārāha",
+      "Interval with prior Kalpa",
+      "No ordinal"
     ]
   ]
 }

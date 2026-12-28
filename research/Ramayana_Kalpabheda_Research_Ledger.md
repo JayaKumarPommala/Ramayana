@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.66 • 28 December 2026
+**Version:** 1.67 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -5215,3 +5215,115 @@ The keys below are excerpts. Ellipses separate selected phrases. TK12–14 were 
 | [TK11](https://sa.wikisource.org/w/index.php?oldid=333906) | VISNUDHARMOTTARA 1.73.11–13 | सौरमासद्वयं राम ऋतुरित्यभिधीयते … ऋतुत्रयं चायनं स्यात्तद्द्वयं च समा स्मृता … मेषादिषट्कगे सूर्ये तेषां दिवस उच्यते … तुलादिषट्कगे सूर्ये तेषां रात्रिः | Two solar months per season, three seasons per ayana, two ayanas per year. The gods’ day and night have six signs each. No Rāma event here. |
 
 Run `python research/three_layer/kalpa_counts.py` to reproduce the two calendars, closure, ordinal check and projections. The sibling `kalpa_counts_results.json` and `kalpa_counts_log.jsonl` preserve the results and rejected overcounts. `--error-fixture` tests an invalid 1,000-Tretā input and must exit nonzero before writing output. The 29 indexed passages include 17 new records. The recurrence claims and arithmetic are graded separately in Patterns.
+
+## 77. Which Vārāha is current, and where do the sandhis count?
+
+**v1.67 · 28 December 2026** · [Interactive chart and leaf images](https://jayakumarpommala.github.io/Ramayana/#astronomy/kalpa-counts) · Patterns P304–P310
+
+**Use 18,000 completed daytime Kalpas for the Viṣṇu Purāṇa reading.** The current daytime is then number 18,001. Keep **18,007** as a conditional result for the edited Kūrma reading. The latter requires counting its “eighth” from the beginning of the second parārdha. The discrepancy occurs within the transmission of Kūrma itself. This updates the evidence status in §76 without assigning an epoch to any Rāmāyaṇa.
+
+### A. Completed days and Tretās
+
+| Reading | Days past midpoint | Completed Kalpas | Current ordinal | Completed Tretās |
+| --- | --- | --- | --- | --- |
+| Viṣṇu · first | 0 | 18,000 | 18,001 | 17,892,000 |
+| Kūrma CE · eighth¹ | 7 | 18,007 | 18,008 | 17,898,958 |
+
+¹ Kūrma Pūrva 5.2–3, 15–16 gives a century, its half, a daytime with an equal night and 300 + 60 Kalpas per year (TK01–02). For current ordinal n within the second half, completed daytimes = (100 ÷ 2) × 360 + (n − 1). The current day itself is incomplete. Its elapsed portion is outside this comparison. Viṣṇu explicitly supplies n = 1. The same 360-day year is applied for comparison. Kūrma 5.22 says tasya after naming one elapsed half. It does not repeat “of the second parārdha” as Viṣṇu does. The 7 → 8 pair is secure in the printed main text. Its reference point remains an interpretation.
+
+**Exclude the Manvantara sandhis once when counting Tretās.** Retain their duration in the full Kalpa. The two routes below agree on the Viṣṇudharmottara calendar (1.73.17–18, 34b–36, TK12–13).
+
+- Count the 14 Manu periods directly. Each contains 71 complete four-age sequences, hence 14 × 71 = 994 Tretās.
+- Start from duration instead. A Kṛta-length sandhi occupies 4,800 ÷ 12,000 = 0.4 of a cycle. The residual time gives (1,000 − 994) ÷ 0.4 = 15 junctions. They occupy 6 cycle lengths and contribute zero Tretās. The 1 + 13 + 1 placement is inferred. The text gives the unit and totals.
+- The internal sandhyā and sandhyāṃśa belong to the age (Viṣṇu 1.3.11–14, TK06). Tretā = 300 + 3,000 + 300 = 3,600 divine years. The core alone lasts 3,000. Either way, a complete cycle contains one Tretā.
+
+| Interval | Duration in cycles | Sandhis | Sandhi time in cycles | Complete Tretās |
+| --- | --- | --- | --- | --- |
+| One daytime Kalpa | 1,000 | 15 | 6 | 994 |
+| One year | 360,000 | 5,400 | 2,160 | 357,840 |
+| Completed half | 18,000,000 | 270,000 | 108,000 | 17,892,000 |
+| Before an eighth Kalpa¹ | 18,007,000 | 270,105 | 108,042 | 17,898,958 |
+| Full lifetime | 36,000,000 | 540,000 | 216,000 | 35,784,000 |
+
+The difference is 7 days × 14 Manus = 98 Manus. Their 6,958 complete cycles plus 105 junctions × 0.4 = 7,000 cycle lengths. Subtracting six from 994 again would give 988 in error. Subtracting 15 would mix junctions with cycles. Nights are separate. These are interval counts. Kālikā 60.39–42 and Bhūśuṇḍi Pūrva 99.95 give different recurrence statements. Neither yields an exact number of distinct Rāmas.
+
+### B. Kūrma manuscript and printed apparatus
+
+**Direct inspection, TK18.** [Balmeeki Campus, Nepal Sanskrit University, eGangotri scan n21](https://archive.org/details/xjkw-kurma-purana-muhurta-ratna-of-ishvara-dasa-1722-au/page/n21/mode/1up), Devanāgarī paper leaf, lines 9–11 from the top, just before the red-marked end of chapter five. [Preceding image n20](https://archive.org/details/xjkw-kurma-purana-muhurta-ratna-of-ishvara-dasa-1722-au/page/n20/mode/1up) ends chapter four and begins the time reckoning. The scan belongs to a composite item. No date is inferred from its filename. The working transcription normalizes sandhi spelling and avagraha. The less certain word is marked.
+
+> कल्पोऽयमग्रतः (?) … योऽतीतः सोऽन्तिमः कल्पः … वाराहो वर्त्तते …
+
+![Manuscript lines before the fifth chapter colophon](../docs/kurma-5-22-23.jpg)
+
+The previous Kalpa is called the last. The end of the first clause looks like agrataḥ, also found in TK04. This is weaker than an explicit prathamaḥ. The manuscript supplies no clear eighth/seventh pair here. No identification with a numbered manuscript of the edition is assumed.
+
+**Direct inspection of the edition, TK19–21.** A. S. Gupta, Kūrma Purāṇa, Kāśīrāj Trust (1971), [Pūrva 5.22–23, printed p. 40, right column, n124](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up). Read the main text separately from the variant entries underneath.
+
+> एकमत्र व्यतीतं तु परार्धं ब्रह्मणो द्विजाः । सांप्रतं वर्तते तद्वत् तस्य कल्पोऽयमष्टमः ॥२२॥ योऽतीतः सप्तमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्तते कल्पः तस्य वक्ष्यामि विस्तरम् ॥२३॥
+
+| Locus | Main text | Selected readings reported by the editor | Consequence |
+| --- | --- | --- | --- |
+| 22d, present | अष्टमः | [अं]तिमः in का₁, ब₁–₃, दे₁–₃,₅,₆ and ते₁. अग्रजः in दे₉,₁₀, ग्र₁,₂ and prints. आदिमः in म₁. | Initial, first-born and final wording cannot all be counted as eighth. Keep the brackets of the apparatus. |
+| 23a, past | सप्तमः | सोऽन्तिमः in दे₉,₁₀ and prints. ग्र₂ has आदितश्चरमः कल्पः. | The “last” here describes the prior day. It differs in scope from the variant in 22d. |
+| 23b, name | पाद्म | म₁ varies the name, with पक्ष in the apparatus. | The initial reading in म₁ does not license copying the edited Pādma wording into that witness. |
+| 23cd | वाराहो … | दे₁₀ and न₁ marked for absence of cd. दे₈ has a larger gap. | A missing line supplies no positive testimony to its name. |
+
+The [sigla list](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up) identifies दे₉ as BORI Poona 16 of 1873–74. [The next page](https://archive.org/details/kurmapuranaCE1971/page/n57/mode/1up) identifies म₁ as Malayalam palm leaf 110/1929, Kerala University Library, Trivandrum. These are **editor-reported** readings. The underlying leaves for those sigla have not been directly collated here. TK03 is a digital rendering of the edited reading. TK04 has agrataḥ, a different word from the apparatus’s agrajaḥ. No majority vote or archetype follows.
+
+### C. Independent Purāṇic controls
+
+![Printed Viṣṇu 1.3.26–27 in the Gurukul Kangri copy](../docs/visnu-1-3-26-27.jpg)
+
+**Viṣṇu Purāṇa.** The large-type Sanskrit in the [Gurukul Kangri copy, n42](https://archive.org/details/feRA_vishnu-purana-missing-pages-gurukul-kangri-collection/page/n42/mode/1up) ends chapter three with verse 27. It reads द्वितीयस्य परार्धस्य … प्रथमः परिकल्पितः. TK05 has prathamaḥ parikīrtitaḥ in 28. Both expressly locate Vārāha first in the second half. These are two presentations of the same passage. Only the Sanskrit base text was used. This is printed evidence. Both image crops above are from CC0 scans credited to eGangotri, with the original page links retained.
+
+**Bhāgavata 3.11.33–36** places Pādma at the end of the first half (tasyaiva cānte) and the current Vārāha in the second (dvitīyasyāpi). The word prathamaḥ is absent from that clause. **Brahmāṇḍa 1.6.6–7** discusses the interval between the past and present days. No ordinal is supplied. **Kūrma Uttara 43.50** calls this Vārāha sāttvika, a classification without a number.
+
+| Source | Present | Past | Result |
+| --- | --- | --- | --- |
+| Viṣṇu 1.3 · TK05, TK23 | प्रथमः · first of the second half | Pādma ends the first half | 18,000 |
+| Kūrma 5 · edition and TK03, TK19 | अष्टमः · eighth | सप्तमः · seventh, Pādma | 18,007 if counted from midpoint |
+| Kūrma · manuscript n21, TK18 | अग्रतः (?) · in front | सोऽन्तिमः · the last | No secure numeral |
+| Kūrma · reported म₁, TK20–21 | आदिमः · initial | Variant at the name in 23b | Supports initial wording only |
+| Kūrma · reported दे₉, TK20–21 | अग्रजः · first-born | सोऽन्तिमः · the last | No explicit numeral |
+| Bhāgavata 3.11.33–36 · TK09 | Vārāha in second half | Pādma ends first half | Compatible with first |
+| Brahmāṇḍa 1.6.6–7 · TK24 | Present Vārāha | Interval with prior Kalpa | No ordinal |
+
+### D. Source register and limits
+
+| Link | Witness and locus | Sanskrit key |
+| --- | --- | --- |
+| [TK01](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.2–3 · GRETIL | kālasaṃkhyā samāsena parārdhadvayakalpitā … nijena tasya mānena āyurvarṣaśataṃ smṛtam / tat parākhyaṃ tadardhaṃ ca parārdhamabhidīyate |
+| [TK02](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.11–12, 15–16 · GRETIL | tadekasaptatiguṇaṃ manorantaramucyate … manavaḥ syuścaturdaśa … brāhmamekamahaḥ kalpastāvatī rātririṣyate / caturyugasahastraṃ tu kalpamāhurmanīṣiṇaḥ // trīṇi kalpaśatāni syuḥ tathā ṣaṣṭirdvijottamāḥ / brahmaṇaḥ kathitaṃ varṣaṃ parākhyaṃ tacchataṃ viduḥ |
+| [TK03](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Pūrva 5.22–23 · GRETIL | ekamatra vyatītaṃ tu parārdhaṃ brahmaṇo dvijāḥ / sāṃprataṃ vartate tadvat tasya kalpo 'yamaṣṭamaḥ // yo 'tītaḥ saptamaḥ kalpaḥ pādma ityucyate budhaiḥ / vārāho vartate kalpaḥ |
+| [TK04](https://sa.wikisource.org/w/index.php?oldid=46788) | KURMA Pūrva 5.16, 22–23 · revision 46788 | त्रीणि कल्पशतानि स्युः तथा षष्टिर्द्विजोत्तमाः । ब्रह्मणः कथितं वर्षं परार्द्धं तच्छतं विदुः … सांप्रतं वर्त्तते त्वर्द्धं तस्य कल्पोऽयमग्रतः … योऽतीतः सोऽन्तिमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्त्तते कल्पः |
+| [TK05](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.5, 25–28 | āyurvarṣaśataṃ smṛtam / tatparākhyaṃ tadarddha ca parārdhamabhidhiyate … ekamasya vyatītaṃ tu parārdhaṃ brahmaṇo 'nagha / tasyāntebhūnmahākalpaḥ pādma ityabhiviśrutaḥ // dvitīyasya parārdhasya vartamānasya vai dvija / vārāha iti kalpoyaḥ prathamaḥ parikīrtitaḥ |
+| [TK06](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.11–14 | caturyugaṃ dvādaśabhis … catvāritrīṇi dve caikaṃ … tatpramāṇaiḥ śataiḥ saṃdhyā pūrvā tatrābhidhīyate / sandhyāṃśaścaiva tattulyo yugasyānantaro hi saḥ |
+| [TK07](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | VISNU_PURANA 1.3.18–21 | sādhikā hyekasaptatiḥ … aṣṭau śata sahasrāṇi divyayā saṃkhyayā smṛtam / dvipañcāśattathānyāni sahasrāṇyadhikāni tu … kāloyamadhikaṃ vinā |
+| [TK09](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm) | BHAGAVATA_PUR 3.11.32–36 | paramāyur vayaḥ-śatam … yad ardham āyuṣas tasya parārdham abhidhīyate / pūrvaḥ parārdho 'pakrānto hy aparo 'dya pravartate … brāhmo nāma … yaṃ pādmam abhicakṣate … vārāha iti vikhyāto |
+| [TK12](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up) | VISNUDHARMOTTARA 1.73.17–18 · scan n135 | समा शतैर्द्वादशभिर्दिव्यैस्तिष्ययुगं स्मृतम् … द्विगुणं द्वापरं ज्ञेयं त्रेता त्रिगुणमुच्यते … चतुर्गुणं कृतं प्रोक्तं … चतुर्युगं सहस्राणि राम द्वादश कीर्तितम् |
+| [TK13](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n135/mode/1up) | VISNUDHARMOTTARA 1.73.34b–36 · scan n135 | चतुर्युगैकसप्तत्या मन्वन्तरमिहोच्यते … कल्पस्तु राम विज्ञेयो मनवस्तु चतुर्दश … आदिमध्यान्तरालेषु मनूनां … कृतमानप्रमाणेन सन्धिर्भवति मानद … चतुर्युगसहस्रं तु कल्पमाहुर्मनीषिणः |
+| [TK18](https://archive.org/details/xjkw-kurma-purana-muhurta-ratna-of-ishvara-dasa-1722-au/page/n21/mode/1up) | KURMA Pūrva 5.22–23 · Devanāgarī manuscript n21, lines 9–11 | कल्पोऽयमग्रतः (?) … योऽतीतः सोऽन्तिमः कल्पः … वाराहो वर्त्तते |
+| [TK19](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.22–23 · Gupta ed. p. 40 | एकमत्र व्यतीतं तु परार्धं ब्रह्मणो द्विजाः । सांप्रतं वर्तते तद्वत् तस्य कल्पोऽयमष्टमः ॥२२॥ योऽतीतः सप्तमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्तते कल्पः तस्य वक्ष्यामि विस्तरम् ॥२३॥ |
+| [TK20](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.22d · apparatus p. 40 | [अं]तिमः … अग्रजः … आदिमः |
+| [TK21](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.23a–c · apparatus p. 40 | सोऽन्तिमः … आदितश्चरमः कल्पः … पक्ष … वराहो |
+| [TK22](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Uttara 43.48–50 | yo ’yaṃ pravartate kalpo vārāhaḥ sāttviko mataḥ / anye ca sāttvikāḥ kalpā mama teṣu parigrahaḥ |
+| [TK23](https://archive.org/details/feRA_vishnu-purana-missing-pages-gurukul-kangri-collection/page/n42/mode/1up) | VISNU_PURANA 1.3.25–27 · Gurukul Kangri print n42, large type | एकमस्य व्यतीतं तु परार्धं ब्रह्मणोऽनघ … द्वितीयस्य परार्धस्य वर्तमानस्य वै द्विज । वाराह इति कल्पो यः प्रथमः परिकल्पितः |
+| [TK24](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm) | BRAHMANDA_PUR 1.6.6–7 | yaścāyaṃ vartate kalpo vārāhaḥ sāṃprataḥ śubhaḥ / asmātkalpāttu yaḥ pūrvaḥ kalpo ’tītaḥ sanātanaḥ / tasya cāsya ca kalpasya madhyāvasthāṃ nibodhata |
+
+**Reproduction.** Run `python research/three_layer/kalpa_counts.py` for the two day counts, five duration checks, and differences. The deliberate `--error-fixture` fails if junction time is treated as complete cycles. See `kalpa_counts_results.json` and `kalpa_counts_log.jsonl`. The archive PDF SHA-1 values checked against item metadata are 7cf0b643da001e60b1e1530b2f9139dd325e3634 (TK18), 7ed19a557ac5c113152d94c0cfa70f31bf8dc6ea (TK19) and a4205c974da247f1d506daffa2f7ef4a1045ad2e (TK23). These checks verify file identity only.
+
+**Open.** Collate the physical or digitized leaves of म₁ and दे₉ at all four loci. The oldest recoverable Kūrma wording is unresolved. The Viṣṇu, Bhāgavata and Brahmāṇḍa controls are printed or electronic Sanskrit, without independent handwritten confirmation in this run. No astronomical constant, stellar identification or birth year enters the arithmetic.
+
+### Independent charts · §77
+
+| Work | Evidence retained | Natal consequence |
+| --- | --- | --- |
+| Vālmīki | CE and received kept separate | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No recurrence multiplier. |
+
+All 55 natal records are unchanged. The two Kalpa counts are comparative chronological models only. No source here assigns a particular Rāma a new Kalpa, Manu, Tretā, graha position or horizon. The CE and received Vālmīki readings and the three Ānanda passages retain their previous confidence and uncertainties.

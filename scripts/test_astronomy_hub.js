@@ -342,15 +342,33 @@ assert.equal(tk.local_ordinal,450);
 assert.equal(tk.slots*tk.cycle+tk.junctions*tk.ages[0][4],12000000);
 assert.deepStrictEqual(tk.rows[2].slice(1),[18000,252000,270000,18000000,18000,17892000]);
 call("research('kalpa-counts')");
-assert(elem('tkCount').textContent.startsWith('29 of 29'));
+assert(elem('tkCount').textContent.startsWith('36 of 36'));
 assert(elem('tkResults').innerHTML.includes('17,892,000'));
 for(const [i,n] of ['994','357,840','17,892,000','17,898,958','35,784,000'].entries()){
  elem('tkSpan').value=String(i);elem('tkSpan').onchange();
  assert(elem('tkResults').innerHTML.includes(n));
 }
 elem('tkGroup').value='2';elem('tkGroup').onchange();
-assert(elem('tkCount').textContent.startsWith('7 of 29'));
+assert(elem('tkCount').textContent.startsWith('7 of 36'));
 elem('tkFind').value='प्रतित्रेत';elem('tkFind').oninput();
-assert(elem('tkCount').textContent.startsWith('1 of 29')&&elem('tkSources').innerHTML.includes('TR02'));
+assert(elem('tkCount').textContent.startsWith('1 of 36')&&elem('tkSources').innerHTML.includes('TR02'));
 call("astroFindings('76')");assert.equal(elem('astroSection').value,'76');
 console.log('§76 calendar closure, scenarios, Sanskrit filters and ledger passed.');
+
+// §77. A junction occupies time without adding a Tretā.
+assert.deepStrictEqual(tk.delta,[7,98,105,7000,7,6958]);
+assert.deepStrictEqual(tk.sandhi_audit[3].slice(1),[18007000,270105,108042,17898958]);
+assert.deepStrictEqual(tk.branches.map(r=>r.slice(1)),[[0,18000,18001,17892000],[7,18007,18008,17898958]]);
+call("research('kalpa-counts')");
+assert(content().includes('kurma-5-22-23.jpg')&&content().includes('visnu-1-3-26-27.jpg'));
+assert(content().includes('18,008')&&content().includes('आदिमः'));
+for (const [i,r] of tk.sandhi_audit.entries()){
+ assert.equal(r[1]-r[3],r[4]);assert.equal(r[2]*4800,r[3]*12000);
+ elem('tkSpan').value=String(i);elem('tkSpan').onchange();
+ assert(elem('tkResults').innerHTML.includes(r[3].toLocaleString('en-US')+' in junction time'));
+}
+elem('tkGroup').value=String(JSON.parse(D.audits['kalpa_counts.json']).groups.length-1);
+elem('tkFind').value='आदिमः';elem('tkGroup').onchange();
+assert(elem('tkSources').innerHTML.includes('TK20')&&elem('tkCount').textContent.startsWith('1 of 36'));
+call("astroFindings('77')");assert.equal(elem('astroSection').value,'77');
+console.log('§77 manuscript, ordinal branches, independent junction totals and search passed.');

@@ -5220,5 +5220,128 @@
       "76"
     ],
     "formula": ""
+  },
+  {
+    "id": "P304",
+    "category": "observed",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "Last versus seventh",
+    "claim": "The handwritten Kūrma leaf n21 reads so ’ntimaḥ about the past Kalpa where the edition prints saptamaḥ.",
+    "limit": "The preceding line probably reads agrataḥ. Its ending remains provisional.",
+    "refs": [
+      "TK18",
+      "TK19",
+      "TK04"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P305",
+    "category": "variants",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "The first Kalpa in the apparatus",
+    "claim": "The edition reports ādimaḥ for म₁ in 22d and agrajaḥ for another group.",
+    "limit": "Do not reconstruct the rest of म₁ from the edited text. Its 23b also differs.",
+    "refs": [
+      "TK19",
+      "TK20",
+      "TK21"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P306",
+    "category": "observed",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "Two verse numbers, one ordinal",
+    "claim": "Viṣṇu names the first of the second half in both print 1.3.27 and digital 1.3.28.",
+    "limit": "The difference in numbering and final verb supplies no additional Kalpa.",
+    "refs": [
+      "TK05",
+      "TK23"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P307",
+    "category": "derived",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "Count sandhis as time only",
+    "claim": "Fifteen Kṛta-length junctions occupy six cycle lengths. The complete Tretā count already excludes them.",
+    "limit": "Keep both internal age twilights. A duration is not a count of births.",
+    "refs": [
+      "TK06",
+      "TK07",
+      "TK12",
+      "TK13"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": "1000 − 15 × 4800 / 12000 = 994"
+  },
+  {
+    "id": "P308",
+    "category": "conditional",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "Only seven extra completed days",
+    "claim": "The two ordinal readings differ by 6,958 complete Tretās on the same calendar.",
+    "limit": "The eighth must be counted from the second half for this comparison.",
+    "refs": [
+      "TK01",
+      "TK02",
+      "TK19",
+      "TK23",
+      "TK13"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": "(8 − 1) × 994 = 6958"
+  },
+  {
+    "id": "P309",
+    "category": "excluded",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "Do not subtract junctions twice",
+    "claim": "14 × 71 counts complete cycles before adding any junction time.",
+    "limit": "Subtracting six again would give 988. Nights add no further sets of Tretās.",
+    "refs": [
+      "TK02",
+      "TK07",
+      "TK13"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": "14 × 71 = 994"
+  },
+  {
+    "id": "P310",
+    "category": "unresolved",
+    "topic": "Vārāha and Kalpa boundaries",
+    "title": "No single ordinal across the sources",
+    "claim": "The second Kūrma passage classifies Vārāha. Brahmāṇḍa gives succession. Bhāgavata places it in the second half.",
+    "limit": "These references do not establish the original reading of Kūrma 5.22d.",
+    "refs": [
+      "TK09",
+      "TK18",
+      "TK20",
+      "TK22",
+      "TK24"
+    ],
+    "sections": [
+      "77"
+    ],
+    "formula": ""
   }
 ]

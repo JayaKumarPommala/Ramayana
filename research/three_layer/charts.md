@@ -1103,3 +1103,48 @@ One four-age cycle totals 12,000. Each has one Tretā. Counting the two internal
 
 
 All 55 natal records retain their prior fields, uncertainties and witness distinctions. No birth year, Siddhānta parameters or new graha positions enter. TK10–11 record changing daylight, Meṣa and Tulā equality, seasons and the two six-sign divisions for the gods. Varuṇa addresses Bhārgava Rāma. Nothing here fixes a Daśarathi observation or obliquity.
+
+## 77. Which Vārāha is current, and where do the sandhis count?
+
+**v1.67 · 28 December 2026** · [Interactive chart and leaf images](https://jayakumarpommala.github.io/Ramayana/#astronomy/kalpa-counts) · Patterns P304–P310
+
+**Use 18,000 completed daytime Kalpas for the Viṣṇu Purāṇa reading.** The current daytime is then number 18,001. Keep **18,007** as a conditional result for the edited Kūrma reading. The latter requires counting its “eighth” from the beginning of the second parārdha. The discrepancy occurs within the transmission of Kūrma itself. This updates the evidence status in §76 without assigning an epoch to any Rāmāyaṇa.
+
+### A. Completed days and Tretās
+
+| Reading | Days past midpoint | Completed Kalpas | Current ordinal | Completed Tretās |
+| --- | --- | --- | --- | --- |
+| Viṣṇu · first | 0 | 18,000 | 18,001 | 17,892,000 |
+| Kūrma CE · eighth¹ | 7 | 18,007 | 18,008 | 17,898,958 |
+
+¹ Kūrma Pūrva 5.2–3, 15–16 gives a century, its half, a daytime with an equal night and 300 + 60 Kalpas per year (TK01–02). For current ordinal n within the second half, completed daytimes = (100 ÷ 2) × 360 + (n − 1). The current day itself is incomplete. Its elapsed portion is outside this comparison. Viṣṇu explicitly supplies n = 1. The same 360-day year is applied for comparison. Kūrma 5.22 says tasya after naming one elapsed half. It does not repeat “of the second parārdha” as Viṣṇu does. The 7 → 8 pair is secure in the printed main text. Its reference point remains an interpretation.
+
+**Exclude the Manvantara sandhis once when counting Tretās.** Retain their duration in the full Kalpa. The two routes below agree on the Viṣṇudharmottara calendar (1.73.17–18, 34b–36, TK12–13).
+
+- Count the 14 Manu periods directly. Each contains 71 complete four-age sequences, hence 14 × 71 = 994 Tretās.
+- Start from duration instead. A Kṛta-length sandhi occupies 4,800 ÷ 12,000 = 0.4 of a cycle. The residual time gives (1,000 − 994) ÷ 0.4 = 15 junctions. They occupy 6 cycle lengths and contribute zero Tretās. The 1 + 13 + 1 placement is inferred. The text gives the unit and totals.
+- The internal sandhyā and sandhyāṃśa belong to the age (Viṣṇu 1.3.11–14, TK06). Tretā = 300 + 3,000 + 300 = 3,600 divine years. The core alone lasts 3,000. Either way, a complete cycle contains one Tretā.
+
+| Interval | Duration in cycles | Sandhis | Sandhi time in cycles | Complete Tretās |
+| --- | --- | --- | --- | --- |
+| One daytime Kalpa | 1,000 | 15 | 6 | 994 |
+| One year | 360,000 | 5,400 | 2,160 | 357,840 |
+| Completed half | 18,000,000 | 270,000 | 108,000 | 17,892,000 |
+| Before an eighth Kalpa¹ | 18,007,000 | 270,105 | 108,042 | 17,898,958 |
+| Full lifetime | 36,000,000 | 540,000 | 216,000 | 35,784,000 |
+
+The difference is 7 days × 14 Manus = 98 Manus. Their 6,958 complete cycles plus 105 junctions × 0.4 = 7,000 cycle lengths. Subtracting six from 994 again would give 988 in error. Subtracting 15 would mix junctions with cycles. Nights are separate. These are interval counts. Kālikā 60.39–42 and Bhūśuṇḍi Pūrva 99.95 give different recurrence statements. Neither yields an exact number of distinct Rāmas.
+
+### Independent charts · §77
+
+| Work | Evidence retained | Natal consequence |
+| --- | --- | --- |
+| Vālmīki | CE and received kept separate | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No recurrence multiplier. |
+
+All 55 natal records are unchanged. The two Kalpa counts are comparative chronological models only. No source here assigns a particular Rāma a new Kalpa, Manu, Tretā, graha position or horizon. The CE and received Vālmīki readings and the three Ānanda passages retain their previous confidence and uncertainties.

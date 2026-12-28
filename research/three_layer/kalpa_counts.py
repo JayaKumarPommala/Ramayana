@@ -1,4 +1,4 @@
-"""§76. Count complete cycles independently of the recurrence assumption."""
+"""§§76–77. Count complete cycles independently of the recurrence assumption."""
 import csv
 import json
 import sys
@@ -21,7 +21,8 @@ def run(emit, fixture):
         check(facts[key]["status"] == "direct", key)
     for key, word in {"TK02":"kalpaśatāni", "TK03":"aṣṭamaḥ", "TK05":"prathamaḥ",
                       "TK12":"त्रिगुण", "TK13":"कृतमान", "TK15":"चतुर्दश",
-                      "HX34":"प्रतिकल्पं भवेद्रामो", "TR02":"प्रतित्रेत"}.items():
+                      "TK18":"सोऽन्तिमः", "TK19":"कल्पोऽयमष्टमः", "TK20":"आदिमः",
+                      "TK21":"सोऽन्तिमः", "TK23":"प्रथमः", "HX34":"प्रतिकल्पं भवेद्रामो", "TR02":"प्रतित्रेत"}.items():
         check(word in facts[key]["original_sanskrit_key"], key)
     emit("input", "INFO", "passages", len(sources["links"]))
     # TK06 and TK12 give independent constructions of the same four lengths.
@@ -50,6 +51,24 @@ def run(emit, fixture):
         ("Before an eighth Kalpa¹",half+8-1), ("Full lifetime",year*life)]]
     check(rows[2][-1] == 17892000 and rows[-1][-1] == 35784000, "Tretā projection")
     check(rows[2][4]-rows[2][-1] == 108000, "excess")
+    # §77. The current daytime is open. Count only completed ones.
+    audit = []
+    for r in rows:
+        label, days, nmanu, njoint, lengths, _, nt = r
+        excluded, rem = divmod(njoint * gap, cycle)
+        check(rem == 0 and lengths - excluded == nt == nmanu * per_manu, label)
+        audit.append([label, lengths, njoint, excluded, nt])
+    branches = []
+    for index, source in [(1, "Viṣṇu · first"), (8, "Kūrma CE · eighth¹")]:
+        completed = half + index - 1
+        check(completed == rows[len(branches)+2][1], source)
+        branches.append([source, index-1, completed, completed+1, completed*slots])
+    check(branches[1][2:] == [18007,18008,17898958], "conditional eighth")
+    delta = [b-a for a,b in zip(rows[2][1:], rows[3][1:])]
+    check(delta == [7,98,105,7000,7,6958], "difference")
+    emit("chronology", "INFO", "branches", branches)
+    emit("calendar", "INFO", "excluded_cycle_lengths", [r[3] for r in audit])
+    emit("calendar", "EXPECTED_REJECTION", "subtract_junctions_twice", slots-audit[0][3])
     # HX23, HX25. Verify ordinal by enumerating actual Tretās, ignoring junctions.
     entries = [(m, j) for m in range(1,manus+1) for j in range(1,per_manu+1)]
     ordinal = entries.index((7,24))+1
@@ -58,7 +77,7 @@ def run(emit, fixture):
     for name, value in [("night_as_creation", 2*half), ("all_lengths_as_tretas", half*duration)]:
         check(value != (half if name == "night_as_creation" else half*slots), name)
         emit("scope", "EXPECTED_REJECTION", name, value)
-    return dict(ages=ages, cycle=cycle, slots=slots, junctions=joints, rows=rows,
+    return dict(sandhi_audit=audit, branches=branches, delta=delta, ages=ages, cycle=cycle, slots=slots, junctions=joints, rows=rows,
                 local_ordinal=ordinal, exact_incarnations=None, rings_per_birth=None,
                 source_count=len(sources["links"]), changed_natal_fields=[])
 

@@ -1,4 +1,65 @@
 {
+  "sandhi_audit": [
+    [
+      "One daytime Kalpa",
+      1000,
+      15,
+      6,
+      994
+    ],
+    [
+      "One year",
+      360000,
+      5400,
+      2160,
+      357840
+    ],
+    [
+      "Completed half",
+      18000000,
+      270000,
+      108000,
+      17892000
+    ],
+    [
+      "Before an eighth Kalpa¹",
+      18007000,
+      270105,
+      108042,
+      17898958
+    ],
+    [
+      "Full lifetime",
+      36000000,
+      540000,
+      216000,
+      35784000
+    ]
+  ],
+  "branches": [
+    [
+      "Viṣṇu · first",
+      0,
+      18000,
+      18001,
+      17892000
+    ],
+    [
+      "Kūrma CE · eighth¹",
+      7,
+      18007,
+      18008,
+      17898958
+    ]
+  ],
+  "delta": [
+    7,
+    98,
+    105,
+    7000,
+    7,
+    6958
+  ],
   "ages": [
     [
       "Kṛta",
@@ -82,6 +143,6 @@
   "local_ordinal": 450,
   "exact_incarnations": null,
   "rings_per_birth": null,
-  "source_count": 29,
+  "source_count": 36,
   "changed_natal_fields": []
 }
