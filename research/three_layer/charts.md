@@ -738,3 +738,63 @@ No sign assignments, fixed coordinates, ephemeris, year or adjusted constants. N
 | Additional index entries | Evidence and bibliographic leads | No angular assignments |
 
 All 51 natal records retained. The coverage chart counts indexed records by class. It cannot measure the number of Rāma manifestations. No new astronomical calculation applies.
+
+## v1.61 · Independent narrative and event chronology
+
+Six narrative dossiers, two parallel philosophical witnesses, 122 indexed records. A dash marks a value the cited event does not establish. Local ordinals keep the Sanskrit counted unit. See §71 for Sanskrit and conditions.
+
+| ID · text | Event | Kalpa | Manvantara | Mahāyuga | Local count | Phase |
+| --- | --- | --- | --- | --- | --- | --- |
+| RC001 · Vālmīki Rāmāyaṇa | Sītā and reign | — | — | — | — | Tretā |
+| RC002 · Adhyātma Rāmāyaṇa | Daśarathi prophecy | — | — | — | 28 · paryāya | Tretā |
+| RC003 · Ānanda Rāmāyaṇa | Rāma with Sītā | — | — | — | — | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Daśaratha household | Sārasvata | — | — | — | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Pūrva 81.14–15 | Sārasvata | — | — | 22 · yuga | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Paścima 8.19–20 | Sārasvata | — | — | 30 · yuga | Tretā |
+| RC006 · Yogavāsiṣṭha | Rāma’s birth | — | — | — | — | Within Tretā |
+| RC016 · Rāmāyaṇamañjarī | Maithilī | — | — | — | — | Tretā |
+| RC022 · Uttara Campū | Sītā sequence | — | — | — | — | Tretā |
+| RC034 · Mahāvīracarita | Śūrpaṇakhā encounter | — | — | — | — | Tretā |
+| RC038 · Bāla Rāmāyaṇa | Siege report | — | — | — | — | Tretā |
+| RC046 · Harivaṃśa | Birth | — | — | — | 24 · yuga | — |
+| RC051 · Padma Purāṇa | Earlier household | — | — | — | — | — |
+| RC052 · Nārada Purāṇa | Pañcavaṭī arrival | — | — | — | — | Tretā |
+| RC053 · Brahmavaivarta Purāṇa | Birth | — | — | — | — | Tretā |
+| RC054 · Bhāgavata Purāṇa | Kingship | — | — | — | — | Tretā |
+| RC056 · Brahma Purāṇa | Birth | — | — | — | 24 · yuga | — |
+| RC057 · Matsya Purāṇa | Birth | — | — | — | 24 · yuga | — |
+| RC060 · Skanda Purāṇa | Forest crossing | — | — | — | — | Tretā |
+| RC064 · Brahmāṇḍa Purāṇa | Birth and encounter | — | — | — | 24 · yuga | Tretā |
+| RC067 · Vāyu Purāṇa | Birth and encounter | — | — | — | 24 · yuga | Tretā |
+| RC068 · Devībhāgavata Purāṇa | Sītā as wife | — | — | — | — | Tretā |
+| RC117 · Gīta Rāmāyaṇa | Kingship | — | — | — | — | Tretā |
+| RC118 · Bhārgavarāghavīya | Rāghava descent | — | — | — | — | Tretā |
+| RC119 · Mokṣopāya | Rāma’s birth | — | — | — | — | Within Tretā |
+| RC122 · Nārada Purāṇa | Contents notice | — | — | — | — | — |
+
+#### Additional literary birth charts
+
+These rows preserve separate Sanskrit retellings outside the four principal natal registers. Source lines are digital transcription locators. They have not been collated against manuscript images. Kavi and Ravi-ja in RC117 are read as Venus and Saturn, Bhānuputra and the divine teacher in RC118 as Saturn and Jupiter. In RC021 the Moon’s son is a contextual reading for Mercury. These identifications are lexical inferences. The five signs in RC118 are written in that poem itself. No sign from it fills RC021, RC117 or the four principal charts. The two works by Rāmabhadrācārya remain separate.
+
+| RC · person | Calendar and sky | Grahas or limit | Fact |
+| --- | --- | --- | --- |
+| 020 · Rāma | Navamī, Punarvasu, Karkaṭa rising | Sun in Meṣa, Jupiter with Moon, five unnamed | IC40 |
+| 021 · Rāma | Caitra bright Navamī, Punarvasu, Karkaṭa rising | Ravi, Bhauma, Guru, Śukra, Śanaiścara exalted. Moon in svarkṣa. Tadātmaja in Meṣa, Ketu in Mithuna, Rāhu in Dhanuṣ. | IC33 |
+| 021 · Bharata | Daśamī, Puṣya, Mīna rising | Kaikeyī’s son. The mother identifies the child in context. | IC34 |
+| 021 · Lakṣmaṇa | Following day, Āśleṣā, Karkaṭa rising | Sumitrā’s twin. Tithi open. | IC34 |
+| 021 · Śatrughna | Following day, Āśleṣā, Karkaṭa rising | Sumitrā’s twin. Tithi open. | IC34 |
+| 023 · Rāma | Twelfth month, Navamī, Punarvasu | Five unnamed. Adjacent text names the other sons. | IC41 |
+| 028 · Rāma | Bright Caitra, Navamī, Punarvasu | Five in a difficult digital reading. No identities assigned. | IC42 |
+| 030 · Rāma | Navamī, Moon with Punarvasu | Sun in Meṣa. Five as a group. Check the transcription. | IC43 |
+| 117 · Rāma | Caitra bright Navamī, Punarvasu, Abhijit muhūrta, midday, Karkaṭa rising | Ravi, Kuja, Guru, Kavi, Ravi-ja. Two passages of this song cycle only. | IC36 IC37 |
+| 118 · Rāma | Caitra bright Navamī, midday, Abhijit muhūrta | Sun in Meṣa, Mars in Makara, Bhānuputra in Tulā, divine teacher in Karkaṭa, Śukra in Mīna. | IC38 IC39 |
+
+| Natal group | Chart delta | Scope |
+|---|---|---|
+| Vālmīki | None | CE and received remain separate. No transfer of 24. |
+| Adhyātma | None | 28 paryāya stays local. |
+| Ānanda | None | Three passages in one work. No new chart for a catalogue label. |
+| Bhūśuṇḍi | None | Neither prophecy assigns the birth verse an ordinal. |
+| Adbhuta and Vedānta | No natal data added | Yadu and Kauśika data remain outside Rāma’s chart. |
+
+All 51 natal rows preserved. No astronomical calculation. The diagram on the site counts records by class and the event table keeps independent coordinates.

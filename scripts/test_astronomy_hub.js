@@ -183,3 +183,40 @@ const survey=JSON.parse(D.audits['ramayana_survey.json']).sources;
 assert.equal(Object.keys(survey[4].works).length,108);
 assert.equal(survey.slice(0,4).reduce((n,g)=>n+Object.values(g.works)[0].units,0),20335);
 assert(D.births.length>=51);
+
+const independent=JSON.parse(D.audits['independent_ramayanas.json']);
+assert.deepStrictEqual(independent.rows.map(r=>r.id),catalog.map(r=>r.id));
+assert.equal(independent.rows.length,122);
+for(const [name,n] of Object.entries(independent.classes))
+ assert.equal(independent.rows.filter(r=>r.classification===name).length,n);
+const atRC=n=>independent.rows[n-1];
+for(const r of independent.rows){
+ assert(r.decision&&independent.classes[r.classification]&&/^(https:\/\/|#)/.test(r.source));
+ assert(r.refs.every(id=>D.facts.some(f=>f.fact_id===id)));
+ assert(r.events.every(e=>e.mahayuga===null&&e.manvantara===null));
+ if(r.classification==='Catalogue label')assert.equal(r.events.length,0);
+}
+assert.deepStrictEqual(atRC(4).events.map(e=>e.ordinal),[null,22,30]);
+assert.equal(atRC(2).events[0].counted,'paryāya');
+assert.equal(atRC(5).events.length,0);
+assert.deepStrictEqual(independent.rows.filter(r=>r.events.some(e=>e.ordinal===24)).map(r=>r.id),['RC046','RC056','RC057','RC064','RC067']);
+assert.deepStrictEqual(independent.rows.filter(r=>r.events.some(e=>e.ordinal===24&&e.phase==='Tretā')).map(r=>r.id),['RC064','RC067']);
+assert.equal(atRC(119).events[0].ordinal,null);
+assert.equal(require('crypto').createHash('sha256').update(fs.readFileSync('data/verse-register/individual_birth_register.tsv')).digest('hex'),'2a6f3f10f78ce20392e90d5d25a7a8fe48e28ce04b628c2560125716ae9c5874');
+call("research('independent-ramayanas')");
+assert(elem('icCount').textContent.startsWith('6 records')&&elem('icRows').innerHTML.includes('IC07'));
+elem('ic24').onclick();assert(elem('icCount').textContent.startsWith('5 records')&&elem('icTable').innerHTML.includes('Vāyu'));
+elem('icReset').onclick();assert(elem('icCount').textContent.startsWith('122 records'));
+elem('icQuery').value='moksopaya';elem('icQuery').oninput();assert(elem('icRows').innerHTML.includes('IC04'));
+elem('icReset').onclick();elem('icKind').value='Catalogue label';elem('icKind').onchange();assert(elem('icCount').textContent==='30 records · 0 event rows');
+console.log('122 chronology records, local numerals, linked Sanskrit and birth register integrity passed');
+elem('icNatal').onclick();
+assert(elem('icCount').textContent.startsWith('7 records'));
+assert.equal(independent.natal.length,10);
+assert(independent.natal.every(n=>n[3].split(' ').every(id=>atRC(Number(n[0].slice(0,3))).refs.includes(id))));
+assert(elem('icCharts').innerHTML.includes('Ketu in Mithuna')&&elem('icCharts').innerHTML.includes('Bhānuputra'));
+elem('icQuery').value='RC021';elem('icQuery').oninput();
+assert(elem('icRows').innerHTML.includes('रविभौमगुरु')&&!elem('icCharts').innerHTML.includes('Śukra in Mīna'));
+console.log('Supplementary literary charts and cross-work isolation passed');
+ctx.location.hash='#astronomy/independent-ramayanas/literary';call('independentRamayanas()');assert(elem('icCharts').innerHTML.includes('Ketu in Mithuna'));
+ctx.location.hash='#astronomy/independent-ramayanas/24';call('independentRamayanas()');assert(elem('icCount').textContent.startsWith('5 records'));

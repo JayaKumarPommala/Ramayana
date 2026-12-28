@@ -4001,5 +4001,243 @@
       "70"
     ],
     "formula": ""
+  },
+  {
+    "id": "P234",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "Two lists and one sign chart",
+    "claim": "Śivarāma names the five and both nodes. Gīta lists five grahas. Bhārgavarāghavīya gives five sign pairings.",
+    "limit": "Later literary parallels cannot fill another text’s omissions.",
+    "refs": [
+      "IC33",
+      "IC37",
+      "IC38"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P235",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "The brothers in Śrīrāmacarita",
+    "claim": "The next two clauses give Kaikeyī’s son Daśamī and the twins a shared subsequent day.",
+    "limit": "No inferred tithi for the twins.",
+    "refs": [
+      "IC33",
+      "IC34",
+      "IC35"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P236",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "Two addresses to Rāma",
+    "claim": "Yogavāsiṣṭha and Mokṣopāya place his birth within this Tretā.",
+    "limit": "Madhye does not fix an exact year or ordinal.",
+    "refs": [
+      "IC01",
+      "IC02"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P237",
+    "category": "variants",
+    "topic": "Independent works and chronology",
+    "title": "Parallel birth counts",
+    "claim": "The two texts both count an eleventh janma. The birth address reads ripumardana and ripusūdana respectively.",
+    "limit": "Shared wording cannot establish two historical manifestations.",
+    "refs": [
+      "IC01",
+      "IC02",
+      "IC27",
+      "IC03"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P238",
+    "category": "excluded",
+    "topic": "Independent works and chronology",
+    "title": "A complete date for someone else",
+    "claim": "The sixth past Kalpa, eleventh Manu and fifteenth Caturyuga belong to a story about the daitya Bala.",
+    "limit": "No coordinates pass to Rāma.",
+    "refs": [
+      "IC04"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P239",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "Vāyu and Brahmāṇḍa specify Tretā",
+    "claim": "Both Rāvaṇa passages have the expression tretāyuge caturviṃśe. Each work separately has a birth list.",
+    "limit": "These parallels do not independently date Vālmīki.",
+    "refs": [
+      "IC16",
+      "KC21",
+      "IDX12",
+      "IC17"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P240",
+    "category": "variants",
+    "topic": "Independent works and chronology",
+    "title": "Two forms of a birth verse",
+    "claim": "Harivaṃśa and Brahma read cāpi and vāpi. Both identify Daśaratha’s son in the 24th yuga.",
+    "limit": "The parallel wording limits claims of independent transmission.",
+    "refs": [
+      "IC13",
+      "IC14"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P241",
+    "category": "conditional",
+    "topic": "Independent works and chronology",
+    "title": "Vaivasvata scope",
+    "claim": "The sacrifice in three avatar lists has a Vaivasvata context.",
+    "limit": "Extending that locative to a later Rāma entry needs an additional scope argument.",
+    "refs": [
+      "IC28",
+      "IC29",
+      "IC30",
+      "IC15",
+      "IDX12",
+      "IC17"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P242",
+    "category": "excluded",
+    "topic": "Independent works and chronology",
+    "title": "Different subjects in Adbhuta",
+    "claim": "Kauśika and the Yadu manifestation have separate time references.",
+    "limit": "Neither supplies the coordinates for Daśarathi.",
+    "refs": [
+      "IC06",
+      "IC07"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P243",
+    "category": "derived",
+    "topic": "Independent works and chronology",
+    "title": "A comparison to Kṛta",
+    "claim": "The Bhāgavata and the Gīta poem describe the reign through a comparison with Kṛta.",
+    "limit": "Keep the temporal phase Tretā in each text.",
+    "refs": [
+      "IC19",
+      "IC25"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P244",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "Tretā by event",
+    "claim": "Birth, forest travel and the Laṅkā episode supply different anchors.",
+    "limit": "Do not combine the observations into a single clock.",
+    "refs": [
+      "IC18",
+      "IC20",
+      "IC21",
+      "IC12",
+      "IC22"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P245",
+    "category": "unresolved",
+    "topic": "Independent works and chronology",
+    "title": "Titles and versions",
+    "claim": "Vedānta and Āsecanaka have internal title evidence. Manohara contains labels and attributions.",
+    "limit": "No automatic identity between a catalogue label and a surviving work.",
+    "refs": [
+      "IC08",
+      "IC31",
+      "SM12"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P246",
+    "category": "excluded",
+    "topic": "Independent works and chronology",
+    "title": "Person-specific time",
+    "claim": "The thirteenth Tretā is relative to Śūrpaṇakhā. Hanumān has a birth passage of his own.",
+    "limit": "Neither dates Rāma’s birth.",
+    "refs": [
+      "IC11",
+      "IC23"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P247",
+    "category": "observed",
+    "topic": "Independent works and chronology",
+    "title": "Sītā across ages",
+    "claim": "The Mañjarī and Uttara Campū place Sītā material across Kṛta and Tretā.",
+    "limit": "Retain local names and the lotus episode separately.",
+    "refs": [
+      "IC09",
+      "IC10",
+      "SM14"
+    ],
+    "sections": [
+      "71"
+    ],
+    "formula": ""
   }
 ]

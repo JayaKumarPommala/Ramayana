@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.60 • 27 December 2026  
+**Version:** 1.61 • 28 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -4167,3 +4167,267 @@ The index has **122 records**. They include titles, overlapping attributions, wi
 | epic | [Laghu-Yogavāsiṣṭha](https://jayakumarpommala.github.io/Ramayana/#astronomy/findings/9) | Ledger §9 research list | Prior lead | A separate abridgment lead. Keep distinct from the Laghu Rāmāyaṇa attribution. |
 | epic | [Rāmakālanirṇayabodhinī](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_ramakalanirnayabodhini/sarva-prastutiH/01.md) | Pramāṇa abridgment collection | Collection title | Chronological aid listed for reference. No dates adopted. |
 | purana | [Nārada · Padma catalogue](https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/नारदपुराणम्/नारदपुराणम्-%20पूर्वार्धः/अध्यायः%20९३.txt) | Pūrva 93.26 | Variant | The Devanāgarī text points to a Rāma story in another Kalpa at Bharadvāja’s hermitage. GRETIL reads rānakathā. Compare Padma 5.116 without assigning a Kalpa name. |
+
+## 71. Which Rāmāyaṇas are separate works? Evidence for all 122 entries (v1.61)
+
+[Interactive chronology and Sanskrit readings](https://jayakumarpommala.github.io/Ramayana/#astronomy/independent-ramayanas) · 28 December 2026
+
+**The 122 records are an index, not a count of Rāma births.** The working narrative group includes Vālmīki, Adhyātma, Ānanda, Bhūśuṇḍi, Adbhuta and Vedānta. Each has its own identifiable Sanskrit narrative or textual frame. This is a filing decision. It does not prove literary independence, settle whether a work was transmitted inside a larger collection, or exclude other retellings. The four existing natal registers remain independent. The Adbhuta and Vedānta entries have no authenticated natal coordinates added here.
+
+A separate poem, play, abridgment or philosophical dialogue can be a work in its own right. Those entries stay individually searchable. For instance the prose Bāla and the dramatic Bāla are different, Āsecanaka has an author formula, and Kṣemendra’s two digital presentations count as one. A work name, narrator attribution or shared length cannot by itself identify a surviving text. The 30 labels include overlaps and an unresolved segmentation. They are not 30 newly authenticated works.
+
+### 71.1 Coverage and counting rule
+
+| Classification | Records |
+| --- | --- |
+| Narrative work | 6 |
+| Philosophical frame | 2 |
+| Short or devotional text | 10 |
+| Literary adaptation | 26 |
+| Host text or passage | 31 |
+| Catalogue label | 30 |
+| Corpus screen | 7 |
+| Unresolved witness | 3 |
+| Outside Sanskrit scope | 7 |
+
+Each RC ID occurs once. Multiple events can belong to that ID. The tally is the sum of class sizes, 6 + 2 + 10 + 26 + 31 + 30 + 7 + 3 + 7 = 122. See §70 for the underlying survey limits. Evidence combines existing Sanskrit records with targeted readings of digital Sanskrit texts. This is a row-by-row audit, not a manuscript census or a complete search of every recension. The Sanskrit blocks in the Pramāṇa collection include mixed-language material in places. Only identifiable Sanskrit wording enters the results. No commentary was admitted.
+
+For replication, inspect the linked sources in §70 and the evidence table below. In the digital collection, screen Adbhuta parts 01–04, Vedānta 01–03, Vedārthaprakāśa 01–13 and the abridgments by numbered section. In the Vana supplement distinguish 273–292 from CE 3.258–275. Cross-check GRETIL base texts and xml:id values against the printed numbering where available. Inspect the adjacent subject, speaker and predicate for each hit on कल्प, मन्वन्तर, वैवस्वत, युग, त्रेता, पर्याय, जन्म and ordinal forms. A sample, a title or a failed match leaves the field open. A textual reference is not proof of a surviving manuscript. The source index and the 122 audit rows are joined by RC ID.
+
+### 71.2 Event chart
+
+A dash means no accepted value for that event. Only a specifically named Kalpa, a ruling Manu tied to the event, or an explicitly numbered four-age cycle enters the corresponding strict column. A numbered yuga is preserved in the local count. In a repeated sequence of Tretās a 24th Tretā can correspond to the Tretā of cycle 24 **if** the counter starts at the first Tretā of that cycle series and counts every occurrence. Those assumptions do not identify the series’ Manu or Kalpa. A relative earlier Kalpa remains unnamed.
+
+| ID · text | Event | Kalpa | Manvantara | Mahāyuga | Local count | Phase |
+| --- | --- | --- | --- | --- | --- | --- |
+| RC001 · Vālmīki Rāmāyaṇa | Sītā and reign | — | — | — | — | Tretā |
+| RC002 · Adhyātma Rāmāyaṇa | Daśarathi prophecy | — | — | — | 28 · paryāya | Tretā |
+| RC003 · Ānanda Rāmāyaṇa | Rāma with Sītā | — | — | — | — | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Daśaratha household | Sārasvata | — | — | — | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Pūrva 81.14–15 | Sārasvata | — | — | 22 · yuga | Tretā |
+| RC004 · Bhūśuṇḍi Rāmāyaṇa | Paścima 8.19–20 | Sārasvata | — | — | 30 · yuga | Tretā |
+| RC006 · Yogavāsiṣṭha | Rāma’s birth | — | — | — | — | Within Tretā |
+| RC016 · Rāmāyaṇamañjarī | Maithilī | — | — | — | — | Tretā |
+| RC022 · Uttara Campū | Sītā sequence | — | — | — | — | Tretā |
+| RC034 · Mahāvīracarita | Śūrpaṇakhā encounter | — | — | — | — | Tretā |
+| RC038 · Bāla Rāmāyaṇa | Siege report | — | — | — | — | Tretā |
+| RC046 · Harivaṃśa | Birth | — | — | — | 24 · yuga | — |
+| RC051 · Padma Purāṇa | Earlier household | — | — | — | — | — |
+| RC052 · Nārada Purāṇa | Pañcavaṭī arrival | — | — | — | — | Tretā |
+| RC053 · Brahmavaivarta Purāṇa | Birth | — | — | — | — | Tretā |
+| RC054 · Bhāgavata Purāṇa | Kingship | — | — | — | — | Tretā |
+| RC056 · Brahma Purāṇa | Birth | — | — | — | 24 · yuga | — |
+| RC057 · Matsya Purāṇa | Birth | — | — | — | 24 · yuga | — |
+| RC060 · Skanda Purāṇa | Forest crossing | — | — | — | — | Tretā |
+| RC064 · Brahmāṇḍa Purāṇa | Birth and encounter | — | — | — | 24 · yuga | Tretā |
+| RC067 · Vāyu Purāṇa | Birth and encounter | — | — | — | 24 · yuga | Tretā |
+| RC068 · Devībhāgavata Purāṇa | Sītā as wife | — | — | — | — | Tretā |
+| RC117 · Gīta Rāmāyaṇa | Kingship | — | — | — | — | Tretā |
+| RC118 · Bhārgavarāghavīya | Rāghava descent | — | — | — | — | Tretā |
+| RC119 · Mokṣopāya | Rāma’s birth | — | — | — | — | Within Tretā |
+| RC122 · Nārada Purāṇa | Contents notice | — | — | — | — | — |
+
+#### Additional literary birth charts
+
+These rows preserve separate Sanskrit retellings outside the four principal natal registers. Source lines are digital transcription locators. They have not been collated against manuscript images. Kavi and Ravi-ja in RC117 are read as Venus and Saturn, Bhānuputra and the divine teacher in RC118 as Saturn and Jupiter. In RC021 the Moon’s son is a contextual reading for Mercury. These identifications are lexical inferences. The five signs in RC118 are written in that poem itself. No sign from it fills RC021, RC117 or the four principal charts. The two works by Rāmabhadrācārya remain separate.
+
+| RC · person | Calendar and sky | Grahas or limit | Fact |
+| --- | --- | --- | --- |
+| 020 · Rāma | Navamī, Punarvasu, Karkaṭa rising | Sun in Meṣa, Jupiter with Moon, five unnamed | IC40 |
+| 021 · Rāma | Caitra bright Navamī, Punarvasu, Karkaṭa rising | Ravi, Bhauma, Guru, Śukra, Śanaiścara exalted. Moon in svarkṣa. Tadātmaja in Meṣa, Ketu in Mithuna, Rāhu in Dhanuṣ. | IC33 |
+| 021 · Bharata | Daśamī, Puṣya, Mīna rising | Kaikeyī’s son. The mother identifies the child in context. | IC34 |
+| 021 · Lakṣmaṇa | Following day, Āśleṣā, Karkaṭa rising | Sumitrā’s twin. Tithi open. | IC34 |
+| 021 · Śatrughna | Following day, Āśleṣā, Karkaṭa rising | Sumitrā’s twin. Tithi open. | IC34 |
+| 023 · Rāma | Twelfth month, Navamī, Punarvasu | Five unnamed. Adjacent text names the other sons. | IC41 |
+| 028 · Rāma | Bright Caitra, Navamī, Punarvasu | Five in a difficult digital reading. No identities assigned. | IC42 |
+| 030 · Rāma | Navamī, Moon with Punarvasu | Sun in Meṣa. Five as a group. Check the transcription. | IC43 |
+| 117 · Rāma | Caitra bright Navamī, Punarvasu, Abhijit muhūrta, midday, Karkaṭa rising | Ravi, Kuja, Guru, Kavi, Ravi-ja. Two passages of this song cycle only. | IC36 IC37 |
+| 118 · Rāma | Caitra bright Navamī, midday, Abhijit muhūrta | Sun in Meṣa, Mars in Makara, Bhānuputra in Tulā, divine teacher in Karkaṭa, Śukra in Mīna. | IC38 IC39 |
+
+**Where the readings differ**
+
+- Vālmīki’s Tretā evidence comes from Uttara and does not number the birth. Vaivasvata is an ancestor. Adhyātma’s 28 counts a paryāya. Ānanda’s question about the longer reign leaves its Kalpa open. Bhūśuṇḍi’s Brāhma composition, Sārasvata manifestation and two ordinal prophecies remain distinct. Reading 8.4–5 with 92.50–51 supports the unnumbered chart row. No ordinal is attached to the natal verse.
+- Yogavāsiṣṭha 6.1.27.18–19 and Mokṣopāya 6.28.21 place the addressee’s birth within Tretā. Their different verbs and vocatives are retained. Madhye supplies no numerical fraction. The earlier count of eleven is a birth counter. MU 6.150.2 is a useful rejection test because 6.150.3 identifies Bala. MU 6.217.30 speaks of multiple Rāghavas.
+- Five indexed sources use a 24th-yuga expression. Harivaṃśa and Brahma have closely parallel verses. Matsya, Vāyu and Brahmāṇḍa have a second parallel list. Vāyu Uttara 9.48 and Brahmāṇḍa 2.8.54 specifically name the 24th Tretā in Rāvaṇa’s defeat. This strengthens the earlier Vāyu entry. The five sources cannot be counted as five independent historical observations. The locative vaivasvate ’ntare occurs with an earlier sacrifice. Its continuation over all entries is conditional. The separate external caturyuga wording at §68, KC18–20, remains external to this 122-row set.
+- The ordinal 24 in these passages modifies yuga. In Matsya 290 the ordinal of a Kalpa belongs to a different list (KC26). Neither list assigns the four natal charts to the current Śveta Varāha Kalpa. No birth year, orbital constants, ephemeris, angle or astronomical fit enters this classification.
+
+### 71.3 All decisions by stable ID
+
+| ID | Work or reference | Classification | Decision | Evidence |
+| --- | --- | --- | --- | --- |
+| RC001 | Vālmīki Rāmāyaṇa | Narrative work | One work with CE and received readings. Both place Sītā in Tretā. Vaivasvata appears in ancestry. No internal ordinal follows. | KC03 KC04 KC01 KC02 |
+| RC002 | Adhyātma Rāmāyaṇa | Narrative work | The prophecy names Tretā and the 28th recurrence. Its unit and origin remain open. Matsya rescuing Manu is a different event. | KC05 KC06 KC08 |
+| RC003 | Ānanda Rāmāyaṇa | Narrative work | Sāra and Manohara 9 and 12 belong to one work. The question about a longer reign does not identify its Kalpa. | KL04 KC11 KC13 |
+| RC004 | Bhūśuṇḍi Rāmāyaṇa | Narrative work | Ādi is a self-designation. Brāhma dates composition. The two prophecies and the unnumbered Daśaratha passage must stay separate. | KC22 KC23 KC24 BH01 BH02 BH03 |
+| RC005 | Adbhuta Rāmāyaṇa | Narrative work | A distinct Sītā account. The colophon says Adbhutottarakāṇḍa and attributes it to Vālmīki. Keep this text separate without asserting independent authorship. Neither Kauśika nor the Yadu prophecy dates Daśarathi. | IDX06 IC06 IC07 IC32 |
+| RC006 | Yogavāsiṣṭha · Vāsiṣṭha Rāmāyaṇa | Philosophical frame | Vasiṣṭha directly addresses Rāma. A separate janma count does not number this Tretā. Compare RC119 as a parallel witness. | IC01 IC27 |
+| RC007 | Vedānta Rāmāyaṇa | Narrative work | Opening, internal Śivasahāya attribution and closing formula establish a separate work. The sampled text supplies no secure cycle. | IC08 |
+| RC008 | Vedārthaprakāśa Rāmāyaṇa | Unresolved witness | The Sanskrit invocation is real. The mixed-language collection and generic yuga rules at 8.4 and 10.7 do not establish a separate narrative or date. | Digital 1.1-3 |
+| RC009 | Mantra Rāmāyaṇa | Unresolved witness | The supplied file is marked मन्त्ररामायणटीका. A separately delimited Sanskrit base text is needed. | Nīlakaṇṭha Sūri collection |
+| RC010 | Āryā Rāmāyaṇa | Short or devotional text | Separately announced Āryā retelling. A fiery comparison at 16.47 gives no Kalpa. | 1.4 |
+| RC011 | Cirañjīvi Rāmāyaṇa | Short or devotional text | The opening and इति श्रीचिरञ्जीविरामायणं सम्पूर्णम् delimit a short work. | Opening and colophon |
+| RC012 | Laghu Rāmāyaṇa · Govindanātha Guha | Short or devotional text | Govindanātha Guha’s short version. The messengers at 17.65 belong to the death scene. No identity assumed with RC088. | Digital 2.1 onward |
+| RC013 | Maṅgalaśloka Rāmāyaṇa | Short or devotional text | The auspicious verses have their own colophon. Kausalyā and Daśaratha establish family, not a cycle. | Verse 2 |
+| RC014 | Rāmāyaṇakathāsandoha | Short or devotional text | A narrative digest. The request concerning Rāvaṇa supplies motive only. | 1.1 |
+| RC015 | Vālmīkiratna | Short or devotional text | A Hanumān invocation and collected material. The title alone cannot establish a separate cycle. | 1.7 |
+| RC016 | Rāmāyaṇamañjarī · Kṣemendra | Short or devotional text | One abridgment in two digital presentations. Maithilī is placed in Tretā. The later Yadu passage dates a different figure. | IC09 |
+| RC017 | Gāyatrī Rāmāyaṇa | Short or devotional text | A selection of Vālmīki verses. No extra chronology follows from the ordering. | Opening selection |
+| RC018 | Nāma Rāmāyaṇa | Short or devotional text | A sequence of devotional names. No independent birth epoch inferred. | Bāla sequence |
+| RC019 | Ekaślokī Rāmāyaṇa | Short or devotional text | The opening आदौ रामतपोवनादिगमनं and ending एकश्लोकि रामायणं संपूर्णम् delimit a synopsis. | Stotra collection |
+| RC020 | Campū Rāmāyaṇa · Bhoja | Literary adaptation | Campū with a separately attributed Yuddha continuation. त्रयस्त्रेताग्नितेजसः compares the brothers to ritual fires. | IC40 |
+| RC021 | Śrīrāmacarita · Śivarāma Śāstrī | Literary adaptation | The first stabaka is bounded by a Sanskrit closing formula. It names five exalted grahas and assigns the nodes. The age twelve is relative. The Kalpa remains open. | IC33 IC34 IC35 |
+| RC022 | Uttara Campū · Subrahmaṇya Kavi | Literary adaptation | The lotus and Sītā account supplies a phase. Keep the closing composition date separate. | IC10 |
+| RC023 | Bāla Rāmāyaṇa · Anantanārāyaṇa Śāstrī | Literary adaptation | A prose retelling with kāṇḍa divisions. Distinct from Rājaśekhara’s drama RC038. | IC41 |
+| RC024 | Rāmakathā · Vāsudeva | Literary adaptation | A prose narrative in its own literary setting. No cycle inferred from the incarnation language. | Prose |
+| RC025 | Rāmacarita · Abhinanda | Literary adaptation | Poetic work checked against the Abhinanda text. The short source file covers only part of the poem. | Verse |
+| RC026 | Bhaṭṭikāvya · Rāvaṇavadha · Bhaṭṭi | Literary adaptation | Bhaṭṭikāvya and Rāvaṇavadha are labels of this poem in the index. Count once. | Verse |
+| RC027 | Citra-Sītāparigraha · Śaṅkara | Literary adaptation | सीतापरिग्रहावधि in verse 23 sets the limit at the marriage. No independent full-life chronology. | Verse |
+| RC028 | Śrīrāmavijaya · Rūpanātha Upādhyāya | Literary adaptation | Śrīrāmavijaya has a distinct kāvya colophon. No ordinal inferred from the victory. | IC42 |
+| RC029 | Āsecanaka Rāmāyaṇa · Subrahmaṇyasūri | Literary adaptation | A separately titled poetic Rāmāyaṇa through Uttara. Retain its own witness even without a numerical date. | IC31 |
+| RC030 | Sundara Rāmāyaṇa · Sundara Śāstrī | Literary adaptation | A multi-sarga verse work. त्रेता वह्निः in the digital witness is insufficient for a temporal assignment. | IC43 |
+| RC031 | Subodha Rāmacarita · V. Bālāmbikā | Literary adaptation | Verse retelling retained under its own title. No phase imported from another Rāmacarita. | Verse |
+| RC032 | Vaidehīvivāsana · T. S. Nārāyaṇa Śāstrī | Literary adaptation | Stage treatment of Vaidehī’s banishment. No calendar transfer from other Uttara narratives. | Drama |
+| RC033 | Abhiṣekanāṭaka · Bhāsa | Literary adaptation | Stage treatment of the consecration. Episode selection supplies no cycle number. | Drama |
+| RC034 | Mahāvīracarita · Bhavabhūti | Literary adaptation | The speaker counts Tretās lived by Śūrpaṇakhā. Her thirteenth does not start at a named Manu. | IC11 |
+| RC035 | Maithilīkalyāṇa · Hastimalla | Literary adaptation | Marriage drama. No assumption that its wedding shares another work’s date. | Drama |
+| RC036 | Prasannarāghava · Jayadeva | Literary adaptation | चतुर्दश समाः … मन्वन्तराणि contrasts perceived duration in separation. It does not identify a Manu. | Drama |
+| RC037 | Adbhutadarpaṇa · Mahādeva | Literary adaptation | Dramatic narrative. Retain separately from Adbhuta Rāmāyaṇa despite the common first word. | Drama |
+| RC038 | Bāla Rāmāyaṇa · Rājaśekhara | Literary adaptation | The dramatic record ties the siege to a Kārttika day after Kṛta. Preserve त्रेतादिवत्सरे without assigning a Mahāyuga. | IC12 |
+| RC039 | Āścaryacūḍāmaṇi · Śaktibhadra | Literary adaptation | The Tretā wording in the introductory quotation is outside the dramatic base text and excluded. | Drama |
+| RC040 | Dūtāṅgada · Subhaṭa | Literary adaptation | Aṅgada’s embassy is an episode. A messenger scene supplies no absolute cycle. | Drama |
+| RC041 | Unmattarāghava · Virūpākṣadeva | Literary adaptation | A dramatic Rāghava. No independent time assignment from the title. | Drama |
+| RC042 | Uttararāmacarita · Bhavabhūti | Literary adaptation | The first act recalls Jaṭāyu’s antiquity. An age epithet does not specify a ruling Manu. | Act III |
+| RC043 | Pratimānāṭaka · Bhāsa | Literary adaptation | Act V checked as a dramatic passage. The extent of the rest of the play remains open. | Act V |
+| RC044 | Raghuvaṃśa · Kālidāsa | Host text or passage | Rāma belongs to the dynastic poem. The tretāgni similes describe fires. | Cantos 10–15 |
+| RC045 | Rāmopākhyāna · Mahābhārata | Host text or passage | The Vana Rāmopākhyāna has narrative boundaries inside the epic. The digital 273–292 sequence is separately numbered. | IDX07 |
+| RC046 | Harivaṃśa | Host text or passage | Constituted verses 31.110–111 give the ordinal. The starred title mention in §70 remains a different passage. | IC13 |
+| RC047 | Agastya Saṃhitā | Host text or passage | The five-graha passage is evidence about a birth. Its title cannot authenticate RC090. | Rāmopāsanā 26.2–4 · EX17 |
+| RC048 | Rāmacaritamānasa · Tulsīdās | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Uttara · prior ledger T03 |
+| RC049 | Agni Purāṇa | Host text or passage | A narrated Rāmāyaṇa within Agni. The wording nāradenoditam does not identify RC087. | IDX01 |
+| RC050 | Garuḍa Purāṇa | Host text or passage | The Rāma account and Hanumān birth have separate anchors. Tretā in 3.16.92 applies to Hanumān. | IDX02 IC23 |
+| RC051 | Padma Purāṇa | Host text or passage | A distinct earlier family story inside the Padma dialogue. Former is relative. No Kalpa name supplied. | SM21 |
+| RC052 | Nārada Purāṇa | Host text or passage | Pañcavaṭī gives a phase independently of the later singing episode. RC122 is another passage in the same Purāṇa. | IC20 IDX03 |
+| RC053 | Brahmavaivarta Purāṇa | Host text or passage | Tretā directly describes the Kausalyā birth. The following verse identifies the other mothers and sons. | IC18 |
+| RC054 | Bhāgavata Purāṇa | Host text or passage | Tretā is current during the reign. Kṛta is the standard of comparison. | IC19 |
+| RC055 | Viṣṇu Purāṇa | Host text or passage | The fourfold descent in the genealogy does not give its Manvantara. | 4.4.49–54 |
+| RC056 | Brahma Purāṇa | Host text or passage | The birth ordinal comes from 213.124–125. The performance in 154.16 does not date it. | IC14 |
+| RC057 | Matsya Purāṇa | Host text or passage | Two edition numbers for one birth verse. Vaivasvata qualifies the earlier sacrifice. The list counts Rāma seventh. | IC15 IC28 IDX05 |
+| RC058 | Kūrma Purāṇa | Host text or passage | The māyā-Sītā episode does not supply a named cycle in the cited passage. | 2.33.112–135 |
+| RC059 | Śiva Purāṇa | Host text or passage | Satī’s test is an embedded episode. No transfer from another test or prophecy. | Rudrasaṃhitā, Satī 2.2.24.45–48 |
+| RC060 | Skanda Purāṇa | Host text or passage | The RKS crossing anchors Tretā. The kalpagām expression is part of the crossing. | IC21 |
+| RC061 | Vāmana Purāṇa | Host text or passage | A retrospective mention of Rāvaṇa’s death. No ordinal in the indexed line. | Saromāhātmya 16.11 |
+| RC062 | Varāha Purāṇa | Host text or passage | The two royal names in 36.7 suggest Tretā. Their identity with the family in 45 needs a direct link. | IC24 IDX13 |
+| RC063 | Liṅga Purāṇa | Host text or passage | The victory and subsequent sacrifices do not state a Mahāyuga number. | 1.66.36 |
+| RC064 | Brahmāṇḍa Purāṇa | Host text or passage | The birth list and Rāvaṇa’s death independently specify an ordinal within this Purāṇa. Vaivasvata qualifies Vainya’s sacrifice. | IC17 KC21 IC30 |
+| RC065 | Mārkaṇḍeya Purāṇa | Corpus screen | Chapters 1–93 only. Do not equate the speaker in RC045 with this Purāṇa. | GRETIL 1–93 |
+| RC066 | Bhaviṣya Purāṇa | Corpus screen | Only 23 chapters screened. Śrāvaṇa month matches cannot identify Rāvaṇa. | Brāhma 188, 190–211 |
+| RC067 | Vāyu Purāṇa | Host text or passage | Uttara 9.48 supplies the phase absent in 36.91. Keep the separately transmitted RKV passages unnumbered. | IC16 IDX12 IC29 IC22 |
+| RC068 | Devībhāgavata Purāṇa | Host text or passage | Sītā as Rāma’s wife is tied to Tretā. Vedavatī and Draupadī have distinct phases. | SM14 |
+| RC069 | Narasiṃha Purāṇa | Host text or passage | The battle identifies Daśarathi. No ordinal from the other avatāra accounts is used. | 47.145 and 52.103 |
+| RC070 | Rāma Tāpanīya Upaniṣad | Host text or passage | The narrative is embedded. Digital 151 counts a duration of practice, not a named Manu. | IDX10 |
+| RC071 | Rāmarahasya Upaniṣad | Host text or passage | Mantra instruction by Hanumān. The speaker does not identify a chronology. | Digital passages 8–9, 12, 97 |
+| RC072 | Sītā Upaniṣad | Host text or passage | Sītā’s theological identification supplies no indexed historical phase. | Digital passages 3, 8 |
+| RC073 | Muktikā Upaniṣad | Host text or passage | An Ayodhyā dialogue and a list of Upaniṣads. Neither creates a separate Rāmāyaṇa. | IDX11 |
+| RC074 | Tārasāra Upaniṣad | Host text or passage | Symbolic associations of Rāma and his companions. No event date follows. | Digital passages 4–6 |
+| RC075 | Kṛṣṇa Upaniṣad | Host text or passage | The encounter with Rāma precedes a Kṛṣṇa discussion. Passages 43 and 45 cannot date Rāma. | Digital passages 6–8 |
+| RC076 | Tripādvibhūti Mahānārāyaṇa Upaniṣad | Host text or passage | Passage 6 concerns cosmic duration. The name in passage 15 does not connect that duration to a Rāma birth. | Digital passages 15 |
+| RC077 | Ṛgveda | Corpus screen | Different passages use these names. The agricultural Sītā invocation cannot establish the family narrative. | 1.126.4, 4.57.6–7, 10.93.14 |
+| RC078 | Śukla Yajurveda | Corpus screen | Mādhyandina screen only. No qualifying title from the indexed search. | Mādhyandina, 1,975 mantras |
+| RC079 | Sāmaveda | Corpus screen | Kauthuma screen only. No qualifying title from the indexed search. | Kauthuma, 1,875 mantras |
+| RC080 | Atharvaveda · Śaunaka | Corpus screen | Healing hymn. The apparent title stem is a lexical false positive. | IDX08 |
+| RC081 | Atharvaveda · Paippalāda | Corpus screen | Paippalāda healing parallel. Excluded on its own context. | IDX09 |
+| RC082 | Vālmīki · śatakoṭi account | Catalogue label | A length and an attribution. No demonstrated identity with any extant version. | Ānanda · Manohara, digital 116.61 |
+| RC083 | 24,000-verse account | Catalogue label | 24,000 counts verses. It cannot number a yuga. Compare the different length in RC005. | Ānanda · Manohara, digital 116.63 |
+| RC084 | Yogavāsiṣṭha | Catalogue label | Name parallel to RC006. The catalogue supplies no second text. | Ānanda · Manohara, digital 116.63 |
+| RC085 | Adhyātma (OCR uncertain) | Catalogue label | Possible RC002 title parallel. Reading uncertain. No chronology transferred. | Ānanda · Manohara, digital 116.63 |
+| RC086 | Vāyuputra-kṛta | Catalogue label | Attribution to Vāyuputra. No independent manuscript identified here. | Ānanda · Manohara, digital 116.64 |
+| RC087 | Nārada-ukta | Catalogue label | Compare the report of Nārada in RC049. Speaker identity does not identify the text. | Ānanda · Manohara, digital 116.64 |
+| RC088 | Laghu Rāmāyaṇa | Catalogue label | Generic short title. Identity with RC012 or RC120 unproved. | Ānanda · Manohara, digital 116.64 |
+| RC089 | Bṛhat Rāmāyaṇa | Catalogue label | A long-version label without an independently delimited text. | Ānanda · Manohara, digital 116.64 |
+| RC090 | Agastya-ukta | Catalogue label | An Agastya attribution. Do not equate it with RC047. | Ānanda · Manohara, digital 116.65 |
+| RC091 | Sāra Rāmāyaṇa | Catalogue label | The Sāra title need not be Ānanda’s Sārakāṇḍa. | Ānanda · Manohara, digital 116.65 |
+| RC092 | Deha Rāmāyaṇa | Catalogue label | Deha Rāmāyaṇa occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.65 |
+| RC093 | Vṛtta Rāmāyaṇa | Catalogue label | Vṛtta Rāmāyaṇa occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.65 |
+| RC094 | Brahma Rāmāyaṇa | Catalogue label | Brahma in a title does not imply a Brāhma Kalpa. | Ānanda · Manohara, digital 116.66 |
+| RC095 | Bhāradvāja | Catalogue label | Bhāradvāja occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.66 |
+| RC096 | Śiva Rāmāyaṇa | Catalogue label | The title cannot be equated with the Satī episode in RC059. | Ānanda · Manohara, digital 116.66 |
+| RC097 | Krauñca | Catalogue label | Krauñca occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.66 |
+| RC098 | Bhāratasya ca Jaimineḥ (unsegmented) | Catalogue label | The segmentation of Bhārata and Jaimini is unresolved. Preserve one index row. | Ānanda · Manohara, digital 116.66 |
+| RC099 | Ātmadharma | Catalogue label | Ātmadharma occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.67 |
+| RC100 | Śvetaketu | Catalogue label | Śvetaketu occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.67 |
+| RC101 | Jaṭāyu | Catalogue label | Jaṭāyu occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.67 |
+| RC102 | Ravi | Catalogue label | Ravi occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC103 | Pulasti (reading uncertain) | Catalogue label | Pulasti reading uncertain. Leave the attribution unresolved. | Ānanda · Manohara, digital 116.68 |
+| RC104 | Devī | Catalogue label | Devī occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC105 | Guhaka | Catalogue label | Guhaka occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC106 | Maṅgala | Catalogue label | The Maṅgala label cannot identify RC013 solely by word overlap. | Ānanda · Manohara, digital 116.68 |
+| RC107 | Gādhija | Catalogue label | Gādhija occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC108 | Sutīkṣṇa | Catalogue label | Sutīkṣṇa occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC109 | Sugrīva | Catalogue label | Sugrīva occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC110 | Vibhīṣaṇa | Catalogue label | Vibhīṣaṇa occurs in the list. A separate Sanskrit text and event remain unverified. | Ānanda · Manohara, digital 116.68 |
+| RC111 | Ānanda Rāmāyaṇa | Catalogue label | Ānanda names itself here. Do not count RC003 twice. | Ānanda · Manohara, digital 116.69 |
+| RC112 | Baravai Rāmāyaṇa · Tulsīdās | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Awadhi |
+| RC113 | Jānakī Maṅgala · Tulsīdās | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Awadhi |
+| RC114 | Kampa Rāmāyaṇam · Kampaṉ | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Tamil |
+| RC115 | Śrī Rāmāyaṇa Darśanam · Kuvempu | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Kannada |
+| RC116 | Raṅgapuri Rāmāyaṇam | Outside Sanskrit scope | Regional entry retained for discovery. No Sanskrit chronology assigned. | Spanish collection |
+| RC117 | Gīta Rāmāyaṇa · Rāmabhadrācārya | Literary adaptation | A distinct song cycle. The reign is compared to Kṛta within Tretā. | IC25 IC36 IC37 |
+| RC118 | Bhārgavarāghavīya · Rāmabhadrācārya | Literary adaptation | A two-Rāma poem. Chapter 11 specifically addresses Rāghava’s descent. Manu is a civic founder. | IC26 IC38 IC39 |
+| RC119 | Mokṣopāya | Philosophical frame | The Sanskrit text is now located. The birth verse parallels RC006 with variant readings. Do not count two independent manifestations. | IC02 IC03 IC04 IC05 |
+| RC120 | Laghu-Yogavāsiṣṭha | Unresolved witness | A separate short-version lead. No independent Sanskrit base witness authenticated for this row. | Ledger §9 research list |
+| RC121 | Rāmakālanirṇayabodhinī | Outside Sanskrit scope | The sample on p.16 is Telugu in Devanāgarī transcription. No chronology taken from it. | Pramāṇa abridgment collection |
+| RC122 | Nārada Purāṇa · Padma catalogue | Host text or passage | The Padma contents notice is a relative reference with a rāma / rāna reading problem. It does not supply a Kalpa name. | IDX04 |
+
+### 71.4 Additional Sanskrit evidence and rejected assignments
+
+These are excerpts. Ellipses mark gaps. The site links each IC record to its character list. Older IDs resolve in the same event register. The wording at RC119 supersedes the earlier lead-only status. Mixed-language RC121 remains excluded. RC008, RC009 and RC120 need stronger textual evidence. Other unresolved fields remain open even for identified works.
+
+| Fact | Source | Sanskrit key | Scope |
+| --- | --- | --- | --- |
+| IC01 · RC006 | [Nirvāṇa Pūrva 6.1.27.18–19](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_%28निर्वाणप्रकरणस्य_पूर्वार्धम्%29/सर्गः_०२७) | अद्य राम कृते क्षीणे त्रेता संप्रति वर्तते ।। १८ मध्ये त्रेतायुगस्यास्य जातस्त्वं रिपुमर्दन । | Vasiṣṭha addresses Rāma directly. Birth within this Tretā. Madhye does not specify an exact midpoint. |
+| IC02 · RC119 | [MU 6.28.20–22, esp. 21](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | adya rāma kṛte kṣīṇe tretā samparivartate / madhye tretāyugasyāsya jātas tvaṃ ripusūdana | Separate reading of the Tretā birth address. The Kṛta interval belongs to the meeting with Bhusuṇḍa. |
+| IC03 · RC119 | [MU 6.23.30](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | adhunaikādaśaṃ janma rāmanāmno bhaviṣyati | Eleventh birth under the name Rāma. The noun counted is janma. |
+| IC04 · RC119 | [MU 6.150.1–3](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | atītaṣaṣṭhakalpasya pūrvam ekādaśe manau / caturyuge pañcadaśe tretāyāṃ vasudhātale | The sixth past Kalpa, Manu 11 and Caturyuga 15 describe Bala’s episode. Exclude from Rāma chronology. |
+| IC05 · RC119 | [MU 6.217.30](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | brahmadvāsaptates tretās sarvā eva sarāghavāḥ | Plural Tretās with Rāghavas. The passage supplies no ordinal for the addressee. |
+| IC06 · RC005 | [5.1](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md) | भरद्वाज शृणुष्वाथ सीताजन्मनि कारणम् । पुरा त्रेतायुगे कश्चित्कौशिको नाम वै द्विजः | A Tretā of Kauśika in the prehistory of Sītā’s birth. No direct date for Rāma. |
+| IC07 · RC005 | [7.31](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md) | मनोर्वैवस्वतस्याहमष्टाविंशतिमे युगे ॥ द्वापरांते भविष्यामि यदुवंशकुलोद्भवः | Vaivasvata 28, end of Dvāpara, applies to the Yadu manifestation. |
+| IC08 · RC007 | [1.7, 3.46.p1, 32.p2](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md) | वेदान्तरामायणमेतदुज्ज्वलं … इति श्रीवेदान्तरामायणे बालकाण्डे शिवसहायबुधविरचिते … श्रीमद्वेदांतरामायणं समाप्तिगमगादिदम् | Title, author formula and final colophon support a separately bounded Sanskrit work. |
+| IC09 · RC016 | [Uttara 321, digital 1298_4835](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/xemendra-rAmAyaNa-manjarI/07_uttarakANDaH.md) | कृते युगे देववती त्रेतायां सैव मैथिली | The digital text reads Devavatī in Kṛta and Maithilī in Tretā. Preserve the spelling. |
+| IC10 · RC022 | [Verse 132, lines 791–794](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/subrahmaNyakaviH/shrImaduttarachampUgranthaH.md) | या रामाग्निमुपाश्रिता कृतयुगे पङ्क्त्याननाद्भीतितस्त्रेतायां समजायताम्बुरुहि … सीताऽभवत्कारणम् | The Kṛta to Tretā transition concerns the lotus and Sītā account. No cycle number. |
+| IC11 · RC034 | [V.11 and surrounding Jaṭāyu–Sampāti dialogue](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/bhava-bhUtiH/mahAvIracharitam.md) | अनेकयुगजीविन्यास्त्रेता यस्यास्त्रयोदशी | Her thirteenth Tretā is relative to Śūrpaṇakhā’s life. No Manu-based ordinal. |
+| IC12 · RC038 | [IX.6–8](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/rAjashekharaH/bAlarAmAyaNam.md) | अतिक्रान्ते कृते काले प्राप्ते त्रेतादिवत्सरे । कृष्णकार्तिकपक्षाद्यदिवसोदययोगिनि … रामैकरतसुग्रीवप्लवङ्गमबलैर्बलात् | Laṅkā siege after Kṛta. The compound with Tretā and the first day of dark Kārttika belong to the dramatic report. No numerical offset assumed. |
+| IC13 · RC046 | [HV 31.110–111](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_harivaMza.htm) | caturviṃśe yuge cāpi viśvāmitrapuraḥsaraḥ / jajñe daśarathasyātha putraḥ padmāyatekṣaṇaḥ … loke rāma iti khyātas | Birth in the 24th yuga. This passage is distinct from the title reference at *1545. |
+| IC14 · RC056 | [BrP 213.124–125](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmapurANa-1-246.htm) | caturviṃśe yuge vāpi viśvāmitrapuraḥsaraḥ / jajñe daśarathasyātha putraḥ padmāyatekṣaṇaḥ … loke rāma iti khyātas | Birth of Daśaratha’s son in the 24th yuga. Retain vāpi against Harivaṃśa cāpi. |
+| IC15 · RC057 | [MatsP 47.244 (GRETIL), 47.242 (Wikisource)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm) | caturviṃśe yuge rāmo vasiṣṭhena purodhasā / saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ | 24 modifies yuga. Seventh counts the manifestation in this list. The adjoining 19 and 28 concern other figures. |
+| IC16 · RC067 | [Uttara 9.48](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_९) | त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात्। रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान् | Rāvaṇa meets Daśarathi in the 24th Tretā. This adds a phase to the evidence of Uttara 36.91 while retaining distinct events. |
+| IC17 · RC064 | [BndP 2.73.91b–92a](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm) | caturviṃśe yuge rāmo vasiṣṭhena purodhasā / saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ | Birth ordinal complements the death account in 2.8.54. Seventh is the position in the list. |
+| IC18 · RC053 | [Śrīkṛṣṇajanma 62.1–4](https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/ब्रह्मवैवर्तपुराणम्/अध्यायः%20६२.txt) | ब्रह्मणा प्रार्थितो विष्णुर्जातो दशरथात्स्वयम् । कौसल्यायां च भगवांस्त्रेतायां च मृदाऽन्वितः | Tretā in the birth response. Verse 4 lists the other sons. No cycle number for any brother. |
+| IC19 · RC054 | [BhP 9.10.52 GRETIL, 9.10.51 parallel numbering](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm) | tretāyāṃ vartamānāyāṃ kālaḥ kṛtasamo 'bhavat / rāme rājani dharmajñe sarvabhūtasukhāvahe | Rāma rules during Tretā. Kṛta supplies a comparison. |
+| IC20 · RC052 | [Uttara 72.33–35](https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_७२) | यदा त्रेतायुगे रामः पंचवट्यामुपागतः ।। सभार्यः सानुजस्तत्र वसन्पुण्यतरां व्यधात् | Rāma arrives at Pañcavaṭī in Tretā with wife and younger brother, identified by relationship. |
+| IC21 · RC060 | [RKS 26.64–65](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_skandapurANa-revAkhaNDa-rks.htm) | tretāyāṃ raghuvaṃśe tu kumārau rāmalakṣaṇau / maithilyā saha rājendra uttīrṇo yatra kalpagām | A Tretā crossing with Maithilī. Preserve the digital reading rāmalakṣaṇau. Kalpagām does not name a cosmic day. |
+| IC22 · RC067 | [RKV 84.2, 143.3](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_revAkhANDa-of-the-vAyupurANa-rkv.htm) | pūrvaṃ tretāyuge skanda hato rāmeṇa rāvaṇaḥ … punastretāyuge prāpte tau devau rāmalakṣmaṇau | Separate Revā passages on the killing and the brothers. No yuga number imported. |
+| IC23 · RC050 | [GarP 3.16.92](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm) | hanumāṃśca tadā jajñe tretāyāṃ pakṣisattama | A Tretā birth for Hanumān. Do not transfer it to Rāma in 1.143. |
+| IC24 · RC062 | [36.7 compared with 45.6–8](https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/वराहपुराणम्/अध्यायः%20३६.txt) | सुकान्तो दशरथः स्मृतः । सोमोऽभूज्जनको राजा एते त्रेतायुगे नृप | Daśaratha and Janaka appear in a Tretā list. The verse does not date the son in 45.8. |
+| IC25 · RC117 | [Uttara, Gītarājādhirāja 1, refrain and stanza 5](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/07_uttarakANDam/02_gItarAjAdhirAjaH.md) | अनुपमं राराज्यते राम-राज्यं … त्रेता कृत-युगायिता नूनं भूमिः सस्य-श्यामा | The reign makes Tretā like Kṛta. The comparison does not reset the age. |
+| IC26 · RC118 | [11.3–4](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md) | विज्ञातरामरमणीयनरावतारा त्रेतायुगे भरतभूमिमिनञ्च पूर्वम् … वैवस्वतेन मनुनार्पितवाससीमा | Tretā in the Rāma descent setting. Vaivasvata demarcates habitation. That role does not name a ruling interval. |
+| IC27 · RC006 | [Nirvāṇa Pūrva 6.1.22.30](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_%28निर्वाणप्रकरणस्य_पूर्वार्धम्%29/सर्गः_०२२) | अधुनैकादशं जन्म रामनाम्नो भविष्यति | Eleventh Rāma birth. Compare this wording with MU 6.23.30 without adding a Mahāyuga ordinal. |
+| IC28 · RC057 | [MatsP 47.236](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm) | sambhūtaś cākṣuṣe 'ntare … devā vaivasvate 'ntare | Two intervals occur in the lead-in. The Vaivasvata wording qualifies the sacrificial context. |
+| IC29 · RC067 | [Uttara 36.71](https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/वायुपुराणम्/उत्तरार्धम्/अध्यायः%20३६.txt) | यज्ञं प्रवर्तयामास चैत्ये वैवस्वतेऽन्तरे | Vaivasvata is contextual to the sacrifice. No explicit resumption of this locative at 36.91. |
+| IC30 · RC064 | [BndP 2.73.72](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm) | yajñaṃ pravarttayāmāsa vainyo vaivasvate 'ntare | The sacrificial context of Vainya names Vaivasvata. Keep it contextual for the later Rāma verse. |
+| IC31 · RC029 | [Uttara closing formula](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/subrahmaNyasUriH/AsechanakarAmAyaNam.md) | सुब्रह्मण्यसूरिकृतं श्रीमदासेचनकरामायणं | A separately titled literary retelling with an author attribution and an Uttara division. |
+| IC32 · RC005 | [27.32.p1, digital colophon](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/04.md) | इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये अद्भुतोत्तरकाण्डे श्रीसीतारामयोरयोध्यागमनं नाम सप्तविंशतितमः सर्गः | The digital work calls this Adbhutottarakāṇḍa within a Vālmīki attribution. A separate reading dossier does not prove separate authorship. |
+| IC33 · RC021 | [Stabaka I, line 123](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232) | वसन्ते चैत्रेमासि शुक्लनवम्यां कर्कटेलग्ने रविभौमगुरुशुक्रशनैश्चरेषु स्वोच्चस्थानस्थेषु चन्द्रे स्वर्क्षस्थे तदात्मजे च मेषस्थे मिथुनगते केतौ धनुर्गतेराहौ पुनर्वसूयुक्ते | Explicit five grahas. The Moon has svarkṣa. Its son in Meṣa is an identification by relationship. The two nodes have named signs. |
+| IC34 · RC021 | [Stabaka I, lines 125–129](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232) | मीनलग्ने पुष्यर्क्षे दशम्यान्तिथौ … सुमित्रा तु अन्येद्युः कर्कटे लग्ने आश्लेषर्क्षे जनयामास यमलौ तनूभवौ … रामलक्ष्मणभरतशत्रुघ्नाख्यया | Kaikeyī’s son has Daśamī. Sumitrā has twins the following day. The naming follows on the thirteenth day. Do not supply the twins’ tithi. |
+| IC35 · RC021 | [Stabaka I, lines 147 and 231–232](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232) | द्वादशवर्षोऽयं बालः … इति श्रीरामचरिते राघववाल्यचरित्रवर्णनंनाम प्रथमः स्तबकः | The king calls the boy twelve years old at the request. The first stabaka has a closing title. No epoch inference. |
+| IC36 · RC117 | [Bāla, Gītarāghavāvirbhāva, lines 152–155](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/01_bAlakANDam/02_gItarAghavAvirbhAvaH.md#L152-L421) | चैत्रे नवम्यां सिते पक्षे चाभिजिते पुनर्-वसु-मये माध्यन्दिने भास्करे। कर्के लग्नम् इते गुरौ शशि-भृता पञ्च-ग्रहे सोच्चके | Midday birth stanza. Retain the Jupiter and Moon wording without calculating conjunction degrees. |
+| IC37 · RC117 | [Bāla, Gītarāghavāvirbhāva song 20.1–3](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/01_bAlakANDam/02_gItarAghavAvirbhAvaH.md#L152-L421) | चैत्र-शुक्ल-तिथि-नवमी … हरि-प्रीतम् अभिजित् सु-मुहूर्तं … स्वोच्चा रवि-कुज-गुरु-कवि-रवि-जा ग्रहाः पञ्च | The five names include Kavi and Ravi-ja. Reading those as Venus and Saturn is lexical identification. No sign table is imported. |
+| IC38 · RC118 | [11.73–75](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md#L1019-L1039) | मेषे श्रीमान् विवस्वान्मकरगतकुजो भानुपुत्त्रस्तुलायां कर्कस्थोऽतर्कसंस्थो विबुधकुलगुरुर्गीष्पतिश्चापि रेजे । शुक्रो मीनेऽप्यदीनो दनुजकुलगुरुः सोच्चसंस्था ग्रहा वै … शुक्लपक्षे नवम्यां मध्याह्ने … मुहूर्तेऽभिजिति | The verse supplies five graha and sign pairings. Read Bhānuputra and the teacher of the gods as epithets. Abhijit is a muhūrta. |
+| IC39 · RC118 | [11.76, 80](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md#L1053-L1127) | दशवदनविधो राहुरुद्यत्प्रतापः … पश्चाच्छ्रीकैकयीतः शुभरतभरतो जन्म लेभे … सुमित्राजनयदथ सुतौ | Rāhu is used figuratively in 76. The brothers follow in 80 without new signs. |
+| IC40 · RC020 | [Bāla 29–31](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/bhojaH_rAmAyaNam/mUlam.md) | उच्चस्थे ग्रहपञ्चके सुरगुरौ सेन्दौ नवम्यां तिथौ लग्ने कर्कटके पुनर्वसुयुते मेषं गते पूषणि | Five as a count. The Sun is in Meṣa. Do not supply names by parallel. |
+| IC41 · RC023 | [Bāla, line 115](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/gadyam/anantanArAyaNashAstrI/bAlarAmAyaNam.md) | द्वादशे मासि नवम्यां तिथौ पुनर्वसुनक्षत्रे पञ्चषु ग्रहेषु स्वोच्चस्थानं गतेषु … कैकेय्यां सत्यपराक्रमो भरतो जज्ञे | Twelfth month, no month name inferred. Digital footnote marker removed. The four sons are identified in prose. |
+| IC42 · RC028 | [2.1](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rUpAnAthopAdhyAyaH/shrIrAmavijaya-mahAkAvyam.md) | चैत्रिकेऽथ धवले पुनर्वसौ शोभनेऽधिनवमि … पञ्चभिर्नरविगैः श्रितोच्चगैर्ज्येष्ठया | Bright Caitra, Navamī and Punarvasu. The digital compound around five requires collation. |
+| IC43 · RC030 | [1.60–63](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/sundarashAstrI/sundararAmAyaNam.md) | अथ सितच्छदनावमिके तिथौ निजनिजोञ्चगते ग्रहपञ्चके। भगवति द्युमणौ सति मेषगे शशधरे च पुनर्वसुसङ्गते | Sun in Meṣa and Moon with Punarvasu. Preserve uncertain digital rendering of the exaltation wording. Verse 63 has शत्रुजितौ. |
+
+### 71.5 Chart and validation delta
+
+All 51 natal records remain unchanged. The supplementary literary charts record textual signs and a separate node pair. They do not revise the principal registers. The classification chart uses record counts only. Validation checks one classification per ID, work and event boundaries, five 24th-yuga sources, the two explicit Tretā parallels, the three Bhūśuṇḍi rows and the unchanged birth file. Rebuild with `python scripts/build_site.py` and test with `node scripts/test_astronomy_hub.js`.

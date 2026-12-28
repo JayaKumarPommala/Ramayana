@@ -1,0 +1,1970 @@
+{
+  "version": "1.61",
+  "chartcols": [
+    "RC · person",
+    "Calendar and sky",
+    "Grahas or limit",
+    "Fact"
+  ],
+  "natal": [
+    [
+      "020 · Rāma",
+      "Navamī, Punarvasu, Karkaṭa rising",
+      "Sun in Meṣa, Jupiter with Moon, five unnamed",
+      "IC40"
+    ],
+    [
+      "021 · Rāma",
+      "Caitra bright Navamī, Punarvasu, Karkaṭa rising",
+      "Ravi, Bhauma, Guru, Śukra, Śanaiścara exalted. Moon in svarkṣa. Tadātmaja in Meṣa, Ketu in Mithuna, Rāhu in Dhanuṣ.",
+      "IC33"
+    ],
+    [
+      "021 · Bharata",
+      "Daśamī, Puṣya, Mīna rising",
+      "Kaikeyī’s son. The mother identifies the child in context.",
+      "IC34"
+    ],
+    [
+      "021 · Lakṣmaṇa",
+      "Following day, Āśleṣā, Karkaṭa rising",
+      "Sumitrā’s twin. Tithi open.",
+      "IC34"
+    ],
+    [
+      "021 · Śatrughna",
+      "Following day, Āśleṣā, Karkaṭa rising",
+      "Sumitrā’s twin. Tithi open.",
+      "IC34"
+    ],
+    [
+      "023 · Rāma",
+      "Twelfth month, Navamī, Punarvasu",
+      "Five unnamed. Adjacent text names the other sons.",
+      "IC41"
+    ],
+    [
+      "028 · Rāma",
+      "Bright Caitra, Navamī, Punarvasu",
+      "Five in a difficult digital reading. No identities assigned.",
+      "IC42"
+    ],
+    [
+      "030 · Rāma",
+      "Navamī, Moon with Punarvasu",
+      "Sun in Meṣa. Five as a group. Check the transcription.",
+      "IC43"
+    ],
+    [
+      "117 · Rāma",
+      "Caitra bright Navamī, Punarvasu, Abhijit muhūrta, midday, Karkaṭa rising",
+      "Ravi, Kuja, Guru, Kavi, Ravi-ja. Two passages of this song cycle only.",
+      "IC36 IC37"
+    ],
+    [
+      "118 · Rāma",
+      "Caitra bright Navamī, midday, Abhijit muhūrta",
+      "Sun in Meṣa, Mars in Makara, Bhānuputra in Tulā, divine teacher in Karkaṭa, Śukra in Mīna.",
+      "IC38 IC39"
+    ]
+  ],
+  "classes": {
+    "Narrative work": 6,
+    "Philosophical frame": 2,
+    "Short or devotional text": 10,
+    "Literary adaptation": 26,
+    "Host text or passage": 31,
+    "Catalogue label": 30,
+    "Corpus screen": 7,
+    "Unresolved witness": 3,
+    "Outside Sanskrit scope": 7
+  },
+  "rows": [
+    {
+      "id": "RC001",
+      "title": "Vālmīki Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "One work with CE and received readings. Both place Sītā in Tretā. Vaivasvata appears in ancestry. No internal ordinal follows.",
+      "events": [
+        {
+          "event": "Sītā and reign",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "KC03",
+        "KC04",
+        "KC01",
+        "KC02"
+      ],
+      "locator": "Bāla 1.17 CE / 1.18 received",
+      "source": "#val/sources",
+      "key": "वाल्मीकिरामायणम्",
+      "chart": "val"
+    },
+    {
+      "id": "RC002",
+      "title": "Adhyātma Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "The prophecy names Tretā and the 28th recurrence. Its unit and origin remain open. Matsya rescuing Manu is a different event.",
+      "events": [
+        {
+          "event": "Daśarathi prophecy",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 28,
+          "counted": "paryāya",
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "KC05",
+        "KC06",
+        "KC08"
+      ],
+      "locator": "Sundara 5.1.48–53",
+      "source": "#adh/sources",
+      "key": "अध्यात्मरामायणम्",
+      "chart": "adh"
+    },
+    {
+      "id": "RC003",
+      "title": "Ānanda Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "Sāra and Manohara 9 and 12 belong to one work. The question about a longer reign does not identify its Kalpa.",
+      "events": [
+        {
+          "event": "Rāma with Sītā",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "KL04",
+        "KC11",
+        "KC13"
+      ],
+      "locator": "Sāra and Manohara 9, 12",
+      "source": "#an/sources",
+      "key": "आनन्दरामायणम्",
+      "chart": "an"
+    },
+    {
+      "id": "RC004",
+      "title": "Bhūśuṇḍi Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "Ādi is a self-designation. Brāhma dates composition. The two prophecies and the unnumbered Daśaratha passage must stay separate.",
+      "events": [
+        {
+          "event": "Daśaratha household",
+          "kalpa": "Sārasvata",
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "joint reading"
+        },
+        {
+          "event": "Pūrva 81.14–15",
+          "kalpa": "Sārasvata",
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 22,
+          "counted": "yuga",
+          "phase": "Tretā",
+          "grade": "direct"
+        },
+        {
+          "event": "Paścima 8.19–20",
+          "kalpa": "Sārasvata",
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 30,
+          "counted": "yuga",
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "KC22",
+        "KC23",
+        "KC24",
+        "BH01",
+        "BH02",
+        "BH03"
+      ],
+      "locator": "Pūrva 81.14–15 / Paścima 8.19–20",
+      "source": "#bhu/sources",
+      "key": "भुशुण्डिरामायणम् आदिरामायणम्",
+      "chart": "bhu"
+    },
+    {
+      "id": "RC005",
+      "title": "Adbhuta Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "A distinct Sītā account. The colophon says Adbhutottarakāṇḍa and attributes it to Vālmīki. Keep this text separate without asserting independent authorship. Neither Kauśika nor the Yadu prophecy dates Daśarathi.",
+      "events": [],
+      "refs": [
+        "IDX06",
+        "IC06",
+        "IC07",
+        "IC32"
+      ],
+      "locator": "1.3-2 and following, digital numbering",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md",
+      "key": "रामायणमिति ख्यातं शतकोटिप्रविस्तरम्",
+      "chart": ""
+    },
+    {
+      "id": "RC006",
+      "title": "Yogavāsiṣṭha · Vāsiṣṭha Rāmāyaṇa",
+      "classification": "Philosophical frame",
+      "decision": "Vasiṣṭha directly addresses Rāma. A separate janma count does not number this Tretā. Compare RC119 as a parallel witness.",
+      "events": [
+        {
+          "event": "Rāma’s birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Within Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC01",
+        "IC27"
+      ],
+      "locator": "Nirvāṇa, Pūrva 6.1.22.30",
+      "source": "https://indike.org/pramana/in.lit.ramayana.upajivya.yogavasistha%2Avulgate.6.22",
+      "key": "अधुनैकादशं जन्म रामनाम्नो भविष्यति",
+      "chart": ""
+    },
+    {
+      "id": "RC007",
+      "title": "Vedānta Rāmāyaṇa",
+      "classification": "Narrative work",
+      "decision": "Opening, internal Śivasahāya attribution and closing formula establish a separate work. The sampled text supplies no secure cycle.",
+      "events": [],
+      "refs": [
+        "IC08"
+      ],
+      "locator": "1.7",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md",
+      "key": "वेदान्तरामायणमेतदुज्ज्वलं",
+      "chart": ""
+    },
+    {
+      "id": "RC008",
+      "title": "Vedārthaprakāśa Rāmāyaṇa",
+      "classification": "Unresolved witness",
+      "decision": "The Sanskrit invocation is real. The mixed-language collection and generic yuga rules at 8.4 and 10.7 do not establish a separate narrative or date.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital 1.1-3",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedarthaprakasaramayana/sarva-prastutiH/01.md",
+      "key": "रामं दाशरथिं धनुर्द्धरमहं वन्दे",
+      "chart": ""
+    },
+    {
+      "id": "RC009",
+      "title": "Mantra Rāmāyaṇa",
+      "classification": "Unresolved witness",
+      "decision": "The supplied file is marked मन्त्ररामायणटीका. A separately delimited Sanskrit base text is needed.",
+      "events": [],
+      "refs": [],
+      "locator": "Nīlakaṇṭha Sūri collection",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_mantraramayana/nilakantha-suri/01.md",
+      "key": "मन्त्ररामायण",
+      "chart": ""
+    },
+    {
+      "id": "RC010",
+      "title": "Āryā Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "Separately announced Āryā retelling. A fiery comparison at 16.47 gives no Kalpa.",
+      "events": [],
+      "refs": [],
+      "locator": "1.4",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_aryaramayana-sister-balambal/sarva-prastutiH/01.md",
+      "key": "आर्यारामायणं प्रवक्ष्यामि",
+      "chart": ""
+    },
+    {
+      "id": "RC011",
+      "title": "Cirañjīvi Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "The opening and इति श्रीचिरञ्जीविरामायणं सम्पूर्णम् delimit a short work.",
+      "events": [],
+      "refs": [],
+      "locator": "Opening and colophon",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_ciranjiviramayana/sarva-prastutiH/01.md",
+      "key": "अथ श्रीचिरञ्जीविरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC012",
+      "title": "Laghu Rāmāyaṇa · Govindanātha Guha",
+      "classification": "Short or devotional text",
+      "decision": "Govindanātha Guha’s short version. The messengers at 17.65 belong to the death scene. No identity assumed with RC088.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital 2.1 onward",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_laghuramayana-govindanatha-guha/sarva-prastutiH/01.md",
+      "key": "अयोध्या नाम तत्रासीन्नगरी",
+      "chart": ""
+    },
+    {
+      "id": "RC013",
+      "title": "Maṅgalaśloka Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "The auspicious verses have their own colophon. Kausalyā and Daśaratha establish family, not a cycle.",
+      "events": [],
+      "refs": [],
+      "locator": "Verse 2",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_mangalaslokaramayana/sarva-prastutiH/01.md",
+      "key": "कौसल्यायां दशरथाज्जाताय",
+      "chart": ""
+    },
+    {
+      "id": "RC014",
+      "title": "Rāmāyaṇakathāsandoha",
+      "classification": "Short or devotional text",
+      "decision": "A narrative digest. The request concerning Rāvaṇa supplies motive only.",
+      "events": [],
+      "refs": [],
+      "locator": "1.1",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_ramayanakathasandoha/sarva-prastutiH/01.md",
+      "key": "रावणस्य वधार्थिभिः",
+      "chart": ""
+    },
+    {
+      "id": "RC015",
+      "title": "Vālmīkiratna",
+      "classification": "Short or devotional text",
+      "decision": "A Hanumān invocation and collected material. The title alone cannot establish a separate cycle.",
+      "events": [],
+      "refs": [],
+      "locator": "1.7",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_valmikiratna/sarva-prastutiH/01.md",
+      "key": "रामायणमहामालारत्नं",
+      "chart": ""
+    },
+    {
+      "id": "RC016",
+      "title": "Rāmāyaṇamañjarī · Kṣemendra",
+      "classification": "Short or devotional text",
+      "decision": "One abridgment in two digital presentations. Maithilī is placed in Tretā. The later Yadu passage dates a different figure.",
+      "events": [
+        {
+          "event": "Maithilī",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "IC09"
+      ],
+      "locator": "Bālakāṇḍa",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/xemendra-rAmAyaNa-manjarI/01_bAlakANDaH.md",
+      "key": "रामायणमञ्जरी",
+      "chart": ""
+    },
+    {
+      "id": "RC017",
+      "title": "Gāyatrī Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "A selection of Vālmīki verses. No extra chronology follows from the ordering.",
+      "events": [],
+      "refs": [],
+      "locator": "Opening selection",
+      "source": "https://sanskritdocuments.org/doc_devii/gAyatrI_raamAyaNa.html",
+      "key": "गायत्री रामायण",
+      "chart": ""
+    },
+    {
+      "id": "RC018",
+      "title": "Nāma Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "A sequence of devotional names. No independent birth epoch inferred.",
+      "events": [],
+      "refs": [],
+      "locator": "Bāla sequence",
+      "source": "https://sanskritdocuments.org/doc_raama/naamaraamaayana.html",
+      "key": "नामरामायण",
+      "chart": ""
+    },
+    {
+      "id": "RC019",
+      "title": "Ekaślokī Rāmāyaṇa",
+      "classification": "Short or devotional text",
+      "decision": "The opening आदौ रामतपोवनादिगमनं and ending एकश्लोकि रामायणं संपूर्णम् delimit a synopsis.",
+      "events": [],
+      "refs": [],
+      "locator": "Stotra collection",
+      "source": "https://github.com/vishvAsa/purANam/blob/content/prakIrNam_kAvyam/padyam/stotrANi/ekashlokirAmAyaNam.md",
+      "key": "एकश्लोकीरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC020",
+      "title": "Campū Rāmāyaṇa · Bhoja",
+      "classification": "Literary adaptation",
+      "decision": "Campū with a separately attributed Yuddha continuation. त्रयस्त्रेताग्नितेजसः compares the brothers to ritual fires.",
+      "events": [],
+      "refs": [
+        "IC40"
+      ],
+      "locator": "Campū",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/bhojaH_rAmAyaNam/mUlam.md",
+      "key": "चम्पूरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC021",
+      "title": "Śrīrāmacarita · Śivarāma Śāstrī",
+      "classification": "Literary adaptation",
+      "decision": "The first stabaka is bounded by a Sanskrit closing formula. It names five exalted grahas and assigns the nodes. The age twelve is relative. The Kalpa remains open.",
+      "events": [],
+      "refs": [
+        "IC33",
+        "IC34",
+        "IC35"
+      ],
+      "locator": "Campū",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md",
+      "key": "श्रीरामचरितम्",
+      "chart": ""
+    },
+    {
+      "id": "RC022",
+      "title": "Uttara Campū · Subrahmaṇya Kavi",
+      "classification": "Literary adaptation",
+      "decision": "The lotus and Sītā account supplies a phase. Keep the closing composition date separate.",
+      "events": [
+        {
+          "event": "Sītā sequence",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "IC10"
+      ],
+      "locator": "Campū",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/subrahmaNyakaviH/shrImaduttarachampUgranthaH.md",
+      "key": "श्रीमदुत्तरचम्पूग्रन्थः",
+      "chart": ""
+    },
+    {
+      "id": "RC023",
+      "title": "Bāla Rāmāyaṇa · Anantanārāyaṇa Śāstrī",
+      "classification": "Literary adaptation",
+      "decision": "A prose retelling with kāṇḍa divisions. Distinct from Rājaśekhara’s drama RC038.",
+      "events": [],
+      "refs": [
+        "IC41"
+      ],
+      "locator": "Prose",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/gadyam/anantanArAyaNashAstrI/bAlarAmAyaNam.md",
+      "key": "बालरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC024",
+      "title": "Rāmakathā · Vāsudeva",
+      "classification": "Literary adaptation",
+      "decision": "A prose narrative in its own literary setting. No cycle inferred from the incarnation language.",
+      "events": [],
+      "refs": [],
+      "locator": "Prose",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/gadyam/vAsudevaH/rAmakathA.md",
+      "key": "रामकथा",
+      "chart": ""
+    },
+    {
+      "id": "RC025",
+      "title": "Rāmacarita · Abhinanda",
+      "classification": "Literary adaptation",
+      "decision": "Poetic work checked against the Abhinanda text. The short source file covers only part of the poem.",
+      "events": [],
+      "refs": [],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/abhinandakaviH/rAmacharitam-sargAH-123.md",
+      "key": "रामचरितम्",
+      "chart": ""
+    },
+    {
+      "id": "RC026",
+      "title": "Bhaṭṭikāvya · Rāvaṇavadha · Bhaṭṭi",
+      "classification": "Literary adaptation",
+      "decision": "Bhaṭṭikāvya and Rāvaṇavadha are labels of this poem in the index. Count once.",
+      "events": [],
+      "refs": [],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/bhaTTiH/1-22.md",
+      "key": "रावणवधम्",
+      "chart": ""
+    },
+    {
+      "id": "RC027",
+      "title": "Citra-Sītāparigraha · Śaṅkara",
+      "classification": "Literary adaptation",
+      "decision": "सीतापरिग्रहावधि in verse 23 sets the limit at the marriage. No independent full-life chronology.",
+      "events": [],
+      "refs": [],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAjArAmaja-shankaraH/chitra-sItA-parigraham.md",
+      "key": "चित्रसीतापरिग्रहः",
+      "chart": ""
+    },
+    {
+      "id": "RC028",
+      "title": "Śrīrāmavijaya · Rūpanātha Upādhyāya",
+      "classification": "Literary adaptation",
+      "decision": "Śrīrāmavijaya has a distinct kāvya colophon. No ordinal inferred from the victory.",
+      "events": [],
+      "refs": [
+        "IC42"
+      ],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rUpAnAthopAdhyAyaH/shrIrAmavijaya-mahAkAvyam.md",
+      "key": "श्रीरामविजयमहाकाव्यम्",
+      "chart": ""
+    },
+    {
+      "id": "RC029",
+      "title": "Āsecanaka Rāmāyaṇa · Subrahmaṇyasūri",
+      "classification": "Literary adaptation",
+      "decision": "A separately titled poetic Rāmāyaṇa through Uttara. Retain its own witness even without a numerical date.",
+      "events": [],
+      "refs": [
+        "IC31"
+      ],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/subrahmaNyasUriH/AsechanakarAmAyaNam.md",
+      "key": "आसेचनकरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC030",
+      "title": "Sundara Rāmāyaṇa · Sundara Śāstrī",
+      "classification": "Literary adaptation",
+      "decision": "A multi-sarga verse work. त्रेता वह्निः in the digital witness is insufficient for a temporal assignment.",
+      "events": [],
+      "refs": [
+        "IC43"
+      ],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/sundarashAstrI/sundararAmAyaNam.md",
+      "key": "सुन्दररामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC031",
+      "title": "Subodha Rāmacarita · V. Bālāmbikā",
+      "classification": "Literary adaptation",
+      "decision": "Verse retelling retained under its own title. No phase imported from another Rāmacarita.",
+      "events": [],
+      "refs": [],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/vi._bAlAmbikA/subodharAmacharitam.md",
+      "key": "सुबोधरामचरितम्",
+      "chart": ""
+    },
+    {
+      "id": "RC032",
+      "title": "Vaidehīvivāsana · T. S. Nārāyaṇa Śāstrī",
+      "classification": "Literary adaptation",
+      "decision": "Stage treatment of Vaidehī’s banishment. No calendar transfer from other Uttara narratives.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/Ti.es._nArAyaNashAstrI/vaidehIvivAsanam.md",
+      "key": "वैदेहीविवासनम्",
+      "chart": ""
+    },
+    {
+      "id": "RC033",
+      "title": "Abhiṣekanāṭaka · Bhāsa",
+      "classification": "Literary adaptation",
+      "decision": "Stage treatment of the consecration. Episode selection supplies no cycle number.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/bhAsaH/abhiShekanATakam.md",
+      "key": "अभिषेकनाटकम्",
+      "chart": ""
+    },
+    {
+      "id": "RC034",
+      "title": "Mahāvīracarita · Bhavabhūti",
+      "classification": "Literary adaptation",
+      "decision": "The speaker counts Tretās lived by Śūrpaṇakhā. Her thirteenth does not start at a named Manu.",
+      "events": [
+        {
+          "event": "Śūrpaṇakhā encounter",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "IC11"
+      ],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/bhava-bhUtiH/mahAvIracharitam.md",
+      "key": "महावीरचरितम्",
+      "chart": ""
+    },
+    {
+      "id": "RC035",
+      "title": "Maithilīkalyāṇa · Hastimalla",
+      "classification": "Literary adaptation",
+      "decision": "Marriage drama. No assumption that its wedding shares another work’s date.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/hastimallaH/maithilI-kalyANam.md",
+      "key": "मैथिलीकल्याणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC036",
+      "title": "Prasannarāghava · Jayadeva",
+      "classification": "Literary adaptation",
+      "decision": "चतुर्दश समाः … मन्वन्तराणि contrasts perceived duration in separation. It does not identify a Manu.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/jayadevaH/prasannarAghavam.md",
+      "key": "प्रसन्नराघवम्",
+      "chart": ""
+    },
+    {
+      "id": "RC037",
+      "title": "Adbhutadarpaṇa · Mahādeva",
+      "classification": "Literary adaptation",
+      "decision": "Dramatic narrative. Retain separately from Adbhuta Rāmāyaṇa despite the common first word.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/mahAdevaH/adbhutadarpaNam.md",
+      "key": "अद्भुतदर्पणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC038",
+      "title": "Bāla Rāmāyaṇa · Rājaśekhara",
+      "classification": "Literary adaptation",
+      "decision": "The dramatic record ties the siege to a Kārttika day after Kṛta. Preserve त्रेतादिवत्सरे without assigning a Mahāyuga.",
+      "events": [
+        {
+          "event": "Siege report",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "IC12"
+      ],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/rAjashekharaH/bAlarAmAyaNam.md",
+      "key": "बालरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC039",
+      "title": "Āścaryacūḍāmaṇi · Śaktibhadra",
+      "classification": "Literary adaptation",
+      "decision": "The Tretā wording in the introductory quotation is outside the dramatic base text and excluded.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/shaktibhadraH/AshcharyachUDAmaNiH.md",
+      "key": "आश्चर्यचूडामणिः",
+      "chart": ""
+    },
+    {
+      "id": "RC040",
+      "title": "Dūtāṅgada · Subhaṭa",
+      "classification": "Literary adaptation",
+      "decision": "Aṅgada’s embassy is an episode. A messenger scene supplies no absolute cycle.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/subhaTaH/dUtAngadam.md",
+      "key": "दूताङ्गदम्",
+      "chart": ""
+    },
+    {
+      "id": "RC041",
+      "title": "Unmattarāghava · Virūpākṣadeva",
+      "classification": "Literary adaptation",
+      "decision": "A dramatic Rāghava. No independent time assignment from the title.",
+      "events": [],
+      "refs": [],
+      "locator": "Drama",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/rUpakam/virUpAxadevaH/unmattarAghavam.md",
+      "key": "उन्मत्तराघवम्",
+      "chart": ""
+    },
+    {
+      "id": "RC042",
+      "title": "Uttararāmacarita · Bhavabhūti",
+      "classification": "Literary adaptation",
+      "decision": "The first act recalls Jaṭāyu’s antiquity. An age epithet does not specify a ruling Manu.",
+      "events": [],
+      "refs": [],
+      "locator": "Act III",
+      "source": "https://sa.wikisource.org/wiki/उत्तररामचरितम्_/तृतीयोऽङ्कः",
+      "key": "उत्तररामचरितम्",
+      "chart": ""
+    },
+    {
+      "id": "RC043",
+      "title": "Pratimānāṭaka · Bhāsa",
+      "classification": "Literary adaptation",
+      "decision": "Act V checked as a dramatic passage. The extent of the rest of the play remains open.",
+      "events": [],
+      "refs": [],
+      "locator": "Act V",
+      "source": "https://sa.wikisource.org/wiki/प्रतिमानाटकम्/पञ्चमोऽङ्कः",
+      "key": "प्रतिमानाटकम्",
+      "chart": ""
+    },
+    {
+      "id": "RC044",
+      "title": "Raghuvaṃśa · Kālidāsa",
+      "classification": "Host text or passage",
+      "decision": "Rāma belongs to the dynastic poem. The tretāgni similes describe fires.",
+      "events": [],
+      "refs": [],
+      "locator": "Cantos 10–15",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/padyam/kAlidAsaH_raghu-vaMsham",
+      "key": "रघुवंशम्",
+      "chart": ""
+    },
+    {
+      "id": "RC045",
+      "title": "Rāmopākhyāna · Mahābhārata",
+      "classification": "Host text or passage",
+      "decision": "The Vana Rāmopākhyāna has narrative boundaries inside the epic. The digital 273–292 sequence is separately numbered.",
+      "events": [],
+      "refs": [
+        "IDX07"
+      ],
+      "locator": "Vana 3.258.1–3 to 3.275",
+      "source": "https://ambuda.org/texts/mahabharatam/3.258",
+      "key": "रक्षसा जानकी तस्य हृता भार्या बलीयसा",
+      "chart": ""
+    },
+    {
+      "id": "RC046",
+      "title": "Harivaṃśa",
+      "classification": "Host text or passage",
+      "decision": "Constituted verses 31.110–111 give the ordinal. The starred title mention in §70 remains a different passage.",
+      "events": [
+        {
+          "event": "Birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 24,
+          "counted": "yuga",
+          "phase": null,
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC13"
+      ],
+      "locator": "113.82 *1545, line 3",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_harivaMza.htm",
+      "key": "vede rāmāyaṇe caiva",
+      "chart": ""
+    },
+    {
+      "id": "RC047",
+      "title": "Agastya Saṃhitā",
+      "classification": "Host text or passage",
+      "decision": "The five-graha passage is evidence about a birth. Its title cannot authenticate RC090.",
+      "events": [],
+      "refs": [],
+      "locator": "Rāmopāsanā 26.2–4 · EX17",
+      "source": "https://sarvakosh.com/hi/granth/agastya-samhita-ramopasana-hindi/250",
+      "key": "uccasthe grahapañcake",
+      "chart": ""
+    },
+    {
+      "id": "RC048",
+      "title": "Rāmacaritamānasa · Tulsīdās",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Uttara · prior ledger T03",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/rAma-charita-mAnasa",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC049",
+      "title": "Agni Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "A narrated Rāmāyaṇa within Agni. The wording nāradenoditam does not identify RC087.",
+      "events": [],
+      "refs": [
+        "IDX01"
+      ],
+      "locator": "5.1–11",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm",
+      "key": "rāmāyaṇamahaṃ vakṣye nāradenoditaṃ purā",
+      "chart": ""
+    },
+    {
+      "id": "RC050",
+      "title": "Garuḍa Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The Rāma account and Hanumān birth have separate anchors. Tretā in 3.16.92 applies to Hanumān.",
+      "events": [],
+      "refs": [
+        "IDX02",
+        "IC23"
+      ],
+      "locator": "Ācāra 1.143.1–end",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+      "key": "rāmāyaṇamato vakṣye śrutaṃ pāpavināśanam",
+      "chart": ""
+    },
+    {
+      "id": "RC051",
+      "title": "Padma Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "A distinct earlier family story inside the Padma dialogue. Former is relative. No Kalpa name supplied.",
+      "events": [
+        {
+          "event": "Earlier household",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": null,
+          "grade": "relative only"
+        }
+      ],
+      "refs": [
+        "SM21"
+      ],
+      "locator": "Pātāla 5.116.12, 16, 38–45, colophon",
+      "source": "https://www.wisdomlib.org/hinduism/book/padma-purana-sanskrit/d/doc428054.html",
+      "key": "purākalpīyarāmāyaṇakathana",
+      "chart": ""
+    },
+    {
+      "id": "RC052",
+      "title": "Nārada Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Pañcavaṭī gives a phase independently of the later singing episode. RC122 is another passage in the same Purāṇa.",
+      "events": [
+        {
+          "event": "Pañcavaṭī arrival",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC20",
+        "IDX03"
+      ],
+      "locator": "Uttara 75.54 and 76.1",
+      "source": "https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_७६",
+      "key": "यन्मे रामायणं त्वया",
+      "chart": ""
+    },
+    {
+      "id": "RC053",
+      "title": "Brahmavaivarta Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Tretā directly describes the Kausalyā birth. The following verse identifies the other mothers and sons.",
+      "events": [
+        {
+          "event": "Birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC18"
+      ],
+      "locator": "Śrīkṛṣṇajanma 62.1–4, 100",
+      "source": "https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/ब्रह्मवैवर्तपुराणम्/अध्यायः ६२.txt",
+      "key": "रामावतारं सुखदं समासेन मनोहरम्",
+      "chart": ""
+    },
+    {
+      "id": "RC054",
+      "title": "Bhāgavata Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Tretā is current during the reign. Kṛta is the standard of comparison.",
+      "events": [
+        {
+          "event": "Kingship",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC19"
+      ],
+      "locator": "9.10–11, especially 9.11.23",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "key": "puruṣo rāmacaritaṃ śravaṇairupadhārayan",
+      "chart": ""
+    },
+    {
+      "id": "RC055",
+      "title": "Viṣṇu Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The fourfold descent in the genealogy does not give its Manvantara.",
+      "events": [],
+      "refs": [],
+      "locator": "4.4.49–54",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm",
+      "key": "rāmalakṣmaṇabharataśatrughnarūpiṇā",
+      "chart": ""
+    },
+    {
+      "id": "RC056",
+      "title": "Brahma Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The birth ordinal comes from 213.124–125. The performance in 154.16 does not date it.",
+      "events": [
+        {
+          "event": "Birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 24,
+          "counted": "yuga",
+          "phase": null,
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC14"
+      ],
+      "locator": "154.16",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmapurANa-1-246.htm",
+      "key": "rāmāyaṇaṃ samagraṃ tad",
+      "chart": ""
+    },
+    {
+      "id": "RC057",
+      "title": "Matsya Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Two edition numbers for one birth verse. Vaivasvata qualifies the earlier sacrifice. The list counts Rāma seventh.",
+      "events": [
+        {
+          "event": "Birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 24,
+          "counted": "yuga",
+          "phase": null,
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC15",
+        "IC28",
+        "IDX05"
+      ],
+      "locator": "53.71–72",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm",
+      "key": "rāmopākhyānamuttamam",
+      "chart": ""
+    },
+    {
+      "id": "RC058",
+      "title": "Kūrma Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The māyā-Sītā episode does not supply a named cycle in the cited passage.",
+      "events": [],
+      "refs": [],
+      "locator": "2.33.112–135",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
+      "key": "patnī dāśaratherdevī",
+      "chart": ""
+    },
+    {
+      "id": "RC059",
+      "title": "Śiva Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Satī’s test is an embedded episode. No transfer from another test or prophecy.",
+      "events": [],
+      "refs": [],
+      "locator": "Rudrasaṃhitā, Satī 2.2.24.45–48",
+      "source": "https://sa.wikisource.org/wiki/शिवपुराणम्/संहिता_२_(रुद्रसंहिता)/खण्डः_२_(सतीखण्डः)/अध्यायः_२४",
+      "key": "सीतारूपमहं धृत्वा गच्छेयं रामसन्निधौ",
+      "chart": ""
+    },
+    {
+      "id": "RC060",
+      "title": "Skanda Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The RKS crossing anchors Tretā. The kalpagām expression is part of the crossing.",
+      "events": [
+        {
+          "event": "Forest crossing",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC21"
+      ],
+      "locator": "Revā RKS 103.9",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_skandapurANa-revAkhaNDa-rks.htm",
+      "key": "evaṃ rāmāyaṇe jāte",
+      "chart": ""
+    },
+    {
+      "id": "RC061",
+      "title": "Vāmana Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "A retrospective mention of Rāvaṇa’s death. No ordinal in the indexed line.",
+      "events": [],
+      "refs": [],
+      "locator": "Saromāhātmya 16.11",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vAmanapurANasaromAhAtmya.htm",
+      "key": "rāmeṇa rāvaṇaṃ hatvā",
+      "chart": ""
+    },
+    {
+      "id": "RC062",
+      "title": "Varāha Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The two royal names in 36.7 suggest Tretā. Their identity with the family in 45 needs a direct link.",
+      "events": [],
+      "refs": [
+        "IC24",
+        "IDX13"
+      ],
+      "locator": "45.6–8",
+      "source": "https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/वराहपुराणम्/अध्यायः ४५.txt",
+      "key": "तस्य पुत्रः स्वयं जज्ञे रामनामा सुतो बली",
+      "chart": ""
+    },
+    {
+      "id": "RC063",
+      "title": "Liṅga Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The victory and subsequent sacrifices do not state a Mahāyuga number.",
+      "events": [],
+      "refs": [],
+      "locator": "1.66.36",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm",
+      "key": "rāvaṇaṃ samare hatvā",
+      "chart": ""
+    },
+    {
+      "id": "RC064",
+      "title": "Brahmāṇḍa Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The birth list and Rāvaṇa’s death independently specify an ordinal within this Purāṇa. Vaivasvata qualifies Vainya’s sacrifice.",
+      "events": [
+        {
+          "event": "Birth and encounter",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 24,
+          "counted": "yuga",
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC17",
+        "KC21",
+        "IC30"
+      ],
+      "locator": "2.8.54",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm",
+      "key": "tretāyuge caturviṃśe",
+      "chart": ""
+    },
+    {
+      "id": "RC065",
+      "title": "Mārkaṇḍeya Purāṇa",
+      "classification": "Corpus screen",
+      "decision": "Chapters 1–93 only. Do not equate the speaker in RC045 with this Purāṇa.",
+      "events": [],
+      "refs": [],
+      "locator": "GRETIL 1–93",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC066",
+      "title": "Bhaviṣya Purāṇa",
+      "classification": "Corpus screen",
+      "decision": "Only 23 chapters screened. Śrāvaṇa month matches cannot identify Rāvaṇa.",
+      "events": [],
+      "refs": [],
+      "locator": "Brāhma 188, 190–211",
+      "source": "https://sa.wikisource.org/wiki/वर्गः:भविष्यपुराणम्",
+      "key": "श्रावणे",
+      "chart": ""
+    },
+    {
+      "id": "RC067",
+      "title": "Vāyu Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Uttara 9.48 supplies the phase absent in 36.91. Keep the separately transmitted RKV passages unnumbered.",
+      "events": [
+        {
+          "event": "Birth and encounter",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 24,
+          "counted": "yuga",
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC16",
+        "IDX12",
+        "IC29",
+        "IC22"
+      ],
+      "locator": "Uttara 36.91 and separate Revā RKV 83.13",
+      "source": "https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/वायुपुराणम्/उत्तरार्धम्/अध्यायः ३६.txt",
+      "key": "चतुर्विंशे युगे रामो",
+      "chart": ""
+    },
+    {
+      "id": "RC068",
+      "title": "Devībhāgavata Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "Sītā as Rāma’s wife is tied to Tretā. Vedavatī and Draupadī have distinct phases.",
+      "events": [
+        {
+          "event": "Sītā as wife",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "episode"
+        }
+      ],
+      "refs": [
+        "SM14"
+      ],
+      "locator": "9.16.52–53 · ledger §67",
+      "source": "https://eternalraga.com/en/scriptures/puranas/devi-bhagavatam/9/16",
+      "key": "त्रेतायां रामपत्नी च",
+      "chart": ""
+    },
+    {
+      "id": "RC069",
+      "title": "Narasiṃha Purāṇa",
+      "classification": "Host text or passage",
+      "decision": "The battle identifies Daśarathi. No ordinal from the other avatāra accounts is used.",
+      "events": [],
+      "refs": [],
+      "locator": "47.145 and 52.103",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_narasiMhapurANa.htm",
+      "key": "rāmo dāśarathis tadā",
+      "chart": ""
+    },
+    {
+      "id": "RC070",
+      "title": "Rāma Tāpanīya Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "The narrative is embedded. Digital 151 counts a duration of practice, not a named Manu.",
+      "events": [],
+      "refs": [
+        "IDX10"
+      ],
+      "locator": "Digital passages 3, 41–50",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/rama-tapani/44/index.json",
+      "key": "सीतां रामो लक्ष्मण एव च",
+      "chart": ""
+    },
+    {
+      "id": "RC071",
+      "title": "Rāmarahasya Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "Mantra instruction by Hanumān. The speaker does not identify a chronology.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital passages 8–9, 12, 97",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/rama-rahasya/9/index.json",
+      "key": "रामस्याङ्गानि नो ब्रूहीति",
+      "chart": ""
+    },
+    {
+      "id": "RC072",
+      "title": "Sītā Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "Sītā’s theological identification supplies no indexed historical phase.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital passages 3, 8",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/sita/8/index.json",
+      "key": "श्रीरामसान्निध्यवशाज्जगदानन्दकारिणी",
+      "chart": ""
+    },
+    {
+      "id": "RC073",
+      "title": "Muktikā Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "An Ayodhyā dialogue and a list of Upaniṣads. Neither creates a separate Rāmāyaṇa.",
+      "events": [],
+      "refs": [
+        "IDX11"
+      ],
+      "locator": "Digital passages 2–11",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/muktika/5/index.json",
+      "key": "रामं स्तुवन्पप्रच्छ मारुतिः",
+      "chart": ""
+    },
+    {
+      "id": "RC074",
+      "title": "Tārasāra Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "Symbolic associations of Rāma and his companions. No event date follows.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital passages 4–6",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/tarasara/6/index.json",
+      "key": "तत्परः परमात्मा च श्रीरामः पुरुषोत्तमः",
+      "chart": ""
+    },
+    {
+      "id": "RC075",
+      "title": "Kṛṣṇa Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "The encounter with Rāma precedes a Kṛṣṇa discussion. Passages 43 and 45 cannot date Rāma.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital passages 6–8",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/krishna/6/index.json",
+      "key": "रामचन्द्रं दृष्ट्वा",
+      "chart": ""
+    },
+    {
+      "id": "RC076",
+      "title": "Tripādvibhūti Mahānārāyaṇa Upaniṣad",
+      "classification": "Host text or passage",
+      "decision": "Passage 6 concerns cosmic duration. The name in passage 15 does not connect that duration to a Rāma birth.",
+      "events": [],
+      "refs": [],
+      "locator": "Digital passages 15",
+      "source": "https://github.com/vedicscriptures/upanishads/blob/main/data/tripadvibhuti-mahanarayana/15/index.json",
+      "key": "रामचन्द्राय नमः",
+      "chart": ""
+    },
+    {
+      "id": "RC077",
+      "title": "Ṛgveda",
+      "classification": "Corpus screen",
+      "decision": "Different passages use these names. The agricultural Sītā invocation cannot establish the family narrative.",
+      "events": [],
+      "refs": [],
+      "locator": "1.126.4, 4.57.6–7, 10.93.14",
+      "source": "https://github.com/vedicscriptures/rigveda/blob/main/data/4/57/6/index.json",
+      "key": "सीते वन्दामहे त्वा",
+      "chart": ""
+    },
+    {
+      "id": "RC078",
+      "title": "Śukla Yajurveda",
+      "classification": "Corpus screen",
+      "decision": "Mādhyandina screen only. No qualifying title from the indexed search.",
+      "events": [],
+      "refs": [],
+      "locator": "Mādhyandina, 1,975 mantras",
+      "source": "https://github.com/vedicscriptures/yajurveda",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC079",
+      "title": "Sāmaveda",
+      "classification": "Corpus screen",
+      "decision": "Kauthuma screen only. No qualifying title from the indexed search.",
+      "events": [],
+      "refs": [],
+      "locator": "Kauthuma, 1,875 mantras",
+      "source": "https://github.com/vedicscriptures/samaveda",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC080",
+      "title": "Atharvaveda · Śaunaka",
+      "classification": "Corpus screen",
+      "decision": "Healing hymn. The apparent title stem is a lexical false positive.",
+      "events": [],
+      "refs": [
+        "IDX08"
+      ],
+      "locator": "6.83.3",
+      "source": "https://github.com/vedicscriptures/atharvaveda/blob/main/data/shaunaka/6/83/3/index.json",
+      "key": "अ॒सूति॑का रामाय॒ण्य॑प॒चित्प्र प॑तिष्यति",
+      "chart": ""
+    },
+    {
+      "id": "RC081",
+      "title": "Atharvaveda · Paippalāda",
+      "classification": "Corpus screen",
+      "decision": "Paippalāda healing parallel. Excluded on its own context.",
+      "events": [],
+      "refs": [
+        "IDX09"
+      ],
+      "locator": "1.21.4a–b",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_paippalAdasaMhitA.htm",
+      "key": "asūtikā rāmāyaṇy / apacit pra patiṣyati",
+      "chart": ""
+    },
+    {
+      "id": "RC082",
+      "title": "Vālmīki · śatakoṭi account",
+      "classification": "Catalogue label",
+      "decision": "A length and an attribution. No demonstrated identity with any extant version.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.61",
+      "source": "#astronomy/verses/SM12",
+      "key": "pāṭhāttadadhaṃ śravaṇe vyākhyātuśca daśādhikam | vālmīkinā kṛtaṃ yacca śatakoṭipravistaram",
+      "chart": ""
+    },
+    {
+      "id": "RC083",
+      "title": "24,000-verse account",
+      "classification": "Catalogue label",
+      "decision": "24,000 counts verses. It cannot number a yuga. Compare the different length in RC005.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.63",
+      "source": "#astronomy/verses/SM12",
+      "key": "śeṣabhūtaṃ caturviṃśatsahasraṃ prathamaṃ smṛtam | tathā ca yogavāsiṣṭhamadhyātmāruyaṃ tathāsmṛtam",
+      "chart": ""
+    },
+    {
+      "id": "RC084",
+      "title": "Yogavāsiṣṭha",
+      "classification": "Catalogue label",
+      "decision": "Name parallel to RC006. The catalogue supplies no second text.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.63",
+      "source": "#astronomy/verses/SM12",
+      "key": "śeṣabhūtaṃ caturviṃśatsahasraṃ prathamaṃ smṛtam | tathā ca yogavāsiṣṭhamadhyātmāruyaṃ tathāsmṛtam",
+      "chart": ""
+    },
+    {
+      "id": "RC085",
+      "title": "Adhyātma (OCR uncertain)",
+      "classification": "Catalogue label",
+      "decision": "Possible RC002 title parallel. Reading uncertain. No chronology transferred.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.63",
+      "source": "#astronomy/verses/SM12",
+      "key": "śeṣabhūtaṃ caturviṃśatsahasraṃ prathamaṃ smṛtam | tathā ca yogavāsiṣṭhamadhyātmāruyaṃ tathāsmṛtam",
+      "chart": ""
+    },
+    {
+      "id": "RC086",
+      "title": "Vāyuputra-kṛta",
+      "classification": "Catalogue label",
+      "decision": "Attribution to Vāyuputra. No independent manuscript identified here.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.64",
+      "source": "#astronomy/verses/SM12",
+      "key": "vāyuputrakṛtaṃ cāpi nāradoktaṃ tathā punaḥ | laghurāmāyaṇaṃ caiva bṛhadrarāmāyaṇaṃ tathā",
+      "chart": ""
+    },
+    {
+      "id": "RC087",
+      "title": "Nārada-ukta",
+      "classification": "Catalogue label",
+      "decision": "Compare the report of Nārada in RC049. Speaker identity does not identify the text.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.64",
+      "source": "#astronomy/verses/SM12",
+      "key": "vāyuputrakṛtaṃ cāpi nāradoktaṃ tathā punaḥ | laghurāmāyaṇaṃ caiva bṛhadrarāmāyaṇaṃ tathā",
+      "chart": ""
+    },
+    {
+      "id": "RC088",
+      "title": "Laghu Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "Generic short title. Identity with RC012 or RC120 unproved.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.64",
+      "source": "#astronomy/verses/SM12",
+      "key": "vāyuputrakṛtaṃ cāpi nāradoktaṃ tathā punaḥ | laghurāmāyaṇaṃ caiva bṛhadrarāmāyaṇaṃ tathā",
+      "chart": ""
+    },
+    {
+      "id": "RC089",
+      "title": "Bṛhat Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "A long-version label without an independently delimited text.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.64",
+      "source": "#astronomy/verses/SM12",
+      "key": "vāyuputrakṛtaṃ cāpi nāradoktaṃ tathā punaḥ | laghurāmāyaṇaṃ caiva bṛhadrarāmāyaṇaṃ tathā",
+      "chart": ""
+    },
+    {
+      "id": "RC090",
+      "title": "Agastya-ukta",
+      "classification": "Catalogue label",
+      "decision": "An Agastya attribution. Do not equate it with RC047.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.65",
+      "source": "#astronomy/verses/SM12",
+      "key": "agastyuktaṃ mahāśreṣṭhaṃ sārarāmāyaṇaṃ tathā | deharāmāyaṇaṃ cāpi vṛttarāmāyaṇaṃ punaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC091",
+      "title": "Sāra Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "The Sāra title need not be Ānanda’s Sārakāṇḍa.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.65",
+      "source": "#astronomy/verses/SM12",
+      "key": "agastyuktaṃ mahāśreṣṭhaṃ sārarāmāyaṇaṃ tathā | deharāmāyaṇaṃ cāpi vṛttarāmāyaṇaṃ punaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC092",
+      "title": "Deha Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "Deha Rāmāyaṇa occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.65",
+      "source": "#astronomy/verses/SM12",
+      "key": "agastyuktaṃ mahāśreṣṭhaṃ sārarāmāyaṇaṃ tathā | deharāmāyaṇaṃ cāpi vṛttarāmāyaṇaṃ punaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC093",
+      "title": "Vṛtta Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "Vṛtta Rāmāyaṇa occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.65",
+      "source": "#astronomy/verses/SM12",
+      "key": "agastyuktaṃ mahāśreṣṭhaṃ sārarāmāyaṇaṃ tathā | deharāmāyaṇaṃ cāpi vṛttarāmāyaṇaṃ punaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC094",
+      "title": "Brahma Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "Brahma in a title does not imply a Brāhma Kalpa.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.66",
+      "source": "#astronomy/verses/SM12",
+      "key": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC095",
+      "title": "Bhāradvāja",
+      "classification": "Catalogue label",
+      "decision": "Bhāradvāja occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.66",
+      "source": "#astronomy/verses/SM12",
+      "key": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC096",
+      "title": "Śiva Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "The title cannot be equated with the Satī episode in RC059.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.66",
+      "source": "#astronomy/verses/SM12",
+      "key": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC097",
+      "title": "Krauñca",
+      "classification": "Catalogue label",
+      "decision": "Krauñca occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.66",
+      "source": "#astronomy/verses/SM12",
+      "key": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC098",
+      "title": "Bhāratasya ca Jaimineḥ (unsegmented)",
+      "classification": "Catalogue label",
+      "decision": "The segmentation of Bhārata and Jaimini is unresolved. Preserve one index row.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.66",
+      "source": "#astronomy/verses/SM12",
+      "key": "brahmarāmāyaṇaṃ ramyaṃ bhāradvājaṃ tathaiva ca | śivarāmāyaṇaṃ krauṃcaṃ bhāratasya ca jaimineḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC099",
+      "title": "Ātmadharma",
+      "classification": "Catalogue label",
+      "decision": "Ātmadharma occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.67",
+      "source": "#astronomy/verses/SM12",
+      "key": "ātmadharmaṃ śvetaketuṛṣeścaiva jaṭāyuṣaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC100",
+      "title": "Śvetaketu",
+      "classification": "Catalogue label",
+      "decision": "Śvetaketu occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.67",
+      "source": "#astronomy/verses/SM12",
+      "key": "ātmadharmaṃ śvetaketuṛṣeścaiva jaṭāyuṣaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC101",
+      "title": "Jaṭāyu",
+      "classification": "Catalogue label",
+      "decision": "Jaṭāyu occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.67",
+      "source": "#astronomy/verses/SM12",
+      "key": "ātmadharmaṃ śvetaketuṛṣeścaiva jaṭāyuṣaḥ",
+      "chart": ""
+    },
+    {
+      "id": "RC102",
+      "title": "Ravi",
+      "classification": "Catalogue label",
+      "decision": "Ravi occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC103",
+      "title": "Pulasti (reading uncertain)",
+      "classification": "Catalogue label",
+      "decision": "Pulasti reading uncertain. Leave the attribution unresolved.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC104",
+      "title": "Devī",
+      "classification": "Catalogue label",
+      "decision": "Devī occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC105",
+      "title": "Guhaka",
+      "classification": "Catalogue label",
+      "decision": "Guhaka occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC106",
+      "title": "Maṅgala",
+      "classification": "Catalogue label",
+      "decision": "The Maṅgala label cannot identify RC013 solely by word overlap.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC107",
+      "title": "Gādhija",
+      "classification": "Catalogue label",
+      "decision": "Gādhija occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC108",
+      "title": "Sutīkṣṇa",
+      "classification": "Catalogue label",
+      "decision": "Sutīkṣṇa occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC109",
+      "title": "Sugrīva",
+      "classification": "Catalogue label",
+      "decision": "Sugrīva occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC110",
+      "title": "Vibhīṣaṇa",
+      "classification": "Catalogue label",
+      "decision": "Vibhīṣaṇa occurs in the list. A separate Sanskrit text and event remain unverified.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.68",
+      "source": "#astronomy/verses/SM12",
+      "key": "raveḥ pulastairdevyātha guhakaṃ maṃgalaṃ tathā | gādhijaṃ ca sutīkṣṇaṃ ca sugrīvaṃ ca vibhīṣaṇam",
+      "chart": ""
+    },
+    {
+      "id": "RC111",
+      "title": "Ānanda Rāmāyaṇa",
+      "classification": "Catalogue label",
+      "decision": "Ānanda names itself here. Do not count RC003 twice.",
+      "events": [],
+      "refs": [],
+      "locator": "Ānanda · Manohara, digital 116.69",
+      "source": "#astronomy/verses/SM12",
+      "key": "tathā''naṃdarāmāyaṇametanmaṃgalakārakam | evaṃ sahasraśaḥ saṃti śrīrāmacaritāni hi",
+      "chart": ""
+    },
+    {
+      "id": "RC112",
+      "title": "Baravai Rāmāyaṇa · Tulsīdās",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Awadhi",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/baravai-rAmAyaNa",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC113",
+      "title": "Jānakī Maṅgala · Tulsīdās",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Awadhi",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/avadhI/tulasI-dAsaH/jAnakI-mangala",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC114",
+      "title": "Kampa Rāmāyaṇam · Kampaṉ",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Tamil",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/ta/kamban",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC115",
+      "title": "Śrī Rāmāyaṇa Darśanam · Kuvempu",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Kannada",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/kn/kuvempu-rAmAyaNa-darshanam",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC116",
+      "title": "Raṅgapuri Rāmāyaṇam",
+      "classification": "Outside Sanskrit scope",
+      "decision": "Regional entry retained for discovery. No Sanskrit chronology assigned.",
+      "events": [],
+      "refs": [],
+      "locator": "Spanish collection",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/bhAShAntaram/es/rangapuri-rAmAyaNam",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC117",
+      "title": "Gīta Rāmāyaṇa · Rāmabhadrācārya",
+      "classification": "Literary adaptation",
+      "decision": "A distinct song cycle. The reign is compared to Kṛta within Tretā.",
+      "events": [
+        {
+          "event": "Kingship",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC25",
+        "IC36",
+        "IC37"
+      ],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam",
+      "key": "गीतरामायणम्",
+      "chart": ""
+    },
+    {
+      "id": "RC118",
+      "title": "Bhārgavarāghavīya · Rāmabhadrācārya",
+      "classification": "Literary adaptation",
+      "decision": "A two-Rāma poem. Chapter 11 specifically addresses Rāghava’s descent. Manu is a civic founder.",
+      "events": [
+        {
+          "event": "Rāghava descent",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC26",
+        "IC38",
+        "IC39"
+      ],
+      "locator": "Verse",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/tree/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam",
+      "key": "भार्गवराघवीयम्",
+      "chart": ""
+    },
+    {
+      "id": "RC119",
+      "title": "Mokṣopāya",
+      "classification": "Philosophical frame",
+      "decision": "The Sanskrit text is now located. The birth verse parallels RC006 with variant readings. Do not count two independent manifestations.",
+      "events": [
+        {
+          "event": "Rāma’s birth",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": "Within Tretā",
+          "grade": "direct"
+        }
+      ],
+      "refs": [
+        "IC02",
+        "IC03",
+        "IC04",
+        "IC05"
+      ],
+      "locator": "MU 6.28.21",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+      "key": "मोक्षोपाय",
+      "chart": ""
+    },
+    {
+      "id": "RC120",
+      "title": "Laghu-Yogavāsiṣṭha",
+      "classification": "Unresolved witness",
+      "decision": "A separate short-version lead. No independent Sanskrit base witness authenticated for this row.",
+      "events": [],
+      "refs": [],
+      "locator": "Ledger §9 research list",
+      "source": "#astronomy/findings/9",
+      "key": "लघुयोगवासिष्ठ",
+      "chart": ""
+    },
+    {
+      "id": "RC121",
+      "title": "Rāmakālanirṇayabodhinī",
+      "classification": "Outside Sanskrit scope",
+      "decision": "The sample on p.16 is Telugu in Devanāgarī transcription. No chronology taken from it.",
+      "events": [],
+      "refs": [],
+      "locator": "Pramāṇa abridgment collection",
+      "source": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/sanksepa_ramakalanirnayabodhini/sarva-prastutiH/01.md",
+      "key": "",
+      "chart": ""
+    },
+    {
+      "id": "RC122",
+      "title": "Nārada Purāṇa · Padma catalogue",
+      "classification": "Host text or passage",
+      "decision": "The Padma contents notice is a relative reference with a rāma / rāna reading problem. It does not supply a Kalpa name.",
+      "events": [
+        {
+          "event": "Contents notice",
+          "kalpa": null,
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": null,
+          "counted": null,
+          "phase": null,
+          "grade": "relative only"
+        }
+      ],
+      "refs": [
+        "IDX04"
+      ],
+      "locator": "Pūrva 93.26",
+      "source": "https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/नारदपुराणम्/नारदपुराणम्- पूर्वार्धः/अध्यायः ९३.txt",
+      "key": "कल्पांतरे रामकथा भारद्वाजाश्रमस्थिता",
+      "chart": ""
+    }
+  ],
+  "links": {
+    "IC01": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२७",
+    "IC27": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२",
+    "IC02": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC03": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC04": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC05": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "IC09": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/xemendra-rAmAyaNa-manjarI/07_uttarakANDaH.md",
+    "IC16": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_९",
+    "IC20": "https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_७२",
+    "IC22": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_revAkhANDa-of-the-vAyupurANa-rkv.htm",
+    "IC24": "https://github.com/cltk/sanskrit_text_wikisource/blob/master/wiki_documents/puranas/वराहपुराणम्/अध्यायः ३६.txt",
+    "IC25": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/07_uttarakANDam/02_gItarAjAdhirAjaH.md",
+    "IC26": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md",
+    "IC32": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/04.md",
+    "IC33": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232",
+    "IC34": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232",
+    "IC35": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/champUH/shivarAma-shAstrI/shrIrAmacharitam.md#L123-L232",
+    "IC36": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/01_bAlakANDam/02_gItarAghavAvirbhAvaH.md#L152-L421",
+    "IC37": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/gIta-rAmAyaNam/01_bAlakANDam/02_gItarAghavAvirbhAvaH.md#L152-L421",
+    "IC38": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md#L1019-L1039",
+    "IC39": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/padyam/rAmabhadrAchAryaH/bhArgava-rAghavIyam/11_shrI-rAghavAvataraNam.md#L1053-L1127"
+  }
+}
