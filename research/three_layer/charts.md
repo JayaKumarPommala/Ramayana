@@ -698,3 +698,18 @@ No graha latitude, longitude, obliquity or natal fields changed. Location identi
 | Ānanda Manohara 12 | Retain separate birth passage and epithets | No new Kalpa assignment | None |
 
 Additional source-local tracks in §67 for Devībhāgavata, Brahmavaivarta, Kūrma, Adbhuta and Padma; do not import their birth data into the three independent Rāmāyaṇas. Planet, stellar, Rāhu/Ketu and Earth-coordinate layers unchanged.
+
+### v1.58 — event chronology vs natal sky coordinate
+
+| Witness | Direct event coordinate | External / contextual only | Actual natal sky Δ |
+|---|---|---|---|
+| Vālmīki CE | Tretā; Kalpa/Manu/ordinal unknown | Śveta-Vārāha/Vaivasvata/24th external synthesis | None |
+| Vālmīki received | Tretā; Kalpa/Manu/ordinal unknown | Same external synthesis, separate received natal cluster | None |
+| Adhyātma | 28th Tretā recurrence; Kalpa, Manu unknown | Earlier Matsya rescue of Vaivasvata | None |
+| Ānanda Sāra | Tretā, explicit Kalpa alternatives, unnamed | Vaivasvata ancestor | None |
+| Ānanda Manohara 9 | No specific Kalpa/Manu/ordinal assigned | Sāra context is work-level only | None |
+| Ānanda Manohara 12 | No specific Kalpa/Manu/ordinal assigned | Sāra context is work-level only | None |
+| Bhūśuṇḍi (additional independent text) | Sārasvata Kalpa, Tretā; Manu/ordinal unknown | Brāhma composition, Matsya monthly slot 12 (not absolute) | No natal chart created/propagated |
+| Padma former-Kalpa story | Former unnamed Kalpa | No Yuga or Manu assigned | None |
+
+No numerical obliquity, epoch, stellar zero, changed constants or graha/rāhu/ketu coordinates derived from these textual labels. Distinguish direct from external synthesis. §68.

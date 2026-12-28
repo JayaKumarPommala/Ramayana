@@ -1,0 +1,2 @@
+{"stage": "source", "level": "INFO", "event": "LEXICAL_SCAN", "sources": 39, "units": 63704, "candidates": 748, "reviewed_groups": 27}
+{"stage": "constraint", "level": "INFO", "event": "COMPLETE", "tracks": 5, "natal_changes": 0, "unknowns_preserved": true, "conditional_models": 2}

@@ -3671,5 +3671,145 @@
       "67"
     ],
     "formula": ""
+  },
+  {
+    "id": "P214",
+    "category": "observed",
+    "topic": "Independent cosmic chronology",
+    "title": "Vālmīki internal genealogy and Tretā",
+    "claim": "Vaivasvata ancestor; Vedavatī→Sītā in Tretā.",
+    "limit": "No internal ruling Manu, ordinal or named Kalpa; Dvāpara discourse retained.",
+    "refs": [
+      "KC01",
+      "KC02",
+      "KC03",
+      "KC04"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P215",
+    "category": "conditional",
+    "topic": "Independent cosmic chronology",
+    "title": "Vālmīki external three-coordinate synthesis",
+    "claim": "Laghu gives 24th Caturyuga, Vaivasvata and current Śveta-Vārāha with family match; Brahmāṇḍa gives 24th Tretā.",
+    "limit": "External synthesis, not epic explicit or proof all recensions belong to this manifestation.",
+    "refs": [
+      "KC18",
+      "KC19",
+      "KC20",
+      "KC21"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P216",
+    "category": "observed",
+    "topic": "Independent cosmic chronology",
+    "title": "Adhyātma explicit recurrence 28",
+    "claim": "5.1.48–53 links 28th Tretā to this story.",
+    "limit": "Paryaya counter origin not stated; earlier Matsya not current Manu.",
+    "refs": [
+      "KC05",
+      "KC06",
+      "KC07",
+      "KC08"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P217",
+    "category": "variants",
+    "topic": "Independent cosmic chronology",
+    "title": "Ānanda Kalpabheda without named assignments",
+    "claim": "Different reigns, curse, hundred-headed Rāvaṇa and Hanumān birth alternatives.",
+    "limit": "No mapping from named Kalpa to birth passage or ruling Manu.",
+    "refs": [
+      "KC09",
+      "KC10",
+      "KC11",
+      "KC12",
+      "KC13",
+      "KC17"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P218",
+    "category": "conditional",
+    "topic": "Independent cosmic chronology",
+    "title": "Ānanda future Kṛṣṇa anchors",
+    "claim": "Vāli/hunter, Mantharā/Kubjā, Satrājit daughter, Jaya/Vijaya sequence connect to Dvāpara.",
+    "limit": "No adjacency or same Caturyuga explicitly stated.",
+    "refs": [
+      "KC14",
+      "KC15",
+      "KC16"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P219",
+    "category": "observed",
+    "topic": "Independent cosmic chronology",
+    "title": "Bhūśuṇḍi named Sārasvata manifestation",
+    "claim": "8.4–5 and 92.50–51 give Sārasvata Tretā Daśaratha Rāma.",
+    "limit": "Manu and Mahāyuga ordinal unknown; separate fourth text.",
+    "refs": [
+      "KC23",
+      "KC24"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P220",
+    "category": "observed",
+    "topic": "Independent cosmic chronology",
+    "title": "Composition Kalpa differs from event Kalpa",
+    "claim": "Bhūśuṇḍi 7.32 Brāhma composition; 9.11,31 narratives recur.",
+    "limit": "Do not assign Brāhma to birth or transfer to other works.",
+    "refs": [
+      "KC22",
+      "KC23",
+      "KC25"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P221",
+    "category": "unresolved",
+    "topic": "Independent cosmic chronology",
+    "title": "Sārasvata slot versus absolute Kalpa",
+    "claim": "Matsya month list slot 12; Bhāgavata classification by Sārasvata.",
+    "limit": "No absolute ordinal or cross-work chronology; Vārāha 26 in that list ≠ 24th Mahāyuga.",
+    "refs": [
+      "KC26",
+      "KC27"
+    ],
+    "sections": [
+      "68"
+    ],
+    "formula": ""
   }
 ]

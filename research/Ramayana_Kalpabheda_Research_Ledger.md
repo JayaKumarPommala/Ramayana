@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.57 • 27 December 2026  
+**Version:** 1.58 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3925,3 +3925,52 @@ Manohara print 116.61–70, OCR raw pādas retained in SM12. Vālmīki's śatako
 | Padma | Prior Rāmāyaṇa | Unassigned | Former unnamed / unknown |
 
 **Open:** named Kalpas for specific manifestations; contemporaneous Manvantaras; actual ordinal of each Vedavatī/Draupadī cycle; identity of specific earlier stories Sītā heard; third-visit fulfilment locator and full apparatus/manuscript comparison. No birth-chart coordinate changed; no astronomical date derived from the new eclipse context. SM01–SM22, Patterns P206–P213, source-local timeline chart and specialist website route. 
+
+## 68. Independent Kalpa–Manvantara–Mahāyuga coordinate audit (v1.58)
+
+**Decision rule:** Keep three columns separate: what each epic itself states, independent Sanskrit support, and unknowns. A genealogy names ancestors, not necessarily the reigning Manu; the date of telling/composition is not a date of the narrated avatāra. A recurrence count is not a Kalpa count. No birth year or new/changed astronomical constant; no transfer of natal fields. All prior ledger evidence remains; the table below supersedes any presentation in §66–67 that reads the external 24th-Tretā synthesis as an explicit internal Vālmīki coordinate.
+
+Coverage: 39 existing source files, 63,704 stored source units (includes overlapping witnesses/supplements, not unique verses), 748 broad Sanskrit lexical candidates, **27 context-reviewed groups** KC01–KC27. Candidate list is retained, not authenticated by regex; the full surviving manuscript tradition and every lexical candidate are not collated. Sanskrit original passages only; no commentary used as a new constraint.
+
+### 68.1 Vālmīki CE and received separately
+
+CE Ayodhyā 2.102.5–6 **vivasvān kaśyapāj jajñe manur vaivasvataḥ smṛtaḥ / sa tu prajāpatiḥ pūrvam ikṣvākus tu manoḥ sutaḥ** and received 2.110.6–7 **विवस्वान्काश्यपात् जज्ञे मनुर्वैवस्वत: स्वयम् । स तु प्रजापतिः पूर्वमिक्ष्वाकुस्तु मनो: सुतः** explicitly state Vaivasvata ancestry. First land grant to Ikṣvāku follows. These are not statements of the contemporary Manvantara.
+
+CE Uttara 7.17.31 and received 7.17.42–43 place Vedavatī in Kṛta, Sītā in Tretā. Internal Tretā identification is strong but preserve **Śambūka discourse tension**: CE 7.65.19–23 *tasmin dvāparasaṃkhye tu vartamāne yugakṣaye* and received 7.74.23–27 narrate the Dvāpara progression in Nārada’s argument and future Kali language. CE 7.67.18 *purā tretāyuge gate*, 7.68.1 and received 7.76.51 recall an earlier Tretā. Do not use any as an ordinal or force a new absolute era. No commentary invoked to harmonize them.
+
+The **external** Rūpa Gosvāmin original Sanskrit treatise independently repeats the family fingerprint (Kauśalyā, Daśaratha, Bharata, Sumitrā’s two sons), 1.3.78 *tretāyām āvirabhavat caturviṃśe caturyuge*; 1.3.96 *aṣṭau vaivasvatīye'mī kathitā vāmanādayaḥ* includes Rāghavendra; 1.4.28 *vartamānas tu kalpo'yaṃ śveta-vārāha ucyate*. 1.4.30–32 explicitly says Manu names recur in each Kalpa. [Original Sanskrit](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/vaisn/laghbh_u.htm). Brahmāṇḍa 2.8.54 independently reads **त्रेतायुगे चतुर्विंशे** about Daśaratha Rāma and Rāvaṇa, [Sanskrit](https://vishvasa.github.io/purANam/brahmANDa-purANam/sarva-prastutiH/2/08/). Thus the conventional three-coordinate synthesis (Śveta-Vārāha, Vaivasvata, 24th Tretā) is supported externally but is **not proved for every extant Vālmīki episode**. No internal named Kalpa, ruling-Manu declaration or cycle ordinal authenticated.
+
+### 68.2 Adhyātma: explicit 28th recurrence, no ruling Manu or named Kalpa
+
+Sundara 5.1.48–53 directly links Brahmā’s prophecy to same narrative Rāma, Yogamāyā Sītā, brother, abduction, Sugrīva and the encounter with Hanumān. **पुराहं ब्रह्मणा प्रोक्ता ह्यष्टाविंशतिपर्यये । त्रेतायुगे दाशरथी रामो नारायणोऽव्ययः**. The ordinal is of a recurrence (*paryaya*) and Tretā is the phase; reading it as 28th Mahāyuga is the natural four-yuga recurrence interpretation, but the noun *caturyuga* and the index origin are not expressly supplied. [Sanskrit](https://indike.org/pramana/in.lit.ramayana.upajivya.adhyatma.5.1). Additional Tretā confirmations 4.6.55 and 4.8.48.
+
+Yuddha 6.10.46 **मत्स्यो भूत्वा पुरा कल्पे मनुं वैवस्वतं प्रभुः** places Matsya saving Vaivasvata in an earlier Kalpa. 47–49 list Kūrma, Varāha and Narasiṃha; no clause names the Kalpa of the present Rāma. Ayodhyā 2.2.29 *ikṣvākūṇāṃ kule rāmaḥ*, 2.5.14–15 Matsya account and 2.4.77 heard narratives do not fix the reigning Manu. Even if transmitted as Brahmāṇḍa Purāṇa material, that work’s separate 24th-Tretā avatāra verse cannot override Adhyātma’s explicit recurrence. The **28th** and **24th** cannot be the same ordinal if the same counter is stipulated; there is no textual proof that they use the same counter, nor that they occupy different Kalpas.
+
+### 68.3 Ānanda: explicit plurality of Kalpas, no mapping to birth passages
+
+Sāra SAT 1.1.8@1:8 **सूर्यपुत्रः श्राद्धदेवो मनुर्वैवस्वतस्त्विति**, Sāra 1.6.1@1:1 **एवं त्रेतायुगे रामं**, 1.13.203@1:202 Tretā years; Yātrā 2.1.3–4 explicitly repeats Tretā reign, 2.4.81–82 identifies Vaivasvata as ancestor, 2.1.8 *vālmīkinā kṛtaṃ pūrvam ekadā* attributes prior composition to Vālmīki, not specific calendar identity. Print 1.8,3.22,7.1 independently support lineage/Tretā/Kalpabheda. Janma 5.8.94–98 ends the sarga with repeated **कस्मिन्कल्पे** questions; print 62.97 *rāmo'bhūt kalpabhedataḥ*. No answer naming a Kalpa in that ending. [Original Sanskrit chapter ending](https://satsangdhara.net/anand/anand-05-08.htm). Sāra 1.3.22 (curse), 1.11.77 (hundred-headed Rāvaṇa), 1.13.162–163 (Hanumān alternative births) expressly use *kalpabheda*. No named assignment for either alternative or the three Rāma birth passages. Preserve all three passage charts.
+
+New relative chronology bridge: Sāra 1.2.3 Mantharā→Kubjā at Dvāpara's end; 1.8.66–68 Vāli→Bhilla at Prabhāsa, Dvāpara end; 1.11.27 future spouse in Dvārakā. Vilāsa SAT 4.8.1,41–42,47 Devaśarman at Kṛta-end, Satrājit/daughter recurrence in Dvāpara. Print 92.20–31 Jaya/Vijaya birth sequence and future Kṛṣṇa (Śiśupāla and Dantavaktra), Kali Buddha. These are strong **ordering** constraints but none specifies that the two incarnations fall in immediately adjacent Yugas of the same Caturyuga, or names the later ordinal. Even if the Dvāpara is externally identified as 28th, it would be invalid to infer the Rāma's Tretā is 28th without adjacency. No new astronomical positions from these links.
+
+### 68.4 New independent work: Bhūśuṇḍi/Ādi Rāmāyaṇa — Sārasvata, not Brāhma manifestation
+
+This discovery resolves a Kalpa **name** for a fourth Rāmāyaṇa, not one of the three main birth-chart works. The two distinct events have different labels.
+
+- 7.32 **आदिरामायणं दिव्यं ब्राह्मे कल्पे विनिर्मितम्** — composition of Ādi Rāmāyaṇa in Brāhma Kalpa. Not the birth of Rāma.
+- 8.4–5 **कल्पं सारस्वतं नाम युगं त्रेताभिधं तथा** in the prophecy of Rāma’s manifestation. [Sanskrit 7–8](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/).
+- 92.50–51 **अथ दाशरथे गेहे सर्वसंपद्विभूषिते । भ्रातृभिः सहितो जातो रसिकेन्द्रशिखामणिः । कल्पं सारस्वतं प्राप्य साक्षात् पूर्णः शुभाकृतिः । मैथिलीनयनानन्ददायी पौरुषभूषणः** — Daśaratha household with brothers and Maithilī, explicit Sārasvata Kalpa. [Sanskrit 92](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11/). Corroborates 8.4–5 from within same work, not a transfer from another Rāmāyaṇa. 9.11,31 says narratives/valor recur and vary *kalpe kalpe yuge yuge*. The ruling Manu and Mahāyuga ordinal are not resolved by these loci.
+
+Matsya 290.5–6 **तम एकादशः प्रोक्तः तथा सारस्वतः परः । त्रयोदश उदानस्तु** places Sārasvata between the 11th and 13th slots: twelfth in that list. 290.9 gives Sāvitrī 24th and Vārāha 26th (after 25th Ghora); 290.11 *ityevaṃ brahmaṇo māsaḥ* explicitly defines the 30 as a month of Brahmā. [Sanskrit](https://www.sanskritsahitya.org/matsyapuranam/290). These are recurring list positions, not an absolute ordinal since creation; no month/year of Brahmā established for Bhūśuṇḍi or present Śveta-Vārāha. Do not infer any years between Rāmas from this list. Matsya 53.21 classifies the Bhāgavata narrative by Sārasvata; [Sanskrit](https://www.sanskritsahitya.org/matsyapuranam/53.21). This is a text classification, not proof that every Bhāgavata story has the same event date; compare its internal Vārāha/current-Manu clauses (§3). Do not combine schemes.
+
+### 68.5 Final coordinate matrix — internal vs external
+
+| Independent narrative | Event Kalpa (direct) | Ruling Manu (direct) | Mahāyuga / Yuga (direct) | Strong external or context-only clue |
+|---|---|---|---|---|
+| Vālmīki CE | Unknown | Unknown | Tretā; ordinal unknown | Vaivasvata lineage; Śveta-Vārāha / Vaivasvata / 24th Tretā synthesis in separate Sanskrit treatise |
+| Vālmīki received | Unknown | Unknown | Tretā; ordinal unknown | Same independent synthesis, family matches; recension-specific natal evidence unchanged |
+| Adhyātma | Unknown | Unknown | 28th Tretā recurrence, index origin not stated | Ikṣvāku; Vaivasvata rescued in earlier Kalpa, not a ruling-Manu assignment |
+| Ānanda (all natal passages retained) | Unnamed alternatives | Unknown | Tretā; ordinal unknown | Vaivasvata Śrāddhadeva ancestor, future Dvāpara sequence |
+| Bhūśuṇḍi | **Sārasvata** | Unknown | Tretā; ordinal unknown | Brāhma composition era; 12th monthly slot in Matsya list |
+| Padma former-Kalpa narrative (prior §67) | Former, unnamed | Unknown | Unknown | Do not identify former with Pādma merely by title |
+
+Symbolic countermodels (not dates): let coordinates be (K,M,n). Same-Kalpa case: V=(K₁,M₁,24) using external synthesis, A=(K₁,M₁,28); different-Kalpa case V=(K₁,M₁,24), A=(K₂,M₂,28). Both satisfy the available ordinal constraints. Ānanda's cycle is free in either. No forced common identity, no proof of distinct Kalpas, no physical astronomical model. A named Kalpa alone also does not justify new constants. **Actual birth charts unchanged.** New dedicated atlas route and Patterns P214–P221, 27 reviewed evidence groups and searchable lexical candidate artifact. Unknown coordinates explicitly null.

@@ -153,3 +153,14 @@ elem('sitaW').value='AN_SAT';elem('sitaW').onchange();assert(elem('sitaVerses').
 assert.equal(sm.duration_raw_ratio,3000);
 assert.equal(JSON.parse(D.audits['sita_manifestation_audit.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');
 console.log('Sītā independent timelines, source filtering, Sanskrit verses and unknown chronology checks passed');
+call("research('kalpa-coordinates')");
+const kc=JSON.parse(D.audits['kalpa_coordinate_audit_results.json']);
+assert.equal(kc.records.length,27);assert.equal(kc.tracks.length,5);assert.equal(kc.natal_changes,0);
+assert.deepEqual(kc.tracks.map(t=>t.kalpa),[null,null,null,null,'Sārasvata']);
+assert.deepEqual(kc.tracks.map(t=>t.cycle),[null,null,28,null,null]);
+assert(kc.tracks.every(t=>t.manvantara===null));assert.equal(kc.absolute_birth_year,null);
+assert(elem('kcPlot').innerHTML.includes('<svg')&&elem('kcVerses').innerHTML.includes('R_2.102.005'));
+elem('kcW').value='ADH';elem('kcW').onchange();assert(elem('kcVerses').innerHTML.includes('ष्टाविंशतिपर्यये')&&!elem('kcVerses').innerHTML.includes('R_2.102.005'));
+elem('kcW').value='BHUSUNDI';elem('kcW').onchange();assert(elem('kcPlot').innerHTML.includes('Sārasvata')&&elem('kcVerses').innerHTML.includes('कल्पं सारस्वतं प्राप्य'));
+assert.equal(JSON.parse(D.audits['kalpa_coordinate_audit.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');
+console.log('Independent Kalpa coordinate audit, unknowns, Sārasvata distinction and witness filters passed');

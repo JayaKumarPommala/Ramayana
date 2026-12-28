@@ -1,0 +1,1038 @@
+{
+  "version": "1.58",
+  "records": [
+    {
+      "id": "KC01",
+      "source": "ce-2",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_2.102.005",
+        "R_2.102.006"
+      ],
+      "verses": [
+        {
+          "ref": "R_2.102.005",
+          "sanskrit": "vivasvān kaśyapāj jajñe manur vaivasvataḥ smṛtaḥ\nsa tu prajāpatiḥ pūrvam ikṣvākus tu manoḥ sutaḥ"
+        },
+        {
+          "ref": "R_2.102.006",
+          "sanskrit": "yasyeyaṃ prathamaṃ dattā samṛddhā manunā mahī\ntam ikṣvākum ayodhyāyāṃ rājānaṃ viddhi pūrvakam"
+        }
+      ],
+      "claim": "Vaivasvata → Ikṣvāku genealogy; not a statement of the ruling Manu."
+    },
+    {
+      "id": "KC02",
+      "source": "val-rec-2",
+      "witness": "VAL_REC",
+      "refs": [
+        "2.110.6",
+        "2.110.7"
+      ],
+      "verses": [
+        {
+          "ref": "2.110.6",
+          "sanskrit": "विवस्वान्काश्यपात् जज्ञे मनुर्वैवस्वत: स्वयम्। स तु प्रजापतिः पूर्वमिक्ष्वाकुस्तु मनो: सुतः"
+        },
+        {
+          "ref": "2.110.7",
+          "sanskrit": "यस्येयं प्रथमं दत्ता समृद्धा मनुना मही। तमिक्ष्वाकुमयोध्यायां राजानं विद्धि पूर्वकम्"
+        }
+      ],
+      "claim": "Received genealogy independently names Vaivasvata; no Kalpa or ordinal."
+    },
+    {
+      "id": "KC03",
+      "source": "ce-7",
+      "witness": "VAL_CE",
+      "refs": [
+        "R_7.017.031",
+        "R_7.065.019",
+        "R_7.065.020",
+        "R_7.065.023",
+        "R_7.067.018",
+        "R_7.068.001"
+      ],
+      "verses": [
+        {
+          "ref": "R_7.017.031",
+          "sanskrit": "eṣā vedavatī nāma pūrvam āsīt kṛte yuge\ntretāyugam anuprāpya vadhārthaṃ tasya rakṣasaḥ\nsītotpanneti sītaiṣā mānuṣaiḥ punar ucyate"
+        },
+        {
+          "ref": "R_7.065.019",
+          "sanskrit": "tataḥ pādam adharmasya dvitīyam avatārayat\ntato dvāparasaṃkhyā sā yugasya samajāyata"
+        },
+        {
+          "ref": "R_7.065.020",
+          "sanskrit": "tasmin dvāparasaṃkhye tu vartamāne yugakṣaye\nadharmaś cānṛtaṃ caiva vavṛdhe puruṣarṣabha"
+        },
+        {
+          "ref": "R_7.065.023",
+          "sanskrit": "adharmaḥ paramo rāma dvāpare śūdradhāritaḥ\nsa vai viṣayaparyante tava rājan mahātapāḥ\nśūdras tapyati durbuddhis tena bālavadho hy ayam"
+        },
+        {
+          "ref": "R_7.067.018",
+          "sanskrit": "evaṃ bruvati kākutsthe munir vākyam athābravīt\nśṛṇu rāma yathāvṛttaṃ purā tretāyuge gate"
+        },
+        {
+          "ref": "R_7.068.001",
+          "sanskrit": "purā tretāyuge hy āsīd araṇyaṃ bahuvistaram\nsamantād yojanaśataṃ nirmṛgaṃ pakṣivarjitam"
+        }
+      ],
+      "claim": "Tretā Sītā; Dvāpara language in Śambūka debate and earlier Tretā story are contextual tensions, not a numbered date."
+    },
+    {
+      "id": "KC04",
+      "source": "val-rec-7",
+      "witness": "VAL_REC",
+      "refs": [
+        "7.17.42",
+        "7.17.43",
+        "7.74.23",
+        "7.74.24",
+        "7.74.25",
+        "7.74.27",
+        "7.76.51"
+      ],
+      "verses": [
+        {
+          "ref": "7.17.42",
+          "sanskrit": "एषा वेदवती नाम पूर्वमासीत्कृते युगे । त्रेतायुगमनुप्राप्य वधार्थं तस्य रक्षसः"
+        },
+        {
+          "ref": "7.17.43",
+          "sanskrit": "उत्पन्ना मैथिलकुले जनकस्य महात्मनः । सीतोत्पन्ना तु सीतेति मानुषैः पुनरुच्यते"
+        },
+        {
+          "ref": "7.74.23",
+          "sanskrit": "ततः पादमधर्मस्स द्वितीयमवतारयत् । ततो द्वापरसञ्ज्ञा ऽस्य युगस्य समजायत"
+        },
+        {
+          "ref": "7.74.24",
+          "sanskrit": "तस्मिन्द्वापरसञ्ज्ञे तु वर्तमाने युगक्षये । अधर्मश्चानृतं चैव ववृधे पुरुषर्षभ"
+        },
+        {
+          "ref": "7.74.25",
+          "sanskrit": "तस्मिन्द्वापरसङ्ख्याते तपो वैश्यान्समाविशत् । त्रिभ्यो युगेभ्यस्त्रीन्वर्णान्क्रमाद्वै तप आविशत्"
+        },
+        {
+          "ref": "7.74.27",
+          "sanskrit": "भविष्यच्छूद्रयोन्यां वै तपश्चर्या कलौ युगे । अधर्मः परमो राजन्द्वापरे शूद्रजन्मनः"
+        },
+        {
+          "ref": "7.76.51",
+          "sanskrit": "एवं ब्रुवति काकुत्स्थे मुनिर्वाक्यमथाब्रवीत् । शृणु राम यथावृत्तं पुरा त्रेतायुगे युगे"
+        }
+      ],
+      "claim": "Tretā Sītā; Dvāpara discussion and earlier Tretā retained as variant/context, not assigned ordinal."
+    },
+    {
+      "id": "KC05",
+      "source": "adh-5",
+      "witness": "ADH",
+      "refs": [
+        "5.1.48",
+        "5.1.49",
+        "5.1.50",
+        "5.1.51",
+        "5.1.52",
+        "5.1.53"
+      ],
+      "verses": [
+        {
+          "ref": "5.1.48",
+          "sanskrit": "पुराहं ब्रह्मणा प्रोक्ता ह्यष्टाविंशतिपर्यये त्रेतायुगे दाशरथी रामो नारायणोऽव्ययः"
+        },
+        {
+          "ref": "5.1.49",
+          "sanskrit": "जनिष्यते योगमाया सीता जनकवेश्मनि भूभारहरणार्थाय प्रार्थितोऽयं मया क्वचित्"
+        },
+        {
+          "ref": "5.1.50",
+          "sanskrit": "सभार्यो राघवो भ्रात्रा गमिष्यति महावनम् तत्र सीतां महामायां रावणोऽपहरिष्यति"
+        },
+        {
+          "ref": "5.1.51",
+          "sanskrit": "पश्चाद् रामेण साचिव्यं सुग्रीवस्य भविष्यति सुग्रीवो जानकीं द्रष्टुं वानरान् प्रेषयिष्यति"
+        },
+        {
+          "ref": "5.1.52",
+          "sanskrit": "तत्रैको वानरो रात्रावागमिष्यति तेऽन्तिकम् त्वया च भर्त्सितः सोऽपि त्वां हनिष्यति मुष्टिना"
+        },
+        {
+          "ref": "5.1.53",
+          "sanskrit": "तेनाहता त्वं व्यथिता भविष्यसि यदाऽनघे तदैव रावणस्यान्तो भविष्यति न संशयः"
+        }
+      ],
+      "claim": "28th recurrence explicitly applies to this Daśaratha Rāma, Sītā, abduction and Hanumān event; no named Kalpa or ruling Manu."
+    },
+    {
+      "id": "KC06",
+      "source": "adh-6",
+      "witness": "ADH",
+      "refs": [
+        "6.10.46",
+        "6.10.47",
+        "6.10.48",
+        "6.10.49"
+      ],
+      "verses": [
+        {
+          "ref": "6.10.46",
+          "sanskrit": "मत्स्यो भूत्वा पुरा कल्पे मनुं वैवस्वतं प्रभुः ररक्ष सकलापद्भ्यो राघवो भक्तवत्सलः"
+        },
+        {
+          "ref": "6.10.47",
+          "sanskrit": "रामः कूर्मोऽभवत्पूर्वं लक्षयोजनविस्तृतः समुद्रमथने पृष्ठे दधार कनकाचलम्"
+        },
+        {
+          "ref": "6.10.48",
+          "sanskrit": "हिरण्याक्षोऽतिदुर्वृत्तो हतोऽनेन महात्मना क्रोडरूपेण वपुषा क्षोणीमुद्धरता क्वचित्"
+        },
+        {
+          "ref": "6.10.49",
+          "sanskrit": "त्रिलोककण्टकं दैत्यं हिरण्यकशिपुं पुरा हतवान्नारसिंहेन वपुषा रघुनन्दनः"
+        }
+      ],
+      "claim": "Matsya rescues Vaivasvata in a former Kalpa; Varāha manifestation later listed but no current Kalpa named."
+    },
+    {
+      "id": "KC07",
+      "source": "adh-2",
+      "witness": "ADH",
+      "refs": [
+        "2.2.29",
+        "2.5.14",
+        "2.5.15",
+        "2.4.77"
+      ],
+      "verses": [
+        {
+          "ref": "2.2.29",
+          "sanskrit": "इक्ष्वाकूणां कुले रामः परमात्मा जनिष्यते इति ज्ञातं मया पूर्वं ब्रह्मणा कथितं पुरा"
+        },
+        {
+          "ref": "2.5.14",
+          "sanskrit": "एष रुद्रस्तामसोऽन्ते जगत्प्रलयकारणम् एष मत्स्यः पुरा भूत्वा भक्तं वैवस्वतं मनुम्"
+        },
+        {
+          "ref": "2.5.15",
+          "sanskrit": "नाव्यारोप्य लयस्यान्ते पालयामास राघवः समुद्रमथने पूर्वं मन्दरे सुतलं गते"
+        },
+        {
+          "ref": "2.4.77",
+          "sanskrit": "अन्यत् किञ्चित् प्रवक्ष्यामि श्रुत्वा मां नय काननम् रामायणानि बहुशः श्रुतानि बहुभिर्द्विजैः"
+        }
+      ],
+      "claim": "Ikṣvāku lineage; older Matsya/Vaivasvata account and prior heard Rāmāyaṇas do not identify this ruling Manu."
+    },
+    {
+      "id": "KC08",
+      "source": "adh-4",
+      "witness": "ADH",
+      "refs": [
+        "4.6.55",
+        "4.8.48"
+      ],
+      "verses": [
+        {
+          "ref": "4.6.55",
+          "sanskrit": "त्रेतायुगे दाशरथिर्भूत्वा नारायणोऽव्ययः भूभारहरणार्थाय विचरिष्यति कानने"
+        },
+        {
+          "ref": "4.8.48",
+          "sanskrit": "त्रेतायुगे दाशरथिर्भूत्वा नारायणोऽव्ययः रावणस्य वधार्थाय दण्डकानागमिष्यति"
+        }
+      ],
+      "claim": "Independent in-work confirmations of Tretā, not additional ordinal evidence."
+    },
+    {
+      "id": "KC09",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.1.8@1:8",
+        "1.6.1@1:1",
+        "1.13.203@1:202"
+      ],
+      "verses": [
+        {
+          "ref": "1.1.8@1:8",
+          "sanskrit": "सूर्यपुत्रः श्राद्धदेवो मनुर्वैवस्वतस्त्विति । स एव प्रोच्यते तस्य ईक्ष्वाकुः पुत्रः प्रतापवान्"
+        },
+        {
+          "ref": "1.6.1@1:1",
+          "sanskrit": "एवं त्रेतायुगे रामं नगर्यां सीतया सुखम् । क्रीडंतं नारदोऽर्केब्दे ययावाकाशवर्त्मना"
+        },
+        {
+          "ref": "1.13.203@1:202",
+          "sanskrit": "एकादशसहस्राणि सैकादशसमानि च । त्रेतायुगभवान्येव वर्षाणि रघुनन्दनः"
+        }
+      ],
+      "claim": "Śrāddhadeva Vaivasvata ancestry; Tretā Rāma and reign. No named Kalpa or ordinal."
+    },
+    {
+      "id": "KC10",
+      "source": "an-2",
+      "witness": "AN_SAT_YATRA",
+      "refs": [
+        "2.1.3@1:3",
+        "2.1.4@1:4",
+        "2.1.8@1:8",
+        "2.4.81@1:81",
+        "2.4.82@1:82"
+      ],
+      "verses": [
+        {
+          "ref": "2.1.3@1:3",
+          "sanskrit": "स्वपुत्रबन्धुपुत्राश्च कथं स्त्रीभिः सुयोजिताः । दशवर्षसहस्राणि दशवर्षशतानि च"
+        },
+        {
+          "ref": "2.1.4@1:4",
+          "sanskrit": "तथैकादश वर्षाणि त्रेतायुगभवानि हि । राज्यं कृतं त्वया प्रोक्तं विस्तरात्तु वदस्व माम्"
+        },
+        {
+          "ref": "2.1.8@1:8",
+          "sanskrit": "एकैकमक्षरं पुंसां महापातकनाशनम् । वाल्मीकिना कृतं पूर्वमेकदा तद्वदामि ते"
+        },
+        {
+          "ref": "2.4.81@1:81",
+          "sanskrit": "एतस्मिन्नन्तरे राम पूर्वजस्ते महत्तमः । वैवस्वतो मनुयष्टुमुद्युक्तो गुरुमब्रवीत्"
+        },
+        {
+          "ref": "2.4.82@1:82",
+          "sanskrit": "अनादिसिद्धाऽयोध्येयं विशेषेणापि वै मया । रचिता निजवासार्थमत्र यज्ञं करोम्यहम्"
+        }
+      ],
+      "claim": "Tretā reign, previous Vālmīki composition attribution and Manu as ancestor; attribution is not identity of every episode."
+    },
+    {
+      "id": "KC11",
+      "source": "an-janma",
+      "witness": "AN_JANMA",
+      "refs": [
+        "5.8.94@1:94",
+        "5.8.95@1:95",
+        "5.8.96@1:96",
+        "5.8.97@1:97",
+        "5.8.98@1:98"
+      ],
+      "verses": [
+        {
+          "ref": "5.8.94@1:94",
+          "sanskrit": "रामेण सीतया सार्धं सहस्राणि त्रयोदश । वर्षाण्यत्र कृतं राज्यं कस्मिन्कल्पे द्विजोत्तम"
+        },
+        {
+          "ref": "5.8.95@1:95",
+          "sanskrit": "एकादश सहस्राणि वत्सराणि महान्ति च । तथैकादश वर्षाणि मासा एकादशैव तु"
+        },
+        {
+          "ref": "5.8.96@1:96",
+          "sanskrit": "दिनान्येकादशैवात्र रामेण सीतया सह । अयोध्यायां कृतं राज्यं कस्मिन्कल्पे द्विजोत्तम"
+        },
+        {
+          "ref": "5.8.97@1:97",
+          "sanskrit": "एकादश सहस्राणि चैकादश दिनानि च । समद्वापवतीपालो रामोऽभूत् कल्पभेदतः"
+        },
+        {
+          "ref": "5.8.98@1:98",
+          "sanskrit": "दश३र्वसहस्राणि दशवर्षशतानि च । रामेण सीतया राज्यं कस्मिन्कल्पे कृतं द्विज"
+        }
+      ],
+      "claim": "Questions kasminkalpe and kalpabhedataḥ give reign variants, not Kalpa names. Last sarga ends without naming any."
+    },
+    {
+      "id": "KC12",
+      "source": "pr-janma",
+      "witness": "AN_PR",
+      "refs": [
+        "62.94",
+        "62.95",
+        "62.96",
+        "62.97",
+        "62.98"
+      ],
+      "verses": [
+        {
+          "ref": "62.94",
+          "sanskrit": "rāmeṇa sītayā sārdhaṃ sahasrāṇi trayodaśa | varṣāṇyatra kṛtaṃ rājyaṃ kasminkalpe dvijottama"
+        },
+        {
+          "ref": "62.95",
+          "sanskrit": "ekādaśa sahasrāṇi vatsarāṇi mahānti ca | tathaikādaśa varṣāṇi māsā ekādaśaiva tu"
+        },
+        {
+          "ref": "62.96",
+          "sanskrit": "dinānyekādaśaivātra rāmeṇa sītayā saha | ayodhyāyāṃ kṛtaṃ rājyaṃ kasminkalpe dvijottama"
+        },
+        {
+          "ref": "62.97",
+          "sanskrit": "ekādaśa sahasrāṇi caikādaśa dināni ca | saptadvīpavatīpālo rāmo'bhūt kalpabhedataḥ"
+        },
+        {
+          "ref": "62.98",
+          "sanskrit": "daśa varṣasahasrāṇi daśavarṣaśatāni ca | rāmeṇa sītayā rājyaṃ kasminkalpe kṛtaṃ dvija"
+        }
+      ],
+      "claim": "Print witness confirms Kalpa questions, 62.97 saptadvīpavatīpālo versus SAT corruption; no named answer."
+    },
+    {
+      "id": "KC13",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.3.22@1:21",
+        "1.11.77@1:275",
+        "1.13.162@1:161",
+        "1.13.163@1:162"
+      ],
+      "verses": [
+        {
+          "ref": "1.3.22@1:21",
+          "sanskrit": "कल्पभेदाद् वदंतीत्थं मुनयश्चापि केचन । नैव शापोऽस्ति सर्वेषु कल्पेषु सत्कथा तथा"
+        },
+        {
+          "ref": "1.11.77@1:275",
+          "sanskrit": "शतमूर्ध्नो रावणस्य चैकोत्तरसहस्रकम् । छिन्नं तत्कल्पभेदेन वदंतीत्यपि केचन"
+        },
+        {
+          "ref": "1.13.162@1:161",
+          "sanskrit": "चैत्रे माति सिते पक्षे हरिदिन्यां मघाऽभिधे । नक्षत्रे स समुत्पन्नो हनुमान्‍ रिपुसूदनः"
+        },
+        {
+          "ref": "1.13.163@1:162",
+          "sanskrit": "महाचैत्रीपूर्णिमायां समुत्पन्नोऽञ्जनीसुतः । वदन्ति कल्पभेदेन बुधा इत्यादि केचन"
+        }
+      ],
+      "claim": "Explicit kalpabheda applies to curse variant, hundred-headed Rāvaṇa and Hanumān natal alternatives. No assignment to named Kalpas."
+    },
+    {
+      "id": "KC14",
+      "source": "an_sat",
+      "witness": "AN_SAT",
+      "refs": [
+        "1.2.3@1:3",
+        "1.8.66@1:65",
+        "1.8.67@1:66",
+        "1.8.68@1:67",
+        "1.11.27@1:127"
+      ],
+      "verses": [
+        {
+          "ref": "1.2.3@1:3",
+          "sanskrit": "मंथराऽग्रे भवत्वद्धा राज्यविघार्थसिद्धये । पश्चात् पुनर्द्वापरांते कुब्जात्वं कंसमंदिरे"
+        },
+        {
+          "ref": "1.8.66@1:65",
+          "sanskrit": "यद्यपि त्वं दुराचारो निहतोऽसि रणे मया । तथापि भिल्लरूपेण द्वापरांते अघ्रिणं मम"
+        },
+        {
+          "ref": "1.8.67@1:66",
+          "sanskrit": "भित्त्वा प्रभासे बाणेन पूर्ववैरेण वानर । ततो मद्‍हस्तमरणस्य अस्य कारणगौरवात्"
+        },
+        {
+          "ref": "1.8.68@1:67",
+          "sanskrit": "मुक्तिं गच्छसि त्वं वालिन् शुभां जन्मांतरेण हि । ततः प्राह पुनर्वाली मेऽभविष्यद् उदेरितम्"
+        },
+        {
+          "ref": "1.11.27@1:127",
+          "sanskrit": "द्वापरे द्वारकायां हि मम पत्‍नी भविष्यसि । तद् रामवचनं श्रुत्वा रामाग्रेऽग्निं प्रविश्य सा"
+        }
+      ],
+      "claim": "Mantharā→Kubjā, Vāli→hunter at Prabhāsa at Dvāpara end, and future Dvārakā spouse: relative future links only."
+    },
+    {
+      "id": "KC15",
+      "source": "an-4",
+      "witness": "AN_SAT",
+      "refs": [
+        "4.8.1@1:1",
+        "4.8.41@1:40",
+        "4.8.42@1:41",
+        "4.8.47@1:46"
+      ],
+      "verses": [
+        {
+          "ref": "4.8.1@1:1",
+          "sanskrit": "श्रारामदास उवाच आसीत्कृतयुगस्यांते मायापुर्यां द्विजोत्तमः । आत्रेयो देवशर्मेति वेदवेदांगपारगः"
+        },
+        {
+          "ref": "4.8.41@1:40",
+          "sanskrit": "शृणुष्व त्वं गुणवति कृष्णरूपधरो ह्यहम् । द्वापरे द्वारकायां हि भविष्याम्यन्यजन्मनि"
+        },
+        {
+          "ref": "4.8.42@1:41",
+          "sanskrit": "भजिष्यसि तदा मां त्वं स्त्रीरूपेण न संशयः । सत्राजिद्देवशर्मा ते भविष्यति पिता पुनः"
+        },
+        {
+          "ref": "4.8.47@1:46",
+          "sanskrit": "ततः कालातरेणासीत्सत्राजित्तनया भुवि । बभूव पत्नी कृष्णस्य द्वापरे द्वारकापुरि"
+        }
+      ],
+      "claim": "Kṛta-end Devaśarman and later Dvāpara Satrājit/daughter recurrence; no numbered interval or same-cycle assertion."
+    },
+    {
+      "id": "KC16",
+      "source": "pr-76-92",
+      "witness": "AN_PR",
+      "refs": [
+        "92.20",
+        "92.21",
+        "92.22",
+        "92.24",
+        "92.25",
+        "92.26",
+        "92.29",
+        "92.30",
+        "92.31"
+      ],
+      "verses": [
+        {
+          "ref": "92.20",
+          "sanskrit": "jāto'tra vijayaḥ pūrvaṃ tau hatau viṣṇunā purā | vārāharūpiṇā'nena hiraṇyākṣo vidāritaḥ"
+        },
+        {
+          "ref": "92.21",
+          "sanskrit": "narasiṃhasvarūpeṇa hiraṇyakaśipurhataḥ | tataḥ punarjanma tau hi dvitīyaṃ prāpaturbhuvi"
+        },
+        {
+          "ref": "92.22",
+          "sanskrit": "jayo jāto rāvaṇo'tra kumbhakarṇastathā'paraḥ | jāto vijayanāmā hi rāmeṇānena tau hatau"
+        },
+        {
+          "ref": "92.24",
+          "sanskrit": "pātāle varadānācca rāmahastānmṛtiṃ gatau | agre jayaḥ śiśupālo bhaviṣyati na saṃśayaḥ"
+        },
+        {
+          "ref": "92.25",
+          "sanskrit": "vijayo daṃtavaktraśca bhaviṣyatyavanītale | dvāpare kṛṣṇarūpeṇa śiśupālaṃ hariḥ svayam"
+        },
+        {
+          "ref": "92.26",
+          "sanskrit": "badhiṣyati daṃtavaktraṃ tathaiva munisattama | evaṃ janmatrayaṃ śāpādbhuktvā tau bhagavadgaṇau"
+        },
+        {
+          "ref": "92.29",
+          "sanskrit": "bhagavadgaṇayoḥ śāpakāraṇaṃ ca purātanam | evaṃ rāghava cāgre tvaṃ dvāpare parame śubhe"
+        },
+        {
+          "ref": "92.30",
+          "sanskrit": "jarāsaṃdhādivīraiśca kaṃsādyairapi bhūtalām | khinnaṃ dṛṣṭvā'trāvatīrya kṛṣṇarūpeṇa līlayā"
+        },
+        {
+          "ref": "92.31",
+          "sanskrit": "sarvānhatvā toṣayuktaṃ kariṣyasi mahītalam | tān bauddhānbuddharūpeṇa kalāvagre vijeṣyasi"
+        }
+      ],
+      "claim": "Jaya/Vijaya birth order and future Kṛṣṇa/Buddha: no adjacency in same four-yuga cycle specified."
+    },
+    {
+      "id": "KC17",
+      "source": "pr-1-20",
+      "witness": "AN_PR",
+      "refs": [
+        "1.8",
+        "3.22",
+        "7.1"
+      ],
+      "verses": [
+        {
+          "ref": "1.8",
+          "sanskrit": "sūryaputraḥ śrāddhadevo manurvaivasvatastviti | sa eva procyate tasyekṣvākuḥ putraḥ pratāpavān"
+        },
+        {
+          "ref": "3.22",
+          "sanskrit": "kalpabhedādvadaṃtītthaṃ munayaścāpi kecana | naiva śāpo'sti sarveṣu kalpeṣu satkathā tathā"
+        },
+        {
+          "ref": "7.1",
+          "sanskrit": "śrīśiva uvāca evaṃ tretāyuge rāmaṃ nagaryyā sītayā sukham | krīḍaṃtaṃ nārado'rkebde yayāvākāśavartmanā"
+        }
+      ],
+      "claim": "Print confirms Vaivasvata ancestry, alternative Kalpas and Tretā."
+    },
+    {
+      "id": "KC18",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/vaisn/laghbh_u.htm",
+      "witness": "LAGHU_BHAGAVATAMRTA",
+      "refs": [
+        "1.3.78"
+      ],
+      "verses": [
+        {
+          "ref": "1.3.78",
+          "sanskrit": "kauśalyāyāṃ daśarathān navadūrvādala-dyutiḥ / tretāyām āvirabhavat caturviṃśe caturyuge / bharatena sumitrāyā nandanābhyāṃ ca saṃyutaḥ"
+        }
+      ],
+      "claim": "24th Caturyuga Tretā; family fingerprint matches Vālmīki; independent text, not direct epic assertion."
+    },
+    {
+      "id": "KC19",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/vaisn/laghbh_u.htm",
+      "witness": "LAGHU_BHAGAVATAMRTA",
+      "refs": [
+        "1.3.96–97"
+      ],
+      "verses": [
+        {
+          "ref": "1.3.96–97",
+          "sanskrit": "aṣṭau vaivasvatīye'mī kathitā vāmanādayaḥ"
+        }
+      ],
+      "claim": "Vaivasvata assigned to the group including Rāghavendra."
+    },
+    {
+      "id": "KC20",
+      "source": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/vaisn/laghbh_u.htm",
+      "witness": "LAGHU_BHAGAVATAMRTA",
+      "refs": [
+        "1.4.28–32"
+      ],
+      "verses": [
+        {
+          "ref": "1.4.28–32",
+          "sanskrit": "vṛttā brāhmādayaḥ kalpāḥ pādmāntās te sahasraśaḥ / vartamānas tu kalpo'yaṃ śveta-vārāha ucyate / prāyaḥ svāyambhuvādyākhyāḥ kalpe kalpe bhavanty amī"
+        }
+      ],
+      "claim": "Present Śveta-Vārāha; Manu names recur. Last pāda is 1.4.30, distinct verse."
+    },
+    {
+      "id": "KC21",
+      "source": "https://vishvasa.github.io/purANam/brahmANDa-purANam/sarva-prastutiH/2/08/",
+      "witness": "BRAHMANDA",
+      "refs": [
+        "2.8.54"
+      ],
+      "verses": [
+        {
+          "ref": "2.8.54",
+          "sanskrit": "त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात् । रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान्"
+        }
+      ],
+      "claim": "24th Tretā, not 24th Kalpa; no explicit identification with Adhyātma."
+    },
+    {
+      "id": "KC22",
+      "source": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/",
+      "witness": "BHUSUNDI",
+      "refs": [
+        "7.32"
+      ],
+      "verses": [
+        {
+          "ref": "7.32",
+          "sanskrit": "आदिरामायणं दिव्यं ब्राह्मे कल्पे विनिर्मितम् । तच्छ्रूयतां सुराः सर्वे श्रीरामचरितं शुभम्"
+        }
+      ],
+      "claim": "Brāhma Kalpa is literary composition, not necessarily manifestation."
+    },
+    {
+      "id": "KC23",
+      "source": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/",
+      "witness": "BHUSUNDI",
+      "refs": [
+        "8.4–5"
+      ],
+      "verses": [
+        {
+          "ref": "8.4–5",
+          "sanskrit": "भुवनस्य क्षयश्चापि नाधुनैव भविष्यति । कल्पं सारस्वतं नाम युगं त्रेताभिधं तथा । प्रायेणैषां विनाशाय द्विजधर्मत्रयीद्रुहाम् । भविष्यति स्वयं रामः प्रादुर्भूतः क्वचिद्भुवि"
+        }
+      ],
+      "claim": "Predicted Sārasvata Kalpa and Tretā Yuga manifestation."
+    },
+    {
+      "id": "KC24",
+      "source": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11/",
+      "witness": "BHUSUNDI",
+      "refs": [
+        "92.50–51"
+      ],
+      "verses": [
+        {
+          "ref": "92.50–51",
+          "sanskrit": "अथ दाशरथे गेहे सर्वसंपद्विभूषिते । भ्रातृभिः सहितो जातो रसिकेन्द्रशिखामणिः । कल्पं सारस्वतं प्राप्य साक्षात् पूर्णः शुभाकृतिः । मैथिलीनयनानन्ददायी पौरुषभूषणः"
+        }
+      ],
+      "claim": "Explicit Daśaratha household with brothers, Sārasvata Kalpa; corroborates 8.4–5."
+    },
+    {
+      "id": "KC25",
+      "source": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/",
+      "witness": "BHUSUNDI",
+      "refs": [
+        "9.11,31"
+      ],
+      "verses": [
+        {
+          "ref": "9.11,31",
+          "sanskrit": "तस्य श्रीरघुवीरस्य चरितं मे निशामय । कल्पे कल्पे तु यज्जातं विदितं चैव यत्तव । अन्यदेवहि तद्वीर्यं कल्पे कल्पे युगे युगे"
+        }
+      ],
+      "claim": "Repeated narratives and variation; not one absolute cycle chronology. Final line from 9.31."
+    },
+    {
+      "id": "KC26",
+      "source": "https://www.sanskritsahitya.org/matsyapuranam/290",
+      "witness": "MATSYA",
+      "refs": [
+        "290.5–6,9–11"
+      ],
+      "verses": [
+        {
+          "ref": "290.5–6,9–11",
+          "sanskrit": "तम एकादशः प्रोक्तः तथा सारस्वतः परः । त्रयोदश उदानस्तु गारुडोऽथ चतुर्दशः । चतुर्विंशतिमः प्रोक्तः सावित्री कल्पसंज्ञकः । पञ्चविंशस्ततो घोरो वाराहस्तु ततोऽपरः । इत्येवं ब्रह्मणो मासः सर्वपातकनाशनः"
+        }
+      ],
+      "claim": "Sārasvata twelfth slot; Sāvitrī 24th, Vārāha 26th in monthly list. Not absolute Kalpa count, not an era identification."
+    },
+    {
+      "id": "KC27",
+      "source": "https://www.sanskritsahitya.org/matsyapuranam/53.21",
+      "witness": "MATSYA",
+      "refs": [
+        "53.21"
+      ],
+      "verses": [
+        {
+          "ref": "53.21",
+          "sanskrit": "सारस्वतस्य कल्पस्य मध्ये ये स्युर्नरोत्तमाः । तद्वृत्तान्तोद्भवं लोके तद्भागवतमुच्यते"
+        }
+      ],
+      "claim": "Bhāgavata narrative classification linked to Sārasvata; cannot equate all Bhāgavata events to that Kalpa or override its internal Vārāha statement."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "VAL_CE",
+      "name": "Vālmīki CE",
+      "kalpa": null,
+      "manvantara": null,
+      "cycle": null,
+      "yuga": "Tretā",
+      "ancestry": "Vaivasvata",
+      "external": "Śveta-Vārāha / Vaivasvata / 24th Tretā (family-match synthesis)",
+      "refs": [
+        "KC01",
+        "KC03",
+        "KC18",
+        "KC19",
+        "KC20",
+        "KC21"
+      ]
+    },
+    {
+      "id": "VAL_REC",
+      "name": "Vālmīki received",
+      "kalpa": null,
+      "manvantara": null,
+      "cycle": null,
+      "yuga": "Tretā",
+      "ancestry": "Vaivasvata",
+      "external": "Śveta-Vārāha / Vaivasvata / 24th Tretā (family-match synthesis)",
+      "refs": [
+        "KC02",
+        "KC04",
+        "KC18",
+        "KC19",
+        "KC20",
+        "KC21"
+      ]
+    },
+    {
+      "id": "ADH",
+      "name": "Adhyātma",
+      "kalpa": null,
+      "manvantara": null,
+      "cycle": 28,
+      "yuga": "Tretā",
+      "ancestry": "Ikṣvāku; earlier Matsya rescues Vaivasvata",
+      "external": "No direct external identification; do not assign Vālmīki 24",
+      "refs": [
+        "KC05",
+        "KC06",
+        "KC07",
+        "KC08"
+      ]
+    },
+    {
+      "id": "ANANDA",
+      "name": "Ānanda (witnesses retained)",
+      "kalpa": null,
+      "manvantara": null,
+      "cycle": null,
+      "yuga": "Tretā",
+      "ancestry": "Śrāddhadeva Vaivasvata",
+      "external": "Explicit unnamed Kalpa alternatives; no specific mapping",
+      "refs": [
+        "KC09",
+        "KC10",
+        "KC11",
+        "KC12",
+        "KC13",
+        "KC14",
+        "KC15",
+        "KC16",
+        "KC17"
+      ]
+    },
+    {
+      "id": "BHUSUNDI",
+      "name": "Bhūśuṇḍi (additional independent work)",
+      "kalpa": "Sārasvata",
+      "manvantara": null,
+      "cycle": null,
+      "yuga": "Tretā",
+      "ancestry": null,
+      "external": "Brāhma is composition Kalpa, not event; Sārasvata 12th monthly slot in Matsya list only",
+      "refs": [
+        "KC22",
+        "KC23",
+        "KC24",
+        "KC25",
+        "KC26",
+        "KC27"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "source": "adh-2",
+      "units": 729,
+      "candidates": 2
+    },
+    {
+      "source": "adh-3",
+      "units": 516,
+      "candidates": 11
+    },
+    {
+      "source": "adh-4",
+      "units": 560,
+      "candidates": 9
+    },
+    {
+      "source": "adh-5",
+      "units": 327,
+      "candidates": 3
+    },
+    {
+      "source": "adh-6",
+      "units": 1115,
+      "candidates": 17
+    },
+    {
+      "source": "adh-7",
+      "units": 611,
+      "candidates": 22
+    },
+    {
+      "source": "adh",
+      "units": 391,
+      "candidates": 6
+    },
+    {
+      "source": "an-2",
+      "units": 735,
+      "candidates": 8
+    },
+    {
+      "source": "an-3",
+      "units": 622,
+      "candidates": 3
+    },
+    {
+      "source": "an-4",
+      "units": 668,
+      "candidates": 8
+    },
+    {
+      "source": "an-janma",
+      "units": 804,
+      "candidates": 8
+    },
+    {
+      "source": "an-vivaha",
+      "units": 579,
+      "candidates": 2
+    },
+    {
+      "source": "an_sat",
+      "units": 2540,
+      "candidates": 29
+    },
+    {
+      "source": "ce-1",
+      "units": 1941,
+      "candidates": 29
+    },
+    {
+      "source": "ce-2",
+      "units": 3160,
+      "candidates": 33
+    },
+    {
+      "source": "ce-3",
+      "units": 2060,
+      "candidates": 14
+    },
+    {
+      "source": "ce-4",
+      "units": 1987,
+      "candidates": 16
+    },
+    {
+      "source": "ce-5",
+      "units": 2487,
+      "candidates": 22
+    },
+    {
+      "source": "ce-6",
+      "units": 4436,
+      "candidates": 45
+    },
+    {
+      "source": "ce-7",
+      "units": 2690,
+      "candidates": 39
+    },
+    {
+      "source": "pr-1-20",
+      "units": 2115,
+      "candidates": 28
+    },
+    {
+      "source": "pr-132-154",
+      "units": 733,
+      "candidates": 17
+    },
+    {
+      "source": "pr-21-40",
+      "units": 1317,
+      "candidates": 12
+    },
+    {
+      "source": "pr-41-52",
+      "units": 672,
+      "candidates": 8
+    },
+    {
+      "source": "pr-76-92",
+      "units": 1542,
+      "candidates": 43
+    },
+    {
+      "source": "pr-93-109",
+      "units": 1322,
+      "candidates": 16
+    },
+    {
+      "source": "pr-janma",
+      "units": 812,
+      "candidates": 8
+    },
+    {
+      "source": "pr-manohara",
+      "units": 2294,
+      "candidates": 55
+    },
+    {
+      "source": "pr-vivaha",
+      "units": 580,
+      "candidates": 3
+    },
+    {
+      "source": "val-rec-2",
+      "units": 4266,
+      "candidates": 51
+    },
+    {
+      "source": "val-rec-3",
+      "units": 2439,
+      "candidates": 9
+    },
+    {
+      "source": "val-rec-4",
+      "units": 2445,
+      "candidates": 16
+    },
+    {
+      "source": "val-rec-5",
+      "units": 2772,
+      "candidates": 23
+    },
+    {
+      "source": "val-rec-6",
+      "units": 5694,
+      "candidates": 54
+    },
+    {
+      "source": "val-rec-7",
+      "units": 3520,
+      "candidates": 50
+    },
+    {
+      "source": "val-rec-battle-supp",
+      "units": 4,
+      "candidates": 0
+    },
+    {
+      "source": "val-rec-suvela-supp",
+      "units": 1,
+      "candidates": 0
+    },
+    {
+      "source": "val-rec-twins-supp",
+      "units": 1,
+      "candidates": 0
+    },
+    {
+      "source": "val_rec",
+      "units": 2217,
+      "candidates": 29
+    }
+  ],
+  "candidates": 748,
+  "countermodels": [
+    {
+      "label": "Same Kalpa and Manu possible",
+      "val": [
+        "K₁",
+        "M₁",
+        24
+      ],
+      "adh": [
+        "K₁",
+        "M₁",
+        28
+      ],
+      "an": [
+        "K₁",
+        "M₁",
+        24
+      ]
+    },
+    {
+      "label": "Different Kalpa and Manu possible",
+      "val": [
+        "K₁",
+        "M₁",
+        24
+      ],
+      "adh": [
+        "K₂",
+        "M₂",
+        28
+      ],
+      "an": [
+        "K₃",
+        "M₃",
+        null
+      ]
+    }
+  ],
+  "natal_changes": 0,
+  "constants_changed": 0,
+  "absolute_birth_year": null,
+  "absolute_kalpa_ordinal": null
+}
