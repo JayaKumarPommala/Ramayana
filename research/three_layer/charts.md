@@ -1195,3 +1195,37 @@ A blank in the variant record can suggest agreement with the main text. It canno
 All 55 natal records keep their prior source, confidence and unknowns. Neither manuscript report fixes a Rāma’s astronomical position, year, Manu or Mahāyuga. No new observation or astronomical parameter entered the model.
 
 Run `python research/three_layer/kalpa_counts.py` for the chronology and evidence checks. Results record zero directly verified target leaves and a null common ordinal. The negative fixture `--error-fixture` must exit nonzero. The structured log distinguishes manuscript reports from arithmetic and expected rejections.
+
+## §79 · Purāṇic worship and narrative time
+
+| Address | Reciter and place | Bhāgavata | Devī Bhāgavata |
+| --- | --- | --- | --- |
+| Saṅkarṣaṇa | Śiva · Ilāvṛta | 5.17.15–17_1 | 8.8.8–12 |
+| Hayagrīva · Dharma | Bhadraśravas · Bhadrāśva | 5.18.1–2 | 8.8.21–24 |
+| Narasiṃha | Prahlāda · Harivarṣa | 5.18.7–8 | 8.9.1–3 |
+| Hṛṣīkeśa · Kāma | Ramā (Lakṣmī) · Ketumāla | 5.18.15–18 | 8.9 after 11 |
+| Matsya | Manu · Ramyaka | 5.18.24–25 | 8.9 after 18 |
+| Kūrma · Akūpāra | Aryaman · Hiraṇmaya | 5.18.29–30 | 8.10.1–2 |
+| Varāha | Bhū · Uttarakuru | 5.18.34–35 | 8.10.6–8 |
+| Rāma | Hanumān · Kimpuruṣa | 5.19.1–3 | 8.10 between 13 and 14 |
+| Nara-Nārāyaṇa | Nārada · Bhārata | 5.19.9–11 | 8.11 after 1 |
+
+| ID | Passage | Viewpoint | Local time |
+| --- | --- | --- | --- |
+| PM095 | Skanda 2.2.23.55–57 | Brahmā recalls the first morning | Second parārdha · Śvetavārāha · Svāyambhuva |
+| PM096–097 | Skanda 2.2.23.41–43, 75 | Indradyumna’s visit | First Manvantara elapsed · opening Yuga of Svārociṣa |
+| PM098–099 | Skanda 2.1.36.34–36, 41 | Address to Arjuna | Śvetavarāha · six elapsed · Vaivasvata seventh |
+| PM100 | Śiva, Rudra, Sṛṣṭi 7.59–60 | Viṣṇu’s descent | Śvetavārāha · no ordinal in these lines |
+| PM101 | Durgā Saptashatī, Pāṭhavidhi | Reciter’s calendar | Śvetavārāha · Vaivasvata · Kali qualified by 28th · first quarter |
+
+| Tradition | Prior evidence | Natal delta | Limit retained |
+| --- | --- | --- | --- |
+| Vālmīki | CE and received kept separate | No change | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No change | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | No change | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | No change | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | No change | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No change | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No change | No recurrence multiplier. |
+
+PM001–102 · No new natal data. For d = 1, 50 × 360 + d − 1 = 18,000 completed daytimes. Each contains 14 × 71 = 994 Tretās in Manvantaras. Junctions add zero. The resulting 17,892,000 periods supply no count of incarnations.

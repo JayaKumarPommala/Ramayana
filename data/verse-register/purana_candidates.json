@@ -1,0 +1,3470 @@
+{
+  "revision": "694a77b2e44f965231be37ef503c31fcd6460980",
+  "scope": [
+    [
+      "agni-purANam/sarva-prastutiH",
+      384,
+      383,
+      11074,
+      230
+    ],
+    [
+      "shaivam/shiva-purANam",
+      317,
+      121,
+      7358,
+      43
+    ],
+    [
+      "shaivam/linga-purANam",
+      166,
+      163,
+      9258,
+      68
+    ],
+    [
+      "shaivam/vAmana-purANam",
+      99,
+      96,
+      5761,
+      10
+    ],
+    [
+      "shAktam/devI-bhAgavatam",
+      347,
+      318,
+      18923,
+      42
+    ],
+    [
+      "shAktam/kAlikA-purANam",
+      93,
+      90,
+      8620,
+      39
+    ],
+    [
+      "skanda-purANam/sarva-prastutiH",
+      1711,
+      31,
+      2727,
+      1
+    ],
+    [
+      "mArkaNDeya-purANam",
+      153,
+      133,
+      5880,
+      69
+    ],
+    [
+      "vAyu-purANam",
+      120,
+      111,
+      10505,
+      3
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH",
+      160,
+      156,
+      13707,
+      13
+    ],
+    [
+      "brahma-purANam",
+      252,
+      246,
+      15987,
+      44
+    ],
+    [
+      "mudgala-purANam",
+      438,
+      5,
+      463,
+      0
+    ],
+    [
+      "saura-purANam",
+      70,
+      0,
+      0,
+      0
+    ]
+  ],
+  "candidates": [
+    [
+      "agni-purANam/sarva-prastutiH/021_AgamoktaviShNvAdidevatAsAmAnyapUjA.md",
+      601,
+      26,
+      "ॐ युतं वा सर्वमन्त्रपूजनाज्जपतः स्मृताः ॥०२६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md",
+      72,
+      3,
+      "ॐ तत् सत् ब्रह्मणे चैव ॐ नमो विष्णवे नमः । ॐ क्षौं ॐ नमो भगवते नरसिंहाय वै नमः ॥००३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md",
+      93,
+      4,
+      "ॐ भूर्नमो भगवते वराहाय नराधिपाः । जवारुणहरिद्राभा नीलश्यामललोहिताः ॥००४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md",
+      347,
+      15,
+      "ॐ धं वं वनमालायै महानन्ताय वै नमः[^६] । निर्वीजपदमन्त्राणां पदैर् अङ्गानि कल्पयेत् ॥०१५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md",
+      430,
+      18,
+      "ॐ परास्त्रादिस्वनामात्मा[^१] चतुर्थ्यन्तो नमोन्तकः । एकव्यूहादिषड्विंशव्यूहात्तस्यात्मनो मनुः["
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md",
+      472,
+      20,
+      "ॐ परयाम्न्यात्मने चैव वाय्वर्कौ च द्विरूपकः । अग्निं त्रिमूर्तौ[^३] विन्यस्य व्यापकं करदेहयोः "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/027_sarvadIxAkathanam.md",
+      1055,
+      47,
+      "ॐ यं भूतानि विशुद्धं हुं फट् अनेन ताडनं कुर्याद्वियोजनमिह द्वयं ॥०४८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/027_sarvadIxAkathanam.md",
+      1088,
+      48,
+      "ॐ यं भूतानि पुंश्चाहो होममन्त्रं प्रवक्ष्यामि ततः पूर्णाहुतेर्मनुं ॥०४९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/027_sarvadIxAkathanam.md",
+      1115,
+      49,
+      "ॐ भूतानि संहर स्वाहा । ॐ अं ॐ नमो भगवते वासुदेवाय वौषट् पूर्णाहुत्यनन्तरे तु तद्वै शिष्यन्तु स"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/027_sarvadIxAkathanam.md",
+      1143,
+      50,
+      "ॐ वां वर्मेन्द्रियाणि । ॐ दें बुद्धीन्द्रियाणि यं वीजेन समानन्तु ताडनादिप्रयोगकम् ॥०५१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/027_sarvadIxAkathanam.md",
+      1178,
+      51,
+      "ॐ एं शब्दतन्मात्रे । ॐ भं नमः । ॐ सों अहङ्कारः । ॐ नं बुद्धे । ॐ ॐ प्रकृते एकमूर्तावयं प्रोक्त"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/031_kushApAmarjanakathanam.md",
+      51,
+      2,
+      "ॐ नमः परमार्थाय पुरुषाय महात्मने । अरूपबहुरूपाय व्यापिने परमात्मने ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/031_kushApAmarjanakathanam.md",
+      228,
+      10,
+      "ॐ नमो वासुदेवाय नमः कृष्णाय खड्गिने । नमः पुष्करनेत्राय केशवायादिचक्रिणे ॥०१०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      183,
+      8,
+      "ॐ नारायणाय विद्महे वासुदेवाय धीमहि ॥००८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      527,
+      22,
+      "ॐ ह्रूं हः फट् ह्रूं[^१] शब्दतन्मात्रं संहरामि नमः ॥ पञ्चोद्घातैर् गन्धतन्मात्ररूपं भूमिमण्डलं"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      608,
+      25,
+      "ॐ ह्रीं हः फट् ह्रूं[^४] शब्दतन्मात्रं संहरामि नमः जानुनाभिमध्यगतं[^५] श्वेतं वै पद्मलाञ्छितं "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      667,
+      27,
+      "ॐ ह्रूं हः फट् ह्रूं शब्दतन्मात्रं संहरामि नमः इति त्रिभिस्तदुद्घातैस्त्रिकोणं वह्निमण्डलम् । "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      712,
+      28,
+      "ॐ ह्रौं हः फट् ह्रूं[^२] शब्दतन्मात्रं संहरामि नमः ॥ कण्ठनासामध्यगतं वृत्तं वै वायुमण्डलम् ॥०२"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      761,
+      30,
+      "ॐ ह्रौं हः फट् ह्रूं शब्दतन्मात्रं संहरामि नमः एकोद्घातेन चाकाशं शुद्धस्फटिकसन्निभम् । नासापुट"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      1028,
+      42,
+      "ॐ अभिमुखो भवेति प्रार्थ्य सन्निहितो भव । विन्यस्यार्घ्यादिकं दत्वा गन्धाद्यैर् मूलतो यजेत् ॥०४"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      1049,
+      43,
+      "ॐ भीषय भीषय हृत् शिरस्त्रासय वै पुनः । मर्दय मर्दय शिखा अग्न्यादौ शस्त्रतोस्त्रकं ॥०४१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      1070,
+      44,
+      "ॐ ह्रूं[^३] फट् अस्त्राय नमो मूलवीजेन चाङ्गकं ॥०४२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      1250,
+      52,
+      "ॐ नमः ॥०५०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/033_viShNupavitrArohaNAdividhAnam.md",
+      1332,
+      56,
+      "ॐ ह्रीं[^१] श्रीं श्रीधराय त्रैलोक्यमोहनाय नमः ॥०५३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/043_prAsAdadevatAsthApanAdikathanam.md",
+      496,
+      22,
+      "ॐ नमः सकललोकाय विष्णवे प्रभविष्णवे । विश्वाय विश्वरूपाय स्वप्नाधिपतये[^२] नमः ॥०२३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/043_prAsAdadevatAsthApanAdikathanam.md",
+      542,
+      24,
+      "ॐ ॐ ह्रूं फट् विष्णवे स्वाहा[^४] शुभे स्वप्ने शुभं सर्वं ह्य् अशुभे सिंहहोमतः । प्रातरर्घ्यं श"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/048_viShNuchaturviMshatimUrtistotraM.md",
+      27,
+      1,
+      "ओंरूपः केशवः पद्मशङ्खचक्रगदाधरः । नारायणः शङ्खपद्मगदाचक्री प्रदक्षिणं ॥००१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/059_devAdhivAsanavidhiH.md",
+      632,
+      28,
+      "ॐ आं परमेष्ठ्यात्मने आं नमः पुरुषात्मने ॥०२८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/059_devAdhivAsanavidhiH.md",
+      653,
+      29,
+      "ॐ वां मनोनिवृत्त्यात्मने नाञ्च विश्वात्मने नमः । ॐ वं नमः सर्वात्मने इत्य् उक्ताः पञ्च शक्तयः["
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/059_devAdhivAsanavidhiH.md",
+      716,
+      32,
+      "ॐ नमो भगवते वासुदेवाय मूलकं ॥०३२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/060_vAsudevapratiShThA.md",
+      372,
+      16,
+      "ॐ त्रैलोक्यविक्रान्ताय नमस्तेस्तु त्रिविक्रम । संस्थ्याप्य पिण्डिकायान्तु स्थिरं कुर्याद्विचक्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/061_dvArapratiShThAdhvajArohaNAdikathanaM.md",
+      1011,
+      45,
+      "ॐ क्षों नृसिंहाय[^५] नमः पूजयेत् स्थापयेद्धरिं । ततो ध्वजं गृहीत्वा तु यजमानः सबान्धवः ॥०४५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/063_sudarshanachakrAdipratiShThA.md",
+      103,
+      3,
+      "ॐ क्षौं नरसिम्ह उग्ररूप ज्वल ज्वल प्रज्वल प्रज्वल स्वाहा ॥ नरसिंहस्य मन्त्रोयं पातालाख्यस्य वच"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/064_kUpAdipratiShThA.md",
+      661,
+      30,
+      "ॐ वरुणाय नमो ऽभ्यर्च्य ततः सान्निध्यमाचरेत् ॥०३०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/065_sabhAgRhasthApanam.md",
+      382,
+      17,
+      "ॐ नन्दे नन्दय वाशिष्ठे वसुभिः प्रजया सह । जये भार्गवदायदे प्रजानां विजयावहे ॥०१७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/066_sAdhAraNapratiShThA.md",
+      402,
+      18,
+      "ॐ विष्णवे स्वाहा । ॐ विष्णवे[^२] निभूयपाय स्वाहा । ॐ विष्णवे शिपिविष्टाय स्वाहा । ॐ नरसिंहाय स"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/072_visheShasnAnAdikathanam.md",
+      1033,
+      47,
+      "ॐ हां ईशानाय पित्रे स्वधा दद्यात् पितामहे[^२] ॥०४७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/073_sUryArchanaM.md",
+      72,
+      3,
+      "ॐ अं हृद्वीजादि[^१] सर्वत्र पूजनं दण्डिपिङ्गलौ ॥००३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/073_sUryArchanaM.md",
+      186,
+      8,
+      "ॐ हं खं खोल्कयेति यजेदावाह्य भास्करं । ललाटाकृष्टमञ्जल्यां ध्यात्वा रक्तं न्यसेद्रविं ॥००८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/073_sUryArchanaM.md",
+      228,
+      10,
+      "ॐ आं हृदयाय नमः अर्काय शिरसे तथा ॥०१०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/074_shivapUjA.md",
+      115,
+      5,
+      "ॐ हां वास्त्वधिपतये ब्रह्मणे मध्यतो यजेत् ॥००५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/074_shivapUjA.md",
+      1238,
+      55,
+      "ॐ हां हौं शिवाय नम आवाहन्या हृद्दा ततः । आवाह्य स्थाप्य स्थापन्या सन्निधायान्तिकं शिवं ॥०५५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/074_shivapUjA.md",
+      1653,
+      74,
+      "ॐ हां हूं हीं हों शिरश् च । हृं शिखायै हैं वर्म हश्चास्त्रं परिवारयुताय च ॥०७४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      200,
+      9,
+      "ॐ हूं वह्निचैतन्याय वह्निवीजेन विन्यसेत् । संहितामन्त्रितं वह्निं धेनुमुद्रामृतीकृतं ॥००९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      826,
+      37,
+      "ॐ हां अग्नये स्वाहा । ॐ हां सोमाय स्वाहा । ॐ हां अग्नीषोमाभ्यां स्वाहा उद्घाटनाय नेत्राणां अग्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      853,
+      38,
+      "ॐ हां अग्नये स्विष्टकृते स्वाहा अभिमन्त्र्य षडङ्गेन बोधयेद्धेनुमुद्रया ॥०३८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      913,
+      40,
+      "ॐ तत्पुरुषाय स्वाहा । ॐ हां ईशानाय स्वाहा इत्येकैकघृताहुत्या कुर्याद्वक्त्राभिघारकं ॥०४०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      941,
+      41,
+      "ॐ हां अघोरतत्पुरुषाभ्यां स्वाहा । ॐ हां तत्पुरुषेशानाभ्यां स्वाहा इतिवक्त्रानुसन्धानं मन्त्रैर"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      964,
+      42,
+      "ॐ हां सद्योजातवामदेवाघोरतत्पुरुषेशानेभ्यः स्वाहा ॥०४२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md",
+      1401,
+      62,
+      "ॐ हां रुद्रेभ्यः स्वाहा पूर्वे मातृभ्यो दक्षिणे तथा । वारुणे हां गणेभ्यश् च स्वाहा तेभ्यस्त्वय"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/076_chaNDapUjA.md",
+      135,
+      6,
+      "ॐ चण्डेशानाय नमो मध्यतश् चण्डमूर्तये । ॐ धूलिचण्डेश्वराय[^१] हूं फट्[^२] स्वाहा तमाह्णयेत् ॥००"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/076_chaNDapUjA.md",
+      156,
+      7,
+      "ॐ चण्डशिरसे तथा[^३] । ॐ चण्डशिखायै हूं फट् चण्डायुः[^४] कवचाय च ॥००७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/077_kapilAdipUjanam.md",
+      28,
+      1,
+      "ॐ कपिले नन्दे नमः ॐ कपिले भद्रिके नमः ॥००१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/077_kapilAdipUjanam.md",
+      52,
+      2,
+      "ॐ कपिले सुशीले नमः कपिले सुरभिप्रभे । ॐ कपिले सुमनसे नमः ॐ भुक्तिमुक्तिप्रदे नमः ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/077_kapilAdipUjanam.md",
+      265,
+      12,
+      "ॐ हां अग्नये नमो वै हां सोमाय वै नमः ॥०१२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/077_kapilAdipUjanam.md",
+      385,
+      17,
+      "ॐ रौद्रिके नमो गिरिके[^२] नमश् चओलूखले यजेत् । बलप्रियायायुधाय नमस्ते मुषले यजेत् ॥०१७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/078_pavitrAdhivAsanavidhiH.md",
+      1167,
+      52,
+      "ॐ समस्तविधिच्छिद्रपूरणे च विधिं प्रति ॥०५२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/079_pavitrArohaNam.md",
+      188,
+      8,
+      "ॐ कालात्मना त्वया देव यद्दिष्टं मामके विधौ[^१] । कृतं क्लिष्टं समुत्सृष्टं कृतं गुप्तञ्च यत् क"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/079_pavitrArohaNam.md",
+      231,
+      10,
+      "ॐ पूरयमखव्रतं नियमेश्वराय स्वाहा । आत्मतत्त्वे प्रकृत्यन्ते पालिते पद्मयोनिना ॥०१०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/079_pavitrArohaNam.md",
+      385,
+      16,
+      "ॐ हौं शिवतत्त्वाधिपतये शिवाय स्वाहा ॐ हौं सर्वतत्त्वाधिपतये शिवाय स्वाहा नत्वा गङ्गावतारन्तु प"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/079_pavitrArohaNam.md",
+      654,
+      28,
+      "ॐ हां भूः स्वाहा । ॐ हां भुवः स्वाहा । ॐ हां स्वः स्वाहा । ॐ हां भूर्भुवः स्वः स्वाहा होमं व्य"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/079_pavitrArohaNam.md",
+      685,
+      29,
+      "ॐ हां अग्नये स्विष्टकृते स्वाहा गुरुं शिवमिवाभ्यर्च्य वस्त्रभूषादिविस्तरैः । समग्रं सफलं तस्य "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/080_damanakArohaNavidhiH.md",
+      264,
+      12,
+      "ॐ हौं मखेश्वराय मखं पूरय शूलपाणये नमः ॥०१२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/081_samayadIxA.md",
+      775,
+      35,
+      "ॐ गूं कवचाय हूं फट् नमः । ॐ फट् अस्त्राय हूं फट् नमः[^१] चतुर्वक्त्रं सदंष्ट्रञ्च स्मरेदस्त्रं"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/081_samayadIxA.md",
+      1237,
+      56,
+      "ॐ हौं शिवाय स्वाहेत्यादिमन्त्रैश् च तर्पणं ॥०५६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/081_samayadIxA.md",
+      1258,
+      57,
+      "ॐ ह्रूं ह्रौं ह्रीं शिवाय ह्रूं[^२] फडित्यादिदीपनं । ततः शिवाम्भसा स्थालीं क्षालितां वर्मगुण्ठ"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/082_saMskAradIxA.md",
+      151,
+      6,
+      "ॐ हां हां हां आत्मने नमः[^२] जाज्वल्यमाने निर्धूमे जुहुयादिष्टसिद्धये । अप्रवृद्धे सधूमे तु हो"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      72,
+      3,
+      "ॐ ह्रूं ह्रौं हौं ह्रूं फडिति[^२] मूलमन्त्रस्य दीपनं । ॐ ह्रूं हौं हौं ह्रूं फडिति[^३] हृदय एव"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      253,
+      11,
+      "ॐ हां वर्णाध्वने नमो हां भवनाध्वने नमः । ॐ हां कालाध्वने नमः[^१] शोध्याध्वानं हि सूत्रके ॥०११॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      320,
+      14,
+      "ॐ हौं हूं फट्[^२] आछिद्य शक्तिसूत्रेण हां हं स्वाहेति चाणुना । संहारमुद्रया सूत्रे नाडीभूते नि"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      405,
+      17,
+      "ॐ हां हौं शान्त्यतीतकलापाशाय[^१] नम इत्य् अनेनावलोकयेत् हे तत्त्वे मन्त्रमप्येकं पदं वर्णाश् च"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      453,
+      19,
+      "ॐ हौं शान्त्यतीतकलापाशाय हूं फट् संहारमुद्रया।अदाय विदध्यात् सूत्रमस्तके । पूजयेदाहुतींस्तिस्र"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      772,
+      33,
+      "ॐ हौं शान्त्यतीतकलापाशाय स्वाहेत्यादितर्पणं ॐ हां हं हां[^४] शान्त्यतीतकलापाशाय हूम्फडित्यादिद"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      835,
+      35,
+      "ॐ हूं हां हौं हां हूं फट् शान्त्यतीतकलां गृह्णामि बध्नामि चेत्यादिमन्त्रैः कलानां ग्रहणबन्धनाद"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/083_nirvANadIxAdhivAsanaM.md",
+      1186,
+      51,
+      "ॐ हिलि हिलि त्रिशूलपाणये स्वाहा पञ्चगव्यञ्चरुं प्राश्य गृहीत्वा दन्तधावनं । समाचम्य शिवं ध्यात"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      596,
+      27,
+      "ॐ साक्षिन् ॐ रुद्रान्तक ॐ पतङ्ग ॐ शब्द ॐ सूक्ष्म ॐ शिव सर्वसर्वद सर्वसान्निध्यकर ब्रह्मविष्णुर"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      791,
+      35,
+      "ॐ हां ह्रूं हां[^१४] निवृत्तिकलापाशाय हूं फट् तत ॐ हां हां[^१५] निवृत्तिकलापाशाय स्वाहेत्यनेना"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      918,
+      40,
+      "ॐ हां हूं हः हूं फट् ॐ हां स्वाहेत्यनेनाथ पूरकेणाङ्कुशमुद्रया ॥०४०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      944,
+      41,
+      "ॐ हां ह्रूं हां[^१९] आत्मने नमः पित्रोर्विभाव्य संयोगं चैतन्यं रेचकेन तत् ॥०४१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      994,
+      43,
+      "ॐ हां हां हां आत्मने नमः[^२०] पूजयेदप्यनेनैव तर्पयेदपि पञ्चधा ॥०४३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      1173,
+      51,
+      "ॐ हूं निवृत्तिकलापाशाय हूं फट् बन्धकत्वञ्च निर्वर्त्य हस्ताभ्याञ्च शराणुना[^२३] ॥०५१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      1222,
+      53,
+      "ॐ हः अस्त्राय हूं फट् प्रायश्चित्तं ततः कुर्यादस्त्राहुतिभिरष्टभिः ॥०५३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/084_nirvANadIxA.md",
+      1249,
+      54,
+      "ॐ हां शब्दस्पर्शशुद्धब्रह्मन् गृहाण स्वाहेत्याहुतित्रयेणाधिकारमस्य समर्पयेत् दग्धनिःशेषपापस्य["
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      49,
+      2,
+      "ॐ हां ह्रूं हां[^१] अप्तेजो वायुराकाशं तन्मात्रेन्द्रियबुद्धयः । गुणत्रयमहङ्कारश् चतुर्विंशः प"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      294,
+      13,
+      "ॐ अरूप ॐ प्रमथ ॐ तेजः ॐ ज्योतिः ॐ पुरुष ॐ अग्ने ॐ अधूम ॐ अभस्म ॐ अनादि ॐ नाना ॐ धूधू ॐ भूः ॐ भ"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      399,
+      17,
+      "ॐ हां खीं हां प्रतिष्ठाकलापाशाय ॐ फट् स्वाहान्तेनानैनैव पूरकेणाङ्कुशमुद्रया समाकर्षेत् ततः ॐ ह"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      457,
+      19,
+      "ॐ हां हां हं फट्[^६] प्रविशेदप्यनेनैव चैतन्यं विभजेत्ततः ॥०१९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      485,
+      20,
+      "ॐ हां हं हों ह्रूं फट्[^७] स्वाहान्तेन हृदाकृष्य तेनैव पुटितात्मना ॥०२०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      513,
+      21,
+      "ॐ हां हं हों [^९] आत्मने नमः पूर्ववत् पितृसंयोगं भावयित्वोद्भवाख्यया[^१०] ॥०२१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      545,
+      22,
+      "ॐ हां हं हां आत्मने नमः देहोत्पत्तौ हृदा ह्य् एवं शिरसा जन्मना तथा ॥०२२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      613,
+      25,
+      "ॐ ह्रीं प्रतिष्ठाकलापाशाय हः फट् विसृज्य वर्तुलीकृत्य[^११] पाशमन्त्रेण पूर्ववत् ॥०२५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      659,
+      27,
+      "ॐ हः अस्त्राय ह्रूं फट् हृदावाह्य हृषीकेशं कृत्वा पूजतर्पणे ॥०२७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/085.md",
+      685,
+      28,
+      "ॐ हां रसशुल्कं गृहाण स्वाहा निःशेषदग्धपाशस्य पशोरस्य हरे त्वया ॥०२८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/086.md",
+      55,
+      2,
+      "ॐ हों क्षीमिति सन्धानं राग्श् च शुद्धविद्या च नियतिः कलया सह । कालो मया तथाविद्या तत्त्वानामित"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/086.md",
+      118,
+      4,
+      "ॐ रुद्राणां भुवनानाञ्च स्वरूपमथ कश्यपे । प्रथमो वामदेवः स्यात्ततः सर्वभवोद्भवः ॥००४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/086.md",
+      446,
+      19,
+      "ॐ ह्रीं रूपगन्धौ शुल्कं रुद्र गृहाण स्वाहा संश्राव्य शाम्भवीमाज्ञां रुद्रं विसृज्य कारणं । विध"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/087.md",
+      380,
+      16,
+      "ॐ हौं[^२] शान्तिकलापाशाय हः हूं फट् विसृज्य वर्तुलीकृत्य पाशमन्त्रेण पूर्ववत् । घृतपूर्णे श्रु"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/087.md",
+      427,
+      18,
+      "ॐ हः अस्त्राय हूं फट् हृदेश्वरं समावाह्य कृत्वा पूजनतर्पणे । विदधीत विधानेन तस्मै शुल्कसमर्पणं"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/087.md",
+      454,
+      19,
+      "ॐ हां ईश्वर बुद्ध्यहङ्कारौ शुल्कं गृहाण स्वाहा निःशेषदग्धपाशस्य पशोरस्येश्वर त्वया । न स्थेयं "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      51,
+      2,
+      "ॐ हीं क्षौं हौं हां इति सन्धानानि उभौ शक्तिशिवौ तत्त्वे भुवनाष्टकसिद्धिकं । दीपकं रोचिकञ्चैव म"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      289,
+      13,
+      "ॐ हां हूं हं फट् प्रविश्य चाप्यनेनैव चैतन्यं विभजेत्ततः । शस्त्रेण पाशसंयुक्तं ज्येष्ठयाङ्कुशम"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      312,
+      14,
+      "ॐ हां हूं हं फट्[^१] स्वाहान्तेन तदाकृष्य तेनैव पुटितात्मना । गृहीत्वा तन्नमो ऽन्तेन निजात्मनि"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      339,
+      15,
+      "ॐ हां हं हीं आत्मने नमः[^२] पूर्ववत् पितृसंयोगं भावयित्वोद्भवाख्यया । वामया तदनेनैव[^३] देव्या"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      431,
+      19,
+      "ॐ हां शान्त्यतीतकलापाशाय हः हूं फट् विसृज्य वर्तुलीकृत्य पाशानस्त्रेण पूर्ववत् । घृतपूर्णे श्र"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      498,
+      22,
+      "ॐ हां सदाशिव मनोविन्दु शुल्कं गृहाण स्वाहा निःशेषदग्धपाशस्य पशोरस्य सदाशिव । बन्धाय न त्वया स्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      631,
+      28,
+      "ॐ क्लीं शिखायै हूं फट्[^४] ॐ हः अस्त्राय हूं फट् स्रुचि तां घृतपूर्णायां गोविड्गोलकमध्यगां[^५]"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      659,
+      29,
+      "ॐ हौं हः अस्त्राय हूं फट् प्रक्षाल्य स्रुक्स्रुवौ शिष्यं संस्नाप्याचम्य च स्वयं । योजनिकास्थान"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/088.md",
+      1057,
+      47,
+      "ॐ हां आत्मने[^९] सर्वज्ञो भव स्वाहा । ॐ हां आत्मने[^१०] परितृप्तो भव स्वाहा । ॐ ह्रूं आत्मने[^"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/092_pAtAlashilAnyAsaH.md",
+      1057,
+      45,
+      "ॐ हां विद्यातत्त्वाय नमः । ॐ हां[^३] विद्यातत्त्वाधिपाय[^४] विष्णवे नमः । ॐ हां आत्मतत्त्वाय न"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/092_pAtAlashilAnyAsaH.md",
+      1102,
+      47,
+      "ॐ धरामूर्तये नमः, ॐ धराधिपतये नमः, इत्यादिमन्त्रान् लोकपालान् यथासङ्ख्यं निजाणुभिः[^८] ॥०४७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/092_pAtAlashilAnyAsaH.md",
+      1218,
+      51,
+      "ॐ पृथ्वीमूर्तये नमः । ॐ पृथ्वीमूर्त्यधिपतये ब्रह्मणे नमः । इत्य् आदि मन्त्राः सम्पूज्य कलशान् "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/092_pAtAlashilAnyAsaH.md",
+      1377,
+      57,
+      "ॐ हां उं[^१] विद्यातत्त्वशिवतत्त्वाभ्यां नमः । घृतेन मधुना पूर्णांस्ताम्रकुम्भान् सरत्नकान् ।०"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      243,
+      10,
+      "ॐ पूर्णे त्वं महाविश्वे[^११] सर्वसन्दोहलक्षणे ॥०११॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      264,
+      11,
+      "ॐ नन्दे त्वं नन्दिनी पुंसां त्वामत्र स्थापयाम्यहं ॥०१२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      336,
+      13,
+      "ॐ भद्रे त्वं सर्वदा भद्रं लोकानां कुरु काश्यपि ॥०१४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      357,
+      14,
+      "ॐ जये ऽत्र सर्वदा देवि श्रीदा।अयुर्दा च सदा भव[^३] ॥०१५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      378,
+      15,
+      "ॐ जये ऽत्र सर्वदा[^४] देवि तिष्ठ त्वं स्थापिता मय[^५] । नित्यञ्जयाय भूत्यै च स्वामिनी भव भार्ग"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/094_prAsAdashilAnyAsaH.md",
+      399,
+      16,
+      "ॐ रिक्ते ऽतिरिक्तदोषघ्ने[^६] सिद्धिमुक्तिप्रदे शुभं । सर्वदा सर्वदेशस्थे तिष्ठास्मिन् विश्वरूप"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      224,
+      9,
+      "ॐ ह्रूं फट् नमः । ॐ ह्रूं फट् द्वाःस्थशक्तये ह्रूं फट् नमः[^१४] इत्य् आदिमन्त्रैः कुमुदः कुमुद"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      251,
+      10,
+      "ॐ कौं कुमुदाय नम इत्य् आदिमन्त्रैः ॥०१०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      489,
+      20,
+      "ॐ हं हां[^२८] मूर्तीस्तदीश्वरांस्तत्र पूर्ववद्विनिवेशयेत् । तद्व्यापकं शिवं साङ्गं शिवहस्तञ्च "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      2170,
+      90,
+      "ॐ हां शक्तितत्त्वाय नम इत्य् आदि[^१२५] । ॐ हां शक्तितत्त्वाधिपाय[^१२६] नम इत्य् आदि । ॐ हां क्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      2406,
+      99,
+      "ॐ हूं ह्रं[^१४१] क्रियाशक्तये नमः । ॐ हूं ह्रां हः[^१४२] महागौरी रुद्रदयिते स्वाहेति च[^१४३] प"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      2805,
+      115,
+      "ॐ हां हं ॐ ॐ ॐ एं ॐ भूं भूं वाह्यमूर्तये नमः[^१६७] ओ हां वां आं ॐ आं षां ॐ भूं भूं वा[^१६८] वह"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      2911,
+      119,
+      "ॐ नमः भगवते रुद्राय रुद्र नमोस्तु ते[^१७६]। विधिपूर्णमपूर्णं वा स्वशक्त्यापूर्य[^१७७] गृह्यतां"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/096_shivalingAdhivAsanavidhiH.md",
+      2936,
+      120,
+      "ॐ ह्रीं[^१७८] शाङ्करि पूरय[^१७९] स्वाहा इति पिण्डिकायां । अथ लिङ्गे न्यसेज् ज्ञानी क्रियाख्यं "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/097_shivalingapratiShThAvidhiH.md",
+      169,
+      7,
+      "ॐ नमो व्यापिनि भगवति स्थिरे ऽचले ध्रुवे । ह्रं लं ह्रीं स्वाहा[^८] त्वया शिवाज्ञया शक्ते स्थात"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/097_shivalingapratiShThAvidhiH.md",
+      1258,
+      53,
+      "ॐ नमः शिवाय स्थिरो भवेत्याहुतीनां क्रमः । एवमेतञ्च सम्पाद्य विधाय शिवकुम्भवत्[^६८] ॥०५३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/097_shivalingapratiShThAvidhiH.md",
+      1383,
+      58,
+      "ॐ ह्रूं फट्[^७५] नमः । ॐ विं वामदेवाय ह्रूं फट् नमः । ॐ बुं[^७६] अघोराय ह्रूं फट् नमः । ॐ[^७७]"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/098_gaurIpratiShThAvidhiH.md",
+      195,
+      7,
+      "ॐ आधारशक्तये नमः । ॐ कूर्माय नमः । ॐ स्कन्दाय च तथा नमः । ॐ ह्रीं नारायणाय नमः । ॐ ऐश्वर्याय न"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/103_jIrNashivalingoddhAraH.md",
+      309,
+      12,
+      "ॐ व्यापकं हृदयेश्वराय नमः[^१] । ॐ व्यापकेश्वराय शिरसे नमः[^२] । इत्य् आद्यङ्गमन्त्राः[^३] ततस्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/115_gayAyAtrA.md",
+      333,
+      15,
+      "ॐ नमः सूर्यदेवाय सोमभौमज्ञरूपिणे[^८] ॥०१५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/115_gayAyAtrA.md",
+      442,
+      19,
+      "ॐ नमो भानवे भर्त्रे[^२] भवाय भव मे विभो । भुक्तिमुक्तिप्रदः सर्वपितॄणां भवभावितः ॥०१९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/121_jyotiHshAstraM.md",
+      434,
+      19,
+      "ॐ हूं सः[^३] सम्पुटन्नाम ॐ हूं सः[^४] पत्राष्टके क्रमात् ॥०१९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/121_jyotiHshAstraM.md",
+      1182,
+      52,
+      "ॐ धनदाय[^१] सर्वधनेशाय देहि मे धनं स्वाहा[^२] । ॐ नवे वर्षे इलादेवि लोकसंवर्धनि कामरूपिणि देहि"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/123_yuddhajayArNavIyanAnAyogAH.md",
+      587,
+      25,
+      "ॐ नमो भैरवाय[^१] खड्गपरशुहस्ताय ॐ ह्रूं[^२] विघ्नविनाशाय ॐ ह्रूं[^३] फट् अनेनैव तु मन्त्रेण शि"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/125_yuddhajayArNavIyanAnAchakrANi.md",
+      41,
+      1,
+      "ॐ हः ॐ ग्रस ग्रस कृन्त कृन्त छक छक छक ह्रूं फट्[^२] नमः पठ्यमानो ह्य् अयं मन्त्रः क्रुद्धः संर"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      264,
+      12,
+      "ॐ हूं ॐ ह्रूं ॐ स्फें अस्त्रं मोटय[^१] ॐ चूर्णय २ ॐ सर्वशत्रुं मर्दय २ ॐ ह्रूं ॐ ह्रः फट् १ मो"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      420,
+      19,
+      "ॐ स्वाहा तार्क्षात्मा शत्रुरोगविषादिनुत् । दुष्टभूतग्रहार्तस्य व्याधितस्यातुरस्य च ॥०१९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      559,
+      25,
+      "ॐ ह्रूं पक्षिन् क्षिप ॐ हूं सः महाबलपराक्रम सर्वसैन्यं भक्षय २ ॐ मर्दय २ ॐ चूर्णय २ ॐ विद्रावय"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      654,
+      29,
+      "ॐ अहे हे महेन्द्रि अहे महेन्द्रि भञ्ज हि ॐ जहि मसानंहि खाहि खाहि किलि किलि किलि ॐ हुं फट् अरेर"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      688,
+      30,
+      "ॐ किलि किलि विकिलि इच्छाकिलि भूतहनि शङ्खिनि उभे दण्दहस्ते रौद्रि माहेश्वरि उल्कामुखि ज्वालामुख"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/133_yuddhajayArNavIyanAnAbalAni.md",
+      945,
+      41,
+      "ॐ वातले वितले विडालमुखि इन्द्रपुत्रि उद्भवो वायुदेवेन खीलि आजी हाजा मयि वाह इहादि दुःखनित्यकण्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/134_yuddhajayArNavIyatrailokyavijayavidyA.md",
+      50,
+      1,
+      "ॐ हूं क्षूं ह्रूं ॐ नमो भगवति दंष्ट्रिणि भीमवक्त्रे महोग्ररूपे हिलि हिलि रक्तनेत्रे किलि किलि "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/134_yuddhajayArNavIyatrailokyavijayavidyA.md",
+      114,
+      3,
+      "ॐ बहुरूपाय स्तम्भय स्तम्भय ॐ मोहय ॐ सर्वशत्रून् द्रावय ॐ ब्रह्माणमाकर्षय विष्णुमाकर्षय ॐ माहेश"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/135_yuddhajayArNavIyasangrAmavijayavidyA.md",
+      61,
+      1,
+      "ॐ ह्रीं चामुण्डे श्मशानवासिनि खट्वाङ्गकपालहस्ते[^१] महप्रेतसमारूढे महाविमानसमाकुले कालरात्रि म"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/137_yuddhajayArNavIyamahAmArIvidyA.md",
+      45,
+      1,
+      "ॐ तारकाक्षि विद्युज्जिह्वे सर्वसत्त्वभयङ्करि रक्ष २ सर्वकार्येषु ह्रं त्रिनेत्राय चषट् । ॐ महा"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/142_yuddhajayArNavIyamantrauShadhAdayaH.md",
+      454,
+      20,
+      "ॐ नमो भगवति वज्रशृङ्खले हन २ ॐ भक्ष २ ॐ खाद ॐ अरे रक्तं पिब कपालेन रक्ताक्षि रक्तपटे भस्माङ्गि"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/143_yuddhajayArNavIyakubjikAkramapUjA.md",
+      79,
+      3,
+      "ॐ कारो भैरवः शिखा । भेलखी कवचं दूती नेत्राख्या रक्तचण्डिका ॥००३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/143_yuddhajayArNavIyakubjikAkramapUjA.md",
+      336,
+      15,
+      "ॐ ऐं गूं क्रमगणपतिं प्रणवं वटुकं यजेत् । चतुरस्रे मण्डले च दक्षिणे गणपं यजेत् ॥०१५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/144_yuddhajayArNavIyakubjikApUjA.md",
+      57,
+      2,
+      "ॐ ऐं ह्रौं श्रीं खैं ह्रें हसक्षमलचवयम्भगवति अम्बिके ह्रां ह्रीं क्ष्रीं क्षौं क्ष्रूं क्रीं क"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/144_yuddhajayArNavIyakubjikApUjA.md",
+      402,
+      17,
+      "ॐ ह्रां ह्रीं ह्रूं क्षें क्षेत्रपालाय अवतर २ महाकपिलजटाभार भास्वरत्रिनेत्रज्वालामुख एह्येहि ग"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/146_aShTAShTakadevI.md",
+      39,
+      1,
+      "ॐ नमो भगवते रुद्राय नमः । नमश्चामुण्डे नमश्चाकाशमातॄणां सर्वकामार्थसाधनीनामजरामरीणां सर्वत्राप"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/146_aShTAShTakadevI.md",
+      91,
+      2,
+      "ॐ नमश्चामुण्डे ब्रह्माणि अघोरे अमोघे वरदे विच्चे स्वाहा । ॐ नमःचामुण्डे माहेश्वरि अघोरे अमोघे "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/146_aShTAShTakadevI.md",
+      176,
+      5,
+      "ॐ क्ष्रौं शिखाभैरवाय नमः । स्खीं स्खौं स्खें सवीजत्र्यक्षरः ह्रां ह्रीं ह्रैं निर्वीजन्त्र्यर्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/147_tvaritApUjAdiH.md",
+      28,
+      1,
+      "ॐ गुह्यकुब्जिके हुं फट् मम सर्वोपद्रवान् यन्त्रमन्त्रतन्त्रचूर्णप्रयोगादिकं येन कृतं कारितं कु"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/147_tvaritApUjAdiH.md",
+      61,
+      2,
+      "ॐ ख्यौं[^३] सर्वजनस्तम्भनी ऐं खं ख्रां क्षोभणी तथा । ऐं त्रितत्त्वं वीजं श्रेष्ठङ्कुलं पञ्चाक्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/147_tvaritApUjAdiH.md",
+      90,
+      3,
+      "ॐ ह्रां क्षे वच्छे क्षे क्षो ह्रीं फट् नवेयं त्वरिता पुनर्ज्ञेयार्चिता जये ह्रीं सिंहायेत्यासन"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/148_sangrAmavijayapUjA.md",
+      33,
+      1,
+      "ॐ हं खं खशोक्लाय स्वाहा । स्पूं ह्रूं हुं क्रूं ॐ ह्रों क्रें प्रभूतं विमलं सारसाराध्यं परमं म"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/161_yatidharmaH.md",
+      593,
+      26,
+      "ॐ ॥०२६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/161_yatidharmaH.md",
+      656,
+      29,
+      "ॐ । सर्वारम्भपरित्यागी समदुःखसुखं क्षमी ॥०२९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/174_prAyashchittAni.md",
+      248,
+      11,
+      "ओंह्रीमाद्याश् चतुर्थ्यन्ता नमोन्ताः सर्वकामदाः ॥०११॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/176_pratipadvratAni.md",
+      51,
+      2,
+      "ॐ तत् सद्ब्रह्मणे नमो गायत्र्या वाव्दमेककं ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/177_dvitIyAvratAni.md",
+      224,
+      10,
+      "ॐ श्रीं श्रीधराय नमः सोमात्मानं हरिं यजेत् ॥०१०॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/179_chaturthIvratAni.md",
+      99,
+      4,
+      "ॐ महोल्काय विद्महे वक्रतुण्डाय[^४] धीमहि तन्नो दन्ती प्रचीदयात् मासि भाद्रपदे चापि चतुर्थीकृच्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/185_navamIvratAni.md",
+      147,
+      6,
+      "ॐ दुर्गे दुर्गे रक्षणि स्वाहा दशाक्षारो मन्त्रः ॥००६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/188_dvAdashIvratAni.md",
+      211,
+      9,
+      "ॐ नमो भगवते ऽथो वासुदेवाय वै यजेत् ॥००९॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/189_shravaNadvAdashIvrataM.md",
+      191,
+      8,
+      "ॐ नमो वासुदेवाय शिरः सम्पूजयेद्धरेः । श्रीधराय मुखं तद्वत् कण्ठे कृष्णाय वै नमः ॥००८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/197_divasavratAni.md",
+      190,
+      8,
+      "ॐ नमो वासुदेवाय सहस्रं वा शतं जपेत् । अष्टम्यामेकभक्ताशी दिनत्रयमुपावसेत् ॥००८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/198_mAsavratAni.md",
+      335,
+      15,
+      "ॐ नमो वासुदेवाय मालत्या मालया यजेत् । धर्मकामार्थमोक्षांश् च प्राप्नुयात् कौमुदव्रती ॥०१५॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/201_navavyUhArchanaM.md",
+      54,
+      2,
+      "ॐ नारायणमप्सु च ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/205_bhIShmapanchakavrataM.md",
+      94,
+      4,
+      "ॐ नमो वासुदेवाय जपेदष्टोत्तरं शतं ॥००४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/215_sandhyAvidhiH.md",
+      744,
+      34,
+      "ॐ तेजो ऽसि महो ऽसि बलमसि भ्राजो ऽसि देवानान्धामनामासि । विश्वमसि विश्वायुः सर्वमसि सर्वायुः ॐ "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/216_gAyatrInirvANaM.md",
+      395,
+      18,
+      "ॐ ॥०१८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/263_devapUjAvaishvadevAdibaliH.md",
+      654,
+      29,
+      "ॐ एनस एनसो ऽवयजनमसि स्वाहा । यच्चाहमेनो विद्वांश् चकार यच्चविद्वांस्तस्य सर्वस्यैनसो ऽवयजनमसि "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/283_mantrarUpauShadhAni.md",
+      51,
+      2,
+      "ॐ नमो नारायणाय मन्त्रः सर्वार्थसाधकः ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/283_mantrarUpauShadhAni.md",
+      72,
+      3,
+      "ॐ नमो भगवते वासुदेवाय सर्वदः । ॐ हूं नमो विष्णवे मन्त्रोयञ्चौषधं परं ॥००३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/285_kalpasAgaraH.md",
+      512,
+      23,
+      "ॐ ह्रूं स इतिमन्त्रेण मन्त्रतो योगराजकः ॥०२३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/294_daShTachikitsA.md",
+      28,
+      1,
+      "ॐ नमो भगवते नीलकण्ठायेति ।००१। जपनाद्विषहानिः स्यदौषधं जीवरक्षणं ॥००१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/295_panchAngarudravidhAnaM.md",
+      390,
+      17,
+      "ॐ इं इं[^२] उग्रवीरं मंहाविष्णुं ज्वलन्तं सर्वतोमुखं । नृसिंहं भीषणं मृत्युमृत्युम्नमाम्यहं ॥०"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/296_viShahRnmantrauShadhaM.md",
+      49,
+      1,
+      "ॐ क्षिप ॐ क्षिप स्वाहा ॐ ह्रीं खीं सः ठन्द्रौं ह्रीं ठः जपादिना साधितस्तु सर्पान् बध्नाति नित्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/297_gonasAdichikitsA.md",
+      358,
+      16,
+      "ॐ सुभद्रायै नमः ॐ सुप्रभायै नमः । यान्यौषधानि गृह्यन्ते विधानेन विना जनैः ॥०१६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/299_grahahRnmantrAdikaM.md",
+      661,
+      30,
+      "ॐ भस्मास्त्राय विद्महे एकदंष्ट्राय धीमहि तन्नो ज्वरः प्रचोदयात् कृष्णोषणनिशारास्नाद्राक्षातैलं"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/301_nAnAmantrAH.md",
+      152,
+      6,
+      "ॐ ह्रीं ॐ नमः कामाय सर्वजनहिताय सर्वजनमोहनाय प्रज्वलिताय सर्वजनहृदयं ममात्मगतं कुरु २ ॐ एतज्जप"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/301_nAnAmantrAH.md",
+      568,
+      25,
+      "ॐ नमो भगवते त्र्यम्बकाय उपशमय २ चुलु २ मिलि २ भिद २ गोमानिनि चक्रिणि ह्रूं फट् ॥ अस्मिन् ग्राम"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/305_nArasiMhAdimantrAH.md",
+      57,
+      2,
+      "ॐ नमो भगवते उन्मत्तरुद्राय भ्रम २ भ्रामय २ अमुकं वित्रासय उद्भ्रामय २ रौद्रेण रूपेण हूं फठ् ठ "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/306_trailokyamohanamantrAH.md",
+      56,
+      1,
+      "ॐ श्रीं ह्रीं ह्रूं ॐ नमः पुरुशोत्तमः पुरुषोत्तमप्रतिरूप लक्ष्मीनिवास सकलजगत्क्षोभण सर्वस्त्री"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/306_trailokyamohanamantrAH.md",
+      473,
+      19,
+      "ॐ सुदर्शन महाचक्रराज दुष्टभयङ्कर छिद २ छिन्द २ विदारय २ परममन्त्रान् ग्रस २ भक्षय २ भूतानि चाश"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/306_trailokyamohanamantrAH.md",
+      504,
+      20,
+      "ॐ पक्षिराजाय ह्रूं फट् तार्क्ष्यं यजेत् कर्णिकायामङ्गदेवान् यथाविधि । शाक्तिरिन्द्रादियन्त्रेष"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/306_trailokyamohanamantrAH.md",
+      573,
+      23,
+      "ॐ श्रीं क्रीं ह्रीं हूं त्रैलोक्यमोहनाय विष्णवे नमः एतत्पूजादिना सर्वान् कामानाप्नोति पूर्ववत्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/306_trailokyamohanamantrAH.md",
+      641,
+      26,
+      "ॐ नमो भगवते वराहाय भूर्भुवः स्वःपतये भूपतिद्वं मे देहि हृदयाय स्वाह पञ्चाङ्गं नित्यमयुतं जप्त्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/307_trailokyamohanIlaxmyAdipUjA.md",
+      420,
+      18,
+      "ॐ ह्रीं दुर्गे रक्षणि स्वाहा चेति दुर्गायै नमः । वरवर्ण्यै नमः । आर्यायै कनकप्रभायै कृत्तिकायै"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/307_trailokyamohanIlaxmyAdipUjA.md",
+      513,
+      22,
+      "ॐ दुर्गे दुर्गे रक्षणि स्वाहा रक्षाकरीयमुदिता जयदुर्गाङ्गसंयुता । श्यामां त्रिलिचनां देवीं ध्य"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/308_tvaritApUjA.md",
+      46,
+      1,
+      "ॐ आधारशक्त्यै नमः । ॐ ह्रीं पुरु २ महासिंहाय नमः ।ॐ पद्माय नमः । ॐ ह्रीं ह्रूं खेचछेक्षः । स्त"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/309_tvaritAmantrAdiH.md",
+      165,
+      7,
+      "ॐ कारादिस्वरारभ्य यावद्ब्रह्माण्डवाचकम् ॥००७॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/309_tvaritAmantrAdiH.md",
+      186,
+      8,
+      "ॐ काराद्भ्रामयेत्तोयन्तोतला त्वरिता ततः । प्रस्तावं सम्प्रवक्ष्यामि स्वरवर्गं लिखेद्भुवि ॥००८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      27,
+      1,
+      "ॐ विनायकार्चनं वक्ष्ये यजेदाधारशक्तिकम् । धर्माद्यष्टककन्दञ्च नालं पद्मञ्च कर्णिकाम् ॥००१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      346,
+      15,
+      "ॐ नमो भगवति ज्वालामानिनि गृध्रगणपरिवृते स्वाहा युद्धेगच्छन् जपन्मन्त्रं पुमान् साक्षाज्जयी भवे"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      375,
+      16,
+      "ॐ ह्रीं गौर्यै नमः गौरीमन्त्रः सर्वकरः होमाद्ध्यानाज्जपार्चनात् ॥०१६॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      550,
+      24,
+      "ॐ ह्रीं छं नित्यक्लिन्ने मदद्रवे ॐ ॐ मूलमन्त्रः षडङ्गओयं रक्तवर्णे त्रिकोणके । द्रवणी ह्लादकार"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      619,
+      27,
+      "ॐ ह्रीं अनङ्गाय नमः ॐ ह्रीं ह्रीं स्मराय नमः मन्मथाय च माराय कामायैवञ्च पञ्चधा । कामाः पाशाङ्क"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md",
+      642,
+      28,
+      "ॐ छं नित्यक्लिन्ने मदद्रवे स्वाहा आधारशक्तिं पद्मञ्च सिंहे देवीं हृदादिषु ॥०२८॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/313_tvaritAjnAnaM.md",
+      29,
+      1,
+      "ॐ ह्रीं हूं खे छे क्षः स्त्रीं ह्रूं क्षे ह्रीं फट् त्वरितायैनमः त्वरितां पूजयेन्न्यस्य द्विभु"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/313_tvaritAjnAnaM.md",
+      185,
+      8,
+      "ॐ ह्रीं क्षूं छन्द छन्द चतुरः कण्ठकान् कालरात्रिकां ऐशादावम्बुपादौ च यमराज्यञ्च वाह्यतः । काली"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/313_tvaritAjnAnaM.md",
+      316,
+      14,
+      "ॐ हंसो वापि पट्टिशम् ॥०१४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/314_stambhanAdimantrAH.md",
+      165,
+      7,
+      "ॐ हूं फें फेत्कारिणि स्वाहा फट् हेतुञ्च समालिख्य तज्जपान्तं महाबलं । वामेनैव नगं शूलं संलिखेद्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/314_stambhanAdimantrAH.md",
+      193,
+      8,
+      "ॐ नमो भगवत्यै भगमालिनि विस्फुर २ स्पन्द २ नित्यक्लिन्ने द्रव २ हूं सः क्रीं काराक्षरे स्वाहा ॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/314_stambhanAdimantrAH.md",
+      221,
+      9,
+      "ॐ फें हूं फट् फेत्कारिणि ह्रीं ज्वल २ त्रैलोक्यं मोहय २ गुह्यकालिके स्वाहा अनेन तिलकं कृत्वा र"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/314_stambhanAdimantrAH.md",
+      314,
+      13,
+      "ॐ नवरहाय सर्वशत्रून् मम साधय २ मारय २ ॐ सों मं वुं चुं ॐ शं वां कें ॐ स्वहा अनेनार्कशतैर् अर्च"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/314_stambhanAdimantrAH.md",
+      344,
+      14,
+      "ॐ काली वैष्णवी । ॐ अघोरा वाराहि । ॐ वेताली इन्त्राणी उर्वशी । ॐ जयानी यक्षिणी । नवमातरो हे मम "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/315_nAnAmantrAH.md",
+      53,
+      2,
+      "ॐ क्षेचछेतिप्रयोगश् च कालदष्टस्य जीवने ॥००२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/315_nAnAmantrAH.md",
+      73,
+      3,
+      "ॐ हूं केक्षः प्रयोगोयं विषशत्रुप्रमर्दनः । स्त्रीं हूं फडितियोगोयं पापरोगादिकं जयेत् ॥००३॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/321_pAshupatashAntiH.md",
+      94,
+      2,
+      "ॐ नमो भगवते महापाशुपताय अतुलबलवीर्यपराक्रमाय त्रिपञ्चनयनाय नानारूपाय नानाप्रहरणोद्यताय सर्वाङ्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      25,
+      1,
+      "ॐ ह्रूं हंस+इति मन्त्रेण मृत्युरोगादि शास्यति । लक्षाहुतिभिर्दूर्वाभिः शान्तिं पुष्टिं प्रसाधय"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      73,
+      3,
+      "ॐ नमो भगवति गन्ङे कालि २ महाकालि २ मांसशोणितभोजने रक्तकृष्णमुखि वशमानय मानुषान् स्वाहा ॥ ॐ लक्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      168,
+      7,
+      "ॐ हले शूले एहि ब्रह्मसत्येन विष्णुसत्येन रुद्रसत्येन रक्ष मां वाचेश्वराय स्वाहा ॥ दुर्गात्तारय"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      215,
+      9,
+      "ॐ ज्वलल्लोचन कपिलजटाभारभास्वर विद्रावण त्रैलोक्यडामर २ दर २ भ्रम २ आकट्ट २ तोटय २ मोटय २ दह २ "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      353,
+      15,
+      "ॐ उत्तिष्ठ चामुण्डे जम्भय २ मोहय २ अमुकं वशमानय २ स्वाहा षड्विंशा सिद्धविद्या सा नदीतीरमृदा स्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      403,
+      17,
+      "ॐ क्षुंसः वषट् महामृत्युञ्जयो मन्त्रो जप्याद्धोमाच्च पुष्टिकृत् । ॐ हंसः ह्रूं हूं स ह्रः सौम्"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      452,
+      19,
+      "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि तन्नो रुद्रः प्रचोदयात् ॐ अघोरेभ्यो ऽथ घोरेभ्यो धोरहरेभ्यस"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      480,
+      20,
+      "ॐ वामदेवाय नमो ज्येष्ठाय नमः रुद्राय नमः । कालाय नमः कलविकरणाय नमो बलविकरणाय नमो बलप्रमथनाय नम"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      521,
+      21,
+      "ॐ नमः परमात्मने पराय कामदाय परमेश्वराय योगाय योगसम्भवाय सर्वकराय कुरु २ सत्य २ भव २ भवोद्भव वा"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/322_ShaDangAnyadhorAstrANi.md",
+      553,
+      22,
+      "ॐ ओजसे नेत्रं ॐ प्रस्फुर २ तनुरूप २ चट २ प्रचट २ कट २ वम २ घातय २ हूं फट् अघोरास्त्रम् ॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/323_rudrashAntiH.md",
+      358,
+      13,
+      "ॐ रुद्राय च ते ॐ वृषभाय नमः अविमुक्ताय असम्भवाय पुरुषाय च पूज्याय ईशानाय पौरुषाय पञ्च चोत्तरे "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/325_gauryAdipUjA.md",
+      97,
+      4,
+      "ॐ ह्रीं सः शौं गौर्यै नमः तत्रार्णत्रितयेनैव जातियुक्तं षडङ्गुलम् । आसनं प्रणवेणैव मूर्तिं वै "
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/347_ekAxarAbhidhAnaM.md",
+      365,
+      16,
+      "ॐ चण्डिकायै विद्महे भगवत्यै धीमहि तन्नो दुर्गा प्रचोदयात् क्रमादि तु षडङ्गं स्याद्गणो गुरुर्गु"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/373_dhyAnaM.md",
+      702,
+      32,
+      "ॐ ॥०३२॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/376_brahmajnAnaM.md",
+      455,
+      21,
+      "ॐ ॥०२१॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/376_brahmajnAnaM.md",
+      511,
+      24,
+      "ॐ । मुच्यते ऽसारसंसाराद्ब्रह्मज्ञो ब्रह्म तद्भवेत् ॥०२४॥"
+    ],
+    [
+      "agni-purANam/sarva-prastutiH/377_samAdhiH.md",
+      479,
+      22,
+      "ॐ ।०२२। अहं ब्रह्म परं ज्योतिः समाधिर्मोक्षदः परः ॥०२२॥"
+    ],
+    [
+      "shaivam/shiva-purANam/2_rudra-saMhitA/4_kumAra-khaNDaH/12_svAmikArtikacharitagarbhitashivAshivacharitavar.md",
+      1011,
+      48,
+      "ॐकारः सर्ववेदानां त्राता भव महेश्वर । त्वं च लोकहितार्थाय भूतानि परिषिञ्चसि ॥ ४४ ॥"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/01_kRShNaputraprAptivarNanam.md",
+      20,
+      1,
+      "ॐ नमस्समस्तसंसारचक्रभ्रमणहेतवे ॥ ॥२,१।१अब्। गौरीकुचतटद्वन्द्वकुङ्कुमाङ्कितवक्षसे ॥ ॥२,१।१च्द्।"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/01_kRShNaputraprAptivarNanam.md",
+      655,
+      32,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे कृष्णपुत्रप्राप्तिवर्णनं नाम प्रथमो"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/02.md",
+      1361,
+      66,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे द्वितीयो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/03.md",
+      756,
+      37,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे तृतीयो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/04_gaurIshankaravibhUtiyogaH.md",
+      2031,
+      100,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे गौरीशङ्करविभूतियोगो नाम चतुर्थो ऽध्"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/05_pashupatitvajnAnayogaH.md",
+      888,
+      44,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे पशुपतित्वज्ञानयोगो नाम पञ्चमो ऽध्या"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/06_shivatattvavarNanam.md",
+      687,
+      33,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवतत्त्ववर्णनं नाम षष्ठो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/07_shivatattvakathanam.md",
+      924,
+      45,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवतत्त्वकथनं नाम सप्तमो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/08_vyAsAvatAravarNanam.md",
+      1197,
+      59,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवतत्त्वज्ञाने व्यासावतारवर्णनं ना"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/09_yogAvatAravarNanam.md",
+      664,
+      33,
+      "ॐ इति श्रीशिवमहापु-- सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवस्य योगावतारवर्णनं नाम नवमो ऽध्याय"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/10_shivabhaktivarNanam.md",
+      1686,
+      83,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवभक्तिवर्णनं नाम दशमो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/11_shivajnAnavarNanam.md",
+      1267,
+      62,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवज्ञानवर्णनं नामैकादशो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/12_panchAxaramAhAtmyavarNanam.md",
+      898,
+      44,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे पञ्चाक्षरमाहात्म्यवर्णनं नाम द्वादश"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/13_panchAxaramAhAtmyavarNanam.md",
+      1338,
+      64,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे पञ्चाक्षरमाहात्म्यवर्णनं नाम त्रयोद"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/14_panchAxaramahimavarNanam.md",
+      1721,
+      84,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे पञ्चाक्षरमहिमवर्णनं नाम चतुर्दशोध्य"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/15_gurumAhAtmyam.md",
+      1744,
+      86,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे दीक्षाविधाने गुरुमाहात्म्यं नाम पञ्"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/16_shiShyasaMskAravarNanam.md",
+      1703,
+      82,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिष्यसंस्कारवर्णनं नाम षोडशो ऽध्याय"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/17_shivadIxAvidhAnavarNanam.md",
+      1013,
+      49,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवदीक्षाविधानवर्णनं नाम सप्तदशो ऽध"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/18_ShaDadhvashuddhyAdikathanam.md",
+      1425,
+      70,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे षडध्वशुद्ध्यादिकथनं नामाष्टादशो ऽध्"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/19_sAdhakasaMskAramantramAhAtmyam.md",
+      616,
+      30,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे साधकसंस्कारमन्त्रमाहात्म्यं नामैकोन"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/20_visheShAdisaMskRtiH.md",
+      681,
+      33,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे विशेषादिसंस्कृतिर्नाम विंशो ऽध्यायः"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/21_nityanaimittikakarmavarNanam.md",
+      999,
+      49,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे नित्यनैमित्तिककर्मवर्णनं नामैकविंशो"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/22_shivashAstroktanityanaimittikakarmavarNanam.md",
+      1419,
+      70,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवशास्त्रोक्तनित्यनैमित्तिककर्मवर्"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/23_pUjAvidhAnavyAkhyAnavarNanam.md",
+      534,
+      26,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे पूजाविधानव्याख्यानवर्णनं नाम त्रयोव"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/24_shAstroktashivapUjanavarNanam.md",
+      1602,
+      78,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शास्त्रोक्तशिवपूजनवर्णनं नाम चतुर्व"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/25_shivashAstroktapUjanavarNanam.md",
+      1531,
+      76,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवशास्त्रोक्तपूजनवर्णनं नाम पञ्चवि"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/26_sAngopAngapUjAvidhAnavarNanam.md",
+      828,
+      41,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे साङ्गोपाङ्गपूजाविधानवर्णनं नाम षड्व"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/27_agnikAryavarNanam.md",
+      1674,
+      82,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे अग्निकार्यवर्णनं नाम सप्तविंशो ऽध्य"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/28_nityanaimittikavidhivarNanam.md",
+      808,
+      40,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे नित्यनैमित्तिकविधिवर्णनं नामाष्टावि"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/29_kAmyakarmavarNanam.md",
+      920,
+      45,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे काम्यकर्मवर्णनं नामैकोनत्रिंशत्तमो "
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/30_kAmyakavarNanam.md",
+      2349,
+      116,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शैवानां काम्यकवर्णनं नाम त्रिंशो ऽध"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/31_shivamahAstotravarNanam.md",
+      4287,
+      212,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शिवमहास्तोत्रवर्णनं नामैकत्रिंशो ऽध"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/32_aihikasiddhikarmavarNanam.md",
+      1925,
+      94,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे ऐहिकसिद्धिकर्मवर्णनं नाम द्वात्रिंश"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/33_AmuShmikakarmavidhivarNanam.md",
+      445,
+      22,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे आमुष्मिककर्मविधिवर्णनं नाम त्रयस्त्"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/34_harividhimohavarNanam.md",
+      969,
+      47,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे हरिविधिमोहवर्णनं नाम चतुस्त्रिंशो ऽ"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/35_harividhimohanivAraNam.md",
+      1924,
+      94,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे हरिविधिमोहनिवारणं नाम पञ्चत्रिंशो ऽ"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/36_ptatiShThAvidhivarNanam.md",
+      1593,
+      78,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे प्ततिष्ठाविधिवर्णनं नाम षट्त्रिंशो "
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/37_yogagativarNanam.md",
+      1518,
+      74,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायां वायुनैमिषेयर्षिसंवादे उत्तरखण्डे योगगतिवर्णनं"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/38_vighnotpattivarNanam.md",
+      1825,
+      90,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे योगगतौ विघ्नोत्पत्तिवर्णनं नामाष्टत"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/39_shaivayogavarNanam.md",
+      1452,
+      72,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे शैवयोगवर्णनं नामैकोनचत्वारिंशो ऽध्य"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/40_naimiSharShiyAtrAvarNanam.md",
+      1095,
+      53,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे नैमिषर्षियात्रावर्णनं नाम चत्वारिंश"
+    ],
+    [
+      "shaivam/shiva-purANam/7_vAyavIya-saMhitA/2/41_vyAsopadeshashrIshivamahApurANamAhAtmyavarNanam.md",
+      1189,
+      58,
+      "ॐ इति श्रीशिवमहापुराणे सप्तम्यां वायवीयसंहितायामुत्तरखण्डे व्यासोपदेशश्रीशिवमहापुराणमाहात्म्यव"
+    ],
+    [
+      "shaivam/linga-purANam/01/001.md",
+      48,
+      2,
+      "ॐनमः शिवाय॥"
+    ],
+    [
+      "shaivam/linga-purANam/01/008.md",
+      2036,
+      91,
+      "ॐकारवाच्यं परमं शुद्धं दीपशिखाकृतिम्॥ ध्यायेद्वै पुण्डरीकस्य कर्णिकायां समाहितः॥ ८.९१ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/01/017.md",
+      1915,
+      87,
+      "ॐकारप्रभवं मन्त्रं कलापञ्चक संयुतम्॥ १७.८२ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/01/065.md",
+      1187,
+      55,
+      "ॐ स्थिरः स्थाणुः प्रभुर्भानुः प्रवरे वरदो वरः॥ ६५.५४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/022.md",
+      193,
+      8,
+      "ॐ भूः ॐभुवः ॐस्वः ॐ महः ॐ जनः ॐ तपः ॐसत्यम् ॐ ऋतम् ॐ ब्रह्मा। नवाक्षरमयं मन्त्रं बाष्कलं परिकी"
+    ],
+    [
+      "shaivam/linga-purANam/02/022.md",
+      238,
+      10,
+      "ॐ भूर्भवः सुवः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/022.md",
+      256,
+      11,
+      "ॐ नमः सूर्याय खखोल्काय नमः॥ २२.९ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/022.md",
+      320,
+      14,
+      "ॐ भूः ब्रह्म हृदयाय ॐ भुवः विष्णुशिरसे ॐस्वः रुद्रशिखायै ॐभूर्भूवः स्वः ज्वालामालिनीशिखयै ॐ मह"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      331,
+      14,
+      "ॐ ईशानः सर्वविद्यानां हृदयाय शक्तिबीजाय नमः॥ ॐ ईश्वरः सर्वभूतानाममृताय शिरसेनमः॥ २३.१४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      352,
+      15,
+      "ॐ ब्रह्माधिपतये कालाग्निरुपाय शिखायै नमः॥ ॐ ब्रह्मणोधिपतये कालचण्डमारुताय कवचाय नमः॥ २३.१५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      373,
+      16,
+      "ॐ ब्रह्मणे बृंहणाय ज्ञानमूर्तये नेत्राय नमः॥ ॐ शिवाय सदाशिवाय पाशुपतास्राय अप्रतिहताय फट्फट्॥ "
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      394,
+      17,
+      "ॐ सद्योजाताय भवेभवेनाति भवे भवस्य मां भवोद्भवाय शिवमूर्तये नमः॥ ॐ हंसशिखाय विद्यादेहाय आत्मस्व"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      470,
+      20,
+      "ॐभूः ॐभुवः ॐ स्वः ॐमहः ॐजनः ॐतपः ॐसत्यम् ॐऋतम् ॐब्रह्मानवाक्षरमयं मन्त्रं बाष्कलं परिकीर्तितम्"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      509,
+      22,
+      "ॐभूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      600,
+      26,
+      "ॐभूः ब्रह्मणे हृदयाय नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      618,
+      27,
+      "ॐभुवः विष्णवे शिरसे नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      636,
+      28,
+      "ॐस्वः रुद्राय शिखायै नमः ॐभूर्भुवः स्वः ज्वालामानिन्यै देवाय नमः ॐमहः महेश्वराय कवचाय नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      654,
+      29,
+      "ॐजनः शिवाय नेत्रेभ्यो नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/023.md",
+      676,
+      30,
+      "ॐतपस्तापनाय अस्त्राय नमः॥ एवं प्रसङ्गादेवेह सौराणि कथितानि ह॥ शैवानि च समासेन न्यासयोगेन सुव्र"
+    ],
+    [
+      "shaivam/linga-purANam/02/024.md",
+      592,
+      26,
+      "ॐनमः शिवायेति मूलमन्त्रेण वा पूजयेत्॥ २४.२५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1326,
+      57,
+      "ॐ बहुरूपायै मध्यजिह्वायै अनेकवर्णायै दक्षिणोत्तरमध्यगायै शान्तिपौष्टिकमोक्षादिफलप्रदायै स्वाहा"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1344,
+      58,
+      "ॐ हिरण्यायै चामीकराभायै ईशानजिह्वायै ज्ञानप्रदायै स्वाहा॥ २५.५८ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1362,
+      59,
+      "ॐ कनकायै कनकनिभायै रम्यायै ऐन्द्रजिह्वायै स्वाहा॥ २५.५९ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1380,
+      60,
+      "ॐ रक्तायै रक्तवर्णायै आग्नेयजिह्वायै अनेकवर्णायै विद्वेषणमोहनायै स्वाहा॥ २५.६० ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1398,
+      61,
+      "ॐ कृष्णायै नैर्ऋतजिह्वायै मारणायै स्वाहा॥ २५.६१ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1416,
+      62,
+      "ॐ सुप्रभायैपश्चिमजिह्वायै मुक्ताफलायै शान्तिकायै पौष्टिकायै स्वाहा॥ २५.६२ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1434,
+      63,
+      "ॐ अभिव्यक्तायै वायव्यजिह्वायै शत्रूच्चाटनायै स्वाहा॥ २५.६३ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1452,
+      64,
+      "ॐ वह्नये तेजस्विने स्वाहा॥ २५.६४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1546,
+      68,
+      "ॐ ह्रीं वागीश्वरीं श्यामवर्णां विशालाक्षीं यौवनोन्मत्तविग्रहाम्॥ ऋतुमतीं वागीश्वरशक्तिमावाहयाम"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1583,
+      70,
+      "ॐ ईं वागीश्वराय नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      1648,
+      73,
+      "ॐ ईं वागीश्वराय नमः॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/025.md",
+      2007,
+      89,
+      "ॐ अग्नीषोमाभ्यां स्वाहा आज्येनाग्नये स्विष्टकृते स्वाहा॥ २५.८७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      347,
+      14,
+      "ॐ भूः ब्रह्मणे नमः॥ ४५.१४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      365,
+      15,
+      "ॐ भूः ब्रह्मणे स्वाहा॥ ४५.१५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      383,
+      16,
+      "ॐ भुवः विष्णवे नमः॥ ४५.१६ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      401,
+      17,
+      "ॐ भुवः विष्णवे स्वाहा॥ ४५.१७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      419,
+      18,
+      "ॐ स्वः रुद्राय नमः॥ ४५.१८ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      437,
+      19,
+      "ॐ स्वः रुद्राय स्वाहा॥ ४५.१९ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      455,
+      20,
+      "ॐ महः ईश्वराय नमः॥ ४५.२० ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      473,
+      21,
+      "ॐ महः ईश्वराय स्वाहा॥ ४५.२१ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      491,
+      22,
+      "ॐ जनः प्रकृतये नमः॥ ४५.२२ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      509,
+      23,
+      "ॐ जनः प्रकृतये स्वाहा॥ ४५.२३ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      527,
+      24,
+      "ॐ तपः मुद्गलाय नमः॥ ४५.२४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      545,
+      25,
+      "ॐ तपः मुद्गलाय स्वाहा॥ ४५.२५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      563,
+      26,
+      "ॐ ऋतं पुरुषाय नमः॥ ४५.२६ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      581,
+      27,
+      "ॐ ऋतं परुषाय स्वाहा॥ ४५.२७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      599,
+      28,
+      "ॐ सत्यं शिवाय नमः॥ ४५.२८ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      617,
+      29,
+      "ॐ सत्यं शिवाय स्वाहा॥ ४५.२९ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      635,
+      30,
+      "ॐ शर्व धरां मे गोपाय घ्राणे गन्धं शर्वाय देवाय भूर्नमः॥ ४५.३० ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      653,
+      31,
+      "ॐ शर्व धरां मे गोपाय घ्राणे गन्धं शर्वाय भूः स्वाहा॥ ४५.३१ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      689,
+      33,
+      "ॐ शर्व धरां मे गोपाय घ्राणे गन्धं सर्वपत्न्यैभूः स्वाहा॥ ४५.३३ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      707,
+      34,
+      "ॐ भव जलं मे गोपाय जिह्वायं रसं भवाय देवाय भुवो नमः॥ ४५.३४ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      725,
+      35,
+      "ॐ भव जलं मे गोपाय जिह्वायां रसं भवाय देवाय भुवः स्वाहा॥ ४५.३५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      743,
+      36,
+      "ॐ भव जलं मे गोपाय जिह्वायां रसं भवस्य देवस्य पत्न्यै भुवो नमः॥ ४५.३६ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      761,
+      37,
+      "ॐ भव जलं मे गोपाय जिह्वायां रसं भवस्य पत्न्यै भुवः स्वाहा॥ ४५.३७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      905,
+      45,
+      "ॐ उग्र वायुं मो गोपाय त्वचि स्पर्शमुग्रस्य देवस्य पत्न्यै देवाय जनः स्वाहा॥ ४५.४५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1175,
+      60,
+      "ॐ पशुपते पाशं मे गोपाय योक्तृत्वभोग्यं पशुपते र्देवस्य पत्न्यै सत्यं नमः॥ ४५.६० ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1193,
+      61,
+      "ॐ पशुपते पाशं म गोपाय योक्तृत्वभोग्यं पशुपतेर्देवस्य पत्न्यै सत्यं स्वाहा॥ ४५.६१ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1211,
+      62,
+      "ॐ शिवाय नमः॥ ४५.६२ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1235,
+      63,
+      "ॐ शिवाय सत्यं स्वाहा॥ ४५.६३ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1323,
+      67,
+      "ॐ शर्व धरां मे छिन्धि घ्राणे गन्धं छिन्धि मेघं जहि भूः स्वाहा॥ ४५.६७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1437,
+      73,
+      "ॐ प्राणे निविष्टोऽमृतं जुहोमि शिवो म विशाप्रदाहाय प्राणाय स्वाहा॥ ४५.७३ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1473,
+      75,
+      "ॐ भूः स्वाहा॥ ४५.७५ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1491,
+      76,
+      "ॐ भुवः स्वाहा॥ ४५.७६ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/045.md",
+      1509,
+      77,
+      "ॐ स्वः स्वाहा॥ ४५.७७ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/048.md",
+      818,
+      37,
+      "ओं नमो वासुदेवाय नमः सङ्कर्षणाय च॥ प्रद्युम्नाय प्रधानाय अनिरुद्धाय वै नमः॥ ४८.३६ ॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/051.md",
+      432,
+      18,
+      "ॐ भूर्भुवस्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि॥"
+    ],
+    [
+      "shaivam/linga-purANam/02/051.md",
+      451,
+      19,
+      "ॐ फट् जहि हुं फट् छिन्धि भिन्धि जहि हनहन स्वाहा॥"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/32.md",
+      66,
+      3,
+      "ॐ नमो ऽस्तु तपोधनाः । युष्मत्प्रसादाज्जेष्यामि शत्रू महिषतारकौ ॥ ३२। ३ ॥"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/44.md",
+      1954,
+      92,
+      "ॐ नमस्ये भावानीं भूतभव्यप्रियां लोकधात्रीं जनित्रीं स्कन्दमातरं महादेवप्रियां धारिणीं स्यन्दिन"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/58.md",
+      660,
+      31,
+      "ॐ नमो मूलप्रकृतये अजिताय महात्मने । अनाश्रिताय देवाय निःस्पृहाय नमो ऽस्तु ते ॥ ५८। ३१ ॥"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/59.md",
+      1426,
+      66,
+      "ॐ हरिं कुष्णं हृषीकेशं वासुदेवं जनार्दनम् । प्रणतो ऽस्मि जगन्नाथं स मे पापं व्यपोहतु ॥ ५९। ६६ "
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/60.md",
+      793,
+      38,
+      "ॐ नमः ॥ ६०। ३७ ॥"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/66.md",
+      268,
+      12,
+      "ॐ नमस्ते देवाधिदेव वासुदेव एकशृङ्ग बहुरूप वृषाकपे भूतभावतन सुरासुरवृष सुरासुरमथन पीतवासः श्रीन"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/66.md",
+      297,
+      13,
+      "ॐ नमस्ते विश्वदेवेश विश्वभूः विश्वात्मक विश्वरूप विश्वसम्भव त्वत्तो विश्वामिदमभवद् ब्राह्मणास्"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/66.md",
+      315,
+      14,
+      "ॐ ब्रह्मादिरसि ब्रह्मयो ऽसि यज्ञो ऽसि वेदकामो ऽसि वेद्यो ऽसि यज्ञधारो ऽसि महामीनो ऽसि महासेनो "
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/66.md",
+      334,
+      15,
+      "ॐ ।"
+    ],
+    [
+      "shaivam/vAmana-purANam/laghu-pAThaH/66.md",
+      353,
+      16,
+      "ॐ नमस् ते"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/01/01.md",
+      18,
+      1,
+      "ॐ सर्वचैतन्यरूपां तां आद्यां विद्यां च धीमहि । बुद्धिं या नः प्रचोदयात् ॥ १ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/08.md",
+      212,
+      14,
+      "ॐनमो भगवते महापुरुषाय सर्वगुणसङ्ख्यानायानन्तायाव्यक्ताय नम इति ॥ १२ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/08.md",
+      437,
+      26,
+      "ॐ नमो भगवते धर्मायात्मविशोधनाय नम इति । अहो विचित्रं भगवद्विचेष्टितं घ्नन्तं जनोऽयं हि मिषन्न "
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/09.md",
+      59,
+      3,
+      "ॐ नमो भगवते नरसिंहाय नमस्तेजस्तेजसे आविराविर्भव वज्रदंष्ट्र कर्माशयान् रन्धय रन्धय तमो ग्रस ग्"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/09.md",
+      224,
+      12,
+      "ओं ह्रां ह्रीं ह्रूं स्म नमो भगवते हृषीकेशाय सर्वगुणविशेषैर्विलक्षितात्मने आकूतीनां चित्तीनां "
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/09.md",
+      375,
+      20,
+      "ॐ नमो भगवते मुख्यतमाय नमः सत्त्वाय प्राणायौजसे बलाय महामत्स्याय नमः ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/10.md",
+      36,
+      2,
+      "ॐ नमो भगवते अकूपाराय सर्वसत्त्वगुण- विशेषणाय नोपलक्षितस्थानाय नमो वर्ष्मणे नमो भूम्ने नमोऽवस्थ"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/10.md",
+      147,
+      8,
+      "ॐ नमो भगवते मन्त्रतत्त्वलिङ्गाय यज्ञक्रतवे महाध्वरावयवाय महावराहाय नमः कर्मशुक्लाय त्रियुगाय न"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/10.md",
+      254,
+      14,
+      "ॐ नमो भगवते उत्तमश्लोकाय नम इति ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/08/11.md",
+      37,
+      2,
+      "ॐ नमो भगवते उपशमशीलायोपरतानात्म्याय नमोऽकिञ्चनवित्ताय ऋषिऋषभाय नरनारायणाय परमहंसपरमगुरवे आत्मा"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1157,
+      74,
+      "ॐ ह्रीं सरस्वत्यै स्वाहेति श्रोत्रे पातु निरन्तरम् । ओं श्रीं ह्रीं भगवत्यै सरस्वत्यै स्वाहा न"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1187,
+      76,
+      "ॐ श्रीं ह्रीं ब्राह्म्यै स्वाहेति दन्तपङ्क्तिं सदावतु । ऐमित्येकाक्षरो मन्त्रो मम कण्ठं सदावतु"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1202,
+      77,
+      "ॐ श्रीं ह्रीं पातु मे ग्रीवां स्कन्धौ मे श्रीं सदावतु । ॐ ह्रीं विद्याधिष्ठातृदेव्यै स्वाहा वक"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1216,
+      78,
+      "ॐ ह्रीं विद्याधिस्वरूपायै स्वाहा मे पातु नाभिकाम् ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1229,
+      79,
+      "ॐ ह्रीं क्लीं वाण्यै स्वाहेति मम हस्तौ सदावतु ॥ ७८ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1243,
+      80,
+      "ॐ सर्ववर्णात्मिकायै स्वाहा पादयुग्मं सदावतु । ॐ वागधिष्ठातृदेव्यै स्वाहा सर्वं सदावतु ॥ ७९ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1258,
+      81,
+      "ॐ सर्वकण्ठवासिन्यै स्वाहा प्राच्यां सदावतु । ॐ सर्वजिह्वाग्रवासिन्यै स्वाहाग्निदिशि रक्षतु ॥ ८"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1273,
+      82,
+      "ॐ ऐं ह्रीं क्लीं सरस्वत्यै बुधजनन्यै स्वाहा । सततं मन्त्रराजोऽयं दक्षिणे मां सदावतु ॥ ८१ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1288,
+      83,
+      "ॐ ऐं जिह्वाग्रवासिन्यै स्वाहा मां वारुणेऽवतु ॥ ८२ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1303,
+      84,
+      "ॐ सर्वाम्बिकायै स्वाहा वायव्ये मां सदावतु । ॐ ऐं श्रीं क्लीं गद्यवासिन्यै स्वाहा मामुत्तरेऽवतु"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1318,
+      85,
+      "ॐ ऐं सर्वशास्त्रवासिन्यै स्वाहैशान्यां सदावतु । ॐ ह्रीं सर्वपूजितायै स्वाहा चोर्ध्वं सदावतु ॥ "
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/04.md",
+      1333,
+      86,
+      "ॐ ह्रीं पुस्तकवासिन्यै स्वाहाधो मां सदावतु । ॐ ग्रन्थबीजस्वरूपायै स्वाहा मां सर्वतोऽवतु ॥ ८५ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/09.md",
+      794,
+      49,
+      "ॐ ह्रीं श्रीं क्लीं वसुधायै स्वाहेत्यनेन मन्त्रेण विष्णुना पूजिता पुरा । श्वेतपङ्‌कजवर्णाभां श"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/43.md",
+      858,
+      53,
+      "ॐ ह्रीं श्रीं वह्निजायायै देव्यै स्वाहेत्यनेन च ॥ ४९ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/44.md",
+      402,
+      26,
+      "ओं ह्रीं श्रीं क्लीं स्वधादेव्यै स्वाहेति च महामुने । समुच्चार्य तु सम्पूज्य स्तुत्वा तां प्रण"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/44.md",
+      529,
+      34,
+      "ॐ स्वस्तिश्च नमः स्वाहा स्वधा त्वं दक्षिणा तथा । निरूपिताश्चतुर्वेदैः प्रशस्ताः कर्मिणां पुनः "
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/45.md",
+      1405,
+      92,
+      "ॐ श्रीं क्लीं ह्रीं दक्षिणायै स्वाहेति च विचक्षणः । पूजयेद्विधिवद्‌ भक्त्या दक्षिणां सर्वपूजित"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/46.md",
+      861,
+      54,
+      "ॐ ह्रीं षष्ठीदेव्यै स्वाहेति विधिपूर्वकम् ॥ ५४ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/47.md",
+      300,
+      20,
+      "ॐ ह्रीं श्रीं क्लीं सर्वपूज्ये देवि मङ्‌गलचण्डिके ॥ २० ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/48.md",
+      90,
+      6,
+      "ॐ ह्रीं श्रीं क्लीं ऐं मनसादेव्यै स्वाहेति कीर्तितः । पञ्चलक्षजपेनैव मन्त्रसिद्धिर्भवेन्नृणाम्"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/48.md",
+      1859,
+      121,
+      "ॐ ह्रीं श्रीं मनसादेव्यै स्वाहेत्येवं च मन्त्रतः ॥ १२१ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/09/49.md",
+      252,
+      16,
+      "ॐ सुरभ्यै नम इति मन्त्रस्तस्याः षडक्षरः । सिद्धो लक्षजपेनैव भक्तानां कल्पपादपः ॥ १६ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/16.md",
+      333,
+      22,
+      "ॐकारपूर्वकं नाम चतुर्विंशतिसङ्‌ख्यया ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/16.md",
+      1198,
+      78,
+      "ॐकारं पूर्ववद्योज्यं ततो मन्त्रानुदीरयेत् ॥ ७६ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/16.md",
+      1808,
+      107,
+      "ॐकारं पूर्वमुच्चार्य भूर्भुवः स्वस्तथैव च । चतुर्विंशत्यक्षरां च गायत्रीं प्रोच्चरेत्ततः ॥ १०५"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/17.md",
+      462,
+      25,
+      "ॐ भूर्भूर्लोकपुरुषं तर्पयामि ततो वदेत् ॥ २५ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/17.md",
+      492,
+      27,
+      "ॐभूरेकपदा नाम गायत्रीं तर्पयामि च । भुवो द्विपदां गायत्रीं तर्पयामीति कीर्तयेत् ॥ २७ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/11/17.md",
+      507,
+      28,
+      "ॐभूर्भुवः स्वश्चेति तथा गायत्रीं च चतुष्पदाम् ॥ २८ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/12/04.md",
+      517,
+      36,
+      "ॐ तत्सवितुर्वरेण्याय नमः ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/12/04.md",
+      531,
+      37,
+      "ॐ तत्पूर्वाजयाय नमः ।"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/12/07.md",
+      420,
+      27,
+      "ॐ अं नम इति प्रोच्य न्यसेच्छिरसि मन्त्रवित् । एवमेव तु सर्वेषु न्यसेक्त्यानेषु वै मुने ॥ २७ ॥"
+    ],
+    [
+      "shAktam/devI-bhAgavatam/12/07.md",
+      811,
+      52,
+      "ॐ सोममण्डलायोक्त्वान्ते षोडशकलात्मने ॥ ५२ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/18.md",
+      1131,
+      64,
+      "ॐ नमः परमार्थाय ज्ञानदीपाय वेधसे । नमः शिवाय शान्ताय ब्रह्मणे लिङ्गमूर्तये ॥ ६४ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/22.md",
+      624,
+      36,
+      "ॐ नमो वासुदेवाय ओमित्यन्तेन सन्ततम् । तपस्यामारभेन्मौनीं तत्रैतान्वियमान् शृणु ॥ ३५ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/32.md",
+      679,
+      43,
+      "ॐ नमो वासुदेवाय शुद्धज्ञानस्वरूपिणे ॥ ४३ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/43.md",
+      156,
+      8,
+      "ॐ नमः शिवायेति च सर्वदा शङ्करप्रियः ॥ ८ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/52.md",
+      408,
+      19,
+      "ॐ ह्रीं स इति मन्त्रेण आशापूरणकेन च । तोयैरभ्युक्षयेत् स्थानं भूतानामपसारणे ॥ १९ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/52.md",
+      434,
+      21,
+      "ॐ वैष्णव्यै नमः इति मन्त्रराजमथापि वा । ततस्त्रिमण्डलं कुर्यात् तेनैव समरेखया ॥ २१ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/52.md",
+      473,
+      24,
+      "ॐ ह्रीं श्रीं स इति मन्त्रेण मण्डलं पूजयेत् ततः ॥ २४ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/53.md",
+      50,
+      2,
+      "ॐ ह्रीं श्रीमितिमन्त्रेण अर्घपात्रं तु मण्डले । विन्यसेत् प्रथमं तत्र पूजयित्वा समिध्यति ॥ २ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/53.md",
+      63,
+      3,
+      "ॐ ह्री ह्रौमितिमन्त्रेण गन्धपुष्पे तथा जलम् । अर्घपात्रे क्षिपेत् तत्र मण्डलं विन्यसेत् ततः ॥ "
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/53.md",
+      102,
+      6,
+      "ॐ ह्रीं स इति मन्त्रेण पुष्पं हस्ततलस्थितम् ॥ ६ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/53.md",
+      230,
+      15,
+      "ॐ हूं फडिति मन्त्रेण भित्त्वा रन्ध्रं तु मस्तके ॥ १५ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/53.md",
+      531,
+      37,
+      "ॐ क्षौम् चैते सप्रणवां रक्तवर्णा मनोहराम् । अङ्गुष्ठादिकनिष्ठान्तमन्त्रसम्बेष्टनं फट् ॥ ३७ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/54.md",
+      48,
+      2,
+      "ॐ ऐं ह्रीं ह्रौंइति मन्त्रेण शब्दप्रांशुविवर्जितम् ॥ २ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/54.md",
+      234,
+      16,
+      "ॐ ह्रीं श्रीं नम इत्यतः ॥ १६ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/55.md",
+      162,
+      11,
+      "ॐ) ऐं ह्रीं श्रीम् इति मन्त्रेण तं बलिं कामरूपिणम् ॥ ११ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/55.md",
+      247,
+      17,
+      "ॐ अं ह्रीं फडितिमन्त्रकैः ॥ १७ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/55.md",
+      273,
+      19,
+      "ॐ ऐं ह्रीं श्रीं कौशिकीति रुधिरं दापयामि ते ॥ १९ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/55.md",
+      479,
+      35,
+      "ॐ माले माले महामाये सर्वशक्तिस्वरूपिणि । चतुर्वर्गस्त्वयि न्यस्तस्तस्मान्मे सिद्धिदा भव ॥ ३५ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      579,
+      39,
+      "ॐ ऐं ह्रीं ह्रौ नासिकायां रक्षन्ती चास्तु चण्डिका । ॐ ह्रीं हूं मां सदा तारा जिह्वामूले तु तिष"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      592,
+      40,
+      "ॐ क्षौं फट् च महामाया पातु मां सर्वतः सदा ॥ ४० ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      607,
+      41,
+      "ॐ युँ सः प्राणान् कौशिकी मां प्राणान् रक्षतु रक्षिका । ॐ ह्रीं हूं सौं भर्गदैता देहशून्येषु पा"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      629,
+      42,
+      "ॐ अमः सदा शैलपुत्री सर्वान् रोगान् प्रमृज्यताम् । ॐ ह्रीं सः स्फें क्षः फडस्त्राय सिंहव्याघ्रभ"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      642,
+      43,
+      "ॐ हां हीं सश्चण्डघण्टा कर्णच्छिद्रेषु पातु माम् ॥ ४३ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      655,
+      44,
+      "ॐ क्रीं सः कामेश्वरी कामानभितिष्ठतु रक्षतु । ॐ आं हूं फडुग्रचण्डा रिपून् विघ्नान् वमर्दताम् ॥ "
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      670,
+      45,
+      "ॐ पं पातु नारसिंही मां क्रव्यादेभ्यस्रयास्त्रतः । ॐ श्रीं ह्रीं ह्राँ ह्रँ कालरात्रिः खड्गाद्र"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      692,
+      46,
+      "ॐ कं ब्रह्माणी पातु चक्रात् (ॐ) चं रुद्राणी तु शक्तितः ॥ ४५ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      705,
+      47,
+      "ॐ टं कौमारी पातु वज्रात् ॐ तं वाराही तु काण्डतः । ॐ पं पातु नारसिंही मां क्रव्यादेभ्यस्तथास्त्"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/56.md",
+      733,
+      49,
+      "ॐ नमो महामायायै ॐ वैष्णव्यै नमो नमः । रक्ष मां सर्वभूतेभ्यः सर्वत्र परमेश्वरि ॥ ४८ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/57.md",
+      350,
+      21,
+      "ॐ अः फडितिमन्त्रेण पूजावेदीं ततो विशेत् ॥ २१ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/63.md",
+      1095,
+      81,
+      "ॐ ह्र इत्यस्त्रमन्त्रेण पाणिपृष्ठतले तथा । हृदयादिक्रमात् पश्चान्न्यासं कुर्यात् त्रिधा त्रिधा"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/64.md",
+      194,
+      11,
+      "ॐ क्लीं मण्डलतत्त्वाय नम इत्यत्र मण्डलम् ॥ १४ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/72.md",
+      655,
+      45,
+      "ॐ कामाख्याकवचस्यर्षिर्बृहस्पतिः स्मृतः ॥ ४५ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/74.md",
+      2380,
+      162,
+      "ॐ क्लीं प्रीत्यै नम इति हृदये विन्यसेत् ततः । मनोभवायेति ततो भ्रुवोर्मध्ये तृतीयकम् ॥ १६१ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/74.md",
+      2394,
+      163,
+      "ॐ ईम् ईशानरूपाय ततो मनोभवाय वै ॥ १६२ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/74.md",
+      2494,
+      170,
+      "ॐ ह्रीं क्लीं सौं द्रावणाय न्यसेन्मूर्ध्नि ततः पुनः । ॐ ह्रीं क्षोभणबाणाय पद्भ्यां नम इतीरयेत्"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/74.md",
+      2507,
+      171,
+      "ॐ क्लीं क्लीं ह्रीं समाप्यन्तु षट्कारान्तार्धचन्द्रकैः । वक्त्रे वशीकृतं लिङ्गे सम्मोहनमथो न्य"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/75.md",
+      486,
+      32,
+      "ॐ त्रिपुराकवचस्यास्य ऋषिर्दक्षिण उच्यते । छन्दश्चित्राह्वयं प्रोक्तं देवी त्रिपुर भैरवी ॥ ३२ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/79.md",
+      1369,
+      98,
+      "ॐ नम उल्कामुखायेति मूलबीजादिसङ्गतम् । मन्त्रं सिद्धगणेशस्य द्वारस्थस्य प्रकीर्तितम् ॥ ९४ ॥"
+    ],
+    [
+      "shAktam/kAlikA-purANam/sarva-prastutiH/80.md",
+      1304,
+      91,
+      "ॐ नमो विष्णवे पूर्वं पदं तस्य प्रकीर्तितम् ॥ ९१ ॥"
+    ],
+    [
+      "skanda-purANam/sarva-prastutiH/09_himavat-khaNDaH/aMshaH/082_pashupati-stotram.md",
+      23,
+      1,
+      "ॐ नमः शिवाय शर्वाय सर्वेषां पतये नमः। नमो रौद्राय रुद्राय रौद्राणां पतये नमः॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/01_devyAH_kavacham.md",
+      14,
+      1,
+      "ॐ अस्य श्रीचण्डीकवचस्य ब्रह्मा ऋषिः, अनुष्टुप् छन्दः, चामुण्डा देवता, अङ्गन्यासोक्तमातरो बीजम्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/01_devyAH_kavacham.md",
+      40,
+      2,
+      "ॐ यद्गुह्यं परमं लोके सर्वरक्षाकरं नृणाम्। यन्न कस्यचिदाख्यातं तन्मे ब्रूहि पितामह॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/01_devyAH_kavacham.md",
+      1094,
+      57,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/02_argalAstotram.md",
+      17,
+      1,
+      "ॐ अस्य श्रीअर्गलास्तोत्रमन्त्रस्य विष्णुर्ऋषिः, अनुष्टुप् छन्दः, श्रीमहालक्ष्मीर्देवता, श्रीजग"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/02_argalAstotram.md",
+      39,
+      2,
+      "ॐ जयन्ती मङ्गला काली भद्रकाली कपालिनी। दुर्गा क्षमा शिवा धात्री स्वाहा स्वधा नमोऽस्तु ते॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/02_argalAstotram.md",
+      476,
+      26,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/03_kIlakam.md",
+      16,
+      1,
+      "ॐ अस्य श्रीकीलकमन्त्रस्य शिव ऋषिः, अनुष्टुप् छन्दः, श्रीमहासरस्वती देवता, श्रीजगदम्बाप्रीत्यर्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/03_kIlakam.md",
+      39,
+      2,
+      "ॐ विशुद्धज्ञानदेहाय त्रिवेदीदिव्यचक्षुषे। श्रेयःप्राप्तिनिमित्ताय नमः सोमार्धधारिणे॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/03_kIlakam.md",
+      282,
+      15,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/04_vedoktaM_rAtrisUktam.md",
+      18,
+      1,
+      "ॐ रात्रीत्याद्यष्टर्चस्य सूक्तस्य कुशकः सौभरो रात्रिर्वा भारद्वाजो ऋषिः, रात्रिर्देवता, गायत्र"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/06_devyatharvashIrSham.md",
+      17,
+      1,
+      "ॐ सर्वे वै देवा देवीमुपतस्थुः कासि त्वं महादेवीति॥ १॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/07_navArNavidhiH.md",
+      32,
+      1,
+      "ॐ ऐं अस्य श्रीनवार्णमन्त्रस्य ब्रह्मविष्णुरुद्रा ऋषयः, गायत्र्युष्णिगनुष्टुभश्छन्दांसि, श्रीमह"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/07_navArNavidhiH.md",
+      75,
+      3,
+      "ॐ ऐं अंगुष्ठाभ्यां नमः । ॐ ह्रीं तर्जनीभ्यां नमः । ॐ क्लीं मध्यमाभ्यां नमः । ॐ चामुण्डायै अनाम"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/07_navArNavidhiH.md",
+      117,
+      4,
+      "ॐ ऐं हृदयाय नमः । ॐ ह्रीं शिरसे स्वाहा । ॐ क्लीं शिखायै वषट् । ॐ चामुण्डायै कवचाय हुम् । ॐ विच"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/07_navArNavidhiH.md",
+      162,
+      5,
+      "ॐ ऐं नमः, शिखायाम्। ॐ ह्रीं नमः, दक्षिणनेत्रे। ॐ क्लीं नमः, वामनेत्रे। ॐ चां नमः, दक्षिणकर्णे।"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/07_navArNavidhiH.md",
+      189,
+      6,
+      "ॐ ऐं प्राच्यै नमः। ॐ ऐं आग्नेय्यै नमः। ॐ ह्रीं दक्षिणायै नमः। ॐ ह्रीं नैर्ऋत्यै नमः। ॐ क्लीं प"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/13_dhyAnam.md",
+      81,
+      4,
+      "ॐ मां माले महामाये सर्वशक्तिस्वरूपिणि। चतुर्वर्गस्त्वयि न्यस्तस्तस्मान्मे सिद्धिदा भव॥ ॐ अविघ्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/_index.md",
+      25,
+      1,
+      "ॐ ऐं आत्मतत्त्वं शोधयामि नमः स्वाहा। ॐ ह्रीं विद्यातत्त्वं शोधयामि नमः स्वाहा॥ ॐ क्लीं शिवतत्त"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/_index.md",
+      43,
+      2,
+      "ॐ विष्णुर्विष्णुर्विष्णुः। ॐ नमः परमात्मने, श्रीपुराणपुरुषोत्तमस्य श्रीविष्णोराज्ञया प्रवर्तमा"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/_index.md",
+      77,
+      3,
+      "ॐ अस्य श्रीचण्डिकाया ब्रह्मवसिष्ठविश्वामित्रशापविमोचनमन्त्रस्य वसिष्ठनारदसंवादसामवेदाधिपतिब्रह"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/01_madhu-kaiTabha-vadhaH/_index.md",
+      17,
+      1,
+      "ॐ प्रथमचरित्रस्य ब्रह्मा ऋषिः, महाकाली देवता, गायत्री छन्दः, नन्दा शक्तिः, रक्तदन्तिका बीजम्, "
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/01_madhu-kaiTabha-vadhaH/_index.md",
+      38,
+      2,
+      "ॐ खड्गं चक्रगदेषुचापपरिघाञ्छूलं भुशुण्डीं शिरः शङ्खं संदधतीं करैस्त्रिनयनां सर्वाङ्गभूषावृताम्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/01_madhu-kaiTabha-vadhaH/_index.md",
+      66,
+      3,
+      "ॐ नमश्चण्डिकायै। ‘ॐ’ ऐं।"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/02_mahiShAsura-sainya-vadhaH.md",
+      22,
+      1,
+      "ॐ मध्यमचरित्रस्य विष्णुर्ऋषिः, महालक्ष्मीर्देवता, उष्णिक् छन्दः, शाकम्भरी शक्तिः, दुर्गा बीजम्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/02_mahiShAsura-sainya-vadhaH.md",
+      48,
+      2,
+      "ॐ अक्षस्रक्परशुं गदेषुकुलिशं पद्मं धनुष्कुण्डिकां दण्डं शक्तिमसिं च चर्म जलजं घण्टां सुराभाजनम"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/02_mahiShAsura-sainya-vadhaH.md",
+      1885,
+      69,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/03_mahiShAsuravadhaH.md",
+      26,
+      1,
+      "ॐ उद्यद्भानुसहस्रकान्तिमरुणक्षौमां शिरोमालिकां रक्तालिप्तपयोधरां जपवटीं विद्यामभीतिं वरम्। हस्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/04_shakrAdistutiH.md",
+      26,
+      1,
+      "ॐ कालाभ्राभां कटाक्षैररिकुलभयदां मौलिबद्धेन्दुरेखां शङ्खं चक्रं कृपाणं त्रिशिखमपि करैरुद्वहन्त"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/02_madhyama-charitam/04_shakrAdistutiH.md",
+      1250,
+      38,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/05_devI-dUta-saMvAdaH.md",
+      34,
+      1,
+      "ॐ अस्य श्रीउत्तरचरित्रस्य (उत्तम-चरित्रस्य) रुद्र ऋषिः, महासरस्वती देवता, अनुष्टुप् छन्दः, भीम"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/05_devI-dUta-saMvAdaH.md",
+      58,
+      2,
+      "ॐ घण्टाशूलहलानि शङ्खमुसले चक्रं धनुः सायकं हस्ताब्जैर्दधतीं घनान्तविलसच्छीतांशुतुल्यप्रभाम्। ग"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/05_devI-dUta-saMvAdaH.md",
+      1513,
+      49,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/06_dhUmralochanavadhaH.md",
+      28,
+      1,
+      "ॐ नागाधीश्वरविष्टरां फणिफणोत्तंसोरुरत्नावलीभा- स्वद्देहलतां दिवाकरनिभां नेत्रत्रयोद्भासिताम्। "
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/06_dhUmralochanavadhaH.md",
+      596,
+      21,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/07_chaNDa-muNDa-vadhaH.md",
+      33,
+      1,
+      "ॐ ध्यायेयं रत्नपीठे शुककलपठितं शृण्वतीं श्यामलाङ्गीं न्यस्तैकाङ्‍‍घ्रिं सरोजे शशिशकलधरां वल्लक"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/07_chaNDa-muNDa-vadhaH.md",
+      697,
+      26,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/08_raktabIjavadhaH.md",
+      29,
+      1,
+      "ॐ अरुणां करुणातरङ्गिताक्षीं धृतपाशाङ्‍कुशबाणचापहस्ताम्। अणिमादिभिरावृतां मयूखै- रहमित्येव विभा"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/08_raktabIjavadhaH.md",
+      1682,
+      63,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/09_nishumbhavadhaH.md",
+      26,
+      1,
+      "ॐ बन्धूककाञ्चननिभं रुचिराक्षमालां पाशाङ्कुशौ च वरदां निजबाहुदण्डैः। बिभ्राणमिन्दुशकलाभरणं त्रि"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/09_nishumbhavadhaH.md",
+      1058,
+      40,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/10_shumbha-vadhaH.md",
+      27,
+      1,
+      "ॐ उत्तप्तहेमरुचिरां रविचन्द्रवह्नि- नेत्रां धनुश्शरयुताङ्कुशपाशशूलम्। रम्यैर्भुजैश्च दधतीं शिव"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/10_shumbha-vadhaH.md",
+      808,
+      29,
+      "ॐ॥)"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/11_devI-stutiH.md",
+      26,
+      1,
+      "ॐ बालरविद्युतिमिन्दुकिरीटां तुङ्गकुचां नयनत्रययुक्ताम्। स्मेरमुखीं वरदाङ्कुशपाशा भीतिकरां प्रभ"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/11_devI-stutiH.md",
+      1591,
+      52,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/12_phalastutiH.md",
+      33,
+      1,
+      "ॐ विद्युद्दामसमप्रभां मृगपतिस्कन्धस्थितां भीषणां कन्याभिः करवालखेटविलसद्‍धस्ताभिरासेविताम्। हस"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/12_phalastutiH.md",
+      1126,
+      42,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/13_rAja-vaishya-varaH.md",
+      33,
+      1,
+      "ॐ बालार्कमण्डलाभासां चतुर्बाहुं त्रिलोचनाम्। पाशाङ्‍कुशवराभीतीर्धारयन्तीं शिवां भजे॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/13_rAja-vaishya-varaH.md",
+      632,
+      22,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/01_viniyogaH.md",
+      12,
+      1,
+      "ॐ अस्य श्रीनवार्णमन्त्रस्य ब्रह्मविष्णुरुद्रा ऋषयः, गायत्र्युष्णिगनुष्टुभश्छन्दांसि, श्रीमहाका"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/02_RShyAdinyAsaH.md",
+      13,
+      1,
+      "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे’—इति मूलेन करौ संशोध्य—"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/03_karanyAsaH.md",
+      12,
+      1,
+      "ॐ ऐं अङ्गुष्ठाभ्यां नमः। ॐ ह्रीं तर्जनीभ्यां नमः। ॐ क्लीं मध्यमाभ्यां नमः। ॐ चामुण्डायै अनामिक"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/04_hRdayAdinyAsaH.md",
+      12,
+      1,
+      "ॐ ऐं हृदयाय नमः। ॐ ह्रीं शिरसे स्वाहा। ॐ क्लीं शिखायै वषट्। ॐ चामुण्डायै कवचाय हुम्। ॐ विच्चे "
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/05_axaranyAsaH.md",
+      13,
+      1,
+      "ॐ ऐं नमः, शिखायाम्। ॐ ह्रीं नमः, दक्षिणनेत्रे। ॐ क्लीं नमः, वामनेत्रे। ॐ चां नमः, दक्षिणकर्णे।"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/06_di~NnyAsaH.md",
+      12,
+      1,
+      "ॐ ऐं प्राच्यै नमः। ॐ ऐं आग्नेय्यै नमः। ॐ ह्रीं दक्षिणायै नमः। ॐ ह्रीं नैर्ऋत्यै नमः। ॐ क्लीं प"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/07_dhyAnam.md",
+      80,
+      4,
+      "ॐ मां माले महामाये सर्वशक्तिस्वरूपिणि। चतुर्वर्गस्त्वयि न्यस्तस्तस्मान्मे सिद्धिदा भव॥ ॐ अविघ्"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/08_karanyAsaH.md",
+      12,
+      1,
+      "ॐ ह्रीं अङ्गुष्ठाभ्यां नमः। ॐ चं तर्जनीभ्यांनमः। ॐ डिं मध्यमाभ्यां नमः। ॐ कां अनामिकाभ्यां नमः"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/09_hRdayAdinyAsaH.md",
+      23,
+      1,
+      "ॐ खड्गिनी शूलिनी घोरा गदिनी चक्रिणी तथा। शङ्खिनी चापिनी बाणभुशुण्डीपरिघायुधा॥ हृदयाय नमः ॐ शूल"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/10_dhyAnam.md",
+      15,
+      1,
+      "ॐ विद्युद्दामसमप्रभां मृगपतिस्कन्धस्थितां भीषणां कन्याभिः करवालखेटविलसद्‍धस्ताभिरासेविताम्। हस"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/11_RgvedoktaM_devIsUktam.md",
+      12,
+      1,
+      "ॐ अहमित्यष्टर्चस्य सूक्तस्य वागाम्भृणी ऋषिः, सच्चित्सुखात्मकः सर्वगतः परमात्मा देवता, द्वितीया"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/12_dhyAnam.md",
+      15,
+      1,
+      "ॐ सिंहस्था शशिशेखरा मरकतप्रख्यैश्चतुर्भिभुजैः शङ्खं चक्रधनुःशरांश्च दधती नेत्रैस्त्रिभिः शोभित"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/13_devIsUktam.md",
+      13,
+      1,
+      "ॐ अहं रुद्रेभिर्वसुभिश्चराम्यहमादित्यैरुत विश्वदेवैः। अहं मित्रावरुणोभा बिभर्म्यहमिन्द्राग्नी "
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/15_prAdhAnikaM_rahasyam.md",
+      12,
+      1,
+      "ॐ अस्य श्रीसप्तशतीरहस्यत्रयस्य नारायण ऋषिरनुष्टुप्छन्दः, महाकालीमहालक्ष्मीमहासरस्वत्यो देवता य"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/15_prAdhAnikaM_rahasyam.md",
+      577,
+      32,
+      "ॐ॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/16_vaikRtikaM_rahasyam.md",
+      18,
+      1,
+      "ॐ त्रिगुणा तामसी देवी सात्त्विकी या त्रिधोदिता। सा शर्वा चण्डिका दुर्गा भद्रा भगवतीर्यते॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/04_upasaMhAraH/17_mUrtirahasyam.md",
+      23,
+      1,
+      "ॐ नन्दा भगवती नाम या भविष्यति नन्दजा। स्तुता सा पूजिता भक्त्या वशीकुर्याज्जगत्त्रयम्॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/05_anubandhAH/01_shrIsaptashlokI_durgA.md",
+      56,
+      3,
+      "ॐ अस्य श्रीदुर्गासप्तश्लोकीस्तोत्रमन्त्रस्य नारायण ऋषिः, अनुष्टुप् छन्दः, श्रीमहाकालीमहालक्ष्म"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/05_anubandhAH/01_shrIsaptashlokI_durgA.md",
+      72,
+      4,
+      "ॐ ज्ञानिनामपि चेतांसि देवी भगवती हि सा। बलादाकृष्य मोहाय महामाया प्रयच्छति॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/05_anubandhAH/02_durgAShTottarashatanAmastotram.md",
+      36,
+      2,
+      "ॐ सती साध्वी भवप्रीता भवानी भवमोचनी। आर्या दुर्गा जया चाद्या त्रिनेत्रा शूलधारिणी॥"
+    ],
+    [
+      "mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/05_anubandhAH/07_siddhakunjikAstotram.md",
+      95,
+      5,
+      "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे॥ ॐ ग्लौं हुं क्लीं जूं सः ज्वालय ज्वालय ज्वल ज्वल प्रज्वल प"
+    ],
+    [
+      "vAyu-purANam/dvi-khaNDa-saMskaraNam/1/15.md",
+      185,
+      8,
+      "ॐप्राणानां ग्रन्थिरस्यात्मा रुद्रो ह्यात्मा विशान्तकः। स रुद्रो ह्यात्मनः प्राणा एवमाप्याययेत्"
+    ],
+    [
+      "vAyu-purANam/dvi-khaNDa-saMskaraNam/2/2_gayA-mAhAtmyam/44.md",
+      230,
+      10,
+      "ॐ नमो विष्णवो भर्त्रे सर्वेषां प्रभविष्णवे। रोचिष्णवे जिष्णवे च राक्षसादिग्रसिष्णवे ॥ ४४.१० ॥"
+    ],
+    [
+      "vAyu-purANam/dvi-khaNDa-saMskaraNam/2/2_gayA-mAhAtmyam/49.md",
+      509,
+      24,
+      "ओं नमो वासुदेवाय नमः सङ्कर्षणाय च ॥ ४९.२४ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/1/07.md",
+      813,
+      39,
+      "ॐऽते प्रसूयन्ते मिथुनान्येव वासकृत् कूटकाकूटकाश्चैव उत्पद्यन्ते मुमूर्षुणाम् ३७"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/1/07.md",
+      2045,
+      98,
+      "ॐगुलैः मानार्थानि प्रमाणानि तदा प्रभृति चक्रिरे ९५"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      180,
+      8,
+      "ओं गोविन्दाय स्वाहेति नासिकां पातु सन्ततम् ॥ २.३३.८ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      224,
+      10,
+      "ओं गोपीशाय स्वाहेति दन्तपङ्क्तिं ममावतु ॥ २.३३.१० ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      246,
+      11,
+      "ओं श्रीकृष्णाय स्वाहेति जिह्विकां पातु मे सदा ॥ २.३३.११ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      290,
+      13,
+      "ओं गोपेशाय स्वाहेति स्कन्धौ पातु सदा मम ॥ २.३३.१३ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      334,
+      15,
+      "ओं विष्णवे नमः स्वाहा बाहुयुग्मं ममावतु ॥ २.३३.१५ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      356,
+      16,
+      "ओं ह्रीम्भगवते स्वाहा नखपङ्क्तिं ममावतु । नमो नारायणायेति नखरन्ध्रं ममावतु ॥ २.३३.१६ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      378,
+      17,
+      "ओं ह्रींश्रीम्पद्मनाभाय नाभिं पातु सदा मम । ओं सर्वेशाय स्वाहेति केशान्मम सदावतु ॥ २.३३.१७ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      400,
+      18,
+      "ओं माधवाय स्वाहेति भालं मे सर्वदावतु ॥ २.३३.१८ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      422,
+      19,
+      "ओं ह्रींश्रींरसिकेशाय कटिं मम सदावतु । नमो गोपीजनेशाय ऊरू पातु सदा मम ॥ २.३३.१९ ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/2/33.md",
+      444,
+      20,
+      "ओं नमो दैत्यनाशाय स्वाहेत्यवतु जानुनी । यशोदानन्दनायेति नमोतो जङ्घकेऽवतु ॥ २.३३.२० ॥"
+    ],
+    [
+      "brahmANDa-purANam/sarva-prastutiH/3/43.md",
+      339,
+      15,
+      "ओं ऐं ह्रीं श्रीं ऐं क्लीं सौः ओं नमस्त्रिपुरसुन्दरि हृदये देवि शिरोदेवि शिखादेवि कवचदेवि नेत्"
+    ],
+    [
+      "brahma-purANam/mUlam/032.md",
+      413,
+      19,
+      "ॐ इत्य् उक्त्वाभिसंहितम् । अस्थूलं स्थूलम् अमलं नमस् तस्मै सनातन ॥ १६ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/033.md",
+      915,
+      43,
+      "ॐ सूर्यो ऽर्यमा भगस् त्वष्टा पूषार्कः सविता रविः । गभस्तिमान् अजः कालो मृत्युर् धाता प्रभाकरः "
+    ],
+    [
+      "brahma-purANam/mUlam/057.md",
+      309,
+      14,
+      "ॐ नमो व्यक्तरूपाय महाप्रलयकारिणे । महद्रसोपविष्टाय न्यग्रोधाय नमो ऽस्तु ते ॥ १३ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      933,
+      44,
+      "ॐ नमो वासुदेवाय नमः सङ्कर्षणाय च । प्रद्युम्नायानिरुद्धाय नमो नारायणाय च ॥ ३४ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      977,
+      46,
+      "ॐ नमः पद्मनाभाय पद्मगर्भोद्भवाय च । नमो ऽस्तु पद्मवर्णाय पद्महस्ताय ते नमः ॥ ३६ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      999,
+      47,
+      "ॐ नमः पुष्कराक्षाय सहस्राक्षाय मीढुषे । नमः सहस्रपादाय सहस्रभुजमन्यवे ॥ ३७ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1021,
+      48,
+      "ॐ नमो ऽस्तु वराहाय वरदाय सुमेधसे । वरिष्ठाय वरेण्याय शरण्यायाच्युताय च ॥ ३८ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1043,
+      49,
+      "ॐ नमो बालरूपाय बालपद्मप्रभाय च । बालार्कसोमनेत्राय मुञ्जकेशाय धीमते ॥ ३९ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1087,
+      51,
+      "ॐ नमो विष्णवे नित्यं देवाय वसुरेतसे । मधुसूदनाय नमः शुद्धायांशुधराय च ॥ ४१ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1241,
+      58,
+      "ॐ नमो दिव्यरूपाय सोमाग्निश्वसिताय च । सोमसूर्यांशुकेशाय गोब्राह्मणहिताय च ॥ ४८ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1263,
+      59,
+      "ॐ नम ऋक्स्वरूपाय पदक्रमस्वरूपिणे । ऋक्स्तुताय नमस् तुभ्यं नम ऋक्साधनाय च ॥ ४९ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1285,
+      60,
+      "ॐ नमो यजुषां धात्रे यजूरूपधराय च । यजुर्याज्याय जुष्टाय यजुषां पतये नमः ॥ ५० ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1307,
+      61,
+      "ॐ नमः श्रीपते देव श्रीधराय वराय च । श्रियः कान्ताय दान्ताय योगिचिन्त्याय योगिने ॥ ५१ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1329,
+      62,
+      "ॐ नमः सामरूपाय सामध्वनिवराय च । ॐ नमः सामसौम्याय सामयोगविदे नमः ॥ ५२ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1351,
+      63,
+      "ॐ नमः सामधारिणे । सामयज्ञविदे चैव नमः सामकराय च ॥ ५३ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1395,
+      65,
+      "ॐ नमो वज्रशीर्षाय मधुकैटभघातिने । महोदधिजलस्थाय वेदाहरणकारिणे ॥ ५५ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1439,
+      67,
+      "ॐ नमो मोहनाशाय भवभङ्गकराय च ॥ ५७ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/059.md",
+      1549,
+      72,
+      "ॐ नमो वसुकर्त्रे च वसुवासप्रदाय च । नमो यज्ञस्वरूपाय यज्ञेशाय च योगिने ॥ ६२ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/060.md",
+      568,
+      26,
+      "ॐ नमो नारायणायेति यं वदन्ति मनीषिणः ॥ २३ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/060.md",
+      590,
+      27,
+      "ॐ नमो नारायणायेति मन्त्रः सर्वार्थसाधकः ॥ २४ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      310,
+      14,
+      "ॐ विष्णवे नमः शिरः ॐ ज्वलनाय नमः शिखा ।"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      329,
+      15,
+      "ॐ विष्णवे नमः कवचम् ॐ विष्णवे नमः स्फुरणं दिशोबन्धाय । ॐ हुम्फडस्त्रम् ॐ शिरसि शुक्लो वासुदेव "
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      349,
+      16,
+      "ॐ आं ललाटे रक्तः सङ्कर्षणो गरुत्मान् वह्निस् तेज आदित्य इति । ॐ आं ग्रीवायां पीतः प्रद्युम्नो "
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      369,
+      17,
+      "ॐ आं हृदये कृष्णो ऽनिरुद्धः सर्वशक्तिसमन्वित इति । एवं चतुर्व्यूहम् आत्मानं कृत्वा ततः कर्म सम"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      633,
+      29,
+      "ॐ नमो नारायणाय नमः ॥ २४ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      676,
+      31,
+      "ॐ नमो नारायणाय नमः ॥ २५ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      715,
+      33,
+      "ॐ त्रैलोक्यपतीनां पतये देवदेवाय हृषीकेशाय विष्णवे नमः ।"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      733,
+      34,
+      "ॐ नमो नारायणाय नमः ॥ २६ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      774,
+      36,
+      "ॐ पाद्यं पादयोर् देव पद्मनाभ सनातन । विष्णो कमलपत्त्राक्ष गृहाण मधुसूदन । ॐ नमो नारायणाय नमः ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      817,
+      38,
+      "ॐ नमो नारायणाय नमः ॥ २८ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      859,
+      40,
+      "ॐ नमो नारायणाय नमः ॥ २९ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      903,
+      42,
+      "ॐ नमो नारायणाय नमः ॥ ३० ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      946,
+      44,
+      "ॐ नमो नारायणाय नमः ॥ ३१ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      989,
+      46,
+      "ॐ नमो नारायणाय नमः ॥ ३२ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1032,
+      48,
+      "ॐ नमो नारायणाय नमः ॥ ३३ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1075,
+      50,
+      "ॐ नमो नारायणाय नमः ॥ ३४ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1096,
+      51,
+      "ॐ नम इति प्रत्यक्षरं समस्तेन मूलमन्त्रेण वा पूजयेत् ॥ ३५ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1137,
+      53,
+      "ॐ नमो नारायणाय नमः ॥ ३६ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1181,
+      55,
+      "ॐ नमो नारायणाय नमः ॥ ३७ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1224,
+      57,
+      "ॐ नमो नारायणाय नमः ॥ ३८ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/061.md",
+      1640,
+      76,
+      "ॐ नमो नारायणायेति विसर्जनम्] ॥ ५६ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/104.md",
+      1027,
+      49,
+      "ॐ इत्य् उक्त्वा नृपवर ऋत्विजः प्राह भूपतिः । रोहितं च सुतं ज्येष्ठं शृण्वतो वरुणस्य च ॥ ३५ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/110.md",
+      4550,
+      205,
+      "ॐ इत्य् उक्त्वा जगन्नाथः पिप्पलादम् अवोचत ॥ १४९ ॥"
+    ],
+    [
+      "brahma-purANam/mUlam/192.md",
+      1353,
+      61,
+      "ॐ नमो वासुदेवाय नमः सङ्कर्षणाय च । प्रद्युम्नाय नमस् तुभ्यम् अनिरुद्धाय ते नमः ॥ ५८ ॥"
+    ]
+  ]
+}

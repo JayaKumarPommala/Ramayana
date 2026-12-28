@@ -5447,5 +5447,183 @@
       "78"
     ],
     "formula": ""
+  },
+  {
+    "id": "P317",
+    "category": "observed",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Nine corresponding worship settings",
+    "claim": "The two Sanskrit sequences place Hanumān in Kimpuruṣa and Manu in Ramyaka.",
+    "limit": "The geographical sequence gives no interval between births.",
+    "refs": [
+      "PM001",
+      "PM002",
+      "PM003",
+      "PM004",
+      "PM005",
+      "PM006",
+      "PM007",
+      "PM008",
+      "PM009",
+      "PM010",
+      "PM011",
+      "PM012",
+      "PM013",
+      "PM014",
+      "PM015",
+      "PM016",
+      "PM017",
+      "PM018"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P318",
+    "category": "variants",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Two endings in Hanumān’s address",
+    "claim": "Bhāgavata has mahā-rājāya. Devī Bhāgavata has महाभागाय.",
+    "limit": "Parallel works cannot establish a variant within one manuscript family.",
+    "refs": [
+      "PM015",
+      "PM016"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P319",
+    "category": "observed",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Two instructions for Manasā",
+    "claim": "क्लीं and ऐं occur in 9.48.6 and are absent in 9.48.121.",
+    "limit": "Both belong to one chapter. Preserve the different contexts.",
+    "refs": [
+      "PM027",
+      "PM028"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P320",
+    "category": "variants",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Gaṇapati with and without an alternative marker",
+    "claim": "Agni preserves वा. The entrance invocations in Skanda begin ॐगं.",
+    "limit": "Do not silently supply Oṃ in Agni.",
+    "refs": [
+      "PM058",
+      "PM084"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P321",
+    "category": "observed",
+    "topic": "Purāṇic prayers and dates",
+    "title": "The first morning and a later Manu",
+    "claim": "Brahmā names Śvetavārāha in the second parārdha and describes the first Manvantara as elapsed.",
+    "limit": "The visit and the narrated beginning refer to different moments.",
+    "refs": [
+      "PM095",
+      "PM096",
+      "PM097"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P322",
+    "category": "derived",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Tretās inside the fourteen Manvantaras",
+    "claim": "Skanda gives 71 Yugas per Manu and 14 Manus per daytime.",
+    "limit": "One Tretā per complete caturyuga. Junctions contribute no extra occurrence.",
+    "refs": [
+      "PM098",
+      "PM099"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": "14 × 71 = 994"
+  },
+  {
+    "id": "P323",
+    "category": "conditional",
+    "topic": "Purāṇic prayers and dates",
+    "title": "First morning in the second half",
+    "claim": "The first-day interpretation yields 18,000 complete daytimes before this one under the 360-day convention.",
+    "limit": "This Skanda passage cannot choose the reading of an individual Kūrma leaf.",
+    "refs": [
+      "PM095",
+      "PM097"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": "50 × 360 + (1 − 1) = 18,000"
+  },
+  {
+    "id": "P324",
+    "category": "excluded",
+    "topic": "Purāṇic prayers and dates",
+    "title": "The recital date belongs to the rite",
+    "claim": "The Pāṭhavidhi supplies the worshipper’s date and geographical slots.",
+    "limit": "No Rāma birth or numbered Mārkaṇḍeya verse follows from this rubric.",
+    "refs": [
+      "PM101",
+      "PM015",
+      "PM016"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P325",
+    "category": "unresolved",
+    "topic": "Purāṇic prayers and dates",
+    "title": "Transmission and formula",
+    "claim": "Skanda names a mantra taught earlier to Svāyambhuva.",
+    "limit": "Its identification with either Prahlāda prayer requires a textual bridge.",
+    "refs": [
+      "PM093",
+      "PM005",
+      "PM006"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P326",
+    "category": "excluded",
+    "topic": "Purāṇic prayers and dates",
+    "title": "A closing salutation has no birth date",
+    "claim": "Rāmāya namaḥ appears beside the file ending.",
+    "limit": "The name alone does not identify the Rāma or the episode.",
+    "refs": [
+      "PM102"
+    ],
+    "sections": [
+      "79"
+    ],
+    "formula": ""
   }
 ]

@@ -388,3 +388,24 @@ elem('tkFind').value='सोऽन्तिमः';elem('tkFind').oninput();
 assert(elem('tkSources').innerHTML.includes('TK26')&&!elem('tkSources').innerHTML.includes('TK25'));
 call("astroFindings('78')");assert.equal(elem('astroSection').value,'78');
 console.log('§78 witness attribution, shelfmarks, digitization status and chapter controls passed.');
+
+// §79. A speaker is not necessarily an addressee. Keep search leads separate.
+const pm69=JSON.parse(D.audits['purana_mantras.json']),pscan=JSON.parse(D.audits['purana_candidates.json']);
+assert.equal(pm69.parallel.length,9);assert.equal(pm69.natal.length,7);
+assert.equal(pm69.rows.length,102);assert.equal(new Set(pm69.rows.slice(0,92).map(x=>x.name)).size,72);
+assert.equal(pscan.scope.reduce((n,s)=>n+s[4],0),pscan.candidates.length);
+assert.equal(pscan.candidates.length,562);
+for(const row of pm69.rows){
+ const f=D.facts.find(f=>f.fact_id===row.id);
+ assert(f&&f.original_sanskrit_key===row.sa&&row.sa.length>0,row.id);
+ assert(row.ids.every(id=>D.aliases.some(a=>a.candidate_id===id)),row.id);
+}
+call("research('purana-mantras')");
+assert(elem('pmCount').textContent.startsWith('102 of'));
+elem('pmRama').onclick();assert.equal(elem('pmCount').textContent,'2 of 102 records');
+for(const word of ['महाभागाय','mahā-rājāya'])assert(elem('pmList').innerHTML.includes(word));
+elem('pmBook').value='Bhāgavata';elem('pmBook').onchange();assert.equal(elem('pmCount').textContent,'1 of 102 records');
+elem('pmClear').onclick();elem('pmFind').value='मनसादेव्यै';elem('pmFind').oninput();assert.equal(elem('pmCount').textContent,'2 of 102 records');
+elem('pmRaw').value='मनसादेव्यै';elem('pmRaw').oninput();assert(elem('pmLeads').innerHTML.includes('/09/48.md'));
+call("astroFindings('79')");assert.equal(elem('astroSection').value,'79');
+console.log('§79 prayers, chronology, Sanskrit, aliases and search controls passed.');

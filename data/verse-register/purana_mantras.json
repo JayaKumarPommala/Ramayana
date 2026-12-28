@@ -1,0 +1,1715 @@
+{
+  "rows": [
+    {
+      "id": "PM001",
+      "work": "Bhāgavata",
+      "ref": "5.17.15–17_1",
+      "name": "Saṅkarṣaṇa",
+      "sa": "oṃ namo bhagavate mahā-puruṣāya sarva-guṇa-saṅkhyānāyānantāyāvyaktāya nama iti",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Śiva · Ilāvṛta",
+      "ids": [
+        "sankarshana",
+        "shiva"
+      ],
+      "note": "The chapter identifies the fourth form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM002",
+      "work": "Devī Bhāgavata",
+      "ref": "8.8.8–12",
+      "name": "Saṅkarṣaṇa",
+      "sa": "ॐनमो भगवते महापुरुषाय सर्वगुणसङ्ख्यानायानन्तायाव्यक्ताय नम इति",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/08.md#L212",
+      "role": "Śiva · Ilāvṛta",
+      "ids": [
+        "sankarshana",
+        "shiva"
+      ],
+      "note": "The chapter identifies the fourth form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM003",
+      "work": "Bhāgavata",
+      "ref": "5.18.1–2",
+      "name": "Hayagrīva · Dharma",
+      "sa": "oṃ namo bhagavate dharmāyātma-viśodhanāya nama iti",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Bhadraśravas · Bhadrāśva",
+      "ids": [
+        "hayagriva",
+        "bhadrasravas"
+      ],
+      "note": "The address is to Dharma. The preceding passage gives the horse form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM004",
+      "work": "Devī Bhāgavata",
+      "ref": "8.8.21–24",
+      "name": "Hayagrīva · Dharma",
+      "sa": "ॐ नमो भगवते धर्मायात्मविशोधनाय नम इति ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/08.md#L437",
+      "role": "Bhadraśravas · Bhadrāśva",
+      "ids": [
+        "hayagriva",
+        "bhadrasravas"
+      ],
+      "note": "The address is to Dharma. The preceding passage gives the horse form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM005",
+      "work": "Bhāgavata",
+      "ref": "5.18.7–8",
+      "name": "Narasiṃha",
+      "sa": "oṃ namo bhagavate narasiṃhāya namas tejas-tejase āvir-āvirbhava vajra-nakha vajra-daṃṣṭra karmāśayān randhaya randhaya tamo grasa grasa oṃ svāhā abhayam abhayam ātmani bhūyiṣṭhā oṃ kṣraum",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Prahlāda · Harivarṣa",
+      "ids": [
+        "narasimha",
+        "prahlada"
+      ],
+      "note": "Keep the final syllable as printed in each witness.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM006",
+      "work": "Devī Bhāgavata",
+      "ref": "8.9.1–3",
+      "name": "Narasiṃha",
+      "sa": "ॐ नमो भगवते नरसिंहाय नमस्तेजस्तेजसे आविराविर्भव वज्रदंष्ट्र कर्माशयान् रन्धय रन्धय तमो ग्रस ग्रस ॐ स्वाहा । अभयं ममात्मनि भूयिष्ठाः ॥ ॐ क्षौं ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/09.md#L59",
+      "role": "Prahlāda · Harivarṣa",
+      "ids": [
+        "narasimha",
+        "prahlada"
+      ],
+      "note": "Keep the final syllable as printed in each witness.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM007",
+      "work": "Bhāgavata",
+      "ref": "5.18.15–18",
+      "name": "Hṛṣīkeśa · Kāma",
+      "sa": "oṃ hrāṃ hrīṃ hrūṃ oṃ namo bhagavate hṛṣīkeśāya sarva-guṇa-viśeṣair vilakṣitātmane ākūtīnāṃ cittīnāṃ cetasāṃ viśeṣāṇāṃ cādhipataye ṣoḍaśa-kalāya cchando-mayāyānna-mayāyāmṛta-mayāya sarva-mayāya sahase ojase balāya kāntāya kāmāya namas te ubhayatra bhūyāt",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Ramā (Lakṣmī) · Ketumāla",
+      "ids": [
+        "hrishikesha",
+        "lakshmi"
+      ],
+      "note": "Ramā is the worshipper. Preserve the local reading after hrūṃ.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM008",
+      "work": "Devī Bhāgavata",
+      "ref": "8.9 after 11",
+      "name": "Hṛṣīkeśa · Kāma",
+      "sa": "ओं ह्रां ह्रीं ह्रूं स्म नमो भगवते हृषीकेशाय सर्वगुणविशेषैर्विलक्षितात्मने आकूतीनां चित्तीनां चेतसां विशेषाणां चाधिपतये षोडशकलाय छन्दोमयायान्नमयायामृतमयाय सर्वमयाय महसे ओजसे बलाय कान्ताय कामाय नमस्ते उभयत्र भूयात् ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/09.md#L224",
+      "role": "Ramā (Lakṣmī) · Ketumāla",
+      "ids": [
+        "hrishikesha",
+        "lakshmi"
+      ],
+      "note": "Ramā is the worshipper. Preserve the local reading after hrūṃ.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM009",
+      "work": "Bhāgavata",
+      "ref": "5.18.24–25",
+      "name": "Matsya",
+      "sa": "oṃ namo bhagavate mukhyatamāya namaḥ sattvāya prāṇāyaujase sahase balāya mahā-matsyāya nama iti",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Manu · Ramyaka",
+      "ids": [
+        "matsya",
+        "manu"
+      ],
+      "note": "Manu has no ordinal in this invocation.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM010",
+      "work": "Devī Bhāgavata",
+      "ref": "8.9 after 18",
+      "name": "Matsya",
+      "sa": "ॐ नमो भगवते मुख्यतमाय नमः सत्त्वाय प्राणायौजसे बलाय महामत्स्याय नमः ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/09.md#L375",
+      "role": "Manu · Ramyaka",
+      "ids": [
+        "matsya",
+        "manu"
+      ],
+      "note": "Manu has no ordinal in this invocation.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM011",
+      "work": "Bhāgavata",
+      "ref": "5.18.29–30",
+      "name": "Kūrma · Akūpāra",
+      "sa": "oṃ namo bhagavate akūpārāya sarva-sattva-guṇa-viśeṣaṇāyānu-palakṣita-sthānāya namo varṣmaṇe namo bhūmne namo namo 'vasthānāya namas te",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Aryaman · Hiraṇmaya",
+      "ids": [
+        "kurma",
+        "aryaman"
+      ],
+      "note": "The preceding description gives the tortoise form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM012",
+      "work": "Devī Bhāgavata",
+      "ref": "8.10.1–2",
+      "name": "Kūrma · Akūpāra",
+      "sa": "ॐ नमो भगवते अकूपाराय सर्वसत्त्वगुण- विशेषणाय नोपलक्षितस्थानाय नमो वर्ष्मणे नमो भूम्ने नमोऽवस्थानाय नमस्ते ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/10.md#L36",
+      "role": "Aryaman · Hiraṇmaya",
+      "ids": [
+        "kurma",
+        "aryaman"
+      ],
+      "note": "The preceding description gives the tortoise form.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM013",
+      "work": "Bhāgavata",
+      "ref": "5.18.34–35",
+      "name": "Varāha",
+      "sa": "oṃ namo bhagavate mantra-tattva-liṅgāya yajña-kratave mahā-dhvarāvayavāya mahā-puruṣāya namaḥ karma-śuklāya tri-yugāya namas te",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Bhū · Uttarakuru",
+      "ids": [
+        "varaha",
+        "bhu"
+      ],
+      "note": "Triyuga is an epithet. It gives no numbered Yuga.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM014",
+      "work": "Devī Bhāgavata",
+      "ref": "8.10.6–8",
+      "name": "Varāha",
+      "sa": "ॐ नमो भगवते मन्त्रतत्त्वलिङ्गाय यज्ञक्रतवे महाध्वरावयवाय महावराहाय नमः कर्मशुक्लाय त्रियुगाय नमस्ते",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/10.md#L147",
+      "role": "Bhū · Uttarakuru",
+      "ids": [
+        "varaha",
+        "bhu"
+      ],
+      "note": "Triyuga is an epithet. It gives no numbered Yuga.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM015",
+      "work": "Bhāgavata",
+      "ref": "5.19.1–3",
+      "name": "Rāma",
+      "sa": "oṃ namo bhagavate uttamaślokāya nama ārya-lakṣaṇa-śīla-vratāya nama upaśikṣitātmana upāsita-lokāya namaḥ sādhu-vāda-nikaṣaṇāya namo brahmaṇya-devāya mahā-puruṣāya mahā-rājāya nama iti",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Hanumān · Kimpuruṣa",
+      "ids": [
+        "rama_dasharathi",
+        "hanuman",
+        "sita",
+        "laksmana"
+      ],
+      "note": "5.19.1 names Rāma as Lakṣmaṇa’s elder brother and mentions Sītā. The invocation in 3 ends with mahā-rājāya.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM016",
+      "work": "Devī Bhāgavata",
+      "ref": "8.10 between 13 and 14",
+      "name": "Rāma",
+      "sa": "ॐ नमो भगवते उत्तमश्लोकाय नम इति । आर्यलक्षणशीलव्रताय नम उपशिक्षितात्मने उपासितलोकाय नमः । साधुवादनिकषणाय नमो ब्रह्मण्यदेवाय महापुरुषाय महाभागाय नम इति ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/10.md#L254",
+      "role": "Hanumān · Kimpuruṣa",
+      "ids": [
+        "rama_dasharathi",
+        "hanuman",
+        "sita"
+      ],
+      "note": "8.10.13 identifies Dāśarathi, Sītārāma and Hanumān. The prayer reads महाभागाय.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM017",
+      "work": "Bhāgavata",
+      "ref": "5.19.9–11",
+      "name": "Nara-Nārāyaṇa",
+      "sa": "oṃ namo bhagavate upaśama-śīlāyoparatānātmyāya namo 'kiñcana-vittāya ṛṣi-ṛṣabhāya nara-nārāyaṇāya paramahaṃsa-parama-gurave ātmārāmādhipataye namo nama iti",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Nārada · Bhārata",
+      "ids": [
+        "nara_narayana",
+        "narada"
+      ],
+      "note": "Ākalpāntam in 5.19.9 sets a duration. No Kalpa name follows.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM018",
+      "work": "Devī Bhāgavata",
+      "ref": "8.11 after 1",
+      "name": "Nara-Nārāyaṇa",
+      "sa": "ॐ नमो भगवते उपशमशीलायोपरतानात्म्याय नमोऽकिञ्चनवित्ताय ऋषिऋषभाय नरनारायणाय परमहंसपरमगुरवे आत्मारामाधिपतये नमो नम इति ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/08/11.md#L37",
+      "role": "Nārada · Bhārata",
+      "ids": [
+        "nara_narayana",
+        "narada"
+      ],
+      "note": "The local speaker heading and the name नरनारायणाय identify the prayer.",
+      "kind": "Invocation",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM019",
+      "work": "Bhāgavata",
+      "ref": "4.8.53–54/0",
+      "name": "Vāsudeva",
+      "sa": "oṃ namo bhagavate vāsudevāya",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Nārada instructs Dhruva",
+      "ids": [
+        "vishnu",
+        "narada",
+        "dhruva_uttanapada"
+      ],
+      "note": "The text prints this line before verse 54.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM020",
+      "work": "Bhāgavata",
+      "ref": "12.6.66–67",
+      "name": "Āditya · Sūrya",
+      "sa": "oṃ namo bhagavate ādityāyākhila-jagatām ātma-svarūpeṇa kāla-svarūpeṇa catur-vidha-bhūta-nikāyānāṃ brahmādi-stamba-paryantānām antar-hṛdayeṣu bahir api cākāśa ivopādhināvyavadhīyamāno bhavān eka eva kṣaṇa-lava-nimeṣāvayavopacita-saṃvatsara-gaṇenāpām ādāna-visargābhyām imāṃ loka-yātrām anuvahati",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm",
+      "role": "Yājñavalkya addresses the Sun",
+      "ids": [
+        "surya",
+        "yajnavalkya"
+      ],
+      "note": "Kṣaṇa, lava, nimeṣa and years appear without conversion ratios.",
+      "kind": "Prayer verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM021",
+      "work": "Devī Bhāgavata",
+      "ref": "9.4.81",
+      "name": "Sarasvatī",
+      "sa": "ॐ ऐं ह्रीं क्लीं सरस्वत्यै बुधजनन्यै स्वाहा । सततं मन्त्रराजोऽयं दक्षिणे मां सदावतु ॥ ८१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/04.md#L1273",
+      "role": "Kavaca · south",
+      "ids": [
+        "sarasvati"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM022",
+      "work": "Devī Bhāgavata",
+      "ref": "9.43.49",
+      "name": "Svāhā · Vahnijāyā",
+      "sa": "सर्वसिद्धिं लभेत्स्तुत्वा मूलमन्त्रं मुने शृणु । ॐ ह्रीं श्रीं वह्निजायायै देव्यै स्वाहेत्यनेन च ॥ ४९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/43.md#L858",
+      "role": "Worship prescription",
+      "ids": [
+        "svaha"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM023",
+      "work": "Devī Bhāgavata",
+      "ref": "9.44.25",
+      "name": "Svadhā",
+      "sa": "ओं ह्रीं श्रीं क्लीं स्वधादेव्यै स्वाहेति च महामुने । समुच्चार्य तु सम्पूज्य स्तुत्वा तां प्रणमेद्‌ द्विजः ॥ २५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/44.md#L402",
+      "role": "Worship prescription",
+      "ids": [
+        "svadha"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM024",
+      "work": "Devī Bhāgavata",
+      "ref": "9.45.92",
+      "name": "Dakṣiṇā",
+      "sa": "ॐ श्रीं क्लीं ह्रीं दक्षिणायै स्वाहेति च विचक्षणः । पूजयेद्विधिवद्‌ भक्त्या दक्षिणां सर्वपूजिताम् ॥ ९२ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/45.md#L1405",
+      "role": "Worship prescription",
+      "ids": [
+        "dakshina"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM025",
+      "work": "Devī Bhāgavata",
+      "ref": "9.46.54",
+      "name": "Ṣaṣṭhī",
+      "sa": "नैवेद्यैर्विविधैश्चापि फलेन शोभनेन च । ॐ ह्रीं षष्ठीदेव्यै स्वाहेति विधिपूर्वकम् ॥ ५४ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/46.md#L861",
+      "role": "Worship prescription",
+      "ids": [
+        "shashthi"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM026",
+      "work": "Devī Bhāgavata",
+      "ref": "9.47.20–21",
+      "name": "Maṅgalacaṇḍikā",
+      "sa": "ददौ द्रव्याणि मूलेन मन्त्रेणैव च नारद । ॐ ह्रीं श्रीं क्लीं सर्वपूज्ये देवि मङ्‌गलचण्डिके ॥ २० ॥ हूँ हूँ फट् स्वाहाप्येकविंशाक्षरो मनुः । पूज्यः कल्पतरुश्चैव भक्तानां सर्वकामदः ॥ २१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/47.md#L300",
+      "role": "Worship prescription",
+      "ids": [
+        "mangalachandika"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM027",
+      "work": "Devī Bhāgavata",
+      "ref": "9.48.6",
+      "name": "Manasā",
+      "sa": "ॐ ह्रीं श्रीं क्लीं ऐं मनसादेव्यै स्वाहेति कीर्तितः । पञ्चलक्षजपेनैव मन्त्रसिद्धिर्भवेन्नृणाम् ॥ ६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/48.md#L90",
+      "role": "Worship prescription",
+      "ids": [
+        "manasa"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM028",
+      "work": "Devī Bhāgavata",
+      "ref": "9.48.121",
+      "name": "Manasā",
+      "sa": "सम्पूज्यादौ देवषट्कं पूजयामास तां सतीम् । ॐ ह्रीं श्रीं मनसादेव्यै स्वाहेत्येवं च मन्त्रतः ॥ १२१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/48.md#L1859",
+      "role": "Worship prescription",
+      "ids": [
+        "manasa"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM029",
+      "work": "Devī Bhāgavata",
+      "ref": "9.49.16",
+      "name": "Surabhī",
+      "sa": "ॐ सुरभ्यै नम इति मन्त्रस्तस्याः षडक्षरः । सिद्धो लक्षजपेनैव भक्तानां कल्पपादपः ॥ १६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/49.md#L252",
+      "role": "Worship prescription",
+      "ids": [
+        "surabhi"
+      ],
+      "note": "Keep the wording and its reporting particles intact.",
+      "kind": "Formula in verse",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM030",
+      "work": "Devī Bhāgavata",
+      "ref": "9.25.10",
+      "name": "Vṛndāvanī · Tulasī",
+      "sa": "लक्ष्मीमायाकामवाणीबीजपूर्वं दशाक्षरम् । वृन्दावनीति ङेऽन्तं च वह्निजायान्तमेव च ॥ १० ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/25.md#L166",
+      "role": "Worship prescription",
+      "ids": [
+        "tulasi"
+      ],
+      "note": "The instruction encodes how to assemble the formula. The Sanskrit is left unexpanded.",
+      "kind": "Construction rule",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM031",
+      "work": "Devī Bhāgavata",
+      "ref": "9.50.10–11",
+      "name": "Rādhā",
+      "sa": "ब्रह्मविष्ण्वादिभिर्नित्यं सेवितो यः परात्परः । श्रीराधेति चतुर्थ्यन्तं वह्नेर्जाया ततः परम् ॥ १० ॥ षडक्षरो महामन्त्रो धर्माद्यर्थप्रकाशकः । मायाबीजादिकश्चायं वाञ्छाचिन्तामणिः स्मृतः ॥ ११ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/50.md#L165",
+      "role": "Worship prescription",
+      "ids": [
+        "radha"
+      ],
+      "note": "The instruction encodes how to assemble the formula. The Sanskrit is left unexpanded.",
+      "kind": "Construction rule",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM032",
+      "work": "Brahma",
+      "ref": "61.24",
+      "name": "Nārāyaṇa",
+      "sa": "ॐ नमो नारायणाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/brahma-purANam/mUlam/061.md#L633",
+      "role": "Refrain",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "The surrounding verse lists multiple forms. Count the repeated refrain once here.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM033",
+      "work": "Agni",
+      "ref": "25.3",
+      "name": "Viṣṇu",
+      "sa": "ॐ नमो विष्णवे नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md#L72",
+      "role": "Ritual text",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM034",
+      "work": "Agni",
+      "ref": "25.3",
+      "name": "Narasiṃha",
+      "sa": "ॐ क्षौं ॐ नमो भगवते नरसिंहाय वै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/025_vAsudevAdimantranirUpaNam.md#L72",
+      "role": "Ritual text",
+      "ids": [
+        "narasimha"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM035",
+      "work": "Agni",
+      "ref": "75.37",
+      "name": "Agni",
+      "sa": "ॐ हां अग्नये स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md#L826",
+      "role": "Ritual text",
+      "ids": [
+        "agni"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM036",
+      "work": "Agni",
+      "ref": "75.37",
+      "name": "Soma",
+      "sa": "ॐ हां सोमाय स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md#L826",
+      "role": "Ritual text",
+      "ids": [
+        "soma"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM037",
+      "work": "Agni",
+      "ref": "75.37",
+      "name": "Agni and Soma",
+      "sa": "ॐ हां अग्नीषोमाभ्यां स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/075_agnisthApanAdikathanam.md#L826",
+      "role": "Ritual text",
+      "ids": [
+        "agni",
+        "soma"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM038",
+      "work": "Agni",
+      "ref": "98 after 6",
+      "name": "Ādhāraśakti",
+      "sa": "ॐ आधारशक्तये नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/098_gaurIpratiShThAvidhiH.md#L195",
+      "role": "Ritual text",
+      "ids": [
+        "adhara_shakti"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM039",
+      "work": "Agni",
+      "ref": "98 after 6",
+      "name": "Kūrma · Akūpāra",
+      "sa": "ॐ कूर्माय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/098_gaurIpratiShThAvidhiH.md#L195",
+      "role": "Ritual text",
+      "ids": [
+        "kurma"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM040",
+      "work": "Agni",
+      "ref": "98 after 6",
+      "name": "Skanda",
+      "sa": "ॐ स्कन्दाय च तथा नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/098_gaurIpratiShThAvidhiH.md#L195",
+      "role": "Ritual text",
+      "ids": [
+        "skanda"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM041",
+      "work": "Agni",
+      "ref": "98 after 6",
+      "name": "Nārāyaṇa",
+      "sa": "ॐ ह्रीं नारायणाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/098_gaurIpratiShThAvidhiH.md#L195",
+      "role": "Ritual text",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM042",
+      "work": "Agni",
+      "ref": "121.52",
+      "name": "Dhanada",
+      "sa": "ॐ धनदाय[^१] सर्वधनेशाय देहि मे धनं स्वाहा[^२]",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/121_jyotiHshAstraM.md#L1182",
+      "role": "Ritual text",
+      "ids": [
+        "dhanada"
+      ],
+      "note": "Footnote markers belong to the digital edition.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM043",
+      "work": "Agni",
+      "ref": "146.1",
+      "name": "Rudra",
+      "sa": "ॐ नमो भगवते रुद्राय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/146_aShTAShTakadevI.md#L39",
+      "role": "Ritual text",
+      "ids": [
+        "shiva"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM044",
+      "work": "Agni",
+      "ref": "146.5",
+      "name": "Śikhābhairava",
+      "sa": "ॐ क्ष्रौं शिखाभैरवाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/146_aShTAShTakadevI.md#L176",
+      "role": "Ritual text",
+      "ids": [
+        "shikhabhairava"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM045",
+      "work": "Agni",
+      "ref": "177.10",
+      "name": "Śrīdhara",
+      "sa": "ॐ श्रीं श्रीधराय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/177_dvitIyAvratAni.md#L224",
+      "role": "Ritual text",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM046",
+      "work": "Agni",
+      "ref": "185.6",
+      "name": "Durgā",
+      "sa": "ॐ दुर्गे दुर्गे रक्षणि स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/185_navamIvratAni.md#L147",
+      "role": "Ritual text",
+      "ids": [
+        "durga"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM047",
+      "work": "Agni",
+      "ref": "263.29",
+      "name": "Prajāpati",
+      "sa": "ॐ प्रजापतये स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/263_devapUjAvaishvadevAdibaliH.md#L654",
+      "role": "Ritual text",
+      "ids": [
+        "prajapati"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM048",
+      "work": "Agni",
+      "ref": "297.16",
+      "name": "Subhadrā",
+      "sa": "ॐ सुभद्रायै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/297_gonasAdichikitsA.md#L358",
+      "role": "Ritual text",
+      "ids": [
+        "subhadra"
+      ],
+      "note": "The context concerns medicines. No identification with an epic namesake follows.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM049",
+      "work": "Agni",
+      "ref": "297.16",
+      "name": "Suprabhā",
+      "sa": "ॐ सुप्रभायै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/297_gonasAdichikitsA.md#L358",
+      "role": "Ritual text",
+      "ids": [
+        "suprabha"
+      ],
+      "note": "The context concerns medicines. No identification with an epic namesake follows.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM050",
+      "work": "Agni",
+      "ref": "312.15",
+      "name": "Jvālāmāninī",
+      "sa": "ॐ नमो भगवति ज्वालामानिनि गृध्रगणपरिवृते स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md#L346",
+      "role": "Ritual text",
+      "ids": [
+        "jvalamanini"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM051",
+      "work": "Agni",
+      "ref": "312.15",
+      "name": "Śrī · Lakṣmī",
+      "sa": "ॐ श्रीं ह्रीं क्लीं श्रियै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md#L346",
+      "role": "Ritual text",
+      "ids": [
+        "lakshmi"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM052",
+      "work": "Agni",
+      "ref": "312.16",
+      "name": "Gaurī",
+      "sa": "ॐ ह्रीं गौर्यै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md#L375",
+      "role": "Ritual text",
+      "ids": [
+        "uma"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM053",
+      "work": "Agni",
+      "ref": "312.27",
+      "name": "Anaṅga · Smara",
+      "sa": "ॐ ह्रीं अनङ्गाय नमः ॐ ह्रीं ह्रीं स्मराय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md#L619",
+      "role": "Ritual text",
+      "ids": [
+        "kama"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM054",
+      "work": "Agni",
+      "ref": "312.28",
+      "name": "Nityaklinnā",
+      "sa": "ॐ छं नित्यक्लिन्ने मदद्रवे स्वाहा",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/312_nAnAmantrAH.md#L642",
+      "role": "Ritual text",
+      "ids": [
+        "nityaklinna"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM055",
+      "work": "Agni",
+      "ref": "323.13",
+      "name": "Vṛṣabha",
+      "sa": "ॐ वृषभाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/323_rudrashAntiH.md#L358",
+      "role": "Ritual text",
+      "ids": [
+        "vrishabha"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM056",
+      "work": "Agni",
+      "ref": "325.4",
+      "name": "Gaurī",
+      "sa": "ॐ ह्रीं सः शौं गौर्यै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/325_gauryAdipUjA.md#L97",
+      "role": "Ritual text",
+      "ids": [
+        "uma"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM057",
+      "work": "Agni",
+      "ref": "347.16",
+      "name": "Caṇḍikā · Durgā",
+      "sa": "ॐ चण्डिकायै विद्महे भगवत्यै धीमहि तन्नो दुर्गा प्रचोदयात्",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/347_ekAxarAbhidhAnaM.md#L365",
+      "role": "Ritual text",
+      "ids": [
+        "durga"
+      ],
+      "note": "",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM058",
+      "work": "Agni",
+      "ref": "347.21",
+      "name": "Gaṇapati",
+      "sa": "गं वा गणपतये नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/agni-purANam/sarva-prastutiH/347_ekAxarAbhidhAnaM.md#L476",
+      "role": "Ritual text",
+      "ids": [
+        "ganapati"
+      ],
+      "note": "Preserve vā in the prescription.",
+      "kind": "Prescription",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM059",
+      "work": "Liṅga",
+      "ref": "2.45.14–15",
+      "name": "Brahmā",
+      "sa": "ॐ भूः ब्रह्मणे नमः॥ ४५.१४ ॥ ॐ भूः ब्रह्मणे स्वाहा॥ ४५.१५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L347",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "brahma"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM060",
+      "work": "Liṅga",
+      "ref": "2.45.16–17",
+      "name": "Viṣṇu",
+      "sa": "ॐ भुवः विष्णवे नमः॥ ४५.१६ ॥ ॐ भुवः विष्णवे स्वाहा॥ ४५.१७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L383",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM061",
+      "work": "Liṅga",
+      "ref": "2.45.18–19",
+      "name": "Rudra",
+      "sa": "ॐ स्वः रुद्राय नमः॥ ४५.१८ ॥ ॐ स्वः रुद्राय स्वाहा॥ ४५.१९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L419",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "shiva"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM062",
+      "work": "Liṅga",
+      "ref": "2.45.20–21",
+      "name": "Īśvara",
+      "sa": "ॐ महः ईश्वराय नमः॥ ४५.२० ॥ ॐ महः ईश्वराय स्वाहा॥ ४५.२१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L455",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "ishvara"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM063",
+      "work": "Liṅga",
+      "ref": "2.45.22–23",
+      "name": "Prakṛti",
+      "sa": "ॐ जनः प्रकृतये नमः॥ ४५.२२ ॥ ॐ जनः प्रकृतये स्वाहा॥ ४५.२३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L491",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "prakriti"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM064",
+      "work": "Liṅga",
+      "ref": "2.45.24–25",
+      "name": "Mudgala",
+      "sa": "ॐ तपः मुद्गलाय नमः॥ ४५.२४ ॥ ॐ तपः मुद्गलाय स्वाहा॥ ४५.२५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L527",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "mudgala"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM065",
+      "work": "Liṅga",
+      "ref": "2.45.26–27",
+      "name": "Puruṣa",
+      "sa": "ॐ ऋतं पुरुषाय नमः॥ ४५.२६ ॥ ॐ ऋतं परुषाय स्वाहा॥ ४५.२७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L563",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "purusha"
+      ],
+      "note": "Verse 27 reads परुषाय beside पुरुषाय in 26. Uncorrected pending collation.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM066",
+      "work": "Liṅga",
+      "ref": "2.45.28–29",
+      "name": "Śiva",
+      "sa": "ॐ सत्यं शिवाय नमः॥ ४५.२८ ॥ ॐ सत्यं शिवाय स्वाहा॥ ४५.२९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L599",
+      "role": "Homa · salutation and offering",
+      "ids": [
+        "shiva"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM067",
+      "work": "Liṅga",
+      "ref": "2.45.30–31",
+      "name": "Śarva",
+      "sa": "ॐ शर्व धरां मे गोपाय घ्राणे गन्धं शर्वाय देवाय भूर्नमः॥ ४५.३० ॥ ॐ शर्व धरां मे गोपाय घ्राणे गन्धं शर्वाय भूः स्वाहा॥ ४५.३१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L635",
+      "role": "Homa · earth",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM068",
+      "work": "Liṅga",
+      "ref": "2.45.32–33",
+      "name": "Śarva · consort",
+      "sa": "शर्व धरां मे गोपाय घ्राणे गन्धं शर्वस्य देवस्य पत्न्यै भूर्नमः॥ ४५.३२ ॥ ॐ शर्व धरां मे गोपाय घ्राणे गन्धं सर्वपत्न्यैभूः स्वाहा॥ ४५.३३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L671",
+      "role": "Homa · earth",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM069",
+      "work": "Liṅga",
+      "ref": "2.45.34–35",
+      "name": "Bhava",
+      "sa": "ॐ भव जलं मे गोपाय जिह्वायं रसं भवाय देवाय भुवो नमः॥ ४५.३४ ॥ ॐ भव जलं मे गोपाय जिह्वायां रसं भवाय देवाय भुवः स्वाहा॥ ४५.३५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L707",
+      "role": "Homa · water",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM070",
+      "work": "Liṅga",
+      "ref": "2.45.36–37",
+      "name": "Bhava · consort",
+      "sa": "ॐ भव जलं मे गोपाय जिह्वायां रसं भवस्य देवस्य पत्न्यै भुवो नमः॥ ४५.३६ ॥ ॐ भव जलं मे गोपाय जिह्वायां रसं भवस्य पत्न्यै भुवः स्वाहा॥ ४५.३७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L743",
+      "role": "Homa · water",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM071",
+      "work": "Liṅga",
+      "ref": "2.45.38–39",
+      "name": "Rudra",
+      "sa": "रुद्राग्निं मे गोपाय नेत्रे रूपं रुद्राय देवाय स्वरों नमः॥ ४५.३८ ॥ रुद्राग्निं मे गोपाय नेत्रे रूपं रुद्राय देवाय स्वः स्वाहा॥ ४५.३९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L779",
+      "role": "Homa · fire",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM072",
+      "work": "Liṅga",
+      "ref": "2.45.40–41",
+      "name": "Rudra · consort",
+      "sa": "रुद्राग्निं मे गापाय नेत्रे रूपं रुद्रस्य पत्न्यै स्वरों नमः॥ ४५.४० ॥ रुद्राग्निं मे गोपाय नेत्रे रूपं रुद्रस्य देवस्य पत्न्यैस्वः स्वाहा॥ ४५.४१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L815",
+      "role": "Homa · fire",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM073",
+      "work": "Liṅga",
+      "ref": "2.45.42–43",
+      "name": "Ugra",
+      "sa": "उग्र वायुं मे गोपाय त्वचि स्पर्शं उग्राय देवाय महर्नमः॥ ४५.४२ ॥ उग्र वायूं मे गोपाय त्वचि स्पर्शमुग्राय देवाय महः स्वाहा॥ ४५.४३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L851",
+      "role": "Homa · air",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM074",
+      "work": "Liṅga",
+      "ref": "2.45.44–45",
+      "name": "Ugra · consort",
+      "sa": "उग्र वायुं मे गोपाय त्वचि स्पर्शमुग्रस्य देवस्य पत्न्यै महरों नमः॥ ४५.४४ ॥ ॐ उग्र वायुं मो गोपाय त्वचि स्पर्शमुग्रस्य देवस्य पत्न्यै देवाय जनः स्वाहा॥ ४५.४५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L887",
+      "role": "Homa · air",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM075",
+      "work": "Liṅga",
+      "ref": "2.45.46–47",
+      "name": "Bhīma",
+      "sa": "भीम सुषिरं मे गोपाय श्रोत्रे शब्दं भीमाय देवाय जनो नमः॥ ४५.४६ ॥ भीम सुषिरं मे गोपाय श्रोत्रे शब्दं भीमाय देवाय जनः स्वाहा॥ ४५.४७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L923",
+      "role": "Homa · space",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM076",
+      "work": "Liṅga",
+      "ref": "2.45.48–49",
+      "name": "Bhīma · consort",
+      "sa": "भीम सुषिरं मे गोपाय श्रोत्रे शब्दं भीमस्य पत्न्यै जनो नमः॥ ४५.४८ ॥ भीम सुषिरं मे गोपाय श्रोत्रे शब्दं भीमस्य देवस्य पत्न्यै जनः स्वाहा॥ ४५.४९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L959",
+      "role": "Homa · space",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM077",
+      "work": "Liṅga",
+      "ref": "2.45.50–51",
+      "name": "Īśa",
+      "sa": "ईश रजो मे गोपाय द्रव्ये तृष्णामीशाय देवाय तपो नमः॥ ४५.५० ॥ ईश रजो मे गोपाय द्रव्ये तृष्णमीशाय देवाय तपः स्वाहा॥ ४५.५१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L995",
+      "role": "Homa · rajas",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM078",
+      "work": "Liṅga",
+      "ref": "2.45.52–53",
+      "name": "Īśa · consort",
+      "sa": "रजो मे गोपाय द्रव्ये तृष्णामीशस्य पत्न्यै तपो नमः॥ ४५.५२ ॥ ईश रजो मे गोपाय द्रव्ये तृष्णमीशस्य पत्न्यै तपः स्वाहा॥ ४५.५३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1031",
+      "role": "Homa · rajas",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM079",
+      "work": "Liṅga",
+      "ref": "2.45.54–55",
+      "name": "Mahādeva",
+      "sa": "महादेव सत्यं मे गोपाय श्रद्धां धर्मे महादेवाय ऋतं नमः॥ ४५.५४ ॥ महादेव सत्यं मे गोपाय श्रद्धां धर्मे महादेवाय ऋतं स्वाहा॥ ४५.५५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1067",
+      "role": "Homa · truth",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM080",
+      "work": "Liṅga",
+      "ref": "2.45.56–57",
+      "name": "Mahādeva · consort",
+      "sa": "महादेव सत्यं मे गोपाय श्रद्धां धर्मे महादेवाय पत्न्यै ऋतं नमः॥ ४५.५६ ॥ महादेव सत्यं म गोपाय श्रद्धां महादेवस्य पत्न्यै ऋतं स्वाहा॥ ४५.५७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1103",
+      "role": "Homa · truth",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM081",
+      "work": "Liṅga",
+      "ref": "2.45.58–59",
+      "name": "Paśupati",
+      "sa": "पशुपते पाशं मे गोपाय भोक्तृत्वभोग्यं पशुपतये देवाय सत्यं नमः॥ ४५.५८ ॥ पशुपते पाशं मे गोपाय भोक्तृत्वभाग्यं पशुपतये देवस्य सत्यं स्वाहा॥ ४५.५९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1139",
+      "role": "Homa · bond",
+      "ids": [
+        "shiva"
+      ],
+      "note": "The form follows its local vocative.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM082",
+      "work": "Liṅga",
+      "ref": "2.45.60–61",
+      "name": "Paśupati · consort",
+      "sa": "ॐ पशुपते पाशं मे गोपाय योक्तृत्वभोग्यं पशुपते र्देवस्य पत्न्यै सत्यं नमः॥ ४५.६० ॥ ॐ पशुपते पाशं म गोपाय योक्तृत्वभोग्यं पशुपतेर्देवस्य पत्न्यै सत्यं स्वाहा॥ ४५.६१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1175",
+      "role": "Homa · bond",
+      "ids": [
+        "shiva"
+      ],
+      "note": "Consort indexed by relation only. Check spelling in the digital text.",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM083",
+      "work": "Liṅga",
+      "ref": "2.45.62–63",
+      "name": "Śiva",
+      "sa": "ॐ शिवाय नमः॥ ४५.६२ ॥ ॐ शिवाय सत्यं स्वाहा॥ ४५.६३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/045.md#L1211",
+      "role": "Homa · conclusion",
+      "ids": [
+        "shiva"
+      ],
+      "note": "",
+      "kind": "Paired formulas",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM084",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Gaṇapati",
+      "sa": "ॐगं गणपतये नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L298-L298",
+      "role": "Entrance rite",
+      "ids": [
+        "ganapati"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM085",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Kṣetrapāla",
+      "sa": "ॐक्षां क्षेत्रपालाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L298-L298",
+      "role": "Entrance rite",
+      "ids": [
+        "kshetrapala"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM086",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Gurus",
+      "sa": "ॐगं गुरुभ्यो नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L298-L298",
+      "role": "Entrance rite",
+      "ids": [
+        "gurus"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM087",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Kuladevī",
+      "sa": "ॐकौं कुलदेव्यै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L299-L299",
+      "role": "Entrance rite",
+      "ids": [
+        "kuladevi"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM088",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Nandin",
+      "sa": "ॐ नन्दिने नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L299-L299",
+      "role": "Entrance rite",
+      "ids": [
+        "nandin"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM089",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Mahākāla",
+      "sa": "ॐमहाकालाय नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L299-L299",
+      "role": "Entrance rite",
+      "ids": [
+        "mahakala"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM090",
+      "work": "Skanda",
+      "ref": "1.2.41 between 94 and 95",
+      "name": "Dhātṛ and Vidhātṛ",
+      "sa": "ॐधात्रे विधात्रै नमः",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/01_mAheshvara-khaNDaH/2_kaumArikA-khaNDaH/41.md#L299-L299",
+      "role": "Entrance rite",
+      "ids": [
+        "dhatr",
+        "vidhatr"
+      ],
+      "note": "The passage also addresses groups. No individual name is supplied for the gurus or family deity.",
+      "kind": "Formula",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM091",
+      "work": "Brahmāṇḍa",
+      "ref": "2.33.3–4",
+      "name": "Kṛṣṇa",
+      "sa": "गोपीजनपदस्यात वल्लभाय समुच्चरेत् । स्वाहान्तोऽयं महामन्त्रो दशार्णो भुक्तिमुक्तिदः ॥ २.३३.३ ॥ सदाशिवस्त्वस्य ऋषिः पङ्क्तिश्छन्द उदाहृतम् । देवता कृष्ण उदितो विनियोगोऽखिलाप्तये ॥ २.३३.४ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/brahmANDa-purANam/sarva-prastutiH/2/33.md#L70",
+      "role": "Vasiṣṭha responds to Sagara",
+      "ids": [
+        "krishna",
+        "vasistha",
+        "sagara"
+      ],
+      "note": "The verse supplies a ten-syllable prescription. The following verse names Kṛṣṇa.",
+      "kind": "Construction rule",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM092",
+      "work": "Brahmāṇḍa",
+      "ref": "2.33.6–10",
+      "name": "Kṛṣṇa",
+      "sa": "त्रैलोक्यविजयप्राप्तौ विनियोगः प्रकीर्त्तितः । प्रणवो मेशिरः पातु श्रीकृष्णाय नमः सदा ॥ २.३३.६ ॥ पायात्कपालं कृष्णाय स्वाहेति सततं मम । कृष्णेति पातु नेत्रे मे कृष्णस्वाहेति तारकाम् ॥ २.३३.७ ॥ हरये नम इत्येष भ्रूलतां पातु मे सदा । ओं गोविन्दाय स्वाहेति नासिकां पातु सन्ततम् ॥ २.३३.८ ॥ गोपालाय नमो गण्डं पातु मे सततं मनुः । क्लीं कृष्णाय नमः कर्णौं पातु कल्पतरुर्मम ॥ २.३३.९ ॥ श्रीं कृष्णाय नमः पातु नित्यं मेऽधरयुग्मकम् । ओं गोपीशाय स्वाहेति दन्तपङ्क्तिं ममावतु ॥ २.३३.१० ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/brahmANDa-purANam/sarva-prastutiH/2/33.md#L136",
+      "role": "Vasiṣṭha responds to Sagara",
+      "ids": [
+        "krishna",
+        "vasistha",
+        "sagara"
+      ],
+      "note": "The preceding verse 5 gives a new seer and metre for the kavaca. These verses invoke Kṛṣṇa, Gopāla and Gopīśa for different parts of the body.",
+      "kind": "Kavaca verses",
+      "group": "Prayers and prescriptions"
+    },
+    {
+      "id": "PM093",
+      "work": "Skanda",
+      "ref": "2.2.28.18–21, 27",
+      "name": "Narasiṃha",
+      "sa": "सिंहयन्त्रं समालेख्य तस्योपरि निवेश्य च ॥ १८ ॥ दीक्षयित्वा मन्त्रराजं साक्षादाथर्वणोदितम् ॥ आहुर्वैष्णवनिर्वाणं यं वेदान्तपरायणाः ॥ १९ ॥ यत्र वेदाश्च चत्वारः साक्षान्नित्यं प्रतिष्ठिताः ॥ यमधीत्य महामन्त्रं मनुः स्वायम्भुवः पुरा ॥ 2.2.28.२० ॥ सृष्टिं चकार भगवान्प्राप्तमस्माच्चतुर्मुखात् ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/2_puruShottama-jagannAtha-mAhAtmyam/028.md#L41-L46",
+      "role": "Brahmā · Indradyumna · earlier Svāyambhuva",
+      "ids": [
+        "narasimha",
+        "brahma",
+        "indradyumna",
+        "manu_svayambhuva"
+      ],
+      "note": "The earlier recipient learned the mantra. Verse 27 names the king and Narasiṃha. No substitution from Bhāgavata.",
+      "kind": "Named transmission",
+      "group": "Named transmissions"
+    },
+    {
+      "id": "PM094",
+      "work": "Skanda",
+      "ref": "2.2.29.3–4",
+      "name": "Balabhadra and Nārāyaṇa",
+      "sa": "ता एव सिंहासनगाः सर्वे ते ददृशुः पुनः ॥ द्विषडक्षरमन्त्रेण बलभद्रमपूजयत् ॥ ३ ॥ सूक्तेन पौरुषेणैनं नारायणमनामयम् ॥ देवीसूक्तेन चक्रं च द्वादशाक्षरकेण च ॥ पूजयित्वानुग्रहाय पार्थिवस्य न्यवेदयत् ॥ ४ ॥ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/2_puruShottama-jagannAtha-mAhAtmyam/029.md#L10-L14",
+      "role": "Consecration",
+      "ids": [
+        "balabhadra",
+        "vishnu",
+        "brahma"
+      ],
+      "note": "Dviṣaḍakṣara gives twelve syllables for Balabhadra. The text also mentions Puruṣa and Devī hymns and the cakra.",
+      "kind": "Named transmission",
+      "group": "Named transmissions"
+    },
+    {
+      "id": "PM095",
+      "work": "Skanda",
+      "ref": "2.2.23.55–57",
+      "name": "Brahmā and Janārdana",
+      "sa": "पूर्वे परार्द्धे भो देवाः क्षेत्रं श्रीपुरुषोत्तमम् ॥ ५५ ॥ नीलाश्मवपुरास्थाय न तत्याज जनार्दनः ॥ साम्प्रतं मे द्वितीयं तु परार्द्धं समुपस्थितम् ॥ ५६ ॥ मनुः स्वायम्भुवो नाम श्वेतवाराहकल्पके ॥ प्रवर्त्ततेऽयं कालो वै प्रातराद्यदिनस्य च ॥ ५७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/2_puruShottama-jagannAtha-mAhAtmyam/023.md#L121-L125",
+      "role": "Brahmā to the gods",
+      "ids": [
+        "brahma",
+        "vishnu",
+        "manu_svayambhuva"
+      ],
+      "note": "The second parārdha, Śvetavārāha, Svāyambhuva and first morning occur together.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM096",
+      "work": "Skanda",
+      "ref": "2.2.23.41–43",
+      "name": "Brahmā and Indradyumna",
+      "sa": "गीतगानावसरतो भूयान्कालो गतस्तव ॥ मन्वन्तरो हि दिव्यानां युगानामेकसप्ततिः ॥ ४१ ॥ तव वंशोऽपि विच्छिन्नः कोटिशः क्षितिपा गताः ॥ देवोंऽतिमश्च प्रासादो द्वयमत्रावशिष्यते ॥ ४२ ॥ द्वितीयस्य मनोरादियुगं स्वारोचिषस्य तु ॥ ममान्तिकेऽत्र वसतोमृत्युर्वा न जरा तथा ॥ ४३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/2_puruShottama-jagannAtha-mAhAtmyam/023.md#L90-L95",
+      "role": "Brahmā to Indradyumna",
+      "ids": [
+        "brahma",
+        "indradyumna",
+        "manu_svarocisha"
+      ],
+      "note": "The visit spans a change of Manu. The second Manu’s opening Yuga appears here.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM097",
+      "work": "Skanda",
+      "ref": "2.2.23.74–75",
+      "name": "Brahmā and Indradyumna",
+      "sa": "इन्द्रद्युम्नोऽग्रतो यातु प्रतिष्ठावस्तुसम्भृतौ ॥ सहायास्तत्र भवत यूयं क्षीणाधिकारिणः ॥ ७४ ॥ मन्वन्तरं व्यतीतं वै प्रथमं साम्प्रतं सुराः ॥ इन्द्रद्युम्नेन सहितास्तत्र गत्वा सुरोत्तमाः ॥ ७५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/2_puruShottama-jagannAtha-mAhAtmyam/023.md#L158-L161",
+      "role": "Brahmā to the gods",
+      "ids": [
+        "brahma",
+        "indradyumna"
+      ],
+      "note": "The first Manvantara is said to have passed. Keep the two temporal viewpoints.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM098",
+      "work": "Skanda",
+      "ref": "2.1.36.34–36",
+      "name": "Vaivasvata",
+      "sa": "सप्तत्या सैकया कालो युगानामन्तरं मनोः ॥ अस्मिञ्छ्वेतवराहाख्ये कल्पे जातान्मनूञ्छृणु ॥ ३४ ॥ स्वायम्भुवः स्यात्प्रथमस्ततः स्वारोचिषो मनुः ॥ उत्तमस्तामसाख्यश्च रैवतश्चाक्षुषाह्वयः ॥ ३५ ॥ एते गताः प्राङ्मनवः षट्सेन्द्रसुरतापसाः ॥ वैवस्वतो वर्ततेऽद्य सप्तमो मनुरर्जुन ॥ ३६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/1_venkaTAchala-mAhAtmyam/036_varAhAvatArakIrtanam.md#L73-L78",
+      "role": "Address to Arjuna",
+      "ids": [
+        "arjuna",
+        "manu",
+        "manu_svayambhuva",
+        "manu_svarocisha",
+        "uttama_manu",
+        "tamasa_manu",
+        "raivata_manu",
+        "cakshusha_manu"
+      ],
+      "note": "Śvetavarāha with short a in varāha. Six Manus have elapsed and Vaivasvata is seventh here.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM099",
+      "work": "Skanda",
+      "ref": "2.1.36.41",
+      "name": "Brahmā",
+      "sa": "चतुर्दश विधातुस्ते भवन्ति मनवोऽहनि ॥ तत्कल्पसञ्ज्ञं तस्यान्ते निशा स्यात्तत्समा शृणु ॥ ४१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/skanda-purANam/sarva-prastutiH/02_vaiShNava-khaNDaH/1_venkaTAchala-mAhAtmyam/036_varAhAvatArakIrtanam.md#L87-L88",
+      "role": "Daytime measure",
+      "ids": [
+        "brahma",
+        "manu"
+      ],
+      "note": "Fourteen Manus in one daytime. Verse 34 gives 71 Yugas per Manu.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM100",
+      "work": "Śiva",
+      "ref": "Rudra, Sṛṣṭi 7.59–60",
+      "name": "Viṣṇu",
+      "sa": "एवं वर्षसहस्रं च चरन्विष्णुरधो गतः । तथाप्रभृति लोकेषु श्वेतवाराहसञ्ज्ञकः ॥ ५९ ॥ कल्पो बभूव देवर्षे नराणां कालसञ्ज्ञकः ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/shiva-purANam/2_rudra-saMhitA/1_sRShTi-khaNDaH/07.md#L138-L140",
+      "role": "Name of the Kalpa",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "Śvetavārāha is named. The excerpt gives no ordinal.",
+      "kind": "Context",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM101",
+      "work": "Durgā Saptashatī · Pāṭhavidhi",
+      "ref": "Recitation instructions, line 45",
+      "name": "Saṅkalpa",
+      "sa": "श्रीब्रह्मणो द्वितीयपरार्द्धे श्रीश्वेतवाराहकल्पे वैवस्वतमन्वन्तरे अष्टाविंशतितमे कलियुगे प्रथमचरणे",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/_index.md#L45-L45",
+      "role": "Worshipper’s calendar",
+      "ids": [
+        "brahma",
+        "manu"
+      ],
+      "note": "Ritual supplement. The nearby amuka blanks belong to a particular performance. No attribution to a numbered Mārkaṇḍeya verse.",
+      "kind": "Recital calendar",
+      "group": "Chronology and boundaries"
+    },
+    {
+      "id": "PM102",
+      "work": "Brahmāṇḍa",
+      "ref": "After 3.44, closing lines",
+      "name": "Rāma and Vāsudeva",
+      "sa": "ओं नमो भगवते वासुदेवाय । रामाय नमः समाप्तमिदं ब्रह्माण्डमहापुराणम् ।",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/brahmANDa-purANam/sarva-prastutiH/3/44.md#L3305-L3307",
+      "role": "Closing salutation",
+      "ids": [
+        "vishnu"
+      ],
+      "note": "The bare name at the end of the file supplies no genealogy. Excluded from the count of chapter invocations.",
+      "kind": "Colophon",
+      "group": "Chronology and boundaries"
+    }
+  ],
+  "natal": [
+    [
+      "Vālmīki",
+      "CE and received kept separate",
+      "No change",
+      "No ordinal from a Purāṇic battle transfers to the birth."
+    ],
+    [
+      "Adhyātma",
+      "Tretā opening",
+      "No change",
+      "No multiplier for descents."
+    ],
+    [
+      "Ānanda",
+      "Sāra, Manohara 9 and 12 kept distinct",
+      "No change",
+      "Rings and koṭiśaḥ lack a rate."
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Daśaratha’s speech",
+      "No change",
+      "Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified."
+    ],
+    [
+      "Adbhuta",
+      "Second battle",
+      "No change",
+      "A further adversary gives no further birth."
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Eleventh Rāma birth",
+      "No change",
+      "No interval for converting this ordinal into Kalpas."
+    ],
+    [
+      "Vedānta",
+      "No new time marker",
+      "No change",
+      "No recurrence multiplier."
+    ]
+  ],
+  "time": [
+    [
+      "PM095",
+      "Skanda 2.2.23.55–57",
+      "Brahmā recalls the first morning",
+      "Second parārdha · Śvetavārāha · Svāyambhuva"
+    ],
+    [
+      "PM096–097",
+      "Skanda 2.2.23.41–43, 75",
+      "Indradyumna’s visit",
+      "First Manvantara elapsed · opening Yuga of Svārociṣa"
+    ],
+    [
+      "PM098–099",
+      "Skanda 2.1.36.34–36, 41",
+      "Address to Arjuna",
+      "Śvetavarāha · six elapsed · Vaivasvata seventh"
+    ],
+    [
+      "PM100",
+      "Śiva, Rudra, Sṛṣṭi 7.59–60",
+      "Viṣṇu’s descent",
+      "Śvetavārāha · no ordinal in these lines"
+    ],
+    [
+      "PM101",
+      "Durgā Saptashatī, Pāṭhavidhi",
+      "Reciter’s calendar",
+      "Śvetavārāha · Vaivasvata · Kali qualified by 28th · first quarter"
+    ]
+  ],
+  "parallel": [
+    [
+      "Saṅkarṣaṇa",
+      "Śiva · Ilāvṛta",
+      "5.17.15–17_1",
+      "8.8.8–12"
+    ],
+    [
+      "Hayagrīva · Dharma",
+      "Bhadraśravas · Bhadrāśva",
+      "5.18.1–2",
+      "8.8.21–24"
+    ],
+    [
+      "Narasiṃha",
+      "Prahlāda · Harivarṣa",
+      "5.18.7–8",
+      "8.9.1–3"
+    ],
+    [
+      "Hṛṣīkeśa · Kāma",
+      "Ramā (Lakṣmī) · Ketumāla",
+      "5.18.15–18",
+      "8.9 after 11"
+    ],
+    [
+      "Matsya",
+      "Manu · Ramyaka",
+      "5.18.24–25",
+      "8.9 after 18"
+    ],
+    [
+      "Kūrma · Akūpāra",
+      "Aryaman · Hiraṇmaya",
+      "5.18.29–30",
+      "8.10.1–2"
+    ],
+    [
+      "Varāha",
+      "Bhū · Uttarakuru",
+      "5.18.34–35",
+      "8.10.6–8"
+    ],
+    [
+      "Rāma",
+      "Hanumān · Kimpuruṣa",
+      "5.19.1–3",
+      "8.10 between 13 and 14"
+    ],
+    [
+      "Nara-Nārāyaṇa",
+      "Nārada · Bhārata",
+      "5.19.9–11",
+      "8.11 after 1"
+    ]
+  ]
+}
