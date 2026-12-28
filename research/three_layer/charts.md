@@ -962,3 +962,76 @@ The principal birth’s ruling Manu and Mahāyuga number stay open in each chart
 | Three days → fourth → seventh | Shore → Vibhīṣaṇa → counsel | Keep local counts separate. | 309–311 |
 
 The exchange in 299–300 gives no licensed date for the water-pot episode in another work. The locatives *śiraḥsthite sūrye ... uttarāphalgunīyute* allow reading the latter adjective with the Sun. The wording alone supplies no degree, measured altitude or explicit lunar longitude. No fitting, assumed birth year or astronomical constants enter these charts.
+
+## 75. Hanumān’s ring and the two Rāvaṇa battles
+
+**Result.** The complete Pātāla retrieval at the moment of departure remains unverified in the Sanskrit examined. The strongest new timing evidence comes from Rāma’s own summary in [Ānanda, Manohara 17.24–27, print p. 745](https://archive.org/details/srimad-ananda-ramayana/page/n761/mode/1up).
+
+> बहुमुद्रादर्शनं च सेतुबन्धस्ततः परम् ॥ २६ ॥
+
+“Seeing many rings, and after that the building of the bridge.” *Tataḥ param* fixes the order. The preceding verses mention the visit to Laṅkā and its burning. Sāra 9.278–298 and 312–315 give the details. Sītā sends a ring back, a monkey drops it into a sage’s water pot, Hanumān cannot exhaust the rings and Rāma discloses the lesson. The summary and the full scene describe one event.
+
+The test asks for five actions together in one continuous passage. A dash means that the passage does not establish that action. A hymn’s general epithet is insufficient. A chronology may span adjacent chapters, but the actors, mission and object must remain the same.
+
+| Source unit | Rāma’s final departure | Ring lost or dropped | Rāma orders recovery | Hanumān goes below | Many Rāma rings | What happens |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ānanda · Sāra 9 | — | Yes | — | — | Yes | Another monkey drops it into a water pot. The sage asks him to count. |
+| Ānanda · Sāra 11 | — | — | — | Yes | — | The objects of the search are Rāma and Lakṣmaṇa. |
+| Ānanda · Manohara 17 | — | — | — | — | Yes | A reminder of the same display before the bridge. |
+| Ānanda · Pūrṇa 5–6 | Yes | — | — | — | — | Hanumān goes to Himaparvata. Makaradhvaja goes to Pātāla. |
+| Vālmīki · Uttara | Yes | — | — | — | — | Hanumān’s vow precedes the Sarayū scene. |
+| Adhyātma · Uttara | Yes | — | — | — | — | Rāma directs Hanumān to live long before the Sarayū scene. |
+| Laghurāmāyaṇa · Sītā search | — | — | — | — | — | Travel is possible. No actual descent is described here. |
+| Hanumatsahasranāma · epithets | — | — | — | — | — | Attributes of Hanumān, with no connected action. |
+
+The closest lexical parallel outside the narratives is the Hanumatsahasranāma (HX20). Its epithets include *saptapātālagāmī* and *mudrāpahārī*. The latter can describe taking a seal or ring. It specifies neither a lost ring nor its owner. The hymn’s own colophon attributes it to the Mantramahārṇava. No Purāṇic attribution or historical priority is inferred. In the Laghurāmāyaṇa (HX15) Sugrīva says that travel is unobstructed even in Pātāla. The instruction in the same passage concerns Sītā. In Vālmīki, the synopsis mentions a ring and a cave side by side. The full chapters separate the messenger’s token from the party’s escape with Svayaṃprabhā.
+
+**At departure.** Ānanda Pūrṇa 5.13 sends Hanumān to Himaparvata for austerities. The object of *preṣayāmāsa* in 5.15 is *makaradhvajam*, his son. Pūrṇa 6.2 gives the actual declaration of departure with Sītā. Texts that place a token elsewhere or describe another descent cannot establish the combined errand. The earliest Sanskrit source of that exact telling remains open.
+
+### Two Kalpas in the Viṣṇudharmottara
+
+**This extends §§72–74.** The earlier open fields describe what the Rāmāyaṇas establish internally. A Purāṇa explicitly tells us how its speaker assigns two accounts. That is a new external attribution. It cannot silently fill the epic’s own chart.
+
+[Mārkaṇḍeya’s comparison, printed 1.81.22–27 and 1.82.5–8 on one leaf](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) gives an unusually specific test. After the sixth Manvantara, the past battle falls in the 24th Tretā of the seventh. Mārkaṇḍeya says he told Yudhiṣṭhira the past event in Kāmyaka and attributes the present account to Vālmīki. The following chapter again has six elapsed Manus and the 24th Tretā. Its *tasyaiva* refers back on the parallel reading. The printed verses lie between two parts of a calendar list, which makes their placement a textual question.
+
+| Reading | Frame | Cycle | Who kills Kumbhakarṇa? | Evidence |
+| --- | --- | --- | --- | --- |
+| Viṣṇudharmottara 1.81.23–27 | Past · Mārkaṇḍeya to Yudhiṣṭhira | 7th · 24th Tretā | Rāma | HX23 HX24 |
+| Rāmopākhyāna 287.11–20 | Mārkaṇḍeya tradition | No number in the battle passage | Lakṣmaṇa | HX30 |
+| Viṣṇudharmottara 1.82.6–7 | Present · Vālmīki per 1.81.25–26 | After six · same 24th Tretā | Lakṣmaṇa | HX24 HX25 |
+| Vālmīki CE 6.55.121–129 | Daśarathi in the epic | No number in the battle passage | Rāma | HX29 |
+
+Both textual comparisons reverse the predicted killer. Rāvaṇa and Kumbhakarṇa must be distinguished. Both Purāṇa passages have Rāma killing Rāvaṇa. For Kumbhakarṇa compare *rāmeṇaiva* in 1.81.25 and *lakṣmaṇena* in 1.82.7. The latter agrees with the surviving [Mahābhārata 3.288.13–21](https://sa.wikisource.org/wiki/महाभारतम्-03-आरण्यकपर्व-288) and the separately numbered Rāmopākhyāna 287.13–20. Vālmīki CE 6.55 names Rāma’s arrow and credits Bharata’s elder brother. The crossing is real in the witnesses examined. Transposition, a variant recension and a different narrative source are possibilities. No textual correction or reassignment follows without further witnesses.
+
+**Manu.** In 1.81.6–10 the fourteen Manus recur. The list just before this is incomplete in the examined print. The chapter 1.182 colophon explicitly calls the seventh Vaivasvata. This identifies the Manu by an internal comparison for the two Viṣṇudharmottara settings. It gives no ruling Manu for the Sārasvata promises.
+
+**Kalpa names.** The words in 1.81 are relative, past and present. In 3.351.33–34 the speaker addressing Nārada names this Kalpa Varāha and the next one Mātsya. Treat Varāha as conditional if both narrative presents coincide. The earlier one remains unnamed. Neither “immediately preceding” nor “Pādma” nor the complete name “Śveta-Varāha” is supplied by this comparison.
+
+### Earlier appearances by source
+
+| Account | Kalpa | Manvantara | Yuga or count | Evidence |
+| --- | --- | --- | --- | --- |
+| Viṣṇudharmottara · past | A past Kalpa, unnamed | Seventh, Vaivasvata by internal comparison | 24th Tretā | HX22–26 |
+| Viṣṇudharmottara · present | Varāha only if the two narrative presents coincide | Seventh by reference back, Vaivasvata by comparison | 24th Tretā | HX23–27 |
+| Kālikā · former episode | Former Kalpa, unnamed | Svāyambhuva in the Devī episode | Tretā opening in context, unnumbered | HX31–34 |
+| Vālmīki · CE and received | Open internally | Open | No number from the episode | HX06–11, HX29 |
+| Adhyātma | Many tellings, no Kalpa list | Open | No ordinal from Sītā’s question | HX12–14 |
+| Ānanda | Repeated descents across Kalpas | Open | No ordinal attached to a ring | SE10, KC12, TR11 |
+| Bhūśuṇḍi | Every Kalpa in one speech. Sārasvata in three promises | Open for the promises | 22, 26, 30 are promise labels | TR02, BH01, SP01, BH02 |
+| Adbhuta | No new Kalpa at the second battle | Open | Continuation with another adversary | SE17–18 |
+| Yogavāsiṣṭha / Mokṣopāya | No names for earlier Kalpas | Open | Eleventh birth under the name Rāma, no cycle number | SE23–24 |
+| Vedānta | Cave symbolism supplies no Kalpa | Open | Open | HX16 |
+
+Kālikā 60.38–42 gives a separate account. Its reference to Svāyambhuva and the opening of Tretā frames the ten-armed goddess’s manifestation in the battle narrative. It does not date Rāma’s birth. The explicit recurrence concerns Rāma and Rāvaṇa across Kalpas. *Bhavitavyāni bhūtāni* covers future and past. Neither the thousands here, the thousands of rings in Ānanda, nor the eleventh Rāma birth in Yogavāsiṣṭha gives a list of individually named earlier Kalpas. These counts must stay separate.
+
+### Event charts and time markers
+
+| Source | Time or direction | Limit | Evidence |
+| --- | --- | --- | --- |
+| Vālmīki CE 4.52 | Blink to exit, allotted month elapsed, spring seen | The blink applies to emergence, not the entire stay. | HX08 |
+| Ānanda Pūrṇa 6 | At dawn, later facing north after touching the Gaṅgā | A direction of the body supplies no celestial altitude. | HX03 |
+| Kālikā 60.25–33 | Bright Āśvina, Nandā, seven nights, Navamī death, Daśamī dismissal | Retain Nandā as written. | HX31 |
+| Kālikā 60.34–37 | Tṛtīyā with Svātī, Daśamī with Śravaṇa | Retrospective. Northeast of Laṅkā is geographical. | HX32 |
+| Viṣṇudharmottara 1.82.8 | Māgha bright, Sun and Moon at the Vāsava asterism with Jupiter | Conditional sixty-year calendar rule. No stated battle date. | HX28 |
+
+No natal fields change. The 55 existing records remain independent. No astronomical constants, epoch search or assumed year enter the comparison. The diagram represents textual order only. No duration or angular separation is drawn to scale.

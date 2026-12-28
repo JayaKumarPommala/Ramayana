@@ -311,3 +311,26 @@ elem('trFind').value='राघवो मकरध्वजम्';elem('trFind'
 assert(elem('trCount').textContent.startsWith('1 of 36'));
 call("astroFindings('74')");assert.equal(elem('astroSection').value,'74');
 console.log('§74 destinations, independent origin, filters and conditional Tretā chart passed.');
+
+// §75. Distinguish co-occurrence, complete events and the two actor pairings.
+const hx=JSON.parse(D.audits['patala.json']);
+const hxModel=JSON.parse(D.audits['three_layer/patala_results.json']);
+assert.deepStrictEqual(hxModel.complete_episodes,[]);
+assert.deepStrictEqual(hxModel.teller_conflicts,[true,true]);
+assert.equal(hxModel.ring_to_kalpa_mapping,null);
+assert.equal(hxModel.screen.joint,hx.matches.length);
+call("research('patala')");
+assert.equal(hxModel.source_count,58);
+assert(elem('hxCount').textContent.startsWith('58 of 58'));
+for(const [i,n] of [3,1,0,1,2,0].entries()){
+ elem('hxStep').value=i===5?'all':String(i);elem('hxStep').onchange();
+ assert(elem('hxMatch').textContent.startsWith(n+' of 8'));
+}
+assert(elem('hxTable').innerHTML.includes('No complete scene'));
+assert(elem('hxBattles').innerHTML.indexOf('Rāmopākhyāna')<elem('hxBattles').innerHTML.indexOf('Vālmīki CE'));
+elem('hxPair').value='1';elem('hxPair').onchange();
+assert(elem('hxBattles').innerHTML.indexOf('Rāmopākhyāna')>elem('hxBattles').innerHTML.indexOf('Vālmīki CE'));
+elem('hxGroup').value='0';elem('hxGroup').onchange();elem('hxFind').value='बहुमुद्रादर्शनं';elem('hxFind').oninput();
+assert(elem('hxCount').textContent.startsWith('1 of 58')&&elem('hxSources').innerHTML.includes('HX02'));
+call("astroFindings('75')");assert.equal(elem('astroSection').value,'75');
+console.log('§75 five-element chart, actor comparison, Sanskrit search and evidence links passed.');

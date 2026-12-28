@@ -4774,5 +4774,239 @@
       "74"
     ],
     "formula": ""
+  },
+  {
+    "id": "P279",
+    "category": "observed",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Rāma places the rings before the bridge",
+    "claim": "Manohara 17.26 summarizes the many rings before bridge building. Sāra supplies the vessel and the reason.",
+    "limit": "Two passages in one work.",
+    "refs": [
+      "HX01",
+      "HX02",
+      "TR10",
+      "TR11",
+      "TR12",
+      "TR13"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P280",
+    "category": "excluded",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Who goes to Pātāla?",
+    "claim": "The rescue concerns two brothers. The farewell sends Makaradhvaja to Pātāla.",
+    "limit": "Combining them makes a false retrieval scene.",
+    "refs": [
+      "TR14",
+      "TR15",
+      "TR18",
+      "TR19",
+      "HX03"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P281",
+    "category": "observed",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "A cave between ring scenes",
+    "claim": "The CE gives a sign to Hanumān and describes a cave exit before Sītā sees the ring.",
+    "limit": "The company leaves the cave. No ring is recovered there.",
+    "refs": [
+      "HX06",
+      "HX07",
+      "HX08",
+      "HX09",
+      "HX10"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P282",
+    "category": "excluded",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "The strongest lexical matches",
+    "claim": "Laghurāmāyaṇa praises freedom of travel. A hymn lists going to Pātāla and taking a seal separately.",
+    "limit": "Neither contains the requested farewell errand.",
+    "refs": [
+      "HX15",
+      "HX20",
+      "HX21",
+      "HX05"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P283",
+    "category": "variants",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Vālmīki and Adhyātma river endings",
+    "claim": "Sarayū in these passages differs from the Gaṅgā touched in Ānanda Pūrṇa 6.",
+    "limit": "The texts retain independent sequences.",
+    "refs": [
+      "HX10",
+      "HX11",
+      "HX13",
+      "HX03"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P284",
+    "category": "observed",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Two Kalpas and the same ordinal",
+    "claim": "Viṣṇudharmottara places two Rāvaṇa battles in the 24th Tretā after six Manus.",
+    "limit": "The first passage names the seventh by number. The second refers back.",
+    "refs": [
+      "HX23",
+      "HX24",
+      "HX25"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P285",
+    "category": "derived",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Which seventh Manu?",
+    "claim": "Viṣṇudharmottara repeats the fourteen and identifies the seventh as Vaivasvata in its chapter heading.",
+    "limit": "No transfer to Sārasvata or to a ring.",
+    "refs": [
+      "HX22",
+      "HX23",
+      "HX25",
+      "HX26"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P286",
+    "category": "variants",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Kumbhakarṇa reverses the pairing",
+    "claim": "The actor in each tested epic passage differs from the actor predicted by matching its teller to the Purāṇa.",
+    "limit": "A mismatch cannot rename a Kalpa.",
+    "refs": [
+      "HX23",
+      "HX24",
+      "HX25",
+      "HX29",
+      "HX30"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P287",
+    "category": "conditional",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "This Varāha and the next Mātsya",
+    "claim": "The Nārada passage supplies a candidate for the present Kalpa if both presents coincide.",
+    "limit": "Neither the past Kalpa nor the compound Śveta-Varāha is supplied by that wording.",
+    "refs": [
+      "HX24",
+      "HX27"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P288",
+    "category": "observed",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "The Kālikā recurrence",
+    "claim": "The Svāyambhuva frame and the goddess’s manifestation precede an every-Kalpa statement.",
+    "limit": "Thousands span past and future. No exact number of past Rāmas follows.",
+    "refs": [
+      "HX31",
+      "HX33",
+      "HX34"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P289",
+    "category": "observed",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "Two stellar markers in the battle account",
+    "claim": "Kālikā pairs Tṛtīyā with Svātī and Daśamī with Śravaṇa.",
+    "limit": "Preserve the local sequence without computing an epoch.",
+    "refs": [
+      "HX31",
+      "HX32"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P290",
+    "category": "excluded",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "A calendar rule adjacent to a battle",
+    "claim": "Viṣṇudharmottara 1.82.8 defines the start of a sixty-year series.",
+    "limit": "Its conditional grammar supplies no dated battle observation.",
+    "refs": [
+      "HX25",
+      "HX28"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P291",
+    "category": "unresolved",
+    "topic": "Pātāla and earlier Rāmas",
+    "title": "The continuous Sanskrit story",
+    "claim": "No reviewed scene joins the departure, a lost ring, a retrieval order, Hanumān below and many earlier rings.",
+    "limit": "Unsearched manuscripts and other recensions remain open.",
+    "refs": [
+      "HX02",
+      "HX03",
+      "TR11",
+      "TR14",
+      "TR18",
+      "TR19",
+      "HX20"
+    ],
+    "sections": [
+      "75"
+    ],
+    "formula": ""
   }
 ]

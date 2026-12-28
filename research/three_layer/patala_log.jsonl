@@ -1,0 +1,11 @@
+{"stage": "input", "level": "info", "event": "verified", "detail": 58}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Ānanda · Sāra 9", "missing": ["Rāma’s final departure", "Rāma orders recovery", "Hanumān goes below"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Ānanda · Sāra 11", "missing": ["Rāma’s final departure", "Ring lost or dropped", "Rāma orders recovery", "Many Rāma rings"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Ānanda · Manohara 17", "missing": ["Rāma’s final departure", "Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Ānanda · Pūrṇa 5–6", "missing": ["Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below", "Many Rāma rings"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Vālmīki · Uttara", "missing": ["Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below", "Many Rāma rings"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Adhyātma · Uttara", "missing": ["Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below", "Many Rāma rings"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Laghurāmāyaṇa · Sītā search", "missing": ["Rāma’s final departure", "Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below", "Many Rāma rings"]}}
+{"stage": "episode", "level": "info", "event": "incomplete_as_expected", "detail": {"source": "Hanumatsahasranāma · epithets", "missing": ["Rāma’s final departure", "Ring lost or dropped", "Rāma orders recovery", "Hanumān goes below", "Many Rāma rings"]}}
+{"stage": "battle", "level": "info", "event": "teller_pair_disagreement", "detail": [true, true]}
+{"stage": "screen", "level": "info", "event": "input_units", "detail": {"inputs": 22450, "ring": 166, "broad_joint": 16, "joint": 4}}

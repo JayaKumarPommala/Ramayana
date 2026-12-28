@@ -1,0 +1,15 @@
+{
+  "complete_episodes": [],
+  "source_count": 58,
+  "screen": {
+    "inputs": 22450,
+    "ring": 166,
+    "broad_joint": 16,
+    "joint": 4
+  },
+  "teller_conflicts": [
+    true,
+    true
+  ],
+  "ring_to_kalpa_mapping": null
+}

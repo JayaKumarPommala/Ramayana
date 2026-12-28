@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.64 • 28 December 2026
+**Version:** 1.65 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -4890,3 +4890,200 @@ The links identify Sanskrit print leaves or digital text witnesses. Excerpts use
 The proximity screen used ten digital extracts (Vālmīki CE and received, Adhyātma, three Ānanda representations, Bhūśuṇḍi Pūrva, Adbhuta, Mokṣopāya and Vedānta), three printed-volume OCR files (wg632–634) and 2,042 comparison files from GRETIL and the CLTK Sanskrit Wikisource Purāṇa collection. Files overlap and may be partial. These are search inputs, never independent votes. OCR and searches over selected spellings can miss readings. The scope of the negative findings is limited to the passages checked.
 
 Run `python research/three_layer/recurrence.py` from the repository root for the claim checks and model comparison. The optional lexical screen and its inventory are in `research/three_layer/recurrence_screen.py` and `recurrence_screen.json`. See TR01–TR27 and Patterns P268–P278. The next decisive reading would explicitly connect a numbered Tretā to a governing Manu in the same narrative, or combine the farewell, ring and destination in a continuous Sanskrit passage.
+
+## 75. Hanumān’s ring and the two Rāvaṇa battles
+
+**Result.** The complete Pātāla retrieval at the moment of departure remains unverified in the Sanskrit examined. The strongest new timing evidence comes from Rāma’s own summary in [Ānanda, Manohara 17.24–27, print p. 745](https://archive.org/details/srimad-ananda-ramayana/page/n761/mode/1up).
+
+> बहुमुद्रादर्शनं च सेतुबन्धस्ततः परम् ॥ २६ ॥
+
+“Seeing many rings, and after that the building of the bridge.” *Tataḥ param* fixes the order. The preceding verses mention the visit to Laṅkā and its burning. Sāra 9.278–298 and 312–315 give the details. Sītā sends a ring back, a monkey drops it into a sage’s water pot, Hanumān cannot exhaust the rings and Rāma discloses the lesson. The summary and the full scene describe one event.
+
+The test asks for five actions together in one continuous passage. A dash means that the passage does not establish that action. A hymn’s general epithet is insufficient. A chronology may span adjacent chapters, but the actors, mission and object must remain the same.
+
+| Source unit | Rāma’s final departure | Ring lost or dropped | Rāma orders recovery | Hanumān goes below | Many Rāma rings | What happens |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ānanda · Sāra 9 | — | Yes | — | — | Yes | Another monkey drops it into a water pot. The sage asks him to count. |
+| Ānanda · Sāra 11 | — | — | — | Yes | — | The objects of the search are Rāma and Lakṣmaṇa. |
+| Ānanda · Manohara 17 | — | — | — | — | Yes | A reminder of the same display before the bridge. |
+| Ānanda · Pūrṇa 5–6 | Yes | — | — | — | — | Hanumān goes to Himaparvata. Makaradhvaja goes to Pātāla. |
+| Vālmīki · Uttara | Yes | — | — | — | — | Hanumān’s vow precedes the Sarayū scene. |
+| Adhyātma · Uttara | Yes | — | — | — | — | Rāma directs Hanumān to live long before the Sarayū scene. |
+| Laghurāmāyaṇa · Sītā search | — | — | — | — | — | Travel is possible. No actual descent is described here. |
+| Hanumatsahasranāma · epithets | — | — | — | — | — | Attributes of Hanumān, with no connected action. |
+
+The closest lexical parallel outside the narratives is the Hanumatsahasranāma (HX20). Its epithets include *saptapātālagāmī* and *mudrāpahārī*. The latter can describe taking a seal or ring. It specifies neither a lost ring nor its owner. The hymn’s own colophon attributes it to the Mantramahārṇava. No Purāṇic attribution or historical priority is inferred. In the Laghurāmāyaṇa (HX15) Sugrīva says that travel is unobstructed even in Pātāla. The instruction in the same passage concerns Sītā. In Vālmīki, the synopsis mentions a ring and a cave side by side. The full chapters separate the messenger’s token from the party’s escape with Svayaṃprabhā.
+
+**At departure.** Ānanda Pūrṇa 5.13 sends Hanumān to Himaparvata for austerities. The object of *preṣayāmāsa* in 5.15 is *makaradhvajam*, his son. Pūrṇa 6.2 gives the actual declaration of departure with Sītā. Texts that place a token elsewhere or describe another descent cannot establish the combined errand. The earliest Sanskrit source of that exact telling remains open.
+
+### Two Kalpas in the Viṣṇudharmottara
+
+**This extends §§72–74.** The earlier open fields describe what the Rāmāyaṇas establish internally. A Purāṇa explicitly tells us how its speaker assigns two accounts. That is a new external attribution. It cannot silently fill the epic’s own chart.
+
+[Mārkaṇḍeya’s comparison, printed 1.81.22–27 and 1.82.5–8 on one leaf](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) gives an unusually specific test. After the sixth Manvantara, the past battle falls in the 24th Tretā of the seventh. Mārkaṇḍeya says he told Yudhiṣṭhira the past event in Kāmyaka and attributes the present account to Vālmīki. The following chapter again has six elapsed Manus and the 24th Tretā. Its *tasyaiva* refers back on the parallel reading. The printed verses lie between two parts of a calendar list, which makes their placement a textual question.
+
+| Reading | Frame | Cycle | Who kills Kumbhakarṇa? | Evidence |
+| --- | --- | --- | --- | --- |
+| Viṣṇudharmottara 1.81.23–27 | Past · Mārkaṇḍeya to Yudhiṣṭhira | 7th · 24th Tretā | Rāma | HX23 HX24 |
+| Rāmopākhyāna 287.11–20 | Mārkaṇḍeya tradition | No number in the battle passage | Lakṣmaṇa | HX30 |
+| Viṣṇudharmottara 1.82.6–7 | Present · Vālmīki per 1.81.25–26 | After six · same 24th Tretā | Lakṣmaṇa | HX24 HX25 |
+| Vālmīki CE 6.55.121–129 | Daśarathi in the epic | No number in the battle passage | Rāma | HX29 |
+
+Both textual comparisons reverse the predicted killer. Rāvaṇa and Kumbhakarṇa must be distinguished. Both Purāṇa passages have Rāma killing Rāvaṇa. For Kumbhakarṇa compare *rāmeṇaiva* in 1.81.25 and *lakṣmaṇena* in 1.82.7. The latter agrees with the surviving [Mahābhārata 3.288.13–21](https://sa.wikisource.org/wiki/महाभारतम्-03-आरण्यकपर्व-288) and the separately numbered Rāmopākhyāna 287.13–20. Vālmīki CE 6.55 names Rāma’s arrow and credits Bharata’s elder brother. The crossing is real in the witnesses examined. Transposition, a variant recension and a different narrative source are possibilities. No textual correction or reassignment follows without further witnesses.
+
+**Manu.** In 1.81.6–10 the fourteen Manus recur. The list just before this is incomplete in the examined print. The chapter 1.182 colophon explicitly calls the seventh Vaivasvata. This identifies the Manu by an internal comparison for the two Viṣṇudharmottara settings. It gives no ruling Manu for the Sārasvata promises.
+
+**Kalpa names.** The words in 1.81 are relative, past and present. In 3.351.33–34 the speaker addressing Nārada names this Kalpa Varāha and the next one Mātsya. Treat Varāha as conditional if both narrative presents coincide. The earlier one remains unnamed. Neither “immediately preceding” nor “Pādma” nor the complete name “Śveta-Varāha” is supplied by this comparison.
+
+### Earlier appearances by source
+
+| Account | Kalpa | Manvantara | Yuga or count | Evidence |
+| --- | --- | --- | --- | --- |
+| Viṣṇudharmottara · past | A past Kalpa, unnamed | Seventh, Vaivasvata by internal comparison | 24th Tretā | HX22–26 |
+| Viṣṇudharmottara · present | Varāha only if the two narrative presents coincide | Seventh by reference back, Vaivasvata by comparison | 24th Tretā | HX23–27 |
+| Kālikā · former episode | Former Kalpa, unnamed | Svāyambhuva in the Devī episode | Tretā opening in context, unnumbered | HX31–34 |
+| Vālmīki · CE and received | Open internally | Open | No number from the episode | HX06–11, HX29 |
+| Adhyātma | Many tellings, no Kalpa list | Open | No ordinal from Sītā’s question | HX12–14 |
+| Ānanda | Repeated descents across Kalpas | Open | No ordinal attached to a ring | SE10, KC12, TR11 |
+| Bhūśuṇḍi | Every Kalpa in one speech. Sārasvata in three promises | Open for the promises | 22, 26, 30 are promise labels | TR02, BH01, SP01, BH02 |
+| Adbhuta | No new Kalpa at the second battle | Open | Continuation with another adversary | SE17–18 |
+| Yogavāsiṣṭha / Mokṣopāya | No names for earlier Kalpas | Open | Eleventh birth under the name Rāma, no cycle number | SE23–24 |
+| Vedānta | Cave symbolism supplies no Kalpa | Open | Open | HX16 |
+
+Kālikā 60.38–42 gives a separate account. Its reference to Svāyambhuva and the opening of Tretā frames the ten-armed goddess’s manifestation in the battle narrative. It does not date Rāma’s birth. The explicit recurrence concerns Rāma and Rāvaṇa across Kalpas. *Bhavitavyāni bhūtāni* covers future and past. Neither the thousands here, the thousands of rings in Ānanda, nor the eleventh Rāma birth in Yogavāsiṣṭha gives a list of individually named earlier Kalpas. These counts must stay separate.
+
+### Event charts and time markers
+
+| Source | Time or direction | Limit | Evidence |
+| --- | --- | --- | --- |
+| Vālmīki CE 4.52 | Blink to exit, allotted month elapsed, spring seen | The blink applies to emergence, not the entire stay. | HX08 |
+| Ānanda Pūrṇa 6 | At dawn, later facing north after touching the Gaṅgā | A direction of the body supplies no celestial altitude. | HX03 |
+| Kālikā 60.25–33 | Bright Āśvina, Nandā, seven nights, Navamī death, Daśamī dismissal | Retain Nandā as written. | HX31 |
+| Kālikā 60.34–37 | Tṛtīyā with Svātī, Daśamī with Śravaṇa | Retrospective. Northeast of Laṅkā is geographical. | HX32 |
+| Viṣṇudharmottara 1.82.8 | Māgha bright, Sun and Moon at the Vāsava asterism with Jupiter | Conditional sixty-year calendar rule. No stated battle date. | HX28 |
+
+No natal fields change. The 55 existing records remain independent. No astronomical constants, epoch search or assumed year enter the comparison. The diagram represents textual order only. No duration or angular separation is drawn to scale.
+
+### Reviewed Sanskrit and source links
+
+The excerpts are source-local. Ellipses mark omissions. HX codes are reviewed observations or contextual controls. Older codes point back to existing records. The display uses printed numbering where available. For Viṣṇudharmottara the linked print reads 25 where the [digital chapter 81](https://sa.wikisource.org/w/index.php?oldid=107990) displays 29, and 5 where the [digital chapter 82](https://sa.wikisource.org/w/index.php?oldid=107991) displays 9 before verse 6. The print also preserves the surprising position of 82.6–7. For Kālikā the linked Sanskrit text reads रावणश्चापि and रामसहस्राणि where [another transcription](https://sa.wikisource.org/w/index.php?oldid=410122) has corrupt forms. No claim of manuscript collation follows from these printed and digital readings.
+
+#### Ānanda · ring and departure
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX01 · AN_PR · Manohara 17.1–3, p. 744 · digital 130.1–3](https://archive.org/details/srimad-ananda-ramayana/page/n760/mode/1up) | श्रीरामचन्द्र उवाच … रामदास … स्मरणार्थं त्वहं किंचित्तव वक्ष्यामि | Rāma introduces a reminder of his own story to Rāmadāsa. |
+| [HX02 · AN_PR · Manohara 17.24–27, p. 745 · digital 130.24–27](https://archive.org/details/srimad-ananda-ramayana/page/n761/mode/1up) | लंकायां जानकीक्षणम् … लङ्कादाहश्च … बहुमुद्रादर्शनं च सेतुबन्धस्ततः परम् | The summary places seeing many rings after Laṅkā burns. Tataḥ param places bridge construction afterwards. |
+| [TR09 · AN_PR · Sāra 9.278, p. 96](https://archive.org/details/srimad-ananda-ramayana/page/n111/mode/1up) | नीत्वा पुनर्मुद्रिकां त्वं राघवाय समर्पय | Sītā asks Hanumān to take the ring back to Rāma. |
+| [TR10 · AN_PR · Sāra 9.279–287, p. 97](https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up) | ददौ श्रीराममुद्रिकाम् … ततः स मारुतिर्मुद्रां मणिं पत्रं मुनेः पुरः … ततस्तत्र कपिः कश्चिन्मुद्रिकां मुनिसंनिधौ । कमंडलौ | Sītā hands it over. Hanumān leaves the ring, jewel and letter before a sage while he goes to drink. Another monkey drops the ring in the water pot. |
+| [TR11 · AN_PR · Sāra 9.289–294, p. 97](https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up) | श्रीराममुद्रिकाः … दृष्ट्वा सहस्रशस्तत्र … यदा यदा वायुपुत्रः … तदा तदा … कियंतो राघवाश्चात्र समायाता मुनीश्वर । मुनिस्तं प्राह निष्कास्य गणयस्वाद्य मुद्रिकाम् | Thousands of rings. Hanumān asks how many Rāghavas have come. The sage tells him to take the rings out and count. |
+| [TR12 · AN_PR · Sāra 9.295–298, p. 98](https://archive.org/details/srimad-ananda-ramayana/page/n113/mode/1up) | बहिः क्षिपन्मारुतिः स नांतं तासां ददर्श सः … मादृशैः शतशः पुरा … गतगर्वस्तदा कपिः | He sees no end and reflects on hundreds like himself who brought news of Sītā. His pride subsides. |
+| [TR13 · AN_PR · Sāra 9.312–315, p. 99](https://archive.org/details/srimad-ananda-ramayana/page/n114/mode/1up) | मयैव दर्शितं मार्गे कौतुकं मुनिरूपिणा । त्वद्गर्वपरिहारार्थं … कनिष्ठिकायां त्वं पश्य … तां राममुद्रिकां दृष्ट्वा | Rāma says he showed the marvel as the sage to dispel Hanumān’s pride. He points to the ring on his own little finger. |
+| [TR14 · AN_PR · Sāra 11.79–82, p. 120](https://archive.org/details/srimad-ananda-ramayana/page/n135/mode/1up) | मारुतिः पादमार्गेण तयोः पातालमाययौ … रामलक्ष्मणौ । रसातलं हि दैत्याभ्याम् | An earlier Pātāla journey concerns the two abducted brothers. |
+| [TR15 · AN_PR · Sāra 11.83–90, p. 121](https://archive.org/details/srimad-ananda-ramayana/page/n136/mode/1up) | तावद्ददर्श तद्द्वारे संस्थितं मकरध्वजम् … तयोः शोधार्थमायातः … मकर्या भक्षितः सोऽपि तस्यां जातः सुतोऽस्म्यहम् … तदा ननाम पितरम् | The search is for the two brothers. The gatekeeper Makaradhvaja tells Hanumān of his birth from a female makara after the burning of Laṅkā and bows to his father. |
+| [TR17 · AN_PR · Sāra 12.164, p. 143](https://archive.org/details/srimad-ananda-ramayana/page/n158/mode/1up) | शशास राज्यं पाताले धर्मेण मकरध्वजः | Makaradhvaja rules in Pātāla. |
+| [TR18 · AN_PR · Pūrṇa 5.9–13, p. 775](https://archive.org/details/srimad-ananda-ramayana/page/n791/mode/1up) | रामः प्राह हनूमन्तं वत्स तिष्ठ यथासुखम् … हारं ददौ … परिक्रम्य ययौ वेगात्तप्तुं तु हिमपर्वतम् | Rāma tells Hanumān to remain and mentions a later meeting involving Arjuna and a bridge. After gifts and circumambulation Hanumān goes to Himaparvata to practise austerities. |
+| [TR19 · AN_PR · Pūrṇa 5.14–15, p. 775](https://archive.org/details/srimad-ananda-ramayana/page/n791/mode/1up) | प्रेषयामास किष्किन्धां शृंगवेरं तु गुहकम् । पातालं प्रेषयामास राघवो मकरध्वजम् | Aṅgada goes to Kiṣkindhā and Guha to Śṛṅgavera. Rāma sends Makaradhvaja to Pātāla. |
+| [HX03 · AN_PR · Pūrṇa 6.1–4, 11–14, p. 778 · digital 148](https://archive.org/details/srimad-ananda-ramayana/page/n794/mode/1up) | अद्याहं सीतया स्वीयं पदं गच्छामि बन्धुभिः … अथ रामो मुदा गङ्गां स्पृष्ट्वा … उत्तराभिमुखः … विष्णुं पुरःस्थितम् | The actual departure declaration names Sītā and the relatives. Rāma touches the Gaṅgā and faces north. The gods see Viṣṇu. No change to the two destinations in chapter 5. |
+| [HX04 · AN_PR · Digital 115.27–35](https://github.com/vishvAsa/rAmAyaNam/blob/96d9ced310ac27fba6d4866e6738a01188e4ac4a/kAvyam/pramANa-sankalanam/upajivya_ananda/sarva-prastutiH/26.md) | समागतोऽस्मि हनुमान् ग्राह्यैका मुद्रिका त्वया । रामनामांकितां मुद्रां शुद्धकांचननिर्मिताम् | Hanumān gives Sītā a gold ring bearing Rāma’s name. One token is in view. |
+| [HX05 · AN_PR · Digital 118.179–181, 190 and 120.5](https://github.com/vishvAsa/rAmAyaNam/blob/96d9ced310ac27fba6d4866e6738a01188e4ac4a/kAvyam/pramANa-sankalanam/upajivya_ananda/sarva-prastutiH/27.md) | रामनाममुद्रा … रसातलाद्रकारो हि … यत्सरय्वां रामतीर्थे स्नातव्यं | The window crosses a name seal, a derivation of the syllable ra and a bathing prescription. Rasātala belongs to the derivation and Sarayū to bathing. |
+
+#### Vālmīki · ring, cave, departure
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX06 · VAL_CE · Bāla CE 1.3.18](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | aṅgulīyakadānaṃ ca ṛkṣasya biladarśanam / prāyopaveśanaṃ caiva saṃpāteś cāpi darśanam | The synopsis places giving the ring near seeing a cave. Read the full events before joining them. |
+| [HX07 · VAL_CE · Kiṣkindhā CE 4.43.5–14](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | tad yathā labhyate sītā … svanāmāṅkopaśobhitam aṅgulīyam abhijñānaṃ … anena tvāṃ hariśreṣṭha cihnena janakātmajā | The sign identifies Rāma’s messenger to Janaka’s daughter. |
+| [HX08 · VAL_CE · Kiṣkindhā CE 4.52.6–20](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | sarvān eva bilād asmād uddhariṣyāmi vānarān … nimeṣāntaramātreṇa bilād uttāritās tayā … teṣāṃ māso vyatikrānto … te vasantam anuprāptam | Svayaṃprabhā takes the party out of the cave in a blink. The allotted month has passed and they notice spring. The blink concerns exit. |
+| [HX09 · VAL_CE · Sundara CE 5.34.2, 5.56.81](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | dūto rāmasya dhīmataḥ rāmanāmāṅkitaṃ cedaṃ paśya devy aṅgulīyakam | Hanumān shows Sītā the marked ring. His later report recalls the identification. |
+| [TR20 · VAL_CE · Uttara CE 7.98.24–25](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | hanūmantam athābravīt … matkathāḥ pracariṣyanti yāval loke harīśvara tāvat tvaṃ dhārayan prāṇān pratijñām anupālaya | Rāma asks Hanumān to keep his promise to live while the stories circulate. |
+| [HX10 · VAL_CE · Uttara CE 7.100.1–5](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | sarayūṃ puṇyasalilāṃ dadarśa raghunandanaḥ … sarayūsalilaṃ rāmaḥ padbhyāṃ samupacakrame | Rāma reaches the Sarayū after his instruction to Hanumān in 7.98. |
+| [HX11 · VAL_REC · Received 1.3.26, 4.44.12 and 7.110.1–7](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas) | अङ्गुलीयकदानं च ऋक्षस्य बिलदर्शनम् … अङ्गुलीयमभिज्ञानं राजपुत्र्याः … सरयूसलिलं रामः पद्भ्यां समुपचक्रमे | The same work’s received reading also separates the cave and the identification token from the final river approach. |
+| [TR21 · VAL_REC · Uttara received 7.108.33–36](https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas) | यावत्तव कथा लोके विचरिष्यति पावनी । तावत्स्थास्यामि मेदिन्यां तवाज्ञामनुपालयन् | Hanumān promises to remain on earth while Rāma’s story circulates. |
+
+#### Adhyātma and other Rāmāyaṇas
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX12 · ADH · Sundara 5.3.34–37](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex) | सीतायै दीयतां साधु मन्नामाक्षरमुद्रितम् … इत्युक्त्वा प्रददौ देव्यै मुद्रिकां मारुतात्मजः | Hanumān reports Rāma’s instruction and hands the ring to Sītā. |
+| [TR22 · ADH · Uttara 7.9.34–36](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex) | मारुते त्वं चिरञ्जीव ममाज्ञां मा मृषा कृथाः जाम्बवन्तमथ प्राह तिष्ठ त्वं द्वापरान्तरे | Rāma directs Hanumān to live long, then turns to Jāmbavān for the Dvāpara instruction. |
+| [HX13 · ADH · Uttara 7.9.52–58](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex) | रामस्तु पद्भ्यां सरयूजलं सकृत् स्पृष्ट्वा … सीता च लक्ष्मीरभवत्पुरेव रामो हि विष्णुः पुरुषः पुराणः | Rāma touches the Sarayū. Sītā and Rāma are identified with Lakṣmī and Viṣṇu. |
+| [HX14 · ADH · Ayodhyā 2.4.77–78](https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AyodhyaKanda.tex) | रामायणानि बहुशः श्रुतानि बहुभिर्द्विजैः । सीतां विना वनं रामो गतः किं कुत्रचिद्वद | Sītā appeals to many heard tellings to argue for joining the exile. No count of previous incarnations accompanies this argument. |
+| [HX15 · LAGHU_RAM_GUHA · Laghurāmāyaṇa · digital 37, passage ending at 29, especially 27–28](https://github.com/vishvAsa/rAmAyaNam/blob/96d9ced310ac27fba6d4866e6738a01188e4ac4a/kAvyam/pramANa-sankalanam/sanksepa_laghuramayana-govindanatha-guha/sarva-prastutiH/02.md) | पाताले वा सुरालये … तद् यथा दृश्यते सीता … अङ्गुरीयमभिज्ञानं … दर्शनाज् जनकात्मजा | Sugrīva praises Hanumān’s unrestricted travel. The goal is finding Sītā. Rāma gives a sign for recognition. |
+| [HX16 · VEDANTA_RAM · Digital 18.8–9](https://github.com/vishvAsa/rAmAyaNam/blob/96d9ced310ac27fba6d4866e6738a01188e4ac4a/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/02.md) | मार्गे प्राप्ता तदा तेषां योगिनी … पातालं तत्सुखं मुने तया विश्वासमार्गेण सर्वे निष्कासिता बिलात् | The cave exit receives a spiritual interpretation. No ring quest is assigned in this line. |
+| [TR24 · BHUSUNDI · Paścima 66.299–300, p. 225](https://archive.org/details/wg634/page/n238/mode/1up) | इति प्रत्यर्प्य हनुमान् श्रीरामस्याङ्गुलीयकम् । तस्याः शिरोभूषणं तच्चूडारत्नं प्रगृह्य सः | Hanumān gives the ring to Sītā and takes her head jewel. No separate tithi for the exchange. |
+| [SE17 · ADBHUTA_RAM · 17.66–68, Sītā’s report](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md#L5210-L5250) | एवं स रावणो देवि सहस्र वदनो महान् ॥ पुष्करद्वीपमासाद्य वर्तते जनकात्मजे । तस्यानुजो दशास्योऽयं लंकायां जानकि स्थितः | Sītā reports the distinction between the thousand-faced figure of Puṣkara and his younger brother at Laṅkā. Anuja is a kinship term. |
+| [SE18 · ADBHUTA_RAM · 18.1–4, 8–11](https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md) | पत्या मे बाहुवीर्येण दशास्यो रावणो हतः … राघवो वचनं श्रुत्वा सीताया … मुनयोऽद्यैव गंतव्यं रावणस्य जयाय वै | Sītā remembers her husband’s earlier victory. Rāghava hears her and calls for a new expedition today. The scene continues without a new birth. |
+
+#### Purāṇa and hymn matches
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX17 · BRAHMAVAIVARTA · Kṛṣṇajanma 4.62.60–62, 68–69](https://sa.wikisource.org/w/index.php?oldid=136786) | हनूमते … रम्यं रत्नाङ्गुलीयकम् । सीतायै शुभसंदेशं … दक्षिणां दिशम् … रत्नाङ्गुलीयं रामस्य ददौ तस्यै मुदाऽन्वितः | The jeweled ring travels south to Sītā as reassurance. |
+| [HX18 · PADMA · Pātālakhaṇḍa 5.2.36–38](https://sa.wikisource.org/w/index.php?oldid=335827) | सीतां ददर्श भरतो … किं लोपामुद्रां घटोद्भुवः | Pātāla is in the book title. Lopāmudrā is a woman in a comparison about Sītā. |
+| [HX19 · SKANDA_PUR · Brahmakhaṇḍa, Dharmāraṇya 3.2.40.9–12](https://sa.wikisource.org/w/index.php?oldid=67958) | रामस्य करमुद्रां च पूजयंतु द्विजाः सदा … चिह्नं न राममुद्राया | A sign used in worship and community practice. The prescription has no descent or retrieval. |
+| [HX20 · HANUMAT_SAHASRA · Hanumatsahasranāma · digital 13.17, 55, 76, 82, 85 · colophon before name list](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/prakIrNam_kAvyam/padyam/stotrANi/pramANa-stotrANi/other_sahasranamasangraha/sarva-prastutiH/28.md) | कल्पस्थायी चिरञ्जीवी … सप्तपातालगामी च … मुद्रापहारी रक्षोघ्नः … सप्तपातालचरणः … सप्तपातालसंश्रयः | A related hymn has separate epithets for long life, going to the seven Pātālas and taking a seal or ring. The colophon attributes the hymn to Mantramahārṇava. The list supplies no shared occasion, sender or pile of rings. |
+| [HX21 · LAKSMI_SAHASRA · Lakṣmīsahasranāman · digital 2.75](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAvyam/padyam/pramANa-devIstotrANi/namastotra_laksmisahasranaman/sarva-prastutiH/02.md) | दयार्द्राऽभयदा भद्रा निद्रामुद्रा मुदायतिः | Nidrāmudrā occurs in a name list. It does not describe Rāma losing a ring. |
+
+#### Viṣṇudharmottara and two battle accounts
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX22 · VISNUDHARMOTTARA · 1.81.6–10](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n143/mode/1up) | एत एव महाराज मनवस्तु चतुर्दश … कल्पेकल्पे त्वया ज्ञेया … क्वचित्किंचिद्विभिन्नाश्च | Vajra asks whether the Manus recur. Mārkaṇḍeya affirms the fourteen across Kalpas while allowing differences. The preceding printed list is abbreviated or defective. |
+| [HX23 · VISNUDHARMOTTARA · 1.81.22–25a](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | समतीते यथा कल्पे षष्ठे मन्वन्तरे गते ॥ २३ ॥ सप्तमस्य चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ यदा रामेण समरे सगणो रावणो हतः ॥ २४ ॥ रामेणैव तदा राजन्कुम्भकर्णो निपातितः | A past Kalpa after the sixth Manvantara, the 24th Tretā of the seventh. Rāma kills Rāvaṇa and explicitly fells Kumbhakarṇa. |
+| [HX24 · VISNUDHARMOTTARA · 1.81.25b–27](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | वर्तमाने तु यद्वृत्तं कल्पे … रामस्य चरितं बद्धं तदा वाल्मीकिना शुभम् ॥ अतीतकल्पे यद्वृत्तं मया तत्काम्यके वने ॥ २६ ॥ युधिष्ठिराय कथितं | Mārkaṇḍeya assigns Vālmīki’s account to the present Kalpa and his own telling to Yudhiṣṭhira in Kāmyaka to a past Kalpa. |
+| [HX25 · VISNUDHARMOTTARA · 1.82.5–7](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | वर्तमाने तथा कल्पे षष्ठे मन्वन्तरे गते ॥ तस्यैव च चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ ६ ॥ यदा रामेण समरे सगणो रावणो हतः ॥ लक्ष्मणेन तथा राजन्कुम्भकर्णो निपातितः | Present Kalpa, after six, same 24th Tretā. The seventh is inferred from tasyaiva and 1.81.24. Rāma kills Rāvaṇa, Lakṣmaṇa fells Kumbhakarṇa. Preserve the unusual location between year lists. |
+| [HX26 · VISNUDHARMOTTARA · 1.182 colophon](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n280/mode/1up) | सप्तमवैवस्वतमन्वन्तरवर्णन | The chapter colophon identifies the seventh as Vaivasvata. This is an internal cross-reference, distinct from the numeral in the battle passage. |
+| [HX27 · VISNUDHARMOTTARA · 3.351.29–34](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n986/mode/1up) | वराहस्यास्य कल्पस्य यावत्कालोऽवशिष्यते … वाराहे तु गते कल्पे ततो मात्स्यो भविष्यति | In a separate address to Nārada, this Kalpa is Varāha and the following one Mātsya. The identity of the two narrative presents is conditional. No preceding Kalpa is named here. |
+| [HX28 · VISNUDHARMOTTARA · 1.82.8–9](https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up) | माघशुक्लं समारभ्य चन्द्रार्कौ वासवर्क्षगौ ॥ जीवयुक्तौ यदा स्यातां षष्ट्यब्दादिस्तदा स्मृतः | A conditional rule for the start of a sixty-year series mentions Māgha bright, Moon and Sun in the Vāsava asterism and Jupiter. It gives no observed date for either battle. |
+| [HX29 · VAL_CE · Yuddha CE 6.55.76, 121–129](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm) | rāmaḥ pracikṣepa niśācarāya … tad rāmabāṇābhihataṃ papāta rakṣaḥśiraḥ … sa kumbhakarṇaṃ … nananda hatvā bharatāgrajo raṇe | Lakṣmaṇa fights earlier. Rāma sends the decisive arrow and the elder brother of Bharata is credited with the kill. |
+| [HX30 · MBH_RAMOPAKHYANA · Rāmopākhyāna 287.11–20 in this witness](https://github.com/vishvAsa/rAmAyaNam/blob/96d9ced310ac27fba6d4866e6738a01188e4ac4a/kAvyam/pramANa-sankalanam/ramopakhyana/sarva-prastutiH/287.md) | प्राहिणोत् कुम्भकर्णाय लक्ष्मणः … तं ब्रह्मास्त्रेण सौमित्रिर्ददाराद्रिचयोपमम् … कुम्भकर्णं तरस्विनम् गतासुं पतितं भूमौ | Lakṣmaṇa attacks to rescue Sugrīva. Saumitri uses the Brahma weapon and Kumbhakarṇa falls dead. The actor differs from the past-Kalpa wording in 1.81. |
+
+#### Kālikā · shared story, separate clock
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [HX31 · KALIKA_PUR · 60.25–33](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | नन्दायामाश्विने सिते … रामरावणयोर्युद्धं सप्ताहं … नवम्यां रावणं ततः … रामेण घातयामास … निहते रावणे वीरे नवम्यां … दशम्यां | The account gives bright Āśvina, Nandā, a week of conflict, Navamī for Rāvaṇa’s death and Daśamī for the goddess’s dismissal. |
+| [HX32 · KALIKA_PUR · 60.34–37](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | तृतीयायां तु लङ्कायाः पूर्वोत्तरदिशि … स्वातीनक्षत्रयुक्तायां … श्रवणेनाथ दशम्यां | A retrospective passage associates Tṛtīyā with Svātī and Daśamī with Śravaṇa. Northeast refers to Laṅkā’s local setting. |
+| [HX33 · KALIKA_PUR · 60.38–39](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | इतिवृत्तं पुराकल्पे मनोः स्वायम्भुवेऽन्तरे । प्रादुर्भूता दशभुजा देवी देवहिताय वै … नृणां त्रेतायुगस्यादौ | The former-Kalpa episode explicitly names Svāyambhuva’s interval. The manifestation is the ten-armed goddess’s, in a Tretā-opening context. No ordinal or natal statement for Rāma. |
+| [HX34 · KALIKA_PUR · 60.39–42](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/60.md) | पुराकल्पे यथावृत्तं प्रतिकल्पं तथा तथा … प्रतिकल्पं भवेद्रामो रावणश्चापि राक्षसः … एवं रामसहस्राणि रावणानां सहस्रशः … भवितव्यानि भूतानि | Rāma and Rāvaṇa occur in every Kalpa. Thousands are spoken of across past and future. The passage does not count rings. |
+
+#### Other recurrence statements
+
+| Witness and passage | Sanskrit | Reading and limits |
+| --- | --- | --- |
+| [SE10 · AN_PR · Pūrṇa 7.27–29, digital 149.27–29, print p.783](https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up) | पुनः पुनः कल्पभेदाज्जाताः श्रीराघवस्य च । अवताराः कोटिशोऽत्र तेषु भेदः क्वचित्क्वचित् | Viṣṇudāsa asks why accounts differ. Rāmadāsa explicitly describes repeated Rāghava manifestations by crores across Kalpas. He does not enumerate them. |
+| [SE23 · YV · Nirvāṇa Pūrva 6.1.22.26–30](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२) | द्वितीयमेतस्य समं भारतं नाम नामतः … एतत्तु सप्तमं वारं क्रियते … अधुनैकादशं जन्म रामनाम्नो भविष्यति | The intervening seventh occurrence belongs to the Bhārata. The eleventh counts the birth under the name Rāma, not an eleventh Manu. |
+| [SE24 · MOKSOPAYA · MU 6.23.26–30](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | etat tu saptamaṃ vāraṃ kriyate vismṛtiṃ gatam … rākṣasakṣataye viṣṇor mahīm avatariṣyataḥ / adhunaikādaśaṃ janma rāmanāmno bhaviṣyati | Parallel seventh composition and eleventh birth. The text itself does not give dates or names for ten earlier lives here. |
+| [TR02 · BHUSUNDI · Pūrva 99.94–96, p. 464](https://archive.org/details/wg632/page/n595/mode/1up) | नाधुनैवावतीर्णोऽसि मम गेहे जनार्दन ॥ ९४ ॥ प्रतिकल्पं प्रतित्रेतमेवमेव जगत्पते । ममालयेऽवतीर्य त्वं हंसि भूभारकारिणः ॥ ९५ ॥ … श्रुत्वेत्थं रघुराजस्य पितुर्वाक्यं महार्थकम् | Daśaratha says that Rāma descends in his home in every Kalpa, in every Tretā, and slays those who burden the earth. Verse 96 identifies the father’s speech. |
+| [BH01 · BHUSUNDI · 81.14-3–15-3](https://archive.org/details/wg632/page/n477/mode/1up) | प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति | Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified |
+| [SP01 · BHUSUNDI · Dakṣiṇa 4.75–79, p. 13, v. 76](https://archive.org/details/wg633/page/n40/mode/1up) | यदा सारस्वतो नाम कल्पो विप्रा भविष्यति । तदा षड्विंशके त्रेतायुगे मां समवाप्स्यथ ॥ ७६ ॥ | Rāma promises the addressed brahmins that they will attain him in the 26th Tretā in a future Sārasvata. The verb describes their attainment. |
+| [BH02 · BHUSUNDI · Paścima 8.19–20, print p24](https://archive.org/details/wg634/page/n37/mode/1up) | तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि | Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved |
+| [KC12 · AN_PR · 62.94;62.95;62.96;62.97;62.98](https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.62) | rāmeṇa sītayā sārdhaṃ sahasrāṇi trayodaśa | varṣāṇyatra kṛtaṃ rājyaṃ kasminkalpe dvijottama | Print witness confirms Kalpa questions, 62.97 saptadvīpavatīpālo versus SAT corruption; no named answer. |
+
+### Search scope and reproducibility
+
+The screen counts nonblank input units. Pages, chapters, files and alternate representations can overlap. Counts measure search coverage, never the number of works or incarnations. An input passes the first filter when ring vocabulary occurs within 2,600 characters on either side of hero and monkey terms. The wider filter adds a lower-world or opening term and departure-related vocabulary in that window. The narrower filter requires a lower-world term. All columns count a file or page at most once. Filters include deliberately broad proxies such as the Sarayū and long life. Neither a hit nor silence establishes a story.
+
+| Input | Units | Ring context | Wider | Narrower |
+| --- | --- | --- | --- | --- |
+| Bhūśuṇḍi volume OCR | 3 | 3 | 1 | 0 |
+| Purāṇa collection and associated literature | 7932 | 49 | 7 | 2 |
+| §74 comparison extracts | 2027 | 12 | 0 | 0 |
+| Rāmāyaṇa collection | 603 | 69 | 5 | 1 |
+| §74 epic extracts | 10 | 8 | 2 | 1 |
+| Sanskrit Wikisource selected titles | 11875 | 25 | 1 | 0 |
+| Total | 22450 | 166 | 16 | 4 |
+
+All four narrower matches were inspected. The digital Ānanda window actually crosses chapters.
+
+| Narrower candidate | Why it fails | Evidence |
+| --- | --- | --- |
+| Laghurāmāyaṇa | Possible travel, seal for Sītā | HX15 |
+| Hanumatsahasranāma | Separate epithets within a list | HX20 |
+| Lakṣmīsahasranāman | Nidrāmudrā within a list | HX21 |
+| Ānanda digital 118–120 | Name seal, etymology of ra, bathing at Sarayū | HX05 |
+
+Search texts included the [Sanskrit Wikisource main namespace dump](https://dumps.wikimedia.org/sawikisource/20261201/) with title filters, the [Rāmāyaṇa collection](https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a), [Purāṇas and related works](https://github.com/vishvAsa/purANam/tree/694a77b2e44f965231be37ef503c31fcd6460980) and the §74 inputs. The Wikimedia download was from the December 2026 latest snapshot, compressed SHA-256 `c73e87be59e49072ff81bc9280e5fae4c3ebebb0fd1a3e3ac94c677503fdb23b`. The optional corpus script uses Sanskrit root-text fields where available. Mixed files, repeated pages, OCR, headings, spelling variants, split scenes and incomplete corpora limit recall and precision. Only identifiable Sanskrit passages enter the evidence tables. No complete census of all manuscripts or regional tellings is claimed.
+
+From the repository root run `python research/three_layer/patala.py` for the episode and actor tests, and add `--error-fixture` for an isolated swapped-traveler failure. The optional lexical screen has its own preparation instructions in `research/three_layer/patala_screen.py`. Its aggregate output is `patala_screen.json`. See Patterns P279–P291, HX01–HX34 and the [interactive comparison](https://jayakumarpommala.github.io/Ramayana/#astronomy/patala).

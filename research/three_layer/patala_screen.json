@@ -1,0 +1,60 @@
+{
+  "radius_characters": 2600,
+  "sources": {
+    "ocr": {
+      "broad_joint": 1,
+      "departure": 3,
+      "inputs": 3,
+      "quantity": 3,
+      "realm_or_opening": 1,
+      "ring": 3
+    },
+    "p": {
+      "broad_joint": 7,
+      "departure": 17,
+      "inputs": 7932,
+      "joint": 2,
+      "quantity": 27,
+      "realm": 4,
+      "realm_or_opening": 20,
+      "ring": 49
+    },
+    "ptext": {
+      "inputs": 2027,
+      "quantity": 8,
+      "realm": 3,
+      "realm_or_opening": 5,
+      "ring": 12
+    },
+    "r": {
+      "broad_joint": 5,
+      "departure": 19,
+      "inputs": 603,
+      "joint": 1,
+      "quantity": 43,
+      "realm": 14,
+      "realm_or_opening": 39,
+      "ring": 69
+    },
+    "ss62": {
+      "broad_joint": 2,
+      "departure": 4,
+      "inputs": 10,
+      "joint": 1,
+      "quantity": 7,
+      "realm": 5,
+      "realm_or_opening": 7,
+      "ring": 8
+    },
+    "wiki": {
+      "broad_joint": 1,
+      "departure": 2,
+      "inputs": 11875,
+      "quantity": 16,
+      "realm": 4,
+      "realm_or_opening": 10,
+      "ring": 25
+    }
+  },
+  "unit": "distinct input files or pages per column, possible overlaps"
+}
