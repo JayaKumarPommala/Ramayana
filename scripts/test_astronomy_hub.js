@@ -196,13 +196,13 @@ for(const r of independent.rows){
  assert(r.events.every(e=>e.mahayuga===null&&e.manvantara===null));
  if(r.classification==='Catalogue label')assert.equal(r.events.length,0);
 }
-assert.deepStrictEqual(atRC(4).events.map(e=>e.ordinal),[null,22,30]);
+assert.deepStrictEqual(atRC(4).events.map(e=>e.ordinal),[null,22,26,30]);
 assert.equal(atRC(2).events[0].counted,'paryāya');
 assert.equal(atRC(5).events.length,0);
 assert.deepStrictEqual(independent.rows.filter(r=>r.events.some(e=>e.ordinal===24)).map(r=>r.id),['RC046','RC056','RC057','RC064','RC067']);
 assert.deepStrictEqual(independent.rows.filter(r=>r.events.some(e=>e.ordinal===24&&e.phase==='Tretā')).map(r=>r.id),['RC064','RC067']);
 assert.equal(atRC(119).events[0].ordinal,null);
-assert.equal(require('crypto').createHash('sha256').update(fs.readFileSync('data/verse-register/individual_birth_register.tsv')).digest('hex'),'2a6f3f10f78ce20392e90d5d25a7a8fe48e28ce04b628c2560125716ae9c5874');
+assert.equal(require('crypto').createHash('sha256').update(fs.readFileSync('data/verse-register/individual_birth_register.tsv','utf8').split('\n').slice(0,52).join('\n')+'\n').digest('hex'),'2a6f3f10f78ce20392e90d5d25a7a8fe48e28ce04b628c2560125716ae9c5874');
 call("research('independent-ramayanas')");
 assert(elem('icCount').textContent.startsWith('6 records')&&elem('icRows').innerHTML.includes('IC07'));
 elem('ic24').onclick();assert(elem('icCount').textContent.startsWith('5 records')&&elem('icTable').innerHTML.includes('Vāyu'));
@@ -236,14 +236,14 @@ for(const [i,r] of seven.rows.entries()){
   refSet.add(id);
  }
 }
-assert.equal(refSet.size,46);
+assert.equal(refSet.size,51);
 assert.equal([...refSet].filter(k=>/^SE\d\d$/.test(k)).length,24);
-assert.deepStrictEqual(seven.cases.map(c=>c.ordinal),[22,30]);
+assert.deepStrictEqual(seven.cases.map(c=>c.ordinal),[22,26,30]);
 assert(seven.cases.every(c=>c.refs.every(id=>seven.rows[3].refs.includes(id))));
 assert.deepStrictEqual(seven.counts.map(c=>c[0]),['12','7','11']);
 ctx.location.hash='#astronomy/seven-traditions';
 call("research('seven-traditions')");
-assert.equal(elem('svCount').textContent,'7 of 7 traditions · 46 evidence records');
+assert.equal(elem('svCount').textContent,'7 of 7 traditions · 51 evidence records');
 assert(content().includes('Triyugā')&&content().includes('30 − 22'));
 for(const [n,r] of seven.rows.entries()){
  elem('svSelect').value=r.id;elem('svSelect').onchange();
@@ -258,3 +258,34 @@ ctx.location.hash='#astronomy/seven-traditions/RC003';call("sevenTraditions()");
 assert(elem('svCards').innerHTML.includes('कल्पभेदाज्जाताः')&&!elem('svCards').innerHTML.includes('त्रेतामुखे'));
 call("astroFindings('72')");assert.equal(elem('astroSection').value,'72');
 console.log('Seven traditions, evidence isolation, local numbers and chapter links passed');
+
+// §73 preserves the byte-identical 51-row prefix and adds three reports.
+assert.equal(D.births.length,54);
+assert.deepStrictEqual(D.births.slice(-3).map(b=>b.nakshatra),['Aśvinī','Bhadrā (bhadrākhya)','unknown']);
+assert(D.births.slice(-3).every(b=>b.witness==='BHUSUNDI'&&b.lagna==='unknown'));
+const sp=JSON.parse(D.audits['sarasvata.json']);
+const spModelResult=JSON.parse(D.audits['three_layer/sarasvata_results.json']);
+assert.deepStrictEqual(spModelResult.numbers,[22,26,30]);
+assert.deepStrictEqual(spModelResult.common_origin_differences,[4,4]);
+assert.strictEqual(spModelResult.selected_manu,null);
+assert.strictEqual(spModelResult.calendar_gaps,null);
+assert.strictEqual(spModelResult.selected_mahayuga,null);
+assert.strictEqual(spModelResult.distinct_birth_count,null);
+assert.equal(spModelResult.reset_slots.length,14);
+assert.equal(sp.groups.length,5);
+assert.equal(sp.works.length,7);
+assert.equal(Object.keys(sp.links).length,39);
+call("research('sarasvata')");
+assert(content().includes('Three promises in Sārasvata')&&content().includes('Aśvinī'));
+for(const [id,link] of Object.entries(sp.links)){
+ assert(link.startsWith('https://')&&elem('spEvidence').innerHTML.includes(link));
+ assert(D.facts.some(f=>f.fact_id===id));
+}
+elem('spQuery').value='षड्विंशके';elem('spQuery').oninput();
+assert(elem('spEvidence').innerHTML.includes('SP01')&&elem('spCount').textContent.startsWith('1 of'));
+elem('spQuery').value='';elem('spGroup').value='4';elem('spGroup').onchange();
+assert(elem('spEvidence').innerHTML.includes('SP19')&&!elem('spEvidence').innerHTML.includes('SP01'));
+for(const [i,k] of ['open','index steps','slot 1','14 Manu'].entries()){
+ elem('spModel').value=String(i);elem('spModel').onchange();assert(elem('spAnswer').textContent.includes(k));
+}
+console.log('Sārasvata checks, 39 references, independent reports and four counter views passed.');

@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.62 • 28 December 2026
+**Version:** 1.63 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -4590,3 +4590,158 @@ The totals are digital units, including overlapping editions, headings or mixed-
 **Chart changes.** Adhyātma gains a qualitative phase at the opening of Tretā. Ānanda gains explicit recurrence evidence. Bhūśuṇḍi’s Pūrva link is stronger for one episode. Vedānta 7.11–15 supplies an interpretive birth passage. All 51 principal natal records and the ten supplementary literary chart rows are unchanged. The two counts, the chronology chart and the two paths of fulfilment are textual diagrams. No new angular position was established.
 
 Rebuild with `python scripts/build_site.py` and test with `node scripts/test_astronomy_hub.js`. The comparison data is in `data/verse-register/seven_traditions.json`. Source facts SE01–SE24 and patterns P248–P257 are linked to this section.
+
+## 73. Sārasvata and the three numbered promises in Bhūśuṇḍi
+
+**v1.63 · 28 December 2026.** [Interactive chart and Sanskrit](https://jayakumarpommala.github.io/Ramayana/#astronomy/sarasvata) · [Seven traditions](https://jayakumarpommala.github.io/Ramayana/#astronomy/seven-traditions) · [Birth register](https://jayakumarpommala.github.io/Ramayana/#astronomy/births)
+
+**Result.** The printed Dakṣiṇakhaṇḍa adds a third promise to the two documented in §§71–72. The decisive line is [Dakṣiṇa 4.76, p. 13](https://archive.org/details/wg633/page/n40/mode/1up). The printed page repeats the number 77 immediately afterwards. The locator 76 is clear.
+
+> यदा सारस्वतो नाम कल्पो विप्रा भविष्यति । तदा षड्विंशके त्रेतायुगे मां समवाप्स्यथ ॥ ७६ ॥
+
+Rāma addresses the brahmins in the plural. The future verb concerns their attainment of him. This revises the inventory of numbered promises in §72. It supplies no new date for the birth of Daśaratha’s son. RC004 remains one work. Its general birth chart has **Sārasvata** as narrative context and **Tretā** as phase by a joint reading of Pūrva 8.4–5 and 92.50–51. Its ruling Manu and numbered Mahāyuga remain open.
+
+| Ordinal | Place | Recipient | Sanskrit predicate | Scope | Fact |
+| --- | --- | --- | --- | --- | --- |
+| 22 | Pūrva 81.14–15 | Brahmā’s daughters | रामो भविष्यति | Rāma will appear. The 30 yojanas describe the Sarayū region. | BH01 |
+| 26 | Dakṣiṇa 4.76 | Sages | मां समवाप्स्यथ | You will attain me. No explicit birth verb. | SP01 |
+| 30 | Paścima 8.19–20 | Triyugā | कृतकृत्या भविष्यसि | You will find fulfilment at a Rāmāvatāra. | BH02 |
+
+
+### 73.1 P0 · Which Kalpa?
+
+Sārasvata is explicit for the narrative. Brāhma belongs to composition. Matsya’s twelfth position follows from a list of thirty days. Nārada places a different birth in an earlier Kalpa qualified by 25. The phrase does not number Sārasvata. Neither the current Kalpa nor a unique position in a cosmic sequence follows.
+
+In Matsya 290.3–13 the list starts with Śveta. Tamas is 11, Udāna 13, Sāvitrī 24, Ghora 25 and Vārāha follows Ghora. Position 12 is inferred locally. Matsya 53 and Agni describe the Bhāgavata. Nārada 82.7–8 runs across a verse boundary. The ablative asmāt … kalpāt supplies a reference and pūrvasmin pañcaviṃśake kalpe locates Nārada’s earlier birth. Inferring a universal Sārasvata 26 would require a particular sense of “previous” and a common list. The 26 in Dakṣiṇa instead qualifies Tretāyuga.
+
+| Source | Sanskrit excerpt | What it establishes |
+| --- | --- | --- |
+| [KC22 · 7.32](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/) | आदिरामायणं दिव्यं ब्राह्मे कल्पे विनिर्मितम् । तच्छ्रूयतां सुराः सर्वे श्रीरामचरितं शुभम् | Brāhma Kalpa is literary composition, not necessarily manifestation. |
+| [KC23 · 8.4–5](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/) | भुवनस्य क्षयश्चापि नाधुनैव भविष्यति । कल्पं सारस्वतं नाम युगं त्रेताभिधं तथा । प्रायेणैषां विनाशाय द्विजधर्मत्रयीद्रुहाम् । भविष्यति स्वयं रामः प्रादुर्भूतः क्वचिद्भुवि | Predicted Sārasvata Kalpa and Tretā Yuga manifestation. |
+| [KC24 · 92.50–51](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11/) | अथ दाशरथे गेहे सर्वसंपद्विभूषिते । भ्रातृभिः सहितो जातो रसिकेन्द्रशिखामणिः । कल्पं सारस्वतं प्राप्य साक्षात् पूर्णः शुभाकृतिः । मैथिलीनयनानन्ददायी पौरुषभूषणः | Explicit Daśaratha household with brothers, Sārasvata Kalpa; corroborates 8.4–5. |
+| [KC26 · 290.5–6,9–11](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२९०) | तम एकादशः प्रोक्तः तथा सारस्वतः परः । त्रयोदश उदानस्तु गारुडोऽथ चतुर्दशः । चतुर्विंशतिमः प्रोक्तः सावित्री कल्पसंज्ञकः । पञ्चविंशस्ततो घोरो वाराहस्तु ततोऽपरः । इत्येवं ब्रह्मणो मासः सर्वपातकनाशनः | Sārasvata twelfth slot; Sāvitrī 24th, Vārāha 26th in monthly list. Not absolute Kalpa count, not an era identification. |
+| [KC27 · 53.21](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_५३) | सारस्वतस्य कल्पस्य मध्ये ये स्युर्नरोत्तमाः । तद्वृत्तान्तोद्भवं लोके तद्भागवतमुच्यते | Bhāgavata narrative classification linked to Sārasvata; cannot equate all Bhāgavata events to that Kalpa or override its internal Vārāha statement. |
+| [SP23 · Nārada Pūrva 82.6–9](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm) | अस्मात्सारस्वतात्कल्पात्पूर्वस्मिन्पंचविंशके । कल्पे त्वं काश्यपो जातो नारदो नाम नामतः | The point of comparison is this Sārasvata. The preceding 25th Kalpa expression concerns Nārada’s birth. No monthly list or Rāma synchronism is supplied. |
+| [SP24 · Agni 272.6–7, Sanskrit Wikisource](https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_२७२) | वृत्रासुरबधोपेतं तद्भागवतमुच्यते … सारस्वतस्य कल्पस्य प्रोष्ठपद्यन्तु तद्ददेत् | A Bhāgavata description and gift instruction. GRETIL Agni 271.7ab reads sārasvatasta kalpasya. Keep the reading and chapter distinction. |
+
+
+### 73.2 P1 · Which Manu?
+
+Vaivasvata is a founder, an ancestor and the ruler who makes Ayodhyā his capital. Vivasvān appears in a different household. The printed सारस्वतेऽन्तरे means “in the Sārasvata interval”. It neither spells out मन्वन्तरे nor identifies its Manu. No examined passage places any numbered promise under a named Manu.
+
+In Pūrva 102.8, kulavarttaka is a family role. Dakṣiṇa 34 has vaṃśa. Paścima 47 has nijarājadhānīm. None says “during Vaivasvata’s Manvantara” of the birth. The Sun named Vivasvān in Paścima 56 must be distinguished from Manu Vaivasvata. An attested link to the ruling interval is still required.
+
+| Source | Sanskrit excerpt | What it establishes |
+| --- | --- | --- |
+| [BH03 · 102.8](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/14/) | वैवस्वतो नाम मनुर्भवतां कुलवर्त्तकः | Vaivasvata lineage progenitor; not reigning Manu |
+| [SP05 · Dakṣiṇa 34.69–72, p. 162](https://archive.org/details/wg633/page/n189/mode/1up) | स एव विमलो वंशो वैवस्वतमनोः किल … मान्धातृसगरादयः … यूयं सर्वे दशरथात्मजाः | The lineage of Vaivasvata Manu includes Māndhātṛ and Sagara. The address continues to Daśaratha’s sons. Lineage is explicit. |
+| [SP06 · Paścima 47.69–71, p. 140](https://archive.org/details/wg634/page/n153/mode/1up) | अयोध्यां श्रीराघवस्य … वैवस्वतो मनुरुदीक्ष्य नितान्तहृष्टश्चक्रे निवासविधये निजराजधानीम् | Vaivasvata Manu makes Ayodhyā his capital. The predicate concerns his residence. |
+| [SP07 · Paścima 56.1–2, 5, p. 175](https://archive.org/details/wg634/page/n188/mode/1up) | सारस्वतेऽन्तरे प्राप्ते विवस्वान् भगवान् स्वयम् । आसीच्छ्रीनन्दनो गोपो राजिनी च प्रभाभवत् … तयोर्गृहमलंकर्तुं बभूव परमा रमा … सारस्वतेऽन्तरे तस्याः पूर्णं रूपं जगुर्बुधाः | The Sārasvata interval is mentioned twice. Vivasvān appears as Nandana and Prabhā as Rājinī. The phrase reads antare and gives no ruling Manu. |
+
+
+### 73.3 P2 · What do the numerals count?
+
+The verbs matter. Rāma will appear, the sages will attain him, and Triyugā will find fulfilment. These are distinct statements in different chapters. They do not compete as readings of one line. Only the first passage explicitly connects its unusual release condition with its fulfilment in the following chapters.
+
+Pūrva has dvāviṃśatitame yuge followed by tretāyām. Dakṣiṇa has ṣaḍviṃśake tretāyuge. Paścima has triṃśe tretābhidhe yuge. The phrase triṃśadyojanamaṇḍale in Pūrva counts distance. The nearby 24 in other works cannot arbitrate these three promises. The Daṇḍaka comparison in 4.45 also cautions against silently identifying the recipients of 4.76 with those in 134.25.
+
+**Counter test.** Let n be the printed ordinal and o the unknown starting offset in a hypothetical count of Tretās. For two reports the index difference is (n₂ − n₁) + (o₂ − o₁). A shared origin cancels the second term. The written differences are 26 − 22 = 4, 30 − 26 = 4 and 30 − 22 = 8. Equal spacing alone gives no recurrence rule or next prediction.
+
+| Reading tested | Consequence | Status |
+| --- | --- | --- |
+| No stated common origin | Three labels, no elapsed interval | Default |
+| Shared origin, one Tretā per four-age cycle | Gaps of 4 and 4 cycle indices | Conditional |
+| Count from the first complete cycle of a Kalpa | All three fit inside the first Manu’s 71 full cycles on the Viṣṇu scale | Conditional |
+| Count restarts for each Manu | Any of fourteen slots could contain each label | Conditional |
+
+Viṣṇu 1.3.15–18 provides only an external test of identifiability. The extra portion in sādhikā is preserved. No duration, interregnum conversion or absolute date is calculated. The first and reset models give different inferences with the same printed ordinals. Neither is promoted into the narrative.
+
+| Source | Sanskrit excerpt | What it establishes |
+| --- | --- | --- |
+| [BH01 · 81.14-3–15-3](https://archive.org/details/wg632/page/n477/mode/1up) | प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति | Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified |
+| [SE12 · Pūrva 81.16–17, 22–23, print p.346, digital suffix -3](https://archive.org/details/wg632/page/n477/mode/1up) | राम एव स्वयं स्वामी शापं वो मोचयिष्यति … तत्पादपद्मरजसा धूतशापा भविष्यथ … तासां समुद्धृति राम इदानीं कर्तुमर्हसि | The prediction specifies foot dust. The speaker then requests action now from Rāma himself. This connects the preceding ordinal to the vine episode. |
+| [SE13 · Pūrva 82.27–28, print p.349](https://archive.org/details/wg632/page/n480/mode/1up) | श्रीरामचन्द्रचरणाम्बुजधूलिपुञ्ज … सद्यो विहाय लतिकात्वम् | The women leave their vine state through contact with Rāma’s foot dust, fulfilling the distinctive condition. |
+| [SE14 · Pūrva 83.1, 10–12, print p.351](https://archive.org/details/wg632/page/n482/mode/1up) | ब्रह्मकल्पं समारभ्य यावदद्य वयं स्थिताः । प्राप्ते सारस्वते कल्पे मुक्तशापा इहाधुना … लतारूपं परित्यज्य वयं जाता यथास्थिताः | The same daughters identify their release in Sārasvata. Brahmakalpa begins their waiting interval. |
+| [SP02 · Dakṣiṇa 4.45, p. 11](https://archive.org/details/wg633/page/n38/mode/1up) | जानाम्यहं वो विदुषां मनोगतं … ते दण्डकारण्यनिवासिनो यथा द्विजाः | The comparison with Daṇḍaka residents uses yathā. It cannot by itself identify the two groups. |
+| [SP01 · Dakṣiṇa 4.75–79, p. 13, v. 76](https://archive.org/details/wg633/page/n40/mode/1up) | यदा सारस्वतो नाम कल्पो विप्रा भविष्यति । तदा षड्विंशके त्रेतायुगे मां समवाप्स्यथ ॥ ७६ ॥ | Rāma promises the addressed brahmins that they will attain him in the 26th Tretā in a future Sārasvata. The verb describes their attainment. |
+| [SP03 · Dakṣiṇa 4.92–95, p. 14](https://archive.org/details/wg633/page/n41/mode/1up) | एवमुक्त्वा मुनीन् रामो … इयाय राजभवनं यत्र श्रीजनकात्मजा | Rāma speaks to the sages and returns to the palace where Janaka’s daughter is. This scene closes the conversation. It does not narrate the fulfilment of 4.76. |
+| [BH02 · Paścima 8.19–20, print p24](https://archive.org/details/wg634/page/n37/mode/1up) | तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि | Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved |
+| [SE15 · Paścima 8.21–24, print p.25](https://archive.org/details/wg634/page/n38/mode/1up) | अस्याः सख्यं परिप्राप्य … त्रियुगा नाम | The boon concerns companionship with Lakṣmī. Triyugā identifies herself. The promise does not repeat the vine episode. |
+| [SP04 · Dakṣiṇa 134.25–27, p. 440](https://archive.org/details/wg633/page/n467/mode/1up) | आगामिनि विधौ प्राप्य कल्पं सारस्वतं द्विजाः … प्रमोदविपिने रम्ये … दण्डकारण्यमध्यस्था | Another promise to brahmins mentions a future Sārasvata, Pramodavipina and Daṇḍaka. No ordinal accompanies it. |
+| [SP08 · Pūrva 147.80, p. 940](https://archive.org/details/wg632/page/n1071/mode/1up) | आगामिनि तु तत्त्वज्ञाः कल्पे सारस्वताभिधे । यद्विंशके द्वापरान्ते व्रजे गोप्यो भविष्यथ | The print itself appears to read यद्विंशके. The Dvāpara-end Vraja prediction supplies no safe Tretā ordinal. Retain the difficult reading of BH08. |
+| [SP25 · Viṣṇu 1.3.15–18](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm) | kṛtaṃ tretā dvāparaś ca kaliścaiva caturyugam … brahmaṇo divase brahmanmanavastu caturdaśa … caturyugāṇāṃ saṃkhyātā sādhikā hyekasaptatiḥ / manvantaraṃ manoḥ kālaḥ | An external scale for testing possible origins. Four ages per cycle, fourteen Manus in a day and seventy-one cycles with an additional portion per Manu. No mapping to Bhūśuṇḍi supplied. |
+
+
+### 73.4 P3 · Do the families synchronize the events?
+
+Daśaratha, Janaka, Rāvaṇa and Hanumān connect episodes through kinship, residence and action. None of these names uniquely identifies a numbered promise. The royal and cowherd homes can feature in the same account. Counting households would overstate the evidence.
+
+
+| Person or role | Link within Bhūśuṇḍi | Fact |
+| --- | --- | --- |
+| Daśaratha | Kaśyapa and Aditi → Daśaratha and Kausalyā. Solar line of Raghu. | SP10–11 |
+| Janaka | Nimi’s line and Mithilā. Janaka’s daughter is linked with the bow marriage. | SP18, SP14 |
+| Rāvaṇa | Paulastyanandana. Fear of him motivates a move to Sukhita’s house. | SP14, SP09 |
+| Hanumān | Vāyu’s son identifies Rāma as Dāśarathi before Garuḍa. | SP15 |
+| Rāma and brothers | Daśaratha’s sons share dynastic language. Only Rāma has the Pūrva 10.2 sky here. | KC24, SP05, BH04 |
+| Other parental roles | Kardama and Devahūti → Sukhita and Māṅgalyā. Vivasvān → Nandana and Prabhā → Rājinī. | SP07, SP12–13 |
+
+The two royal parents are differentiated from Māṅgalyā and Sukhita within Paścima 54 itself. Dakṣiṇa 79 gives a narrative reason for the two homes. Janaka and the bow identify an episode, while Paulastyanandana and Vāyuputra identify lineage. None fixes the offset in the counter test.
+
+| Source | Sanskrit excerpt | What it establishes |
+| --- | --- | --- |
+| [SP09 · Dakṣiṇa 79.34–38, p. 311](https://archive.org/details/wg633/page/n338/mode/1up) | आगामिनि विरञ्चौ तु कल्पे सारस्वताभिधे । राज्ञो दशरथस्याहं भवितास्मि गृहे सुतः … पिता मे रावणाद्भीतो … सुखितस्य निकेतने … जनकस्य गृहे राज्ञो भविता मामनुव्रता | The speaker predicts sonship in Daśaratha’s house, concealment with Sukhita through fear of Rāvaṇa and a companion in Janaka’s house. No number accompanies the Kalpa. |
+| [SP10 · Paścima 50.7–10, p. 156](https://archive.org/details/wg634/page/n169/mode/1up) | असौ राजा पुरा कल्पे कश्यपाख्यः प्रजापतिः । अदितिस्तद्गृहदेवी कौसल्या याभवत्पुनः | Śuka’s reply to Janaka places Kaśyapa and Aditi in a prior setting. The earlier Kalpa has no name here. |
+| [SP11 · Paścima 50.28–33, p. 158](https://archive.org/details/wg634/page/n171/mode/1up) | भवान् दशरथो नाम राजा लोके भविष्यति । सूर्यवंशे रघोर्वंशे … इयं देवी तु कौसल्या तस्य भार्या भविष्यति … कद्रूश्च विनता चैव … एका तु केकयी भूत्वा सुमित्राख्या परा वधूः | The prediction names Daśaratha in Raghu’s solar line and Kausalyā. It also pairs two women with the two other queen roles. No numbered Tretā specified. |
+| [SP12 · Paścima 54.3–8, p. 166](https://archive.org/details/wg634/page/n179/mode/1up) | अन्यावेतस्य पितरौ कौसल्यादशरथाभिधौ … पितरौ खलु गोपालौ माङ्गल्यासुखिताभिधौ … कर्दमो देवहूतिश्च पुरा कल्पे बभूवतुः | The dialogue distinguishes royal parents and the cowherd pair, then recalls Kardama, Devahūti and Kapila. |
+| [SP13 · Paścima 54.16–22, p. 167](https://archive.org/details/wg634/page/n180/mode/1up) | तस्मादागन्तुके कल्पे युवां सारस्वताभिधे … अपि मां पुत्रभावेन … प्रभुः पुत्रत्वमगमन्माङ्गल्यासुखिताख्ययोः | The promise of a filial relationship in Sārasvata leads to its realization with Māṅgalyā and Sukhita. It does not number a royal birth. |
+| [SP14 · Pūrva 137.29–32](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/24/) | ऊचुः स्म रावणं गत्वा … पौलस्त्यनन्दन श्रीमन् … जनकस्य सुता येन ब्यूढा भङ्क्त्वा विभोर्धनुः | Rāvaṇa receives the address Paulastyanandana and hears about the bow and the marriage of Janaka’s daughter. Preserve the lineage epithet without reconstructing intermediate ancestry. |
+| [SP15 · Pūrva 5.3–8](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/) | गरुडेन मनीषिणा … वायुपुत्रो हनुमान् … रामो दाशरथिर्देवो | Hanumān is Vāyu’s son and names Rāma as Dāśarathi in the Garuḍa exchange. No ordinal or natal sky is given. |
+| [SP22 · Pūrva 53.1–4](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/06/) | सुखितः किंतपोऽतप्यन्माङ्गल्या च … नन्दनः किंतपोऽकार्षीद् … तत्पत्नी राजिनी चैव … ययोरपत्यतां याता सहजानन्दिनी स्वयम् | The questions associate two households with Rāma and Sahajānandinī. Preserve the printed and digital forms of the maternal names separately. |
+| [SP18 · Paścima 6.5–12, p. 17](https://archive.org/details/wg634/page/n30/mode/1up) | प्राप्ता निजांशेन निमेश्च वंशे । राजाधिराजजनकस्यगेहे … त्रियुगा … सहजा जनकालये | This account moves to Mithilā and Janaka’s house. Triyugā occurs in the river list. The appearance is called Sahajā. The household changes from chapter 5. |
+
+
+### 73.5 P4 · What can enter a birth chart?
+
+Preserve the person, household and event. No new verse here gives a planetary longitude, nodal position or obliquity. Neither śubhayoga nor śubhodaya supplies a named rising sign. No natal passage repeats 22, 26 or 30 as a birth coordinate.
+
+
+| Subject | Household | Lunar wording | Star or function | Fact |
+| --- | --- | --- | --- | --- |
+| Rāma · Pūrva 10.2 | Kausalyā | Caitra · bright Navamī | Punarvasu · Abhijit named as yoga | BH04 |
+| Devī · Paścima 5.38–40 | Nandana · Rājikā | Māgha · bright Pañcamī | Aśvinī · auspicious rising | SP16–17 |
+| Jānakī · Paścima 6.13–18 | Janaka · Mithilā | Mādhava · Navamī · dhavale | Bhadrā by name · subdivision open | SP18–19 |
+| Paramā Ramā · Paścima 56.1–6 | Nandana · Rājinī | Māgha bright fifth / bright Vaiśākha / Phālguna. Verse 6 gives Vasanta Pañcamī. | No named star in these verses | SP07, SP20 |
+| Sahajā · Uttara 17.8–11 | Rājinī · Nandana | Vaiśākha · bright Navamī | Festival instruction only | SP21 |
+
+Chapter 5 calls the figure Devī and names Rājikā. Chapter 6 moves to Janaka’s home, names Sahajā and gives the calendar statement for Jānakī. Chapter 56 names Rājinī and reports alternatives. This is a register of statements, with no inference that three appearances imply three distinct people. Keep dhavale as written. The bright interpretation is possible. The text does not choose a specific star subdivision for Bhadrā. The word tataḥ in 6.18 supplies narrative sequence for Ūrmilā. Māṇḍavī and Śrutakīrti are also named. No individual tithi or star from 6.17 was copied to them. The festival wording in Pūrva 12.17 cannot populate a natal sign chart.
+
+| Source | Sanskrit excerpt | What it establishes |
+| --- | --- | --- |
+| [BH04 · 10.2, printed p25 leaf156](https://archive.org/details/wg632/page/n156/mode/1up) | चैत्रस्य शुक्लपक्षे तु नवम्यां श्रीपुनर्वसौ । अभिजिन्नामयोगेऽसौ कौसल्यानन्दनोऽभवत् | Caitra bright Navamī, Punarvasu, Abhijit-named yoga; not automatically a second lunar star or standard muhūrta |
+| [BH05 · 12.17](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/) | ग्रहाश्च सर्वे शुभवेषधारिणः स्वरूपतः स्वस्वगृहेषु तस्थिरे | All grahas in own houses in birth festival context; no individual signs or exaltation count; narrative context does not assert precise simultaneous natal longitudes |
+| [SP16 · Paścima 5.35–38, p. 15](https://archive.org/details/wg634/page/n28/mode/1up) | कुतो न वारयसि तान् सप्तर्षीन् … इत्युक्त्वा वचनं देवी तिरोभूता तदग्रतः । प्रमोदविपिने रम्ये प्रादुर्भावं तदाकरोत् | The goddess disappears before Rāvaṇa and manifests at Pramodavipina. The seven sages are ascetics here, with no stellar measurement. |
+| [SP17 · Paścima 5.39–40, p. 16](https://archive.org/details/wg634/page/n29/mode/1up) | नन्दनाख्यगोपराजस्य वै गृहे … राजिका गोपमहिषी … माघे मासि सिते पक्षे पञ्चम्यां शुभवासरे । अश्विनीशुभनक्षत्रे शुभयोगे शुभोदये | Nandana’s house, Rājikā, Māgha bright fifth and Aśvinī. Auspicious rising and yoga supply no named ascendant or planetary degree. |
+| [SP19 · Paścima 6.13–18, p. 18](https://archive.org/details/wg634/page/n31/mode/1up) | राज्ञी सुनयना चापि … धवले माधवे मासि नवम्यां मञ्जुले दिने । शुभे भद्राख्यनक्षत्रे शुभयोगे च जानकी ॥ १७ ॥ ऊर्मिलापि ततो … माण्डवी श्रुतकीर्तिश्च | Jānakī has Mādhava, Navamī, dhavale and a star named Bhadrā. Sunayanā is called queen. The three other women follow in verse 18 without individually repeated star data. |
+| [SP20 · Paścima 56.3–6, p. 175](https://archive.org/details/wg634/page/n188/mode/1up) | शुक्लायां माघपञ्चम्यामेके तज्जन्म संजगुः । परे वैशाखशुक्लायामपरे फाल्गुनस्य च … तदा वसन्तपञ्चम्यामेषा जनिमती व्रजे | Some report Māgha bright fifth. Others give bright Vaiśākha or Phālguna. The narrator then says Vasanta Pañcamī in Vraja. No star named here. |
+| [SP21 · Uttara 17.8–11, p. 313](https://archive.org/details/wg634/page/n325/mode/1up) | एवं वैशाखमासेऽपि नवम्यां शुक्लपक्षके । सहजायाः शुभं कुर्याज्जन्मोत्सवमुदारधीः … राजिनीनन्दनालये | Kuryāt prescribes a celebration for Sahajā on bright Vaiśākha Navamī. It cannot silently replace a day reported by another passage. |
+
+
+### 73.6 Independent charts and limits
+
+| Tradition | Named narrative Kalpa | Phase in the reviewed evidence | Natal change |
+| --- | --- | --- | --- |
+| Vālmīki | Open | Tretā through Sītā | Unchanged |
+| Adhyātma | Open | Opening of Tretā | Unchanged |
+| Ānanda | Open | Tretā | Unchanged |
+| Bhūśuṇḍi | Sārasvata | Tretā | Three new appearance records |
+| Adbhuta | Open | Open | Unchanged |
+| Yogavāsiṣṭha | Open | Within this Tretā | Unchanged |
+| Vedānta | Open | Open | Unchanged |
+
+
+No reviewed tradition gains a ruling Manu or a numbered Mahāyuga for its principal Rāma birth. The original 51 rows remain byte-for-byte intact. Three appended Bhūśuṇḍi appearance reports bring the register to 54 rows. Ten literary supplements remain separate. The 122 catalogue identifiers are unchanged.
+
+**Source limits.** The three Singh print volumes [Pūrva](https://archive.org/details/wg632), [Dakṣiṇa](https://archive.org/details/wg633) and [Paścima / Uttara](https://archive.org/details/wg634) were screened with OCR and selected passages checked on printed pages. Digital Pūrva readings link to the corresponding chapter groups. OCR guided discovery only for the new scanned quotations. Sanskrit excerpts use normalized spacing and punctuation. Ellipses indicate gaps. These are printed or electronic witnesses. Handwritten folios have not been collated. Purāṇic screening used 20 GRETIL files and a Sanskrit Wikisource collection, including fragments and overlapping editions. It cannot exclude other readings. Compare the [Agni digital parallel](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm) at 271.7ab. No translations, commentaries, birth year, Siddhānta constants or astronomical fits were used.
+
+**Reproduction.** The evidence is indexed under SP01–SP25 and Patterns P258–P267. Run `python research/three_layer/sarasvata.py` to validate the Sanskrit anchors and rebuild the conditional results and structured log. With `--error-fixture` it removes the middle anchor in memory and must exit nonzero before writing. Run `python scripts/build_site.py` and `node scripts/test_astronomy_hub.js`. The diagram represents reported ordinals, with no physical coordinates.

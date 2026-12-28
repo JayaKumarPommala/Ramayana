@@ -166,7 +166,7 @@
       "id": "RC004",
       "title": "Bhūśuṇḍi Rāmāyaṇa",
       "classification": "Narrative work",
-      "decision": "Ādi is a self-designation. Brāhma dates composition. The two prophecies and the unnumbered Daśaratha passage must stay separate.",
+      "decision": "Ādi is a self-designation. Brāhma is the composition setting. Three numbered promises are separate from the unnumbered Daśaratha birth.",
       "events": [
         {
           "event": "Daśaratha household",
@@ -189,6 +189,16 @@
           "grade": "direct"
         },
         {
+          "event": "Dakṣiṇa 4.76",
+          "kalpa": "Sārasvata",
+          "manvantara": null,
+          "mahayuga": null,
+          "ordinal": 26,
+          "counted": "Tretāyuga",
+          "phase": "Tretā",
+          "grade": "direct"
+        },
+        {
           "event": "Paścima 8.19–20",
           "kalpa": "Sārasvata",
           "manvantara": null,
@@ -205,9 +215,12 @@
         "KC24",
         "BH01",
         "BH02",
-        "BH03"
+        "BH03",
+        "SP01",
+        "SP05",
+        "SP09"
       ],
-      "locator": "Pūrva 81.14–15 / Paścima 8.19–20",
+      "locator": "Pūrva 81.14–15 / Dakṣiṇa 4.76 / Paścima 8.19–20",
       "source": "#bhu/sources",
       "key": "भुशुण्डिरामायणम् आदिरामायणम्",
       "chart": "bhu"

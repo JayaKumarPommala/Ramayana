@@ -845,3 +845,51 @@ A common origin would give 30 − 22 = 8 ordinal steps. The text has not establi
 | Vedānta | Allegorical account | Keep the text’s own symbolic setting. Noon and equanimity appear together in 7.12. The fused wording around navamī and the qualities listed in 7.11–12 need collation before any natal assignment. |
 
 No additional graha positions or natal angles. The principal 51 records and ten supplemental rows are retained without changes.
+
+## v1.63 · Bhūśuṇḍi, three numbered promises and the birth register
+
+[Ledger §73](https://jayakumarpommala.github.io/Ramayana/#astronomy/findings/73) · [Interactive evidence](https://jayakumarpommala.github.io/Ramayana/#astronomy/sarasvata)
+
+**Chronology.** Sārasvata is named. The ruling Manu and absolute cycle remain open. The middle reading extends the earlier pair. It does not replace either end.
+
+| Ordinal | Place | Recipient | Sanskrit predicate | Scope | Fact |
+| --- | --- | --- | --- | --- | --- |
+| 22 | Pūrva 81.14–15 | Brahmā’s daughters | रामो भविष्यति | Rāma will appear. The 30 yojanas describe the Sarayū region. | BH01 |
+| 26 | Dakṣiṇa 4.76 | Sages | मां समवाप्स्यथ | You will attain me. No explicit birth verb. | SP01 |
+| 30 | Paścima 8.19–20 | Triyugā | कृतकृत्या भविष्यसि | You will find fulfilment at a Rāmāvatāra. | BH02 |
+
+
+The conditional shared-origin differences are 4 and 4. The total 8 counts ordinal steps only. The origin is unstated. No claim of periodic births follows.
+
+| Person or role | Link within Bhūśuṇḍi | Fact |
+| --- | --- | --- |
+| Daśaratha | Kaśyapa and Aditi → Daśaratha and Kausalyā. Solar line of Raghu. | SP10–11 |
+| Janaka | Nimi’s line and Mithilā. Janaka’s daughter is linked with the bow marriage. | SP18, SP14 |
+| Rāvaṇa | Paulastyanandana. Fear of him motivates a move to Sukhita’s house. | SP14, SP09 |
+| Hanumān | Vāyu’s son identifies Rāma as Dāśarathi before Garuḍa. | SP15 |
+| Rāma and brothers | Daśaratha’s sons share dynastic language. Only Rāma has the Pūrva 10.2 sky here. | KC24, SP05, BH04 |
+| Other parental roles | Kardama and Devahūti → Sukhita and Māṅgalyā. Vivasvān → Nandana and Prabhā → Rājinī. | SP07, SP12–13 |
+
+
+**Appearance charts.** Preserve lexical star labels. All three added reports leave lagna, graha signs, Rāhu, Ketu and angular coordinates open. The festival row is excluded from the three additions.
+
+| Subject | Household | Lunar wording | Star or function | Fact |
+| --- | --- | --- | --- | --- |
+| Rāma · Pūrva 10.2 | Kausalyā | Caitra · bright Navamī | Punarvasu · Abhijit named as yoga | BH04 |
+| Devī · Paścima 5.38–40 | Nandana · Rājikā | Māgha · bright Pañcamī | Aśvinī · auspicious rising | SP16–17 |
+| Jānakī · Paścima 6.13–18 | Janaka · Mithilā | Mādhava · Navamī · dhavale | Bhadrā by name · subdivision open | SP18–19 |
+| Paramā Ramā · Paścima 56.1–6 | Nandana · Rājinī | Māgha bright fifth / bright Vaiśākha / Phālguna. Verse 6 gives Vasanta Pañcamī. | No named star in these verses | SP07, SP20 |
+| Sahajā · Uttara 17.8–11 | Rājinī · Nandana | Vaiśākha · bright Navamī | Festival instruction only | SP21 |
+
+
+**Independent traditions.** No change to any earlier natal constraint or witness distinction. Only RC004 gains three additional report rows. No new sky for the brothers, Ūrmilā, Māṇḍavī, Śrutakīrti, Hanumān or Rāvaṇa.
+
+| Tradition | Named narrative Kalpa | Phase in the reviewed evidence | Natal change |
+| --- | --- | --- | --- |
+| Vālmīki | Open | Tretā through Sītā | Unchanged |
+| Adhyātma | Open | Opening of Tretā | Unchanged |
+| Ānanda | Open | Tretā | Unchanged |
+| Bhūśuṇḍi | Sārasvata | Tretā | Three new appearance records |
+| Adbhuta | Open | Open | Unchanged |
+| Yogavāsiṣṭha | Open | Within this Tretā | Unchanged |
+| Vedānta | Open | Open | Unchanged |

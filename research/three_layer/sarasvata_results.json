@@ -1,0 +1,37 @@
+{
+  "numbers": [
+    22,
+    26,
+    30
+  ],
+  "common_origin_attested": false,
+  "calendar_gaps": null,
+  "common_origin_differences": [
+    4,
+    4
+  ],
+  "span": 8,
+  "scale_ref": "SP25",
+  "kalpa_start_slots": [
+    1
+  ],
+  "reset_slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "selected_manu": null,
+  "selected_mahayuga": null,
+  "distinct_birth_count": null
+}

@@ -67,14 +67,14 @@
     {
       "id": "RC004",
       "title": "Bhūśuṇḍi",
-      "grade": "Two ordinal reports",
+      "grade": "Three numbered promises",
       "phase": "Tretā",
       "kalpa": "Sārasvata",
       "manvantara": null,
       "mahayuga": null,
-      "mention": "22nd and 30th yuga",
-      "reason": "Pūrva 81–83 ties the 22nd-yuga promise to release of Brahmā’s daughters. Paścima 8 links the 30th-yuga promise to Triyugā. Sārasvata is explicit in both.",
-      "limit": "The two settings are distinct. Their counters lack a shared stated starting point. Neither number can be assigned to the general birth description in chapter 10. Brāhma is the composition setting at 7.32. The family founder at 102.8 does not establish the ruling Manu.",
+      "mention": "22nd yuga · 26th Tretāyuga · 30th yuga",
+      "reason": "Pūrva 81–83 follows Brahmā’s daughters through release. Dakṣiṇa 4.76 promises attainment to sages. Paścima 8 concerns Triyugā. Each names Sārasvata.",
+      "limit": "No common starting point or link to a numbered birth in Pūrva 10.2. Brāhma concerns composition. Vaivasvata appears in the lineage and the foundation of the capital.",
       "refs": [
         "BH01",
         "SE12",
@@ -86,7 +86,12 @@
         "KC23",
         "KC24",
         "BH03",
-        "SE16"
+        "SE16",
+        "SP01",
+        "SP02",
+        "SP03",
+        "SP05",
+        "SP09"
       ],
       "alias": "Ādi Rāmāyaṇa is a self-designation here"
     },
@@ -173,6 +178,23 @@
       ]
     },
     {
+      "label": "Dakṣiṇa · sages",
+      "ordinal": 26,
+      "unit": "Tretāyuga",
+      "phase": "Tretā",
+      "kalpa": "Sārasvata",
+      "steps": [
+        "4.45 · Rāma compares his listeners with Daṇḍaka residents.",
+        "4.76 · He promises that they will attain him.",
+        "4.92–95 · He returns to the palace. The promise remains future."
+      ],
+      "refs": [
+        "SP02",
+        "SP01",
+        "SP03"
+      ]
+    },
+    {
       "label": "Paścima · Triyugā",
       "ordinal": 30,
       "unit": "yuga",
@@ -224,7 +246,7 @@
     ],
     [
       "Bhūśuṇḍi",
-      "11,297 Pūrva digital units. Selected printed Pūrva pp. 346, 349–351 and Paścima pp. 24–25. The rest of Paścima was not completely collated"
+      "11,297 Pūrva digital units. Selected printed Pūrva pp. 346, 349–351 and Paścima pp. 24–25. The rest of Paścima was not completely collated. §73 adds selected Dakṣiṇa, Paścima, Pūrva and Uttara pages."
     ],
     [
       "Adbhuta",
@@ -285,6 +307,11 @@
     "SE21": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२",
     "SE22": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
     "SE23": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२",
-    "SE24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    "SE24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm",
+    "SP01": "https://archive.org/details/wg633/page/n40/mode/1up",
+    "SP02": "https://archive.org/details/wg633/page/n38/mode/1up",
+    "SP03": "https://archive.org/details/wg633/page/n41/mode/1up",
+    "SP05": "https://archive.org/details/wg633/page/n189/mode/1up",
+    "SP09": "https://archive.org/details/wg633/page/n338/mode/1up"
   }
 }

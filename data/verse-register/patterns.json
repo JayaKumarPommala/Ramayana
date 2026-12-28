@@ -4406,5 +4406,180 @@
       "72"
     ],
     "formula": "10 × 1,000 + 10 × 100 = 11,000"
+  },
+  {
+    "id": "P258",
+    "category": "observed",
+    "topic": "Sārasvata Kalpa",
+    "title": "The missing middle reading",
+    "claim": "Dakṣiṇa 4.76 places the sages’ attainment in the 26th Tretāyuga of Sārasvata.",
+    "limit": "It does not call this a 26th birth. Extends P252.",
+    "refs": [
+      "SP01",
+      "SP02",
+      "SP03"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P259",
+    "category": "derived",
+    "topic": "Sārasvata Kalpa",
+    "title": "Three locatives in three episodes",
+    "claim": "The written numbers have equal gaps.",
+    "limit": "The difference is arithmetic. Three samples do not establish recurrence.",
+    "refs": [
+      "BH01",
+      "SP01",
+      "BH02"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": "26 − 22 = 30 − 26 = 4"
+  },
+  {
+    "id": "P260",
+    "category": "conditional",
+    "topic": "Sārasvata Kalpa",
+    "title": "When would the ordinals locate a Manu?",
+    "claim": "With one Tretā per four-age cycle, a Kalpa-start count puts all three inside the first 71 cycles. A reset per Manu leaves fourteen possible slots on the external scale.",
+    "limit": "Neither rule is stated in these promises.",
+    "refs": [
+      "SP25",
+      "SP01",
+      "BH01",
+      "BH02"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P261",
+    "category": "excluded",
+    "topic": "Sārasvata Kalpa",
+    "title": "Names in the monthly list",
+    "claim": "Matsya puts Sārasvata between slots 11 and 13. Nārada’s 25 qualifies an earlier Kalpa.",
+    "limit": "Neither text fixes the position of this Rāma in that month.",
+    "refs": [
+      "KC26",
+      "SP23",
+      "SP24",
+      "KC27"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P262",
+    "category": "unresolved",
+    "topic": "Sārasvata Kalpa",
+    "title": "Which Manu is in office?",
+    "claim": "Vaivasvata is a family founder and establishes the capital. Vivasvān has a separate role in the Sārasvata interval.",
+    "limit": "None gives a regnal synchronism for a numbered promise.",
+    "refs": [
+      "BH03",
+      "SP05",
+      "SP06",
+      "SP07"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P263",
+    "category": "observed",
+    "topic": "Sārasvata Kalpa",
+    "title": "Royal and cowherd roles",
+    "claim": "Dakṣiṇa 79 connects Daśaratha and Sukhita in one prediction. Paścima 54 distinguishes two parental relationships.",
+    "limit": "Counting parental pairs would overcount descents.",
+    "refs": [
+      "SP09",
+      "SP12",
+      "SP13",
+      "SP22"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P264",
+    "category": "variants",
+    "topic": "Sārasvata Kalpa",
+    "title": "Aśvinī and Bhadrā",
+    "claim": "Chapters 5 and 6 name different households, lunar days and stars.",
+    "limit": "Keep separate slots even when theological names overlap.",
+    "refs": [
+      "SP16",
+      "SP17",
+      "SP18",
+      "SP19"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P265",
+    "category": "variants",
+    "topic": "Sārasvata Kalpa",
+    "title": "Multiple reports in one birth account",
+    "claim": "Paścima 56 signals alternative reports with eke, pare and apare.",
+    "limit": "No majority vote or forced identification of a star.",
+    "refs": [
+      "SP07",
+      "SP20"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P266",
+    "category": "excluded",
+    "topic": "Sārasvata Kalpa",
+    "title": "Prescription versus appearance",
+    "claim": "Uttara 17 prescribes a Vaiśākha Navamī celebration.",
+    "limit": "It cannot rewrite the birth readings in Paścima.",
+    "refs": [
+      "SP21",
+      "SP17",
+      "SP19",
+      "SP20"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P267",
+    "category": "unresolved",
+    "topic": "Sārasvata Kalpa",
+    "title": "Dvāpara reading in print",
+    "claim": "Pūrva 147.80 still appears to read यद्विंशके in print.",
+    "limit": "Do not emend by analogy with Dakṣiṇa 4.76.",
+    "refs": [
+      "BH08",
+      "SP08",
+      "SP01"
+    ],
+    "sections": [
+      "73"
+    ],
+    "formula": ""
   }
 ]
