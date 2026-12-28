@@ -1,4 +1,6 @@
-{"stage": "input", "level": "INFO", "event": "passages", "detail": 36}
+{"stage": "witness", "level": "INFO", "event": "\u092e\u2081", "detail": ["110/19129", "\u0906\u0926\u093f\u092e\u0903", "apparatus only"]}
+{"stage": "witness", "level": "INFO", "event": "\u0926\u0947\u2089", "detail": ["16 of 1873\u201374", "\u0905\u0917\u094d\u0930\u091c\u0903", "apparatus only"]}
+{"stage": "input", "level": "INFO", "event": "passages", "detail": 42}
 {"stage": "calendar", "level": "INFO", "event": "complete_cycles_and_junctions", "detail": [994, 15]}
 {"stage": "chronology", "level": "INFO", "event": "branches", "detail": [["Vi\u1e63\u1e47u \u00b7 first", 0, 18000, 18001, 17892000], ["K\u016brma CE \u00b7 eighth\u00b9", 7, 18007, 18008, 17898958]]}
 {"stage": "calendar", "level": "INFO", "event": "excluded_cycle_lengths", "detail": [6, 2160, 108000, 108042, 216000]}

@@ -1,4 +1,6 @@
 {
+  "verified_target_leaves": 0,
+  "common_ordinal": null,
   "sandhi_audit": [
     [
       "One daytime Kalpa",
@@ -143,6 +145,6 @@
   "local_ordinal": 450,
   "exact_incarnations": null,
   "rings_per_birth": null,
-  "source_count": 36,
+  "source_count": 42,
   "changed_natal_fields": []
 }

@@ -5343,5 +5343,109 @@
       "77"
     ],
     "formula": ""
+  },
+  {
+    "id": "P311",
+    "category": "variants",
+    "topic": "Kūrma manuscript readings",
+    "title": "Initial and first-born",
+    "claim": "म₁ has आदिमः in the apparatus. दे₉ has अग्रजः. Neither entry at 22d gives अष्टमः.",
+    "limit": "These are editor-reported readings. The printed main text retains eighth.",
+    "refs": [
+      "TK19",
+      "TK25",
+      "TK26"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P312",
+    "category": "observed",
+    "topic": "Kūrma manuscript readings",
+    "title": "Two separate substitutions",
+    "claim": "At 23a म₁ varies the opening word. दे₉ varies the ordinal itself to सोऽन्तिमः.",
+    "limit": "Do not transfer last to म₁. Silence at a locus leaves the leaf to be checked.",
+    "refs": [
+      "TK21",
+      "TK25",
+      "TK26"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P313",
+    "category": "variants",
+    "topic": "Kūrma manuscript readings",
+    "title": "What does the half mean?",
+    "claim": "दे₉ also varies 5.3, 5.16 and 5.22c. Its reported wording must be read across those passages.",
+    "limit": "Do not silently supply the edited wording for the century at 5.16d.",
+    "refs": [
+      "TK01",
+      "TK02",
+      "TK26",
+      "TK27",
+      "TK28"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P314",
+    "category": "observed",
+    "topic": "Kūrma manuscript readings",
+    "title": "Name at 5.23b corrected",
+    "claim": "The print contrasts पद्म with पाद्म for both witnesses. The same type distinguishes द्म and क्ष.",
+    "limit": "This changes the transcription of the apparatus only.",
+    "refs": [
+      "TK21",
+      "TK29",
+      "TK30"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P315",
+    "category": "excluded",
+    "topic": "Kūrma manuscript readings",
+    "title": "No sandhi births inferred",
+    "claim": "Each Kalpa contributes 994 complete Tretās. The 15 junctions remain in the duration.",
+    "limit": "The 6,958 difference counts intervals across seven Kalpas. No exact Rāma census follows.",
+    "refs": [
+      "TK12",
+      "TK13",
+      "TK19",
+      "TK23"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": "14 × 71 = 1000 − 15 × 4800 / 12000 = 994"
+  },
+  {
+    "id": "P316",
+    "category": "unresolved",
+    "topic": "Kūrma manuscript readings",
+    "title": "Two folios still needed",
+    "claim": "The BORI catalogue record is matched. The Kerala list prints 110/19129. Neither corresponding leaf was inspected.",
+    "limit": "The two shelf records cannot determine a unique ancestral reading.",
+    "refs": [
+      "TK25",
+      "TK26"
+    ],
+    "sections": [
+      "78"
+    ],
+    "formula": ""
   }
 ]

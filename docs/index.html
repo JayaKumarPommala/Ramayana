@@ -85,7 +85,7 @@ async function gz(file){const resp=await fetch(root+file);if(!resp.ok)throw Erro
 const route=(id,text,cl='')=>'<a class="navlink '+cl+'" href="#'+id+'">'+esc(text)+'</a>';
 const astroTopics=[
  ['seven-traditions','Seven Rāmāyaṇa traditions','Rāma births, Sārasvata promises and independent chronology by work'],
- ['kalpa-counts','How many times does Rāma descend?','Vārāha first or eighth? Sandhis, 994 Tretās and the two recurrence passages'],
+ ['kalpa-counts','How many times does Rāma descend?','Vārāha first or eighth? म₁, दे₉ and the 994 Tretās'],
  ['patala','The ring, Pātāla and earlier Rāmas','Five story elements, two Rāvaṇa battles and Vaivasvata'],
  ['recurrence','Every Tretā and Hanumān’s rings','18–34, the three Sārasvata promises, Pātāla and the journey to Laṅkā'],
  ['sarasvata','Sārasvata Kalpa · P0–P4','Three Tretā promises, the ruling Manu, families and birth passages'],
@@ -146,14 +146,26 @@ function kalpaCounts(){
  const bar=Array.from({length:14},(_,i)=>'<b></b><span>'+ (i+1)+'</span>').join('')+'<b></b>';
  const audit=['kalpa_counts_results.json','kalpa_counts_log.jsonl','kalpa_counts.py'].map(n=>'<details><summary>'+n+'</summary><pre>'+esc(D.audits['three_layer/'+n])+'</pre></details>').join('');
  $('content').innerHTML=`<section id="tkRoot">
- <div class="kicker">Astronomical research · §§76–77 · Sanskrit chronology</div>
+ <div class="kicker">Astronomical research · §§76–78 · Sanskrit chronology</div>
  <h1>How many times does Rāma descend?</h1>
  <p>Fifty years of Brahmā give <strong>18,000 completed daytime Kalpas</strong>. Kālikā speaks of every Kalpa. Bhūśuṇḍi specifies every Tretā. Neither fixes the number of descents within one interval.</p>
  <div class="riTabs">${route('astronomy/findings/76','Ledger §76')+route('patterns/overview','Patterns')+route('astronomy/patala','Earlier Rāmas')+route('astronomy/recurrence','Rings and promises')+route('astronomy/births','Birth charts')}</div>
  <h2>Which Vārāha is current?</h2>
  <div class="tkPair" id="tkBranches">${m.branches.map(([name,past,total,current,tretas])=>'<article><div class="kicker">'+esc(name)+'</div><h3>'+number(total)+'</h3><strong>completed Kalpas</strong><p>18,000 + '+past+' elapsed · day '+number(current)+' in progress</p><p>'+number(tretas)+' complete Tretās</p></article>').join('')}</div>
  <p>¹ Viṣṇu expressly calls this the first Kalpa of the second half. The Kūrma edition gives eighth. Counting from the midpoint yields seven more completed days. The handwritten leaf below has a different reading.</p>
- <div class="riTabs">${route('astronomy/findings/77','Ledger §77 · manuscript comparison')+scan('TK18')+scan('TK19')+scan('TK23')}</div>
+ <div class="riTabs">${route('astronomy/findings/78','Ledger §78 · म₁ and दे₉')+route('astronomy/findings/77','Ledger §77')+scan('TK18')+scan('TK19')+scan('TK23')}</div>
+ <section id="tkWitnesses">
+ <h2>Where the manuscripts differ</h2>
+ <p>The editor gives <b lang="sa">आदिमः</b> (initial) for म₁ and <b lang="sa">अग्रजः</b> (first-born) for दे₉. Only दे₉ of these two is expressly listed for “the last” in 23a. The edition retains “eighth” and “seventh.”</p>
+ <p class="note"><strong>${m.verified_target_leaves} of ${d.targets.length} original leaves verified.</strong> These readings come from the printed apparatus. Neither manuscript is assigned an elapsed total.</p>
+ <figure><a href="kurma-apparatus-40.jpg" target="_blank" rel="noopener"><img src="kurma-apparatus-40.jpg" alt="Gupta’s variant entries for 5.22c–d and 5.23a–b with the manuscript sigla"></a><figcaption>Gupta, Kūrma Purāṇa, p. 40 · printed apparatus. The wavy lines in the main text signal alternative readings. ${scan('TK19')}</figcaption></figure>
+ ${table(['Pūrva','Printed text','म₁ · reported','दे₉ · reported'],d.loci)}
+ <p>In 23a, म₁ changes the opening word. The apparatus leaves open whether the original leaf retains “seventh.” In 23b the variant is <span lang="sa">पद्म</span> for <span lang="sa">पाद्म</span>. The earlier reading <span lang="sa">पक्ष</span> was a transcription error.</p>
+ <h3>How to identify the copies</h3>
+ <div class="tkPair">${d.targets.map((w,i)=>{const file=i?'kurma-catalogue-de9.jpg':'kurma-siglum-m1.jpg';return '<article><div class="kicker">'+esc(w.location)+'</div><h3>'+esc(w.siglum)+'</h3><strong>'+esc(w.shelf)+'</strong><p>'+esc(w.physical)+'</p><p>'+esc(w.access)+'</p><figure><a href="'+file+'" target="_blank" rel="noopener"><img src="'+file+'" alt="'+esc(w.shelf)+' · catalogue entry"></a><figcaption>'+(i?'Deccan College, VI, p. 54 · row 16':'Gupta, p. xliv · printed identifier')+'</figcaption></figure></article>'}).join('')}</div>
+ <p>The BORI accession is 16 of 1873–74. Its title and collection match Gyan Bharatam record <a href="${esc(d.catalogues['BORI · GBMPUOBORKGM020435'])}" target="_blank" rel="noopener">GBMPUOBORKGM020435</a>. For म₁, the printed entry reads 110/19129. The Kerala supplement scan skips catalogue numbers 23942–23959 between images 73 and 74.</p>
+ <details><summary>Check the catalogue entries and reference pages</summary><div class="riTabs">${Object.entries(d.catalogues).map(([label,url])=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+' ↗</a>').join('')}</div></details>
+ </section>
  <h2>Two ways to count descents</h2>
  <label>Time span <select id="tkSpan">${options(m.rows)}</select></label>
  <div id="tkResults" aria-live="polite"></div>

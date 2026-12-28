@@ -35,7 +35,13 @@
     "TK21": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
     "TK22": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm",
     "TK23": "https://archive.org/details/feRA_vishnu-purana-missing-pages-gurukul-kangri-collection/page/n42/mode/1up",
-    "TK24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    "TK24": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm",
+    "TK25": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "TK26": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "TK27": "https://archive.org/details/kurmapuranaCE1971/page/n122/mode/1up",
+    "TK28": "https://archive.org/details/kurmapuranaCE1971/page/n123/mode/1up",
+    "TK29": "https://archive.org/details/kurmapuranaCE1971/page/n122/mode/1up",
+    "TK30": "https://archive.org/details/kurmapuranaCE1971/page/n127/mode/1up"
   },
   "groups": [
     [
@@ -103,6 +109,17 @@
         "TK23",
         "TK24"
       ]
+    ],
+    [
+      "Kūrma · म₁ and दे₉ · printed evidence",
+      [
+        "TK25",
+        "TK26",
+        "TK27",
+        "TK28",
+        "TK29",
+        "TK30"
+      ]
     ]
   ],
   "natal": [
@@ -162,13 +179,13 @@
       "No secure numeral"
     ],
     [
-      "Kūrma · reported म₁, TK20–21",
+      "Kūrma · reported म₁, TK25",
       "आदिमः · initial",
-      "Variant at the name in 23b",
-      "Supports initial wording only"
+      "व्यतीतः, separate numeral unconfirmed",
+      "First reading supported at 22d"
     ],
     [
-      "Kūrma · reported दे₉, TK20–21",
+      "Kūrma · reported दे₉, TK26",
       "अग्रजः · first-born",
       "सोऽन्तिमः · the last",
       "No explicit numeral"
@@ -185,5 +202,88 @@
       "Interval with prior Kalpa",
       "No ordinal"
     ]
+  ],
+  "catalogues": {
+    "Sigla · दे₉": "https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up",
+    "Description · दे₉": "https://archive.org/details/kurmapuranaCE1971/page/n60/mode/1up",
+    "Deccan College · no. 16": "https://archive.org/details/11541905bsb/page/n65/mode/1up",
+    "BORI · GBMPUOBORKGM020435": "https://gyanbharatam.gov.in/manuscript/view?id=9c822837-4bd5-4efb-a909-6c3d2c784db0",
+    "Sigla · म₁": "https://archive.org/details/kurmapuranaCE1971/page/n57/mode/1up",
+    "Description · म₁": "https://archive.org/details/kurmapuranaCE1971/page/n62/mode/1up",
+    "Kerala I · 3958–64": "https://archive.org/details/dli.ernet.5359/page/n166/mode/1up",
+    "Kerala I · 3965": "https://archive.org/details/dli.ernet.5359/page/n167/mode/1up",
+    "Kerala V · n73": "https://archive.org/details/alphabetical-index-of-sanskrit-mss-vol.-5-supplementary-a-ta-1988/page/n73/mode/1up",
+    "Kerala V · n74": "https://archive.org/details/alphabetical-index-of-sanskrit-mss-vol.-5-supplementary-a-ta-1988/page/n74/mode/1up",
+    "Edition key": "https://archive.org/details/kurmapuranaCE1971/page/n54/mode/1up",
+    "5.3–5": "https://archive.org/details/kurmapuranaCE1971/page/n122/mode/1up",
+    "5.16": "https://archive.org/details/kurmapuranaCE1971/page/n123/mode/1up",
+    "5.22–23": "https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up",
+    "6.19–20": "https://archive.org/details/kurmapuranaCE1971/page/n127/mode/1up"
+  },
+  "loci": [
+    [
+      "5.3c–d",
+      "पराख्यं … परार्धम्",
+      "No separate reading cited here",
+      "परार्द्धं … [अ]परार्द्धं"
+    ],
+    [
+      "5.16b–d",
+      "तथा षष्टिर्द्विजोत्तमाः … पराख्यं तच्छतं विदुः",
+      "तथा षष्टिभिरेव च",
+      "परार्द्धं … चैव तद्विदुः"
+    ],
+    [
+      "5.22c",
+      "तद्वत्",
+      "No separate reading cited",
+      "त्वर्द्धं"
+    ],
+    [
+      "5.22d · present",
+      "अष्टमः · eighth",
+      "आदिमः · initial",
+      "अग्रजः · first-born"
+    ],
+    [
+      "5.23a · past",
+      "योऽतीतः सप्तमः",
+      "व्यतीतः for योऽतीतः. No separate replacement for सप्तमः recorded.",
+      "सोऽन्तिमः for सप्तमः"
+    ],
+    [
+      "5.23b · name",
+      "पाद्म",
+      "पद्म",
+      "पद्म"
+    ],
+    [
+      "5.23cd",
+      "वाराहो वर्तते कल्पः",
+      "No omission reported",
+      "No omission reported"
+    ]
+  ],
+  "targets": [
+    {
+      "siglum": "म₁",
+      "source": "TK25",
+      "shelf": "110/19129",
+      "location": "Kerala University Library · Trivandrum",
+      "physical": "Malayalam, palm leaf, 46 × 5 cm. 88 folios, with Pūrva on 1–51.",
+      "access": "Printed identifier verified. Current shelfmark and folio image unconfirmed.",
+      "leaf_verified": false,
+      "ordinal": null
+    },
+    {
+      "siglum": "दे₉",
+      "source": "TK26",
+      "shelf": "16 of 1873–74",
+      "location": "Bhandarkar Oriental Research Institute · Pune",
+      "physical": "Devanāgarī, 273 folios. First leaf missing. VS 1622 in the edition.",
+      "access": "Accession matched. The Gyan Bharatam viewer requested sign-in.",
+      "leaf_verified": false,
+      "ordinal": null
+    }
   ]
 }

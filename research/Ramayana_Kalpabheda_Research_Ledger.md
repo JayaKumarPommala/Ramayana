@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.67 • 28 December 2026
+**Version:** 1.68 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -5265,10 +5265,10 @@ The previous Kalpa is called the last. The end of the first clause looks like ag
 | --- | --- | --- | --- |
 | 22d, present | अष्टमः | [अं]तिमः in का₁, ब₁–₃, दे₁–₃,₅,₆ and ते₁. अग्रजः in दे₉,₁₀, ग्र₁,₂ and prints. आदिमः in म₁. | Initial, first-born and final wording cannot all be counted as eighth. Keep the brackets of the apparatus. |
 | 23a, past | सप्तमः | सोऽन्तिमः in दे₉,₁₀ and prints. ग्र₂ has आदितश्चरमः कल्पः. | The “last” here describes the prior day. It differs in scope from the variant in 22d. |
-| 23b, name | पाद्म | म₁ varies the name, with पक्ष in the apparatus. | The initial reading in म₁ does not license copying the edited Pādma wording into that witness. |
+| 23b, name | पाद्म | म₁ and दे₉ read पद्म in the apparatus (corrected in §78). | The initial reading in म₁ does not license copying the edited Pādma wording into that witness. |
 | 23cd | वाराहो … | दे₁₀ and न₁ marked for absence of cd. दे₈ has a larger gap. | A missing line supplies no positive testimony to its name. |
 
-The [sigla list](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up) identifies दे₉ as BORI Poona 16 of 1873–74. [The next page](https://archive.org/details/kurmapuranaCE1971/page/n57/mode/1up) identifies म₁ as Malayalam palm leaf 110/1929, Kerala University Library, Trivandrum. These are **editor-reported** readings. The underlying leaves for those sigla have not been directly collated here. TK03 is a digital rendering of the edited reading. TK04 has agrataḥ, a different word from the apparatus’s agrajaḥ. No majority vote or archetype follows.
+The [sigla list](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up) identifies दे₉ as BORI Poona 16 of 1873–74. [The next page](https://archive.org/details/kurmapuranaCE1971/page/n57/mode/1up) identifies म₁ as Malayalam palm leaf 110/19129 (transcription corrected in §78), Kerala University Library, Trivandrum. These are **editor-reported** readings. The underlying leaves for those sigla have not been directly collated here. TK03 is a digital rendering of the edited reading. TK04 has agrataḥ, a different word from the apparatus’s agrajaḥ. No majority vote or archetype follows.
 
 ### C. Independent Purāṇic controls
 
@@ -5305,7 +5305,7 @@ The [sigla list](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up
 | [TK18](https://archive.org/details/xjkw-kurma-purana-muhurta-ratna-of-ishvara-dasa-1722-au/page/n21/mode/1up) | KURMA Pūrva 5.22–23 · Devanāgarī manuscript n21, lines 9–11 | कल्पोऽयमग्रतः (?) … योऽतीतः सोऽन्तिमः कल्पः … वाराहो वर्त्तते |
 | [TK19](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.22–23 · Gupta ed. p. 40 | एकमत्र व्यतीतं तु परार्धं ब्रह्मणो द्विजाः । सांप्रतं वर्तते तद्वत् तस्य कल्पोऽयमष्टमः ॥२२॥ योऽतीतः सप्तमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्तते कल्पः तस्य वक्ष्यामि विस्तरम् ॥२३॥ |
 | [TK20](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.22d · apparatus p. 40 | [अं]तिमः … अग्रजः … आदिमः |
-| [TK21](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.23a–c · apparatus p. 40 | सोऽन्तिमः … आदितश्चरमः कल्पः … पक्ष … वराहो |
+| [TK21](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) | KURMA Pūrva 5.23a–c · apparatus p. 40 | सोऽन्तिमः … आदितश्चरमः कल्पः … पद्म … वराहो |
 | [TK22](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm) | KURMA Uttara 43.48–50 | yo ’yaṃ pravartate kalpo vārāhaḥ sāttviko mataḥ / anye ca sāttvikāḥ kalpā mama teṣu parigrahaḥ |
 | [TK23](https://archive.org/details/feRA_vishnu-purana-missing-pages-gurukul-kangri-collection/page/n42/mode/1up) | VISNU_PURANA 1.3.25–27 · Gurukul Kangri print n42, large type | एकमस्य व्यतीतं तु परार्धं ब्रह्मणोऽनघ … द्वितीयस्य परार्धस्य वर्तमानस्य वै द्विज । वाराह इति कल्पो यः प्रथमः परिकल्पितः |
 | [TK24](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm) | BRAHMANDA_PUR 1.6.6–7 | yaścāyaṃ vartate kalpo vārāhaḥ sāṃprataḥ śubhaḥ / asmātkalpāttu yaḥ pūrvaḥ kalpo ’tītaḥ sanātanaḥ / tasya cāsya ca kalpasya madhyāvasthāṃ nibodhata |
@@ -5327,3 +5327,74 @@ The [sigla list](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up
 | Vedānta | No new time marker | No recurrence multiplier. |
 
 All 55 natal records are unchanged. The two Kalpa counts are comparative chronological models only. No source here assigns a particular Rāma a new Kalpa, Manu, Tretā, graha position or horizon. The CE and received Vālmīki readings and the three Ānanda passages retain their previous confidence and uncertainties.
+
+## 78. What do म₁ and दे₉ establish about Vārāha?
+
+**v1.68 · 28 December 2026** · [Interactive chart](https://jayakumarpommala.github.io/Ramayana/#astronomy/kalpa-counts) · Patterns P311–P316 · TK25–30
+
+**Neither target is listed under “eighth” at 5.22d.** Gupta’s printed apparatus assigns आदिमः (initial) to म₁ and अग्रजः (first-born) to दे₉. The latter also has सोऽन्तिमः (that last one) at 5.23a. The first reading has textual support. The edited seventh/eighth sequence remains a separate reading. A single original ordinal cannot be recovered from these two reports.
+
+**Scope.** I inspected the printed Sanskrit and apparatus and checked catalogue images. No original leaf of either requested manuscript could be verified. These reports describe the editor’s collation. The handwritten Nepal witness in §77 is a different item. Catalogue entries establish identity only.
+
+### The two witnesses at the same lines
+
+| Pūrva | Main text | म₁ · reported | दे₉ · reported |
+| --- | --- | --- | --- |
+| 5.3c–d | पराख्यं … परार्धम् | No separate reading cited here | परार्द्धं … [अ]परार्द्धं |
+| 5.16b–d | तथा षष्टिर्द्विजोत्तमाः … पराख्यं तच्छतं विदुः | तथा षष्टिभिरेव च | परार्द्धं … चैव तद्विदुः |
+| 5.22c | तद्वत् | No separate reading cited | त्वर्द्धं |
+| 5.22d · present | अष्टमः · eighth | आदिमः · initial | अग्रजः · first-born |
+| 5.23a · past | योऽतीतः सप्तमः | व्यतीतः for योऽतीतः. No separate replacement for सप्तमः recorded. | सोऽन्तिमः for सप्तमः |
+| 5.23b · name | पाद्म | पद्म | पद्म |
+| 5.23cd | वाराहो वर्तते कल्पः | No omission reported | No omission reported |
+
+A blank in the variant record can suggest agreement with the main text. It cannot establish what is on the leaf. In particular, व्यतीतः replaces योऽतीतः in म₁. The apparatus does not explicitly replace सप्तमः for that witness. A tentative reconstruction retaining “seventh” would leave a tension with “initial.” Supplying दे₉’s “last” to solve it would combine two manuscripts.
+
+### Evidence for the readings
+
+![Kūrma edition, printed variants at 5.22–23](../docs/kurma-apparatus-40.jpg)
+
+A. S. Gupta, Kūrma Purāṇa, Kāśīrāj Trust, 1971. See the [Edition key](https://archive.org/details/kurmapuranaCE1971/page/n54/mode/1up) for the wavy underline indicating a variant. The marks under अष्टमः and सप्तमः flag alternatives. The two words remain in the constituted text. Read the apparatus under [5.22–23](https://archive.org/details/kurmapuranaCE1971/page/n124/mode/1up) by individual pāda. The “last” in 23a applies to the past. In 22c, त्वर्द्धं can be divided tu + ardham. It supports a transition to a half but gives no ordinal by itself. The printed name in 23b distinguishes पद्म and पाद्म. The previous transcription पक्ष was wrong. Compare पक्षद्वयात्मकः at [5.3–5](https://archive.org/details/kurmapuranaCE1971/page/n122/mode/1up) with पद्मयोनये at [6.19–20](https://archive.org/details/kurmapuranaCE1971/page/n127/mode/1up).
+
+In दे₉ the apparatus also reports a different wording of the half-life terms in 5.3 and a different ending in [5.16](https://archive.org/details/kurmapuranaCE1971/page/n123/mode/1up). The printed तच्छतं विदुः cannot simply be quoted as the end of 5.16 in दे₉. The two calculations use the shared comparison convention from §76. Neither total is a numeral transcribed from a target leaf.
+
+### Manuscript identification
+
+![Gupta’s list, Malayalam manuscript number](../docs/kurma-siglum-m1.jpg)
+
+**म₁ · Kerala.** [Sigla · म₁](https://archive.org/details/kurmapuranaCE1971/page/n57/mode/1up) prints **110/19129**, correcting the previous transcription 110/1929. This is the printed string. Its relationship to the present accession system remains open. [Description · म₁](https://archive.org/details/kurmapuranaCE1971/page/n62/mode/1up) gives a complete Malayalam palm-leaf copy measuring 46 × 5 cm, 88 folios. The first part occupies 1–51 and the second 52–88. These are bounds for locating the chapter, without an invented leaf number.
+
+Suranad Kunjan Pillai’s alphabetical index, [Kerala I · 3958–64](https://archive.org/details/dli.ernet.5359/page/n166/mode/1up) and [Kerala I · 3965](https://archive.org/details/dli.ernet.5359/page/n167/mode/1up), lists multiple Kūrmapurāṇam copies. Serial 3958 is complete and uses Malayalam and Grantha. No equivalence to the printed identifier was established. The supplementary scan jumps from serial 23941 at [Kerala V · n73](https://archive.org/details/alphabetical-index-of-sanskrit-mss-vol.-5-supplementary-a-ta-1988/page/n73/mode/1up) to 23960 at [Kerala V · n74](https://archive.org/details/alphabetical-index-of-sanskrit-mss-vol.-5-supplementary-a-ta-1988/page/n74/mode/1up). The latter lists 22398-A as incomplete. This digital gap prevents a negative inference about the intervening records. The [Kerala gallery](https://orimssku.in/manuscripts/) supplied no verified leaf.
+
+![Deccan College catalogue VI, printed page 54, row 16](../docs/kurma-catalogue-de9.jpg)
+
+**दे₉ · Pune.** [Sigla · दे₉](https://archive.org/details/kurmapuranaCE1971/page/n56/mode/1up) identifies BORI 16 of 1873–74. [Description · दे₉](https://archive.org/details/kurmapuranaCE1971/page/n60/mode/1up) gives 273 folios, the first missing, some damaged, and VS 1622 in the postscript. S. R. Bhandarkar, [Deccan College · no. 16](https://archive.org/details/11541905bsb/page/n65/mode/1up), collection VI, p. 54, independently records 273 folios, 10 lines, 1622, purchase at Jesalmīr and one missing leaf. The editor’s 11–12 ślokas per page measure verses, a different unit from written lines.
+
+**Digital locator.** [BORI · GBMPUOBORKGM020435](https://gyanbharatam.gov.in/manuscript/view?id=9c822837-4bd5-4efb-a909-6c3d2c784db0) matches Kūrmapurāṇa, Sanskrit, Devanāgarī, paper, Acc_No_16, bundle GBMPUOBORKGR001945 and the collection label 1873–74. The public record puts the latter in a date field. The historical catalogue distinguishes the collection year from the manuscript date. The viewer requested sign-in. A public metadata record does not verify a single akṣara on the original leaf. The public Kūrmapurāṇa title search returned 111 results across three pages, without an identifiable Kerala म₁ match in those results.
+
+**What would settle the witness readings.** For each copy check the shelf label, the end of Pūrva 5 beginning एकमत्र व्यतीतं and the fifth chapter colophon, with 5.3 and 5.16 for context. Record the actual recto or verso, corrections and any lost text. Check whether म₁ retains सप्तमः after व्यतीतः. Check त्वर्द्धं, अग्रजः and सोऽन्तिमः together in दे₉. Agreement on one word alone cannot establish the archetype.
+
+### Chronology and independent charts
+
+| Reading | Past midpoint | Completed Kalpas | Current ordinal | Complete Tretās |
+| --- | --- | --- | --- | --- |
+| Viṣṇu · first | 0 | 18,000 | 18,001 | 17,892,000 |
+| Kūrma CE · eighth¹ | 7 | 18,007 | 18,008 | 17,898,958 |
+
+¹ The eighth calculation requires counting from the second half. Viṣṇu 1.3.27–28 (TK05) expressly says first. The comparison assumes 50 × 360 completed daytime Kalpas at the midpoint and excludes the running daytime.
+
+**Sandhis excluded once.** Viṣṇudharmottara 1.73.34b–36 (TK13) gives the duration basis. Count 14 × 71 = 994 Tretās per complete Kalpa. Equivalently, 1,000 − (15 × 4,800 ÷ 12,000) = 994. The junctions consume time and add zero Tretās. The two internal twilights remain part of each Tretā (TK06). The difference of seven Kalpas is 6,958 complete Tretās. No exact incarnation count follows.
+
+| Work | Evidence preserved | Birth chart impact |
+| --- | --- | --- |
+| Vālmīki | CE and received kept separate | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No recurrence multiplier. |
+
+All 55 natal records keep their prior source, confidence and unknowns. Neither manuscript report fixes a Rāma’s astronomical position, year, Manu or Mahāyuga. No new observation or astronomical parameter entered the model.
+
+Run `python research/three_layer/kalpa_counts.py` for the chronology and evidence checks. Results record zero directly verified target leaves and a null common ordinal. The negative fixture `--error-fixture` must exit nonzero. The structured log distinguishes manuscript reports from arithmetic and expected rejections.

@@ -1148,3 +1148,50 @@ The difference is 7 days × 14 Manus = 98 Manus. Their 6,958 complete cycles plu
 | Vedānta | No new time marker | No recurrence multiplier. |
 
 All 55 natal records are unchanged. The two Kalpa counts are comparative chronological models only. No source here assigns a particular Rāma a new Kalpa, Manu, Tretā, graha position or horizon. The CE and received Vālmīki readings and the three Ānanda passages retain their previous confidence and uncertainties.
+
+## 78. What do म₁ and दे₉ establish about Vārāha?
+
+**v1.68 · 28 December 2026** · [Interactive chart](https://jayakumarpommala.github.io/Ramayana/#astronomy/kalpa-counts) · Patterns P311–P316 · TK25–30
+
+**Neither target is listed under “eighth” at 5.22d.** Gupta’s printed apparatus assigns आदिमः (initial) to म₁ and अग्रजः (first-born) to दे₉. The latter also has सोऽन्तिमः (that last one) at 5.23a. The first reading has textual support. The edited seventh/eighth sequence remains a separate reading. A single original ordinal cannot be recovered from these two reports.
+
+**Scope.** I inspected the printed Sanskrit and apparatus and checked catalogue images. No original leaf of either requested manuscript could be verified. These reports describe the editor’s collation. The handwritten Nepal witness in §77 is a different item. Catalogue entries establish identity only.
+
+### The two witnesses at the same lines
+
+| Pūrva | Main text | म₁ · reported | दे₉ · reported |
+| --- | --- | --- | --- |
+| 5.3c–d | पराख्यं … परार्धम् | No separate reading cited here | परार्द्धं … [अ]परार्द्धं |
+| 5.16b–d | तथा षष्टिर्द्विजोत्तमाः … पराख्यं तच्छतं विदुः | तथा षष्टिभिरेव च | परार्द्धं … चैव तद्विदुः |
+| 5.22c | तद्वत् | No separate reading cited | त्वर्द्धं |
+| 5.22d · present | अष्टमः · eighth | आदिमः · initial | अग्रजः · first-born |
+| 5.23a · past | योऽतीतः सप्तमः | व्यतीतः for योऽतीतः. No separate replacement for सप्तमः recorded. | सोऽन्तिमः for सप्तमः |
+| 5.23b · name | पाद्म | पद्म | पद्म |
+| 5.23cd | वाराहो वर्तते कल्पः | No omission reported | No omission reported |
+
+A blank in the variant record can suggest agreement with the main text. It cannot establish what is on the leaf. In particular, व्यतीतः replaces योऽतीतः in म₁. The apparatus does not explicitly replace सप्तमः for that witness. A tentative reconstruction retaining “seventh” would leave a tension with “initial.” Supplying दे₉’s “last” to solve it would combine two manuscripts.
+
+### Chronology and independent charts
+
+| Reading | Past midpoint | Completed Kalpas | Current ordinal | Complete Tretās |
+| --- | --- | --- | --- | --- |
+| Viṣṇu · first | 0 | 18,000 | 18,001 | 17,892,000 |
+| Kūrma CE · eighth¹ | 7 | 18,007 | 18,008 | 17,898,958 |
+
+¹ The eighth calculation requires counting from the second half. Viṣṇu 1.3.27–28 (TK05) expressly says first. The comparison assumes 50 × 360 completed daytime Kalpas at the midpoint and excludes the running daytime.
+
+**Sandhis excluded once.** Viṣṇudharmottara 1.73.34b–36 (TK13) gives the duration basis. Count 14 × 71 = 994 Tretās per complete Kalpa. Equivalently, 1,000 − (15 × 4,800 ÷ 12,000) = 994. The junctions consume time and add zero Tretās. The two internal twilights remain part of each Tretā (TK06). The difference of seven Kalpas is 6,958 complete Tretās. No exact incarnation count follows.
+
+| Work | Evidence preserved | Birth chart impact |
+| --- | --- | --- |
+| Vālmīki | CE and received kept separate | No ordinal from a Purāṇic battle transfers to the birth. |
+| Adhyātma | Tretā opening | No multiplier for descents. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Rings and koṭiśaḥ lack a rate. |
+| Bhūśuṇḍi | Daśaratha’s speech | Sārasvata 22, 26 and 30 remain local promises. No common Manu is specified. |
+| Adbhuta | Second battle | A further adversary gives no further birth. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | No interval for converting this ordinal into Kalpas. |
+| Vedānta | No new time marker | No recurrence multiplier. |
+
+All 55 natal records keep their prior source, confidence and unknowns. Neither manuscript report fixes a Rāma’s astronomical position, year, Manu or Mahāyuga. No new observation or astronomical parameter entered the model.
+
+Run `python research/three_layer/kalpa_counts.py` for the chronology and evidence checks. Results record zero directly verified target leaves and a null common ordinal. The negative fixture `--error-fixture` must exit nonzero. The structured log distinguishes manuscript reports from arithmetic and expected rejections.

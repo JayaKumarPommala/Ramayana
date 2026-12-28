@@ -1,4 +1,4 @@
-"""§§76–77. Count complete cycles independently of the recurrence assumption."""
+"""§§76–78. Count complete cycles independently of the recurrence assumption."""
 import csv
 import json
 import sys
@@ -18,7 +18,20 @@ def run(emit, fixture):
         facts = {r["fact_id"]: r for r in csv.DictReader(stream, delimiter="\t")}
     sources = json.loads((REG / "kalpa_counts.json").read_text(encoding="utf-8"))
     for key in sources["links"]:
-        check(facts[key]["status"] == "direct", key)
+        expected = "apparatus" if key in {"TK25","TK26","TK27","TK28"} else "direct"
+        check(facts[key]["status"] == expected, key)
+    # Keep editor-reported variants distinct from images of manuscript leaves.
+    targets = sources["targets"]
+    check([w["siglum"] for w in targets] == ["म₁","दे₉"], "witness order")
+    for w, word in zip(targets, ("आदिमः","अग्रजः")):
+        record = facts[w["source"]]
+        check(w["siglum"] in record["native_ref"] and word in record["original_sanskrit_key"], w["source"])
+        check(w["leaf_verified"] is False and w["ordinal"] is None, "unsupported witness ordinal")
+        emit("witness", "INFO", w["siglum"], [w["shelf"],word,"apparatus only"])
+    check("सोऽन्तिमः" not in facts["TK25"]["original_sanskrit_key"] and
+          "सोऽन्तिमः" in facts["TK26"]["original_sanskrit_key"], "23a variant attribution")
+    check("पद्म" in facts["TK21"]["original_sanskrit_key"] and
+          "पक्ष" not in facts["TK21"]["original_sanskrit_key"], "23b corrected reading")
     for key, word in {"TK02":"kalpaśatāni", "TK03":"aṣṭamaḥ", "TK05":"prathamaḥ",
                       "TK12":"त्रिगुण", "TK13":"कृतमान", "TK15":"चतुर्दश",
                       "TK18":"सोऽन्तिमः", "TK19":"कल्पोऽयमष्टमः", "TK20":"आदिमः",
@@ -77,7 +90,8 @@ def run(emit, fixture):
     for name, value in [("night_as_creation", 2*half), ("all_lengths_as_tretas", half*duration)]:
         check(value != (half if name == "night_as_creation" else half*slots), name)
         emit("scope", "EXPECTED_REJECTION", name, value)
-    return dict(sandhi_audit=audit, branches=branches, delta=delta, ages=ages, cycle=cycle, slots=slots, junctions=joints, rows=rows,
+    return dict(verified_target_leaves=sum(w["leaf_verified"] for w in targets),
+                common_ordinal=None, sandhi_audit=audit, branches=branches, delta=delta, ages=ages, cycle=cycle, slots=slots, junctions=joints, rows=rows,
                 local_ordinal=ordinal, exact_incarnations=None, rings_per_birth=None,
                 source_count=len(sources["links"]), changed_natal_fields=[])
 

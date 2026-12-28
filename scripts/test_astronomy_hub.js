@@ -342,16 +342,16 @@ assert.equal(tk.local_ordinal,450);
 assert.equal(tk.slots*tk.cycle+tk.junctions*tk.ages[0][4],12000000);
 assert.deepStrictEqual(tk.rows[2].slice(1),[18000,252000,270000,18000000,18000,17892000]);
 call("research('kalpa-counts')");
-assert(elem('tkCount').textContent.startsWith('36 of 36'));
+assert(elem('tkCount').textContent.startsWith('42 of 42'));
 assert(elem('tkResults').innerHTML.includes('17,892,000'));
 for(const [i,n] of ['994','357,840','17,892,000','17,898,958','35,784,000'].entries()){
  elem('tkSpan').value=String(i);elem('tkSpan').onchange();
  assert(elem('tkResults').innerHTML.includes(n));
 }
 elem('tkGroup').value='2';elem('tkGroup').onchange();
-assert(elem('tkCount').textContent.startsWith('7 of 36'));
+assert(elem('tkCount').textContent.startsWith('7 of 42'));
 elem('tkFind').value='प्रतित्रेत';elem('tkFind').oninput();
-assert(elem('tkCount').textContent.startsWith('1 of 36')&&elem('tkSources').innerHTML.includes('TR02'));
+assert(elem('tkCount').textContent.startsWith('1 of 42')&&elem('tkSources').innerHTML.includes('TR02'));
 call("astroFindings('76')");assert.equal(elem('astroSection').value,'76');
 console.log('§76 calendar closure, scenarios, Sanskrit filters and ledger passed.');
 
@@ -367,8 +367,24 @@ for (const [i,r] of tk.sandhi_audit.entries()){
  elem('tkSpan').value=String(i);elem('tkSpan').onchange();
  assert(elem('tkResults').innerHTML.includes(r[3].toLocaleString('en-US')+' in junction time'));
 }
-elem('tkGroup').value=String(JSON.parse(D.audits['kalpa_counts.json']).groups.length-1);
+elem('tkGroup').value=String(JSON.parse(D.audits['kalpa_counts.json']).groups.findIndex(g=>g[1].includes('TK20')));
 elem('tkFind').value='आदिमः';elem('tkGroup').onchange();
-assert(elem('tkSources').innerHTML.includes('TK20')&&elem('tkCount').textContent.startsWith('1 of 36'));
+assert(elem('tkSources').innerHTML.includes('TK20')&&elem('tkCount').textContent.startsWith('1 of 42'));
 call("astroFindings('77')");assert.equal(elem('astroSection').value,'77');
 console.log('§77 manuscript, ordinal branches, independent junction totals and search passed.');
+
+// §78. Separate editor reports, public inventory records and verified leaves.
+assert.equal(tk.verified_target_leaves,0);
+assert.strictEqual(tk.common_ordinal,null);
+const tkw=JSON.parse(D.audits['kalpa_counts.json']);
+assert.deepStrictEqual(tkw.targets.map(w=>w.shelf),['110/19129','16 of 1873–74']);
+assert(tkw.targets.every(w=>w.ordinal===null&&!w.leaf_verified));
+call("research('kalpa-counts')");
+for(const word of ['GBMPUOBORKGM020435','110/19129','0 of 2 original leaves verified','आदिमः','अग्रजः','व्यतीतः','सोऽन्तिमः','kurma-apparatus-40.jpg','kurma-siglum-m1.jpg','kurma-catalogue-de9.jpg']) assert(content().includes(word),word);
+elem('tkGroup').value=String(tkw.groups.findIndex(g=>g[1].includes('TK25')));
+elem('tkFind').value='';elem('tkGroup').onchange();
+assert(elem('tkCount').textContent.startsWith('6 of 42'));
+elem('tkFind').value='सोऽन्तिमः';elem('tkFind').oninput();
+assert(elem('tkSources').innerHTML.includes('TK26')&&!elem('tkSources').innerHTML.includes('TK25'));
+call("astroFindings('78')");assert.equal(elem('astroSection').value,'78');
+console.log('§78 witness attribution, shelfmarks, digitization status and chapter controls passed.');
