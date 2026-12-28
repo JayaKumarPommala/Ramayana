@@ -1,0 +1,5 @@
+{"stage": "acquisition", "level": "INFO", "event": "COMPLETE", "detail": "29 root source chunks; 3 print OCR volumes downloaded"}
+{"stage": "extraction", "level": "INFO", "event": "PASS", "detail": 11297}
+{"stage": "constraints", "level": "INFO", "event": "KEEP_SEPARATE", "detail": "22 vs 30; unknown counter and event identity"}
+{"stage": "manuscripts", "level": "WARN", "event": "UNRESOLVED", "detail": "No original manuscript images collated"}
+{"stage": "audit", "level": "INFO", "event": "COMPLETE", "detail": "No birth year or constants changed"}

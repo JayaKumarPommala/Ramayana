@@ -1,0 +1,274 @@
+{
+  "source_family": "1975 Singh printed edition / Pramāṇa / Viśvāsa",
+  "chunks": [
+    {
+      "chunk": "01",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01.md",
+      "raw_sha256": "ba0b208a81694a5f9295ba00cdf8703f914182fc7554572d54c2b07050089f92",
+      "published_sha256": "31170ae2e7959fb24f1c4675bb6e4bc8b1f6ea116ec552a01543771c613cf38a",
+      "count": 400,
+      "first": "१.२-१६",
+      "last": "१३.८६"
+    },
+    {
+      "chunk": "02",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/02.md",
+      "raw_sha256": "850ce648fe587a96847d7f8ab99f2b07e6c0f753334a70fdafd589f0063af32d",
+      "published_sha256": "cc4b95a1d9b045d5c36a38b9449b4896c702b323c7033a18b878bc598d077bfa",
+      "count": 400,
+      "first": "१३.८७",
+      "last": "२१.६"
+    },
+    {
+      "chunk": "03",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/03.md",
+      "raw_sha256": "7464bddf07f810eae87acd83137fc22a6d6092d28e1a83314626b1b0840909a0",
+      "published_sha256": "35bcbaed4c93b77165b4625afee5936a35ff8aab948bfd086f27cafecce0a452",
+      "count": 400,
+      "first": "२१.७",
+      "last": "२८.३१"
+    },
+    {
+      "chunk": "04",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/04.md",
+      "raw_sha256": "fdd26fe1584629bc55b8ac618c71b534be063409388b952b8d6c9d34d88998a9",
+      "published_sha256": "558206f7d185634d6d4ebfe6000fc306d2fd96e9ea7ffffccfa69dd5f50fad95",
+      "count": 400,
+      "first": "२८.३२",
+      "last": "३५.२२"
+    },
+    {
+      "chunk": "05",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/05.md",
+      "raw_sha256": "909be6bb1fb348676d15a6546eea2df6ca68fcd0b901f2df316d057da864ad74",
+      "published_sha256": "0f694a9d5c05a816707ede0526766f9648074ee002af2b62afd7a1a9de00a8e8",
+      "count": 400,
+      "first": "३५.२३",
+      "last": "४३.५४"
+    },
+    {
+      "chunk": "06",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/06.md",
+      "raw_sha256": "b659e20a393d1eb03caff80db0a048797103f5265cc804bf3d21796e24c16e55",
+      "published_sha256": "12aa3f586aac891a4bc435a55782cfce7fe2262a049df646c03719af4a17d278",
+      "count": 400,
+      "first": "४३.५५",
+      "last": "५३.१०"
+    },
+    {
+      "chunk": "07",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/07.md",
+      "raw_sha256": "4a83856768620d67c1d820706c4699e3fe478db95210e9957d44eddce4a78bcf",
+      "published_sha256": "feb66d9c7147356664cde8058ffbf45f9336e139421e17dd49a5bca26e7f5353",
+      "count": 400,
+      "first": "५३.११",
+      "last": "६०.७"
+    },
+    {
+      "chunk": "08",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/08.md",
+      "raw_sha256": "596c6ad252a9217c9c4ebe6a4f945551efb93096f909767b1c3890e0cf76e7fe",
+      "published_sha256": "4a98a5aac5371abfa6cc77f24cecd25f26cc28998e984f378a791fbc1aceef53",
+      "count": 400,
+      "first": "६०.८",
+      "last": "७०.३३"
+    },
+    {
+      "chunk": "09",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/09.md",
+      "raw_sha256": "5116db1a870fff2f5984937dca64092f61fe278c39680ee0feae13ad2fa4164f",
+      "published_sha256": "dd51a7f2f9bb66bc5f948d3a2783622fbf70a3d9a9b45c533fba8a242d094738",
+      "count": 400,
+      "first": "७०.३४",
+      "last": "८१.१३-२"
+    },
+    {
+      "chunk": "10",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/10.md",
+      "raw_sha256": "feb5cc1b775f7c47592d9353ba0b87cf45fe95fc08a799fcfb6a869fd28fbbde",
+      "published_sha256": "266847bb22e68a1631109988b8e981d136f4569b5b0f3545956e5dedd20397ad",
+      "count": 400,
+      "first": "८१.१४-२",
+      "last": "९१.२२"
+    },
+    {
+      "chunk": "11",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11.md",
+      "raw_sha256": "5752a540075e9d7d900ae3f1851a807ff418eb04d046be6b542740bd64551193",
+      "published_sha256": "5cedcd557131a8254fc58af0826ab91857766cd100bacaea7fa927dbbc7cbc33",
+      "count": 400,
+      "first": "९१.२३",
+      "last": "९६.८६"
+    },
+    {
+      "chunk": "12",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/12.md",
+      "raw_sha256": "f43e2b584045ce3c7848a6c532892a425d9dff0bc4b7c3bb8241b300183a6de8",
+      "published_sha256": "19f17490588f201ff5df3128e99b47a59b15bcdf38e82a20ffa0e1936ef874e4",
+      "count": 400,
+      "first": "९६.८७",
+      "last": "९८.१२१"
+    },
+    {
+      "chunk": "13",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/13.md",
+      "raw_sha256": "2175b188e7fbc1e182deccd685544de3d150963085230c33248678016eea9d3e",
+      "published_sha256": "71bd9f1549a0fbf78bd0f6278bf2fc9a26c6470ff86d3108fc2c7d663ee529dd",
+      "count": 400,
+      "first": "९८.१२२",
+      "last": "१०१.८४"
+    },
+    {
+      "chunk": "14",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/14.md",
+      "raw_sha256": "1215fa9b68abce0332a8044a47aaaf33d024e92b738e6bf49bd40ebd153e7473",
+      "published_sha256": "a3441befb11556bf35213ef3ab0ef2e8d4d80482d80658f2c0bf84ae3d8fb91b",
+      "count": 400,
+      "first": "१०१.८५",
+      "last": "१०३.२५१"
+    },
+    {
+      "chunk": "15",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/15.md",
+      "raw_sha256": "c1f8ad1e70aea106f04af3c259190bd9865694083ca1848e0bfc007fa00d421c",
+      "published_sha256": "925880d1df5d952278c3f7af94bf2a8349e110444868abe60c799d57492fb127",
+      "count": 400,
+      "first": "१०३.२५२",
+      "last": "१०६.८१"
+    },
+    {
+      "chunk": "16",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/16.md",
+      "raw_sha256": "02d19ec3ae421f360e392ee7bf321425fb7f5aa66cabf864729769d35f1d9834",
+      "published_sha256": "9654e9a1f053b1b887097bf1c6daeb2793f07f54dd54be8cc3209c51b2125c20",
+      "count": 400,
+      "first": "१०६.८२",
+      "last": "१०८.६०"
+    },
+    {
+      "chunk": "17",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/17.md",
+      "raw_sha256": "3ec32b1e99d057b4552f3531838542a50998030e917d0a6321e25bae8a9667db",
+      "published_sha256": "c8e1e123c0aa65dd759b21ec295394e38404d39b5267bc6cec339cc318aec937",
+      "count": 400,
+      "first": "१०८.६१",
+      "last": "११०.२५७"
+    },
+    {
+      "chunk": "18",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/18.md",
+      "raw_sha256": "59ad4e7424fde6a1d7928c1e1d4b7835f37cd1b91549d492a2b9c07fc47ca577",
+      "published_sha256": "039569ad137d73c8b6a8a29605ac888be02c59ebd48d2c264f3892d3b85005d1",
+      "count": 400,
+      "first": "११०.२५८",
+      "last": "११३.१३०"
+    },
+    {
+      "chunk": "19",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/19.md",
+      "raw_sha256": "55502d6ce9b329b40d5ec86621b997a8be49a1f6c2723a9eaa858828b95ebb60",
+      "published_sha256": "325cf5c71ed33c57138f48704b3747ae86de721a1864893cd3689830decaa080",
+      "count": 400,
+      "first": "११३.१३१",
+      "last": "११६.२१"
+    },
+    {
+      "chunk": "20",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/20.md",
+      "raw_sha256": "ca00dcc088c4eeabc910f945a1ef2ba0506c300896ecbb57dfa3ad15ae02f4ca",
+      "published_sha256": "b52102411f3b9ab9c299a6bb142e8e71521301c37314cdb394ba491fc66c2d55",
+      "count": 400,
+      "first": "११६.२२",
+      "last": "१२०.१४१"
+    },
+    {
+      "chunk": "21",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/21.md",
+      "raw_sha256": "b56b0ade9bf517332eda16598c6d33bc08d3c36c77ea9d79eacdd9bdc0b48828",
+      "published_sha256": "83b48d0c41078802368c4e9fbfce6d04adf9836ffd241b5561d638410495e0b0",
+      "count": 400,
+      "first": "१२०.१४२",
+      "last": "१२५.३६"
+    },
+    {
+      "chunk": "22",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/22.md",
+      "raw_sha256": "1e60762a6fce6aea7131a650ed36e6d76742e0566d9c5c69c3441c2560b02dc1",
+      "published_sha256": "c0fdeb3b9e6b69ca0daca5a23dddbf7d7b89c6ebc22a1aa7f8c7a973f06ca9c3",
+      "count": 400,
+      "first": "१२५.३७",
+      "last": "१२८.९३"
+    },
+    {
+      "chunk": "23",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/23.md",
+      "raw_sha256": "45f4010e79ce5b0a4bd72b60e8758685afcba3c7a574d12311ef1b4f6344df91",
+      "published_sha256": "7fa0e448ac1a16d740253f6d1a99c4dc9a13d0a677f0130a30059877fc62c554",
+      "count": 400,
+      "first": "१२८.९४",
+      "last": "१३२.१७०"
+    },
+    {
+      "chunk": "24",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/24.md",
+      "raw_sha256": "e89f33e69e77051716f189bb6760fb92f21451c70d781afdc21dc1cef47fb766",
+      "published_sha256": "539ba9a5a2eabb86b645be3addeb9cb3470935aeb40f117892bd1054df2e0b8a",
+      "count": 400,
+      "first": "१३२.१७१",
+      "last": "१३७.१७"
+    },
+    {
+      "chunk": "25",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/25.md",
+      "raw_sha256": "ff57f253bb3eb966f8597cbaea78ac83dc7df4de2e9054e1d488ac2da12ff8f3",
+      "published_sha256": "00b7b0534f87c2c41491ddcd68e64b0cabe415495685dd19179fdc3d5e975115",
+      "count": 400,
+      "first": "१३७.१८",
+      "last": "१४०.५८"
+    },
+    {
+      "chunk": "26",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/26.md",
+      "raw_sha256": "6a71c52ef966c2e85d7d2a3042d3110619bd8213074bbf827bfb595128960f85",
+      "published_sha256": "40afc457c8f8f6527503053f16f9cce03116a46cb155bf3e687ae00fa4702368",
+      "count": 400,
+      "first": "१४०.५६-२",
+      "last": "१४४.४१"
+    },
+    {
+      "chunk": "27",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/27.md",
+      "raw_sha256": "e05f916487c9a6693d084914bb24ec363c5eef6f526f650dd757701ca8502232",
+      "published_sha256": "96a650f809fe3d6190bb47ae77d8dcd79b97302465ee0268714c5cdfbf26923e",
+      "count": 400,
+      "first": "१४४.४२",
+      "last": "१४६.१६"
+    },
+    {
+      "chunk": "28",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/28.md",
+      "raw_sha256": "f98415ad754a46f4a61f8f64090543137a576bd7737667f7734837ca2bf85646",
+      "published_sha256": "eb155545753ca1e13b741fceec9b8a53ddc39eb4fe1c09dcb1af73c9e41c3554",
+      "count": 400,
+      "first": "१४७.१",
+      "last": "१५०.२२"
+    },
+    {
+      "chunk": "29",
+      "source": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/29.md",
+      "raw_sha256": "0e1e4e05ab6ef18754535ac44c2d7e989962a501f8cbeea685ff4cde03b63b1d",
+      "published_sha256": "f6756062948b752dd01f2a5ab4de7484266afd9566dfb4daafe3656f4939faa1",
+      "count": 97,
+      "first": "१५०.२३",
+      "last": "१५१.p१"
+    }
+  ],
+  "total": 11297,
+  "lexical_matches": 1385,
+  "scope": "All 29 indexed digital chunks, not all four kāṇḍas or independent manuscript witnesses.",
+  "scans": [
+    "https://archive.org/details/wg632",
+    "https://archive.org/details/wg633",
+    "https://archive.org/details/wg634"
+  ]
+}

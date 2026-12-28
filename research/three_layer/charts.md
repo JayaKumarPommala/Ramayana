@@ -713,3 +713,16 @@ Additional source-local tracks in §67 for Devībhāgavata, Brahmavaivarta, Kūr
 | Padma former-Kalpa story | Former unnamed Kalpa | No Yuga or Manu assigned | None |
 
 No numerical obliquity, epoch, stellar zero, changed constants or graha/rāhu/ketu coordinates derived from these textual labels. Distinguish direct from external synthesis. §68.
+
+## Bhūśuṇḍi — independent (v1.59)
+
+| Layer | Constraint | Status |
+|---|---|---|
+| Earth/horizon | Ayodhyā, Sarayū context (81.14–15); no lagna/latitude | textual; unknown angular frame |
+| Planets | All grahas in own houses at festival (12.17); Sun/Moon/Graha longitudes and nodes unknown | qualitative only |
+| Stars | Punarvasu (10.2); Abhijit-named yoga, meaning open | explicit labels, no angular grid |
+| Calendar | Caitra Śukla Navamī (10.2) | direct print |
+| Obliquity | unknown | no latitude/horizon pair |
+| Cosmic | Sārasvata; 22nd and 30th Tretā separate prophetic loci | Manu and counter origin unknown |
+
+No sign assignments, fixed coordinates, ephemeris, year or adjusted constants. No other chart changed.

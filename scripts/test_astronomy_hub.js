@@ -9,7 +9,7 @@ function elem(id){const x=get(id);if(!Object.getOwnPropertyDescriptor(x,'innerHT
 let ctx={document:{getElementById:elem,querySelectorAll:()=>[]},location:{hash:''},window:{scrollTo(){}},console,Dseed:D,Sseed:S,loadGz:file=>JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/'+file)))};
 vm.createContext(ctx);vm.runInContext(js.slice(0,js.indexOf("$('menu').onclick"))+'\nD=Dseed;S=Sseed;gz=async file=>loadGz(file);',ctx);
 const call=x=>vm.runInContext(x,ctx),content=()=>elem('content').innerHTML;
-call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,5);
+call('makeNav()');assert(!/<details\b[^>]*\bopen\b/.test(elem('nav').innerHTML));assert.equal((elem('nav').innerHTML.match(/name="atlas-menu"/g)||[]).length,6);
 const groupsMock=[{open:true},{open:false},{open:true},{open:false},{open:false}];
 elem('nav').querySelectorAll=()=>groupsMock;
 const summary={closest:()=>groupsMock[1]};
@@ -164,3 +164,5 @@ elem('kcW').value='ADH';elem('kcW').onchange();assert(elem('kcVerses').innerHTML
 elem('kcW').value='BHUSUNDI';elem('kcW').onchange();assert(elem('kcPlot').innerHTML.includes('Sārasvata')&&elem('kcVerses').innerHTML.includes('कल्पं सारस्वतं प्राप्य'));
 assert.equal(JSON.parse(D.audits['kalpa_coordinate_audit.log.jsonl'].trim().split('\n').at(-1)).event,'COMPLETE');
 console.log('Independent Kalpa coordinate audit, unknowns, Sārasvata distinction and witness filters passed');
+
+call("research('bhusundi-authentication')"); assert(content().includes("22")&&content().includes("30")&&content().includes("पुनर्वसौ")&&content().includes("<svg")); assert.equal(S.filter(s=>s.id.startsWith("bhu-")).length,29); console.log("Bhūśuṇḍi source coverage and independent chart passed");

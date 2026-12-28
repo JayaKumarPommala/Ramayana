@@ -3811,5 +3811,96 @@
       "68"
     ],
     "formula": ""
+  },
+  {
+    "id": "P222",
+    "category": "observed",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Sārasvata 22nd Tretā",
+    "claim": "Pūrva 81.14–15 explicitly states the 22nd yuga and Tretā in Sārasvata.",
+    "limit": "Manvantara and counter origin not stated.",
+    "refs": [
+      "BH01"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P223",
+    "category": "variants",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Sārasvata 30th Tretā",
+    "claim": "Paścima 8.19–20 directly prints triṃśe tretābhidhe yuge.",
+    "limit": "Distinct prophecy; no cross-passage identity or single ordinal forced.",
+    "refs": [
+      "BH02"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P224",
+    "category": "observed",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Vaivasvata as ancestor",
+    "claim": "Pūrva 102.8 identifies Vaivasvata Manu as kulavarttaka.",
+    "limit": "Not current ruling Manu.",
+    "refs": [
+      "BH03"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P225",
+    "category": "observed",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Independent Bhūśuṇḍi birth chart",
+    "claim": "Caitra Śukla Navamī Punarvasu and Abhijit-named yoga; print p25.",
+    "limit": "No exact lagna, time, Sun or other graha coordinates.",
+    "refs": [
+      "BH04"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P226",
+    "category": "conditional",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Own houses, not five exaltations",
+    "claim": "Pūrva 12.17 says all grahas in sva-sva-gṛha at the festival.",
+    "limit": "No sign mapping, no individual graha and no ucca claim.",
+    "refs": [
+      "BH05"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P227",
+    "category": "unresolved",
+    "topic": "Bhūśuṇḍi independent authentication",
+    "title": "Multiple manifestation and numeral",
+    "claim": "9.31 allows recurrence; 147.80 OCR numeral uncertain.",
+    "limit": "No ordinal inference from damaged reading.",
+    "refs": [
+      "BH06",
+      "BH08"
+    ],
+    "sections": [
+      "69"
+    ],
+    "formula": ""
   }
 ]

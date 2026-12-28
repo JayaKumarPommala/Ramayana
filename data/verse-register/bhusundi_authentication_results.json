@@ -1,0 +1,138 @@
+{
+  "version": "1.59",
+  "coverage": {
+    "chunks": 29,
+    "mula_groups": 11297,
+    "lexical_candidates": 1385,
+    "scan_ocr_volumes": 3,
+    "handwritten_witnesses_collated": 0
+  },
+  "tracks": [
+    {
+      "event": "Composition of Ādi Rāmāyaṇa",
+      "kalpa": "Brāhma",
+      "manvantara": null,
+      "cycle": null,
+      "yuga": null,
+      "refs": "KC22"
+    },
+    {
+      "event": "Pūrva Rāma prophecy",
+      "kalpa": "Sārasvata",
+      "manvantara": null,
+      "cycle": 22,
+      "yuga": "Tretā",
+      "refs": "BH01"
+    },
+    {
+      "event": "Paścima Triyugā promise",
+      "kalpa": "Sārasvata",
+      "manvantara": null,
+      "cycle": 30,
+      "yuga": "Tretā",
+      "refs": "BH02"
+    },
+    {
+      "event": "Daśaratha household birth",
+      "kalpa": "Sārasvata",
+      "manvantara": null,
+      "cycle": null,
+      "yuga": "Tretā from Pūrva framing; ordinal linkage conditional",
+      "refs": "KC23; KC24; BH04"
+    }
+  ],
+  "same_event_22_30": null,
+  "same_counter_origin": null,
+  "birth_year": null,
+  "constants_changed": false,
+  "ancestry": "Vaivasvata (BH03); reigning Manu remains unknown",
+  "source_family": "Singh 1975 Pūrvakhaṇḍa; 1981 and 1984 further printed volumes; digital root corpus derives from 1975 print",
+  "manuscript_status": "Catalogue leads only; no original handwritten folio collated. Printed text images and OCR are not independent manuscripts.",
+  "sources": [
+    {
+      "name": "Pūrva 81.14–15 print p346 (leaf 477), directly collated",
+      "url": "https://archive.org/details/wg632/page/n477/mode/1up"
+    },
+    {
+      "name": "Pūrva 81.14–15 digital Sanskrit",
+      "url": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/10/"
+    },
+    {
+      "name": "Pūrva 10.2 print leaf 156",
+      "url": "https://archive.org/details/wg632/page/n156/mode/1up"
+    },
+    {
+      "name": "Paścima 8.19–20 print p24",
+      "url": "https://archive.org/details/wg634/page/24/mode/1up"
+    },
+    {
+      "name": "Vol. 2 print 1981",
+      "url": "https://archive.org/details/wg633"
+    }
+  ],
+  "facts": [
+    {
+      "id": "BH01",
+      "ref": "81.14-3–15-3",
+      "sanskrit": "प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति",
+      "interpretation": "Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified",
+      "status": "direct"
+    },
+    {
+      "id": "BH02",
+      "ref": "Paścima 8.19–20, print p24",
+      "sanskrit": "तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि",
+      "interpretation": "Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved",
+      "status": "direct"
+    },
+    {
+      "id": "BH03",
+      "ref": "102.8",
+      "sanskrit": "वैवस्वतो नाम मनुर्भवतां कुलवर्त्तकः",
+      "interpretation": "Vaivasvata lineage progenitor; not reigning Manu",
+      "status": "direct"
+    },
+    {
+      "id": "BH04",
+      "ref": "10.2, printed p25 leaf156",
+      "sanskrit": "चैत्रस्य शुक्लपक्षे तु नवम्यां श्रीपुनर्वसौ । अभिजिन्नामयोगेऽसौ कौसल्यानन्दनोऽभवत्",
+      "interpretation": "Caitra bright Navamī, Punarvasu, Abhijit-named yoga; not automatically a second lunar star or standard muhūrta",
+      "status": "direct"
+    },
+    {
+      "id": "BH05",
+      "ref": "12.17",
+      "sanskrit": "ग्रहाश्च सर्वे शुभवेषधारिणः स्वरूपतः स्वस्वगृहेषु तस्थिरे",
+      "interpretation": "All grahas in own houses in birth festival context; no individual signs or exaltation count; narrative context does not assert precise simultaneous natal longitudes",
+      "status": "direct"
+    },
+    {
+      "id": "BH06",
+      "ref": "9.31, printed p24 leaf155",
+      "sanskrit": "अन्यदेव हि तद्वीर्यं कल्पे कल्पे युगे युगे",
+      "interpretation": "Rāma manifestations differ in each kalpa and yuga; independent recurrence possibilities",
+      "status": "direct"
+    },
+    {
+      "id": "BH07",
+      "ref": "81.29-2;83.11",
+      "sanskrit": "ब्रह्मकल्पे संप्रसुता; ब्रह्मकल्पं समारभ्य यावदद्य वयं स्थिताः",
+      "interpretation": "Prior Brāhma Kalpa referenced as creation of daughters and duration of curse, not Rama natal era",
+      "status": "direct"
+    },
+    {
+      "id": "BH08",
+      "ref": "147.80",
+      "sanskrit": "आगामिनि तु तत्त्वज्ञाः कल्पे सारस्वताभिधे यद्विंशके द्वापरान्ते व्रजे गोप्यो भविष्यथ",
+      "interpretation": "Received OCR यद्विंशके uncertain numeral, future Dvāpara-end Vraja; do not normalize or transfer",
+      "status": "unresolved"
+    },
+    {
+      "id": "BH09",
+      "ref": "26.3;54.48",
+      "sanskrit": "कल्पं सारस्वतं प्राप्य दण्डकारण्यवासिनः; कल्पं सारस्वतं प्राप्य व्रजे गोप्यो भविष्यथ",
+      "interpretation": "Repeated future Sārasvata references; no ordinal in these verses",
+      "status": "direct"
+    }
+  ]
+}

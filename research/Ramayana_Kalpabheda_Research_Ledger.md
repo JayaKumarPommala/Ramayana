@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.58 • 27 December 2026  
+**Version:** 1.59 • 27 December 2026  
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -3974,3 +3974,48 @@ Matsya 290.5–6 **तम एकादशः प्रोक्तः तथा 
 | Padma former-Kalpa narrative (prior §67) | Former, unnamed | Unknown | Unknown | Do not identify former with Pādma merely by title |
 
 Symbolic countermodels (not dates): let coordinates be (K,M,n). Same-Kalpa case: V=(K₁,M₁,24) using external synthesis, A=(K₁,M₁,28); different-Kalpa case V=(K₁,M₁,24), A=(K₂,M₂,28). Both satisfy the available ordinal constraints. Ānanda's cycle is free in either. No forced common identity, no proof of distinct Kalpas, no physical astronomical model. A named Kalpa alone also does not justify new constants. **Actual birth charts unchanged.** New dedicated atlas route and Patterns P214–P221, 27 reviewed evidence groups and searchable lexical candidate artifact. Unknown coordinates explicitly null.
+
+## 69. Bhūśuṇḍi Rāmāyaṇa independent authentication — Sārasvata 22nd and 30th Tretā
+
+**Supersession of §68.4:** the Pūrva ordinal is no longer unknown at the prophecy locus; a second ordinal is explicit in Paścima. Do not assign either uniquely to every episode. The text has multiple manifestation narratives and says they vary. The ruling Manvantara remains unproved; no year selected, constants changed or other Rāmāyaṇa charts modified.
+
+### 69.1 Provenance and corpus acquisition
+
+- Bhagavatī Prasāda Siṃha (ed.), Janārdana Śāstrī Pāṇḍeya (coeditor), *Bhuśuṇḍi-Rāmāyaṇa*, Pūrvakhaṇḍa, Vishwavidyalaya Prakashan, 1975; V. Raghavan preface, 974 pages + two plates. [Catalogue search](https://ci.nii.ac.jp/books/search?q=Bhushundi+ramayana), [1975 scan](https://archive.org/details/wg632). Further printed volumes [1981](https://archive.org/details/wg633) and [1984](https://archive.org/details/wg634). Downloaded all three OCR text files for search, not republishing modern introductions, notes or entire scanned editions. Checked the actual page images at the key 22nd, 30th and natal loci, not relying on OCR.
+- New Catalogus Catalogorum II p87a (Ādi/Ārṣa/Kākabhusuṇḍī): Udaipur B.116,5,6; Jaipur Palace chapters 12–17 and 20–30. NCC XVII p189a: Baroda Oriental Institute II 13068 (Uttarakāṇḍa); Jaipur Museum series vol.2 pp11,74; these are manuscript catalogue leads, not collated folios. NCC describes 4 kāṇḍas, 24,000 verses, 550 chapters; BnF catalogue gives alternate structural counts 146+42+242+53=483. These descriptions are not harmonized or treated as a complete manuscript edition.
+- [Viśvāsa mūla index](https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/) derives from the same 1975 print via Pramāṇa. All 29 indexed digital chunks downloaded, yielding 11,297 original-text groups (28 × 400 + 97); 1,385 lexical candidates are not independently reviewed observations. Native locators (including suffixes and editorial/OCR noise) retained. Scope 1.2–16 to 151.p1, not all four kāṇḍas. Source hashes in bhusundi_source_manifest.json. No translations/commentaries in public source reader. Original manuscript images of these decisive loci remain unavailable/not collated. Manuscript-level authenticity is therefore pending, not claimed.
+
+### 69.2 Explicit ordinals — direct printed Sanskrit
+
+**Pūrvakhaṇḍa 81.14–15**, digital 81.14-3–15-3, [printed p346, leaf477](https://archive.org/details/wg632/page/n477/mode/1up), visual collation BH01:
+
+> प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे । त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले ॥१४॥  
+> अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति । भुवो भारावताराय पूर्णब्रह्म सनातनः ॥१५॥
+
+Sārasvata Kalpa, *dvāviṃśatitame yuge* (22nd yuga), Tretā, Ayodhyā on Sarayū, 30 yojana region. Brahmā promises a manifestation to cursed daughters; 81.22–23 links the promise to addressed Rāma. 8.4–5 and 92.50–51 separately name Sārasvata, Daśaratha household and Tretā context. The repeated-Tretā (Mahāyuga) reading is natural; the counter's origin and explicit caturyuga noun are absent.
+
+**Paścimakhaṇḍa 8.19–20**, [printed p24](https://archive.org/details/wg634/page/24/mode/1up), visual collation BH02, in Triyugā's account of Viṣṇu's promise:
+
+> कथं च निष्फलो भूयान्मयि सम्प्रार्थितो वरः । तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे ॥१९॥  
+> रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि ।
+
+Directly prints *triṃśe* (30th), not 22nd. The Pūrva promise and Paścima promise are separate event records. Neither the same manifestation nor separate Manvantaras are proven. Conditional: if common count origin and distinct events, ordinal difference = 30−22=8 recurrence slots; this is **not a year conversion**. If the passages describe one event and one counter, both ordinals cannot simultaneously hold; manuscript variants and narrative framing must be checked. 9.31 (print p24 leaf155) directly states **कल्पे कल्पे युगे युगे** variation. 147.80 digital reading **यद्विंशके द्वापरान्ते** is uncertain and held unresolved.
+
+### 69.3 Manvantara and genealogy
+
+Pūrva 102.8 **वैवस्वतो नाम मनुर्भवतां कुलवर्त्तकः** names Vaivasvata as lineage progenitor. It does not identify the reigning Manu. Pūrva 98.110,126,127 use Vaivasvata in another divine context, not a contemporaneous Manu declaration. No explicit Manvantara ordinal established in the downloaded search. 7.32 Brāhma composition and 83.11 prior Brāhma reference are not event coordinates. The current Śveta-Vārāha equivalence is not attested.
+
+| Work-local event | Kalpa | Manvantara | Yuga / recurrence |
+|---|---|---|---|
+| Ādi composition 7.32 | Brāhma | Unknown | Unknown |
+| Pūrva prophecy 81.14–15 | Sārasvata | Unknown | 22nd Tretā (counter origin unstated) |
+| Paścima promise 8.19–20 | Sārasvata | Unknown | 30th Tretā (counter origin unstated) |
+| Daśaratha birth 8.4–5; 92.50–51 | Sārasvata | Unknown | Tretā; ordinal linkage conditional |
+
+### 69.4 Independent birth chart
+
+Pūrva 10.2, [print leaf156](https://archive.org/details/wg632/page/n156/mode/1up), directly read **चैत्रस्य शुक्लपक्षे तु नवम्यां श्रीपुनर्वसौ । अभिजिन्नामयोगेऽसौ कौसल्यानन्दनोऽभवत् ॥२॥**. Correct digital OCR अभिजिन्नार्मयोगे to print अभिजिन्नामयोगे for the reviewed record; source reader preserves raw OCR. Caitra, Śukla, Navamī, Punarvasu and an Abhijit-named yoga. Do not treat Abhijit as necessarily a simultaneous second lunar nakṣatra or a fixed clock time. 12.17 **ग्रहाश्च सर्वे शुभवेषधारिणः स्वरूपतः स्वस्वगृहेषु तस्थिरे** all grahas in their respective houses at the festival; not five exaltations or specific zodiac signs. No longitude, lagna, obliquity, Rāhu/Ketu, or Sun sign determined. The existing three-work charts remain intact; new fourth group displays its own chart only. No birth data for other characters inferred from Rāma.
+
+### 69.5 Validation and next evidence
+
+P222–P227, BH01–BH09, one new natal record and a dedicated authentication route. Three source scans linked, 29 root chunks and checksums published. Full independent handwritten-folio collation, non-Pūrva Sanskrit transcription, chapter mapping, and interpretation of 22/30 counters remain open. No modern commentary used; catalog references only establish provenance. No claim that Sārasvata was a specific absolute day of Brahmā or the current Kalpa.
