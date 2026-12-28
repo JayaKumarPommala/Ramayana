@@ -1,0 +1,3 @@
+{"level": "info", "event": "source_links", "detail": 36}
+{"level": "info", "event": "conditional_common_index", "detail": {"step": 4, "endpoints": [18, 34], "separating": [19, 20, 21, 23, 24, 25, 27, 28, 29, 31, 32, 33]}}
+{"level": "info", "event": "no_unique_ruling_manu", "detail": null}

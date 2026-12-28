@@ -260,9 +260,9 @@ call("astroFindings('72')");assert.equal(elem('astroSection').value,'72');
 console.log('Seven traditions, evidence isolation, local numbers and chapter links passed');
 
 // §73 preserves the byte-identical 51-row prefix and adds three reports.
-assert.equal(D.births.length,54);
-assert.deepStrictEqual(D.births.slice(-3).map(b=>b.nakshatra),['Aśvinī','Bhadrā (bhadrākhya)','unknown']);
-assert(D.births.slice(-3).every(b=>b.witness==='BHUSUNDI'&&b.lagna==='unknown'));
+assert.equal(D.births.length,55);
+assert.deepStrictEqual(D.births.slice(51,54).map(b=>b.nakshatra),['Aśvinī','Bhadrā (bhadrākhya)','unknown']);
+assert(D.births.slice(51,54).every(b=>b.witness==='BHUSUNDI'&&b.lagna==='unknown'));
 const sp=JSON.parse(D.audits['sarasvata.json']);
 const spModelResult=JSON.parse(D.audits['three_layer/sarasvata_results.json']);
 assert.deepStrictEqual(spModelResult.numbers,[22,26,30]);
@@ -289,3 +289,25 @@ for(const [i,k] of ['open','index steps','slot 1','14 Manu'].entries()){
  elem('spModel').value=String(i);elem('spModel').onchange();assert(elem('spAnswer').textContent.includes(k));
 }
 console.log('Sārasvata checks, 39 references, independent reports and four counter views passed.');
+
+// §74. Preserve independent witnesses and test the interactive comparison.
+const tr=JSON.parse(D.audits['recurrence.json']);
+assert.equal(D.births[54].person,'makaradhvaja');
+assert.equal(D.births[54].tithi,'unknown');
+assert.equal(D.births[54].witness,'AN_PR');
+assert.equal(tr.works.length,7);
+assert.deepStrictEqual(tr.promises,sp.promises);
+call("research('recurrence')");
+assert.equal(Object.keys(tr.links).length,36);
+assert(elem('trCount').textContent.startsWith('36 of 36'));
+for(const [i,n] of [3,17,5,12].entries()){
+ elem('trModel').value=String(i);elem('trModel').onchange();
+ assert.equal((elem('trScale').innerHTML.match(/trOn/g)||[]).length,n);
+ assert.equal((elem('trScale').innerHTML.match(/trAnchor/g)||[]).length,3);
+}
+elem('trGroup').value='3';elem('trGroup').onchange();
+assert(elem('trSources').innerHTML.includes('TR19')&&!elem('trSources').innerHTML.includes('TR11'));
+elem('trFind').value='राघवो मकरध्वजम्';elem('trFind').oninput();
+assert(elem('trCount').textContent.startsWith('1 of 36'));
+call("astroFindings('74')");assert.equal(elem('astroSection').value,'74');
+console.log('§74 destinations, independent origin, filters and conditional Tretā chart passed.');

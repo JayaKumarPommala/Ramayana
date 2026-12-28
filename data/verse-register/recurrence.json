@@ -1,0 +1,200 @@
+{
+  "groups": [
+    [
+      "Bhūśuṇḍi · recurring descent",
+      "TR01 TR02 BH01 SP01 BH02"
+    ],
+    [
+      "Manu and ordinal controls",
+      "TR03 TR04 BH03 SP05 SP06 SP07 SP25 TR05 TR06 TR07 TR08"
+    ],
+    [
+      "Ānanda · the ring display",
+      "TR09 TR10 TR11 TR12 TR13 SE10"
+    ],
+    [
+      "Ānanda · Pātāla and farewell",
+      "TR14 TR15 TR16 TR17 TR18 TR19"
+    ],
+    [
+      "Vālmīki and Adhyātma · farewell",
+      "TR20 TR21 TR22"
+    ],
+    [
+      "Bhūśuṇḍi · journey clock",
+      "TR23 TR24 TR25 TR26 TR27"
+    ]
+  ],
+  "links": {
+    "TR01": "https://archive.org/details/wg632/page/n588/mode/1up",
+    "TR02": "https://archive.org/details/wg632/page/n595/mode/1up",
+    "BH01": "https://archive.org/details/wg632/page/n477/mode/1up",
+    "SP01": "https://archive.org/details/wg633/page/n40/mode/1up",
+    "BH02": "https://archive.org/details/wg634/page/n37/mode/1up",
+    "TR03": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/12/",
+    "TR04": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/13/",
+    "BH03": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/14/",
+    "SP05": "https://archive.org/details/wg633/page/n189/mode/1up",
+    "SP06": "https://archive.org/details/wg634/page/n153/mode/1up",
+    "SP07": "https://archive.org/details/wg634/page/n188/mode/1up",
+    "SP25": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "TR05": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/02/",
+    "TR06": "https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२३",
+    "TR07": "https://sa.wikisource.org/wiki/नारदपुराणम्-_उत्तरार्धः/अध्यायः_७२",
+    "TR08": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+    "TR09": "https://archive.org/details/srimad-ananda-ramayana/page/n111/mode/1up",
+    "TR10": "https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up",
+    "TR11": "https://archive.org/details/srimad-ananda-ramayana/page/n112/mode/1up",
+    "TR12": "https://archive.org/details/srimad-ananda-ramayana/page/n113/mode/1up",
+    "TR13": "https://archive.org/details/srimad-ananda-ramayana/page/n114/mode/1up",
+    "SE10": "https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up",
+    "TR14": "https://archive.org/details/srimad-ananda-ramayana/page/n135/mode/1up",
+    "TR15": "https://archive.org/details/srimad-ananda-ramayana/page/n136/mode/1up",
+    "TR16": "https://archive.org/details/srimad-ananda-ramayana/page/n157/mode/1up",
+    "TR17": "https://archive.org/details/srimad-ananda-ramayana/page/n158/mode/1up",
+    "TR18": "https://archive.org/details/srimad-ananda-ramayana/page/n791/mode/1up",
+    "TR19": "https://archive.org/details/srimad-ananda-ramayana/page/n791/mode/1up",
+    "TR20": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+    "TR21": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas",
+    "TR22": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex",
+    "TR23": "https://archive.org/details/wg634/page/n237/mode/1up",
+    "TR24": "https://archive.org/details/wg634/page/n238/mode/1up",
+    "TR25": "https://archive.org/details/wg634/page/n238/mode/1up",
+    "TR26": "https://archive.org/details/wg634/page/n238/mode/1up",
+    "TR27": "https://archive.org/details/wg634/page/n238/mode/1up"
+  },
+  "works": [
+    [
+      "Vālmīki",
+      "Open",
+      "Tretā through Sītā",
+      "Story-duration vow in two readings"
+    ],
+    [
+      "Adhyātma",
+      "Open",
+      "Opening of Tretā",
+      "Long life for Hanumān"
+    ],
+    [
+      "Ānanda",
+      "Open",
+      "Tretā",
+      "Ring display, Pātāla and farewell separated"
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Sārasvata in the three promises",
+      "Tretā",
+      "Recurring descent in Daśaratha’s speech"
+    ],
+    [
+      "Adbhuta",
+      "Open",
+      "Open",
+      "No new assignment"
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Open",
+      "Within this Tretā",
+      "No new assignment"
+    ],
+    [
+      "Vedānta",
+      "Open",
+      "Open",
+      "No new assignment"
+    ]
+  ],
+  "cards": [
+    [
+      "Return from Laṅkā",
+      "The rings",
+      "Sītā sends the ring back. Another monkey drops it into a sage’s water pot. Rāma later reveals his purpose was to remove Hanumān’s pride.",
+      "TR09–13"
+    ],
+    [
+      "Rescue in Pātāla",
+      "The two brothers",
+      "Hanumān searches for Rāma and Lakṣmaṇa. At the gate he meets his son Makaradhvaja, who later rules there.",
+      "TR14–15, TR17"
+    ],
+    [
+      "Farewell",
+      "Two destinations",
+      "Hanumān goes to Himaparvata for austerities. Rāma sends Makaradhvaja to Pātāla.",
+      "TR18–19"
+    ]
+  ],
+  "sky": [
+    [
+      "Mārga · tenth month",
+      "Daśamī · harivāsara",
+      "Hanumān sets out. Preserve both terms.",
+      "294"
+    ],
+    [
+      "Evening → late watch",
+      "Crossing → Laṅkā",
+      "No conversion to hours.",
+      "295–296"
+    ],
+    [
+      "No tithi stated here",
+      "Ring to Sītā → head jewel to Hanumān",
+      "Between arrival and grove damage.",
+      "299–300"
+    ],
+    [
+      "Trayodaśī → Caturdaśī",
+      "Grove destroyed → tail fire",
+      "Indrajit intervenes.",
+      "301–303"
+    ],
+    [
+      "Rākā",
+      "Mahendra",
+      "Full moon belongs to the return.",
+      "304"
+    ],
+    [
+      "Saptamī → Aṣṭamī",
+      "Jewel delivered → march",
+      "Sun overhead, Uttaraphalgunī. Retain the Sanskrit construction.",
+      "305–308"
+    ],
+    [
+      "Three days → fourth → seventh",
+      "Shore → Vibhīṣaṇa → counsel",
+      "Keep local counts separate.",
+      "309–311"
+    ]
+  ],
+  "promises": [
+    [
+      "22",
+      "Pūrva 81.14–15",
+      "Brahmā’s daughters",
+      "रामो भविष्यति",
+      "Rāma will appear. The 30 yojanas describe the Sarayū region.",
+      "BH01"
+    ],
+    [
+      "26",
+      "Dakṣiṇa 4.76",
+      "Sages",
+      "मां समवाप्स्यथ",
+      "You will attain me. No explicit birth verb.",
+      "SP01"
+    ],
+    [
+      "30",
+      "Paścima 8.19–20",
+      "Triyugā",
+      "कृतकृत्या भविष्यसि",
+      "You will find fulfilment at a Rāmāvatāra.",
+      "BH02"
+    ]
+  ]
+}

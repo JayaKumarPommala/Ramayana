@@ -1,0 +1,107 @@
+{
+  "adbhuta": {
+    "candidate_windows": {},
+    "files": 1,
+    "sha256_of_ordered_digests": "1711f7b48178b72779bd8a4363e16c1ef5ac5df825bcd3d86ef42115f1dd49dc"
+  },
+  "adh": {
+    "candidate_windows": {
+      "ring": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "f54f5c5825ba6b1fc4fa81016f5b79bd9520203919379cea71049529244a6269"
+  },
+  "ananda": {
+    "candidate_windows": {
+      "18Y": 1,
+      "pot": 10,
+      "ring": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "62d1dcb0583a1ffc7d20aa6088b9bab9ecb1480905dfea18c9d17cf8a18814a5"
+  },
+  "bhu": {
+    "candidate_windows": {
+      "22T": 1,
+      "ring": 2
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "17defac539b7d5b27649eb87851269206d6299c9552e077169704e50f1829634"
+  },
+  "ce": {
+    "candidate_windows": {},
+    "files": 1,
+    "sha256_of_ordered_digests": "63822a7cee627f24354e33be90ce83b3b660fd79b6409720b4d663502f2201ec"
+  },
+  "comparison": {
+    "candidate_windows": {
+      "18T": 20,
+      "18Y": 18,
+      "26T": 1,
+      "34T": 14,
+      "34Y": 1,
+      "manu": 17,
+      "pot": 19,
+      "ring": 18
+    },
+    "files": 2042,
+    "sha256_of_ordered_digests": "686f3ae36ddba8ee3cc6cf021447a1f8f242e5476138221dcd99e1f18bc1ec82"
+  },
+  "mu": {
+    "candidate_windows": {
+      "ring": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "9aa63a75fa1b78f1d04b4c1de0d92fc28046cb88ee94270d900641c5106da792"
+  },
+  "pr": {
+    "candidate_windows": {
+      "ring": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "694a2833f96a8e18c974b93e524531118aa16e686c83a787e747030d4991bce2"
+  },
+  "rec": {
+    "candidate_windows": {},
+    "files": 1,
+    "sha256_of_ordered_digests": "aba5176dbb6916c49c4a115e75e5942dc13d7300240a31a873c516fe46b765a5"
+  },
+  "sat": {
+    "candidate_windows": {
+      "pot": 10
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "84b27eeee726599a6ade1f3202b1922b0fbb6ca0e62b3a58ae9b3e02d740f0d6"
+  },
+  "vedantaramayana": {
+    "candidate_windows": {
+      "ring": 2
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "b4ceb5748cced1304da07f783ddaeac06e6703d695119baa0f4cc0b85ff020ac"
+  },
+  "wg632.txt": {
+    "candidate_windows": {
+      "22T": 1,
+      "34T": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "43b364385e0ae7e1613fa0911edff65bd3e890ec57661e0dae0f08c08606a6b6"
+  },
+  "wg633.txt": {
+    "candidate_windows": {
+      "18T": 1,
+      "26T": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "610d3b5e2d09fc8265bd0863b2ae090a39e90cec9a7279489227ff4849a686c0"
+  },
+  "wg634.txt": {
+    "candidate_windows": {
+      "18T": 1,
+      "30T": 1
+    },
+    "files": 1,
+    "sha256_of_ordered_digests": "e36357e57697bc14931f3600771d8ac583d3b4f0462ebaa15928ab5f7b34f7d0"
+  }
+}

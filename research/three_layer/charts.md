@@ -893,3 +893,72 @@ The conditional shared-origin differences are 4 and 4. The total 8 counts ordina
 | Adbhuta | Open | Open | Unchanged |
 | Yogavāsiṣṭha | Open | Within this Tretā | Unchanged |
 | Vedānta | Open | Open | Unchanged |
+
+## 74. Every Tretā, the three Sārasvata promises and Hanumān’s rings
+
+**Finding.** Bhūśuṇḍi gives a broader recurrence claim than the three promises in §73. In Pūrva 99.94–96 Daśaratha addresses Rāma. The opening of the chapter names Daśaratha, and 96 calls this the father’s speech.
+
+> प्रतिकल्पं प्रतित्रेतमेवमेव जगत्पते ।
+> ममालयेऽवतीर्य त्वं हंसि भूभारकारिणः ॥ ९५ ॥
+
+“In every Kalpa, in every Tretā, in just this way, Lord of the world, you descend in my home and slay those who burden the earth.” The paired distributives are *pratikalpam* and *pratitretam*. Verse 94 says this descent in his house has happened before. This is Daśaratha’s account of recurrence. The wording neither fixes one appearance per Tretā nor requires every episode to recur unchanged.
+
+### Which numbers are actually written?
+
+| Tretā | Bhūśuṇḍi passage | Recipient | Wording | Scope |
+| --- | --- | --- | --- | --- |
+| 18 | No numbered passage verified | — | — | One step backward under the proposed rule. |
+| 22 | Pūrva 81.14–15 | Brahmā’s daughters | रामो भविष्यति | Rāma will appear. The 30 yojanas describe the Sarayū region. |
+| 26 | Dakṣiṇa 4.76 | Sages | मां समवाप्स्यथ | You will attain me. No explicit birth verb. |
+| 30 | Paścima 8.19–20 | Triyugā | कृतकृत्या भविष्यसि | You will find fulfilment at a Rāmāvatāra. |
+| 34 | No numbered passage verified | — | — | One step forward under the proposed rule. |
+
+The Sārasvata passages have different speakers or recipients and different predicates. Only the first expressly says Rāma will appear. In Pūrva 81, *triṃśadyojana* measures a region. In Paścima 8, *triṃśe* modifies a yuga. Neither is a numbered Kalpa. The numerals are local Tretā labels. A common starting point and a one-to-one mapping to numbered Mahāyugas remain assumptions.
+
+**Test.** On a shared integer axis, 26 − 22 = 30 − 26 = 4. Extend *n* = 22 + 4*k* with *k* from −1 through 3. This selects 5 of the 17 indices from 18 through 34. The distributive reading includes all 17 on that axis. **Both readings include 18 and 34.** Even finding a direct reference to either endpoint would not distinguish them. The other 12 indices, for example 23, do. Daśaratha’s “every Tretā” allows no four-step restriction on his general claim. A four-step selection of particular promises could coexist with it. Nothing here proves that selection repeats.
+
+### Which Manu governs the events?
+
+* Pūrva 98.110–113 and 126–129 refer to Yama as Vaivasvata. The next speaker is expressly Yama. In 102.8 *manuḥ* is explicit, but the function is founder of a line. Dakṣiṇa 34 and Paścima 47 supply descent and a capital. Paścima 56 names Vivasvān and uses *sārasvate ’ntare*. These passages do not assign a named Manu to 22, 26 or 30.
+* Viṣṇu 3.3 gives the explicit Vaivasvata setting for repeated divisions of the Veda in Dvāparas. Its Sārasvata is a Vyāsa. Vāyu 23.171 assigns the eighteenth *parivarta* to Ṛtañjaya as Vyāsa. Neither dates Rāma. Nārada Uttara 72.34 actually mentions Rāma at Pañcavaṭī in Tretā, but 34 ends a stanza. The same numerical trap occurs in Bhūśuṇḍi Pūrva 15.34.
+* As an external check only, Viṣṇu 1.3.15–18 gives 14 Manus and 71 complete cycles plus an excess per Manu. If labels restart with each Manu, all 14 slots admit 18–34. If counted from the first complete cycle of a Kalpa, all fit in slot one. No cited promise chooses either convention. **The ruling Manu remains undetermined.** Even a universal recurrence gives no unique date for one narrated birth.
+
+### Did Hanumān fetch a ring in another world at Rāma’s departure?
+
+| Ānanda episode | Focus | Action | Evidence |
+| --- | --- | --- | --- |
+| Return from Laṅkā | The rings | Sītā sends the ring back. Another monkey drops it into a sage’s water pot. Rāma later reveals his purpose was to remove Hanumān’s pride. | TR09–13 |
+| Rescue in Pātāla | The two brothers | Hanumān searches for Rāma and Lakṣmaṇa. At the gate he meets his son Makaradhvaja, who later rules there. | TR14–15, TR17 |
+| Farewell | Two destinations | Hanumān goes to Himaparvata for austerities. Rāma sends Makaradhvaja to Pātāla. | TR18–19 |
+
+The closest Sanskrit parallel to the memory is Ānanda Sāra 9.278–298. Hanumān sees rings by the thousand (*sahasraśas*), asks how many Rāghavas have come and cannot reach the end of the collection. He thinks of hundreds like himself. In 9.312–315 Rāma identifies himself as the sage and shows the ring on his little finger. This revelation makes the display evidence for a lesson about repeated missions. A literal inventory of previous Kalpas cannot be calculated from it. Pūrṇa 7.29 provides separate, explicit testimony to repeated manifestations across Kalpas (*koṭiśaḥ*), without a one-ring-per-descent rule.
+
+Pūrṇa 5.9–15 distinguishes the travelers by name. The nearby gifts are a necklace and arm ornaments. Sāra 12.141–146 relates Hanumān’s continued life to Rāma’s name and union at Kalpa’s end. Vālmīki CE 7.98 and received 7.108 give a vow tied to the story’s circulation. These are two readings of one work. In Adhyātma 7.9.35 the next addressee, Jāmbavān, receives the Dvāpara clause. **The combined farewell, dropped ring and underworld retrieval remains unverified in the Sanskrit checked.** These results do not determine the origin of that telling.
+
+### Independent charts
+
+| Work | Kalpa evidence | Principal phase carried from §72 | Finding in this audit |
+| --- | --- | --- | --- |
+| Vālmīki | Open | Tretā through Sītā | Story-duration vow in two readings |
+| Adhyātma | Open | Opening of Tretā | Long life for Hanumān |
+| Ānanda | Open | Tretā | Ring display, Pātāla and farewell separated |
+| Bhūśuṇḍi | Sārasvata in the three promises | Tretā | Recurring descent in Daśaratha’s speech |
+| Adbhuta | Open | Open | No new assignment |
+| Yogavāsiṣṭha | Open | Within this Tretā | No new assignment |
+| Vedānta | Open | Open | No new assignment |
+
+The principal birth’s ruling Manu and Mahāyuga number stay open in each chart. Makaradhvaja gains one Ānanda origin record (TR15). He describes a female makara swallowing material expelled by Hanumān while cooling his tail after the fire. No natal fields follow from that relative sequence.
+
+#### Bhūśuṇḍi Paścima 66.294–311
+
+| Marker | Event | Reading | Paścima 66 |
+| --- | --- | --- | --- |
+| Mārga · tenth month | Daśamī · harivāsara | Hanumān sets out. Preserve both terms. | 294 |
+| Evening → late watch | Crossing → Laṅkā | No conversion to hours. | 295–296 |
+| No tithi stated here | Ring to Sītā → head jewel to Hanumān | Between arrival and grove damage. | 299–300 |
+| Trayodaśī → Caturdaśī | Grove destroyed → tail fire | Indrajit intervenes. | 301–303 |
+| Rākā | Mahendra | Full moon belongs to the return. | 304 |
+| Saptamī → Aṣṭamī | Jewel delivered → march | Sun overhead, Uttaraphalgunī. Retain the Sanskrit construction. | 305–308 |
+| Three days → fourth → seventh | Shore → Vibhīṣaṇa → counsel | Keep local counts separate. | 309–311 |
+
+The exchange in 299–300 gives no licensed date for the water-pot episode in another work. The locatives *śiraḥsthite sūrye ... uttarāphalgunīyute* allow reading the latter adjective with the Sun. The wording alone supplies no degree, measured altitude or explicit lunar longitude. No fitting, assumed birth year or astronomical constants enter these charts.

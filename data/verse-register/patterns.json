@@ -4581,5 +4581,198 @@
       "73"
     ],
     "formula": ""
+  },
+  {
+    "id": "P268",
+    "category": "observed",
+    "topic": "Tretā and Hanumān",
+    "title": "Daśaratha’s two distributives",
+    "claim": "The father speaks of descent in his home in every Kalpa and every Tretā.",
+    "limit": "He names no numbered Tretā or Manu here.",
+    "refs": [
+      "TR01",
+      "TR02"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P269",
+    "category": "conditional",
+    "topic": "Tretā and Hanumān",
+    "title": "Which indices distinguish the readings?",
+    "claim": "Both a step of four and every Tretā include 18 and 34. An intermediate like 23 separates the predictions.",
+    "limit": "This test assumes a shared counter. The three promises do not state a period.",
+    "refs": [
+      "BH01",
+      "SP01",
+      "BH02",
+      "TR02"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": "n = 22 + 4k, −1 ≤ k ≤ 3"
+  },
+  {
+    "id": "P270",
+    "category": "excluded",
+    "topic": "Tretā and Hanumān",
+    "title": "18 and 34 in context",
+    "claim": "The eighteenth Vyāsa and the number of a stanza about Rāma at Pañcavaṭī answer different questions.",
+    "limit": "Neither dates a descent.",
+    "refs": [
+      "TR05",
+      "TR06",
+      "TR07"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P271",
+    "category": "unresolved",
+    "topic": "Tretā and Hanumān",
+    "title": "Which Vaivasvata?",
+    "claim": "Yama answers in Pūrva 98. A Manu starts a line in 102.8.",
+    "limit": "Neither assigns a ruling Manu to the three future promises.",
+    "refs": [
+      "TR03",
+      "TR04",
+      "BH03",
+      "SP05",
+      "SP06",
+      "SP07",
+      "TR08"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P272",
+    "category": "observed",
+    "topic": "Tretā and Hanumān",
+    "title": "A water pot full of rings",
+    "claim": "Sītā sends the ring back. A monkey drops it into a sage’s vessel. Hanumān cannot exhaust the rings.",
+    "limit": "Rāma identifies himself as the sage. The purpose is humility.",
+    "refs": [
+      "TR09",
+      "TR10",
+      "TR11",
+      "TR12",
+      "TR13"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P273",
+    "category": "derived",
+    "topic": "Tretā and Hanumān",
+    "title": "How many Rāghavas?",
+    "claim": "The pot suggests repeated missions. Pūrṇa 7.29 independently states repeated descents across Kalpas.",
+    "limit": "No equation relates one ring to one Kalpa, Manu or Tretā.",
+    "refs": [
+      "TR11",
+      "TR12",
+      "TR13",
+      "SE10"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P274",
+    "category": "observed",
+    "topic": "Tretā and Hanumān",
+    "title": "Father and son at Pātāla",
+    "claim": "Hanumān seeks the brothers and meets his son. Makaradhvaja later rules in Pātāla.",
+    "limit": "A birth origin supplies no natal sky.",
+    "refs": [
+      "TR14",
+      "TR15",
+      "TR17"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P275",
+    "category": "observed",
+    "topic": "Tretā and Hanumān",
+    "title": "Farewell destinations",
+    "claim": "Hanumān leaves for Himaparvata. Rāma sends Makaradhvaja to Pātāla.",
+    "limit": "No ring retrieval in these farewell instructions.",
+    "refs": [
+      "TR16",
+      "TR18",
+      "TR19"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P276",
+    "category": "variants",
+    "topic": "Tretā and Hanumān",
+    "title": "How long should Hanumān stay?",
+    "claim": "Vālmīki records the endurance of the story. Adhyātma addresses Jāmbavān for the Dvāpara clause.",
+    "limit": "Keep the addressee local.",
+    "refs": [
+      "TR20",
+      "TR21",
+      "TR22"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P277",
+    "category": "observed",
+    "topic": "Tretā and Hanumān",
+    "title": "From Laṅkā to Mahendra",
+    "claim": "Bhūśuṇḍi places the ring exchange between the late watch and the grove episode. Rākā marks the return to Mahendra.",
+    "limit": "No independent tithi for the handover.",
+    "refs": [
+      "TR23",
+      "TR24",
+      "TR25"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P278",
+    "category": "conditional",
+    "topic": "Tretā and Hanumān",
+    "title": "The march after the jewel",
+    "claim": "The seventh and eighth precede the shore narrative. The Sun and Uttaraphalgunī occur together.",
+    "limit": "No forced lunar longitude or transfer to Ānanda.",
+    "refs": [
+      "TR26",
+      "TR27"
+    ],
+    "sections": [
+      "74"
+    ],
+    "formula": ""
   }
 ]
