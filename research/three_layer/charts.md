@@ -675,3 +675,13 @@ No physical latitude or obliquity inferred (§64). Conditional horizon geometry 
 | Ānanda Manohara 12 | Ayodhyā ruler, royal palace, midday | Unknown | None |
 
 Earth layer adds named locality and route graph, not geodetic coordinates. Planet, stellar, Rāhu/Ketu layers unchanged. Ānanda old/new river confluences preserved separately. Received-only trial site/cap matrix §65; no physical latitude, ε, birth year or changed constant.
+
+### v1.56 — independent chronological labels (not physical sky coordinates)
+
+| Witness | Kalpa / Manvantara | Tretā recurrence |
+|---|---|---|
+| Vālmīki CE/received | Current Śveta-Vārāha / Vaivasvata strong external traditional synthesis | 24th external textual support |
+| Adhyātma | Named Kalpa and natal Manu unresolved | 28th recurrence explicitly 5.1.48 |
+| Ānanda (all passages retained separately) | Explicit unnamed Kalpa alternatives; Vaivasvata genealogy | Ordinal unknown |
+
+No graha latitude, longitude, obliquity or natal fields changed. Location identity does not establish fixed coordinates across Kalpas.

@@ -3469,5 +3469,71 @@
       "65"
     ],
     "formula": "ε≥max(0,90−atan(tan B/c)−|φ|)"
+  },
+  {
+    "id": "P202",
+    "category": "observed",
+    "topic": "Kalpa and locality adjudication",
+    "title": "Adhyātma Tretā of 28th recurrence",
+    "claim": "5.1.48 explicit aṣṭāviṃśatiparyaye; context links the narrated Daśaratha Rāma.",
+    "limit": "No named Kalpa or explicit natal Manvantara; cannot merge with 24th tradition.",
+    "refs": [
+      "KL01"
+    ],
+    "sections": [
+      "66"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P203",
+    "category": "observed",
+    "topic": "Kalpa and locality adjudication",
+    "title": "Prior Matsya context distinct",
+    "claim": "Adhyātma 6.10.46 places Vaivasvata rescue in former Kalpa.",
+    "limit": "Not a natal Kalpa assignment.",
+    "refs": [
+      "KL02",
+      "KL03"
+    ],
+    "sections": [
+      "66"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P204",
+    "category": "observed",
+    "topic": "Kalpa and locality adjudication",
+    "title": "Ānanda recurring Ayodhyā",
+    "claim": "Janma explicitly asks about differing reigns in Kalpas, repeats Ayodhyā; Yātrā calls city anādisiddhā.",
+    "limit": "Name/sacred locality continuity does not establish physical coordinates; Kalpa names unknown.",
+    "refs": [
+      "J13",
+      "KL04",
+      "KL05",
+      "A16"
+    ],
+    "sections": [
+      "66"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P205",
+    "category": "unresolved",
+    "topic": "Kalpa and locality adjudication",
+    "title": "Common Manvantara assumption fails",
+    "claim": "24th external traditional synthesis and explicit 28th recurrence must be kept distinct.",
+    "limit": "No demonstrated shared Manvantara, no physical date or Kalpa interval.",
+    "refs": [
+      "KL01",
+      "KL02",
+      "KL04"
+    ],
+    "sections": [
+      "66"
+    ],
+    "formula": ""
   }
 ]
