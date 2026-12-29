@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.76 • 29 December 2026
+**Version:** 1.77 • 29 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -7276,3 +7276,13 @@ Rāmopākhyāna attribution and transmission. The expression purātanasya kalpas
 व्यासरूपमहं कृत्वा संहरामि युगे युगे चतुर्लक्षप्रमाणेन द्वापरे द्वापरे सदा ९ तथाष्टादशधा कृत्वा भूर्लोकेऽस्मिन्प्रकाश्यते अद्यापि देवलोकेऽस्मिञ् छतकोटिप्रविस्तरम् १०
 
 Repeated Dvāpara and division into eighteen. The repetition here governs presentation of the corpus.
+
+## 87. Brahmā, Mahākalpa and the 26,000 reading
+
+Bhaviṣya Pratisarga 3.4.6.26–31 distinguishes two forms of Brahmā. The manifest, qualified form is Virāj, born from Viṣṇu’s navel. The other is unmanifest-born, subtle and without qualities. Verse 30 gives a measure for Virāj’s day. Its printed number is difficult and must not be silently assigned to the unmanifest-born form. Source [Sanskrit](https://sa.wikisource.org/w/index.php?oldid=74684).
+
+In 3.4.25.78–80 kalpa can refer to endings at the Yuga, Manvantara and Purāṇapuruṣa day. The text calls the last mukhyakalpa. Verse 80 explicitly reads षड्विंशत्कल्पसाहस्रैर्महाकल्पो हि यः स्मृतः. This is 26,000 kalpas, with the particular sense of kalpa and relationship to other measures unresolved. [Sanskrit](https://sa.wikisource.org/w/index.php?oldid=138006).
+
+Verses 50–54 name eighteen kalpas and speak of two thousand āvartas of these. The calculation 18 × 2,000 = 36,000 is conditional on each āvarta traversing the entire list once. Verses 215–218 expressly say 18,000 kalpas elapsed in the first half and two days in the second, followed by Śvetavārāha as the third. Doubling the first half also gives 36,000 only if the two halves contain equal numbers. Neither assumption is explicitly supplied as a reconciliation of verse 80. A different Brahmā or a different unit could explain the divergence, but no passage checked establishes either mapping. Preserve both readings. Manuscript collation and clarification of kalpa and āvarta remain open.
+
+No birth chart changes. The Bhaviṣya testimony remains independent from the seven Rāmāyaṇa records.

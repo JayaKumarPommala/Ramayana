@@ -6924,5 +6924,23 @@
       "86"
     ],
     "formula": ""
+  },
+  {
+    "id": "P400",
+    "category": "unresolved",
+    "title": "26,000 and 36,000",
+    "topic": "Bhaviṣya time scales",
+    "claim": "Verse 80 gives 26,000. A complete traversal interpretation yields 36,000.",
+    "limit": "The text does not explain the relationship or identify a separate form of Brahmā for each number.",
+    "refs": [
+      "KN16",
+      "KN17",
+      "KN20",
+      "KX12"
+    ],
+    "sections": [
+      "87"
+    ],
+    "formula": "18 × 2000 = 36000, conditional"
   }
 ]

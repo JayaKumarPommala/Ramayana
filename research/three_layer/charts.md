@@ -1622,3 +1622,14 @@ At r = 0, 18,000 days complete 1,000 turns of eighteen and 600 months, exactly 2
 | Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
 | Vedānta | Open | Open | Open | Unchanged |
 | Bhaviṣya · external | Śvetavārāha · explicit birth | Vaivasvata · separate passage | First quarter of Tretā · 28 possible by continuity | No natal grahas |
+
+## §87 · Bhaviṣya units and Brahmā
+
+| Evidence | Value | Status |
+| --- | --- | --- |
+| 3.4.25.80 | 26,000 kalpas per Mahākalpa | Explicit reading, unit unresolved |
+| 3.4.25.50–54 | 18 names and 2,000 turns | 36,000 only if each turn contains all 18 |
+| 3.4.25.216 | 18,000 in the first half | 36,000 only if halves are equal |
+| 3.4.6.28–31 | Virāj and unmanifest-born Brahmā | Link to the two totals unproven |
+
+Natal charts unchanged.
