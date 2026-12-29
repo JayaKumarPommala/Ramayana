@@ -448,3 +448,19 @@ elem('msQ').value='O396';elem('msQ').oninput();assert(elem('msList').innerHTML.i
 elem('msRama').onclick();assert(elem('msList').innerHTML.includes('श्रीरामाय'));
 call("astroFindings('80')");assert.equal(elem('astroSection').value,'80');
 console.log('§80 562 original hits, 94 decisions, 27 search collections, registers and charts passed.');
+// §81. Ordinals are compared only within their source lists.
+call("research('kalpa-timeline')");
+assert(elem('ktCount').textContent==='63 of 63');
+assert(elem('ktEvidence').innerHTML.includes('एकोनत्रिंशकः'));
+assert(elem('ktSelected').innerHTML.includes('Conflict'));
+for(let i=1;i<=33;i++){
+ elem('ktN').value=String(i);elem('ktN').onchange();
+ assert(elem('ktSelected').innerHTML.includes('Position '+i+'<'));
+ assert(!elem('ktEvidence').innerHTML.includes('undefined'));
+}
+elem('kt24').onclick();assert(elem('ktSelected').innerHTML.includes('Ākūti')&&elem('ktSelected').innerHTML.includes('Sāvitrī'));
+elem('kt12').onclick();assert(elem('ktSelected').innerHTML.includes('Sārasvata'));
+elem('kt26').onclick();assert(elem('ktEvidence').innerHTML.includes('वाराहस्तु'));
+elem('ktQ').value='KT42';elem('ktQ').oninput();assert(elem('ktList').innerHTML.includes('मात्स्यो'));
+call("astroFindings('81')");assert.equal(elem('astroSection').value,'81');
+console.log('§81 names, sources, 33 selections and ordinal comparisons passed.');

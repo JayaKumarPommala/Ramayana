@@ -1,0 +1,7 @@
+{"stage": "register", "level": "info", "event": "matched", "detail": 63}
+{"stage": "lists", "level": "info", "event": "two Liṅga parsings and independent comparisons", "detail": {"Liṅga A": 33, "Liṅga B": 33, "Vāyu": 33, "Matsya": 30}}
+{"stage": "junctions", "level": "info", "event": "expected rejection", "detail": [7, 72]}
+{"stage": "junctions", "level": "info", "event": "expected rejection", "detail": [0, 24]}
+{"stage": "junctions", "level": "info", "event": "expected rejection", "detail": [15, 1]}
+{"stage": "junctions", "level": "info", "event": "expected rejection", "detail": [7, 0]}
+{"stage": "ordinal", "level": "info", "event": "passed", "detail": {"monthPositions": [12, 26], "separation": 14, "strictlyBetween": 13, "conditionalReturn": 16, "priorTretas": 449, "treta": 450, "perKalpa": 994, "natalChanges": 0}}

@@ -5847,5 +5847,167 @@
       "80"
     ],
     "formula": ""
+  },
+  {
+    "id": "P339",
+    "category": "observed",
+    "topic": "Named Kalpas",
+    "title": "A numbered ending in Liṅga",
+    "claim": "Śvetalohita 29, Rakta 30 and Pītavāsas 31 precede Asita. Viśvarūpa is called the 33rd.",
+    "limit": "Asita 32 follows by order. Sarvarūpaka is the list form.",
+    "refs": [
+      "KT04",
+      "KT07",
+      "KT08",
+      "KT09",
+      "KT10",
+      "KT11",
+      "KT12"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P340",
+    "category": "variants",
+    "topic": "Named Kalpas",
+    "title": "Two counts of the opening",
+    "claim": "Both divisions of the opening can fit the numbered end if Mukhya changes role.",
+    "limit": "The count alone cannot decide the reading.",
+    "refs": [
+      "KT01",
+      "KT02",
+      "KT03",
+      "KT04",
+      "KT07"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P341",
+    "category": "observed",
+    "topic": "Named Kalpas",
+    "title": "A shared cloud episode",
+    "claim": "Viṣṇu carries Śiva in cloud form for a thousand divine years. Vāyu numbers Meghavāhana 22.",
+    "limit": "The two Liṅga readings place it at 21. The event comparison does not synchronize lists.",
+    "refs": [
+      "KT20",
+      "KT27"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P342",
+    "category": "derived",
+    "topic": "Named Kalpas",
+    "title": "Positions within Brahmā’s month",
+    "claim": "The monthly list brackets Sārasvata and Vārāha with neighbouring ordinals.",
+    "limit": "Counting from the same monthly origin only.",
+    "refs": [
+      "KT34",
+      "KT35",
+      "KT38",
+      "KT39",
+      "KT40"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": "12 = 11 + 1, 26 = 25 + 1, 26 − 12 = 14"
+  },
+  {
+    "id": "P343",
+    "category": "excluded",
+    "topic": "Named Kalpas",
+    "title": "The 24th unit varies",
+    "claim": "Ākūti and Sāvitrī are Kalpa names. Ṛkṣa belongs to a parivarta. Daśarathi meets Rāvaṇa in Tretā 24.",
+    "limit": "No shared event follows from the numeral.",
+    "refs": [
+      "KT03",
+      "KT28",
+      "KT38",
+      "KT16",
+      "IC16"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P344",
+    "category": "conditional",
+    "topic": "Named Kalpas",
+    "title": "Ordinal of the battle Tretā",
+    "claim": "Six completed Manus precede the seventh. With 71 cycles each the 24th Tretā is number 450 in either Kalpa.",
+    "limit": "Exclude junctions. This counts Tretās and leaves the Kalpa identity open.",
+    "refs": [
+      "TK13",
+      "HX23",
+      "HX25"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": "6 × 71 + 24 = 450"
+  },
+  {
+    "id": "P345",
+    "category": "unresolved",
+    "topic": "Named Kalpas",
+    "title": "Mātsya after Vārāha",
+    "claim": "The deity tells Nārada of Mātsya after Vārāha. The subsequent list names the four brothers and Vālmīki.",
+    "limit": "The passage does not explicitly locate those acts in Mātsya.",
+    "refs": [
+      "KT42",
+      "KT43",
+      "KT44"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P346",
+    "category": "variants",
+    "topic": "Named Kalpas",
+    "title": "Different years of Brahmā",
+    "claim": "Liṅga 1.4.42 gives 1,000 Kalpas per year of Aja. Kūrma 5 gives 360 in its own account.",
+    "limit": "Keep each time scale local.",
+    "refs": [
+      "KT06",
+      "TK02"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P347",
+    "category": "unresolved",
+    "topic": "Named Kalpas",
+    "title": "A future Sārasvata",
+    "claim": "The markers 22, 26 and 30 attach to different promises.",
+    "limit": "Neither an identified monthly occurrence nor a ruling Manu follows from the name.",
+    "refs": [
+      "BH01",
+      "SP01",
+      "BH02",
+      "KT34"
+    ],
+    "sections": [
+      "81"
+    ],
+    "formula": ""
   }
 ]

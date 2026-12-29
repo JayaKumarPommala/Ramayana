@@ -1271,3 +1271,78 @@ MS050 is one collective hymn. The later offices do not date six separate recitat
 | Vedānta | No new time marker | Unchanged | No birth coordinates in the new passages. |
 
 MS024–027 give no birth coordinates. MS032 concerns Devī. MS036 dates the Padma Kalpa transmission. No change to the 55 natal rows.
+
+## §81 · Named Kalpas and independent event coordinates
+
+Ordinal comparison only. Liṅga A and B are alternative segmentations. The reading at Vāyu 22.9 remains disputed. See the ledger for source readings.
+
+| Local slot | Liṅga A | Liṅga B | Vāyu | Matsya |
+| --- | --- | --- | --- | --- |
+| 1 | Bhavodbhava | Bhava | Bhava | Śveta |
+| 2 | Tapas | Udbhava | Bhuvas | Nīlalohita |
+| 3 | Bhavya | Tapas | Tapas | Vāmadeva |
+| 4 | Rambha | Bhavya | Bhava | Rāthantara |
+| 5 | Kratu | Rambha | Rambha | Raurava |
+| 6 | Ṛtu | Kratu | Ṛtu | Deva |
+| 7 | Vahni | Ṛtu | Kratu | Bṛhat |
+| 8 | Havyavāha | Vahni | Vahni | Kandarpa |
+| 9 | Sāvitra | Havyavāha | Havyavahana | Sadya |
+| 10 | Śuddha | Sāvitra | Sāvitra | Īśāna |
+| 11 | Uśika | Śuddha | Bhuvas | Tamas |
+| 12 | Kuśika | Uśika | Uśika | Sārasvata |
+| 13 | Gāndhāra | Kuśika | Kuśika | Udāna |
+| 14 | Ṛṣabha | Gāndhāra | Gandharva | Gāruḍa |
+| 15 | Ṣaḍja | Ṛṣabha | Ṛṣabha | Kaurma |
+| 16 | Majjālīya | Ṣaḍja | Ṣaḍja | Nārasiṃha |
+| 17 | Madhyama | Majjālīya | Mārjālīya | Samāna |
+| 18 | Vairāja | Madhyama | Madhyama | Āgneya |
+| 19 | Niṣāda | Vairāja | Vairājaka | Soma |
+| 20 | Mukhya | Niṣāda | Niṣāda | Mānava |
+| 21 | Meghavāhana | Meghavāhana | Pañcama | Pumān |
+| 22 | Pañcama | Pañcama | Meghavāhana | Vaikuṇṭha |
+| 23 | Citraka | Citraka | Cintaka | Lakṣmī |
+| 24 | Ākūti | Ākūti | Ākūti | Sāvitrī |
+| 25 | Jñāna | Jñāna | Vijñāti | Ghora |
+| 26 | Manas | Manas | Manas | Vārāha |
+| 27 | Sudarśa | Sudarśa | Bhāva | Vairāja |
+| 28 | Bṛṃha | Bṛṃha | Bṛhat | Gauri |
+| 29 | Śvetalohita | Śvetalohita | Disputed · 19 in 22.9 | Māheśvara |
+| 30 | Rakta | Rakta | Rakta | Pitṛ |
+| 31 | Pītavāsas | Pītavāsas | Pītavāsas | — |
+| 32 | Asita | Asita | Sita | — |
+| 33 | Sarvarūpaka | Sarvarūpaka | Viśvarūpa | — |
+
+| Text | Local order | Evidence | Limit | Register |
+| --- | --- | --- | --- | --- |
+| Bhāgavata 3.11 | Brāhma first → Pādma last in first half → Vārāha in second | Explicit endpoints | The arrow spans an entire half-life between the first two names. | TK09 |
+| Viṣṇu 1.3 | Pādma at first half’s end → Vārāha first in second | Explicit | Only this boundary is fixed here. | TK05 |
+| Kūrma 5 | Pādma 7 → Vārāha 8 in the edited reading | Variant | Other readings lack one or both numbers. See §§77–78. | TK03 TK04 TK20 TK21 |
+| Liṅga 1.19–20 | Pādma anticipated → recalled | Viewpoint | A change of speaker alters the tense. No distance is given. | KT18 KT19 |
+| Liṅga 1.70 and 1.7 | Vārāha current, first among those → Vaivasvata, Manu 7 | Same work | 14 Manus. The elapsed eighth concerns two sages. The seventh wording in 1.24 remains separate. | KT13 KT14 KT15 KT17 |
+| Vāyu 21,23–24 | Padma 7 past → Vārāha current | Explicit names | The interval is unspecified. Preserve the seventh wording of 23.106. | KT21 KT22 KT23 |
+| Viṣṇudharmottara 3.351 | This Varāha / Vārāha → Mātsya | Successor reading | Kalpa is supplied by context after Mātsya. No ordinal or month is stated. | KT42 KT44 |
+| Bhūśuṇḍi | Brāhma composition and Sārasvata manifestation | Different events | The two passages do not measure elapsed Kalpas. | KC22 KC23 KC24 |
+
+| Text | Kalpa | Manu | Tretā | Event | Register |
+| --- | --- | --- | --- | --- | --- |
+| Bhūśuṇḍi Pūrva | Sārasvata | Open | 22 | Rāma prophecy at Ayodhyā. | BH01 |
+| Bhūśuṇḍi Dakṣiṇa | Future Sārasvata | Open | 26 | The addressees attain Rāma. No new birth is specified. | SP01 |
+| Bhūśuṇḍi Paścima | Sārasvata | Open | 30 | Promise to Triyugā at a Rāma manifestation. | BH02 |
+| Vāyu Uttara 9.48, 36.91 | Unnamed here | Open | 24 | Rāvaṇa meets Daśarathi. The birth list gives yuga 24. | IC16 IDX12 IC29 |
+| Viṣṇudharmottara 1.81 | Past, unnamed | 7 | 24 | Rāma kills Kumbhakarṇa. Mārkaṇḍeya assigns his Kāmyaka telling to the past. | HX23 HX24 |
+| Viṣṇudharmottara 1.81–82 | Present, unnamed | 7 by context | 24 | Lakṣmaṇa kills Kumbhakarṇa. Vālmīki’s telling is assigned to the present. | HX24 HX25 HX26 |
+| Viṣṇudharmottara 1.74 | Unnamed | Open | 24 | Composition by Vālmīki. | KT41 |
+| Viṣṇudharmottara 3.351 | Vārāha → Mātsya nearby | Open | Open | Four sons and Vālmīki’s poem. The deeds lack a named Kalpa of their own. | KT42 KT43 KT44 |
+| Liṅga 1.24 | Vārāha frame | Vaivasvata | Open | Parivarta 24 names Ṛkṣa and Śūlin. Excluded as Rāma evidence. | KT14 KT15 KT16 |
+
+Matsya positions 12 → 26 are 14 steps apart. The return of 16 steps assumes an identical next month. Viṣṇudharmottara, within each respective Kalpa, gives 6 × 71 + 24 = 450 on the seventh-Manu reading. Count no junctions. Neither calculation measures a birth or a count of Rāmas.
+
+| Work | Chronology | Chart | Reason |
+| --- | --- | --- | --- |
+| Vālmīki | CE and received remain separate. The external present-Kalpa attribution supplies no internal name. | Unchanged | No birth coordinates in the new passages. |
+| Adhyātma | Tretā opening. No local Kalpa or Manu added. | Unchanged | No birth coordinates in the new passages. |
+| Ānanda | Sāra, Manohara 9 and 12 remain distinct. The rings have no dates. | Unchanged | No birth coordinates in the new passages. |
+| Bhūśuṇḍi | Sārasvata attested. Manu and identity of the three promises remain open. | Unchanged | No birth coordinates in the new passages. |
+| Adbhuta | No named Kalpa added to the second battle. | Unchanged | No birth coordinates in the new passages. |
+| Yogavāsiṣṭha | The eleventh birth is a recurrence count. | Unchanged | No birth coordinates in the new passages. |
+| Vedānta | No new time marker. | Unchanged | No birth coordinates in the new passages. |

@@ -1,0 +1,1748 @@
+{
+  "series": {
+    "Liṅga A": [
+      {
+        "n": 1,
+        "name": "Bhavodbhava",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 2,
+        "name": "Tapas",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 3,
+        "name": "Bhavya",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 4,
+        "name": "Rambha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 5,
+        "name": "Kratu",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 6,
+        "name": "Ṛtu",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 7,
+        "name": "Vahni",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 8,
+        "name": "Havyavāha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 9,
+        "name": "Sāvitra",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 10,
+        "name": "Śuddha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 11,
+        "name": "Uśika",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 12,
+        "name": "Kuśika",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 13,
+        "name": "Gāndhāra",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 14,
+        "name": "Ṛṣabha",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 15,
+        "name": "Ṣaḍja",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 16,
+        "name": "Majjālīya",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 17,
+        "name": "Madhyama",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 18,
+        "name": "Vairāja",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 19,
+        "name": "Niṣāda",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 20,
+        "name": "Mukhya",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 21,
+        "name": "Meghavāhana",
+        "refs": [
+          "KT03",
+          "KT20"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 22,
+        "name": "Pañcama",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 23,
+        "name": "Citraka",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 24,
+        "name": "Ākūti",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 25,
+        "name": "Jñāna",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 26,
+        "name": "Manas",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 27,
+        "name": "Sudarśa",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 28,
+        "name": "Bṛṃha",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 29,
+        "name": "Śvetalohita",
+        "refs": [
+          "KT04",
+          "KT07",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 30,
+        "name": "Rakta",
+        "refs": [
+          "KT04",
+          "KT08",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 31,
+        "name": "Pītavāsas",
+        "refs": [
+          "KT04",
+          "KT09",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 32,
+        "name": "Asita",
+        "refs": [
+          "KT04",
+          "KT10",
+          "KT12"
+        ],
+        "grade": "Successor"
+      },
+      {
+        "n": 33,
+        "name": "Sarvarūpaka",
+        "refs": [
+          "KT04",
+          "KT11",
+          "KT12"
+        ],
+        "grade": "Viśvarūpa 33 · parallel name"
+      }
+    ],
+    "Liṅga B": [
+      {
+        "n": 1,
+        "name": "Bhava",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 2,
+        "name": "Udbhava",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 3,
+        "name": "Tapas",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 4,
+        "name": "Bhavya",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 5,
+        "name": "Rambha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 6,
+        "name": "Kratu",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 7,
+        "name": "Ṛtu",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 8,
+        "name": "Vahni",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 9,
+        "name": "Havyavāha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 10,
+        "name": "Sāvitra",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 11,
+        "name": "Śuddha",
+        "refs": [
+          "KT01"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 12,
+        "name": "Uśika",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 13,
+        "name": "Kuśika",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 14,
+        "name": "Gāndhāra",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 15,
+        "name": "Ṛṣabha",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 16,
+        "name": "Ṣaḍja",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 17,
+        "name": "Majjālīya",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 18,
+        "name": "Madhyama",
+        "refs": [
+          "KT02"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 19,
+        "name": "Vairāja",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 20,
+        "name": "Niṣāda",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 21,
+        "name": "Meghavāhana",
+        "refs": [
+          "KT03",
+          "KT20"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 22,
+        "name": "Pañcama",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 23,
+        "name": "Citraka",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 24,
+        "name": "Ākūti",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 25,
+        "name": "Jñāna",
+        "refs": [
+          "KT03"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 26,
+        "name": "Manas",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 27,
+        "name": "Sudarśa",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 28,
+        "name": "Bṛṃha",
+        "refs": [
+          "KT04"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 29,
+        "name": "Śvetalohita",
+        "refs": [
+          "KT04",
+          "KT07",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 30,
+        "name": "Rakta",
+        "refs": [
+          "KT04",
+          "KT08",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 31,
+        "name": "Pītavāsas",
+        "refs": [
+          "KT04",
+          "KT09",
+          "KT12"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 32,
+        "name": "Asita",
+        "refs": [
+          "KT04",
+          "KT10",
+          "KT12"
+        ],
+        "grade": "Successor"
+      },
+      {
+        "n": 33,
+        "name": "Sarvarūpaka",
+        "refs": [
+          "KT04",
+          "KT11",
+          "KT12"
+        ],
+        "grade": "Viśvarūpa 33 · parallel name"
+      }
+    ],
+    "Vāyu": [
+      {
+        "n": 1,
+        "name": "Bhava",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 2,
+        "name": "Bhuvas",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 3,
+        "name": "Tapas",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 4,
+        "name": "Bhava",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 5,
+        "name": "Rambha",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 6,
+        "name": "Ṛtu",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 7,
+        "name": "Kratu",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 8,
+        "name": "Vahni",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 9,
+        "name": "Havyavahana",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 10,
+        "name": "Sāvitra",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 11,
+        "name": "Bhuvas",
+        "refs": [
+          "KT24"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 12,
+        "name": "Uśika",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 13,
+        "name": "Kuśika",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 14,
+        "name": "Gandharva",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 15,
+        "name": "Ṛṣabha",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 16,
+        "name": "Ṣaḍja",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 17,
+        "name": "Mārjālīya",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 18,
+        "name": "Madhyama",
+        "refs": [
+          "KT25"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 19,
+        "name": "Vairājaka",
+        "refs": [
+          "KT26"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 20,
+        "name": "Niṣāda",
+        "refs": [
+          "KT26"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 21,
+        "name": "Pañcama",
+        "refs": [
+          "KT27"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 22,
+        "name": "Meghavāhana",
+        "refs": [
+          "KT27"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 23,
+        "name": "Cintaka",
+        "refs": [
+          "KT28"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 24,
+        "name": "Ākūti",
+        "refs": [
+          "KT28"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 25,
+        "name": "Vijñāti",
+        "refs": [
+          "KT28"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 26,
+        "name": "Manas",
+        "refs": [
+          "KT28"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 27,
+        "name": "Bhāva",
+        "refs": [
+          "KT28"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 28,
+        "name": "Bṛhat",
+        "refs": [
+          "KT29"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 29,
+        "name": "Disputed · 19 in 22.9",
+        "refs": [
+          "KT30"
+        ],
+        "grade": "Conflict"
+      },
+      {
+        "n": 30,
+        "name": "Rakta",
+        "refs": [
+          "KT30"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 31,
+        "name": "Pītavāsas",
+        "refs": [
+          "KT31"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 32,
+        "name": "Sita",
+        "refs": [
+          "KT31"
+        ],
+        "grade": "Successor · spelling open"
+      },
+      {
+        "n": 33,
+        "name": "Viśvarūpa",
+        "refs": [
+          "KT31"
+        ],
+        "grade": "Explicit"
+      }
+    ],
+    "Matsya": [
+      {
+        "n": 1,
+        "name": "Śveta",
+        "refs": [
+          "KT32"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 2,
+        "name": "Nīlalohita",
+        "refs": [
+          "KT32"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 3,
+        "name": "Vāmadeva",
+        "refs": [
+          "KT32"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 4,
+        "name": "Rāthantara",
+        "refs": [
+          "KT32"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 5,
+        "name": "Raurava",
+        "refs": [
+          "KT33"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 6,
+        "name": "Deva",
+        "refs": [
+          "KT33"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 7,
+        "name": "Bṛhat",
+        "refs": [
+          "KT33"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 8,
+        "name": "Kandarpa",
+        "refs": [
+          "KT33"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 9,
+        "name": "Sadya",
+        "refs": [
+          "KT34"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 10,
+        "name": "Īśāna",
+        "refs": [
+          "KT34"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 11,
+        "name": "Tamas",
+        "refs": [
+          "KT34"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 12,
+        "name": "Sārasvata",
+        "refs": [
+          "KT34"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 13,
+        "name": "Udāna",
+        "refs": [
+          "KT35"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 14,
+        "name": "Gāruḍa",
+        "refs": [
+          "KT35"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 15,
+        "name": "Kaurma",
+        "refs": [
+          "KT35"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 16,
+        "name": "Nārasiṃha",
+        "refs": [
+          "KT36"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 17,
+        "name": "Samāna",
+        "refs": [
+          "KT36"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 18,
+        "name": "Āgneya",
+        "refs": [
+          "KT36"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 19,
+        "name": "Soma",
+        "refs": [
+          "KT36"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 20,
+        "name": "Mānava",
+        "refs": [
+          "KT37"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 21,
+        "name": "Pumān",
+        "refs": [
+          "KT37"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 22,
+        "name": "Vaikuṇṭha",
+        "refs": [
+          "KT37"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 23,
+        "name": "Lakṣmī",
+        "refs": [
+          "KT37"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 24,
+        "name": "Sāvitrī",
+        "refs": [
+          "KT38"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 25,
+        "name": "Ghora",
+        "refs": [
+          "KT38"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 26,
+        "name": "Vārāha",
+        "refs": [
+          "KT38"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 27,
+        "name": "Vairāja",
+        "refs": [
+          "KT39"
+        ],
+        "grade": "Explicit"
+      },
+      {
+        "n": 28,
+        "name": "Gauri",
+        "refs": [
+          "KT39"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 29,
+        "name": "Māheśvara",
+        "refs": [
+          "KT39"
+        ],
+        "grade": "Counted"
+      },
+      {
+        "n": 30,
+        "name": "Pitṛ",
+        "refs": [
+          "KT40"
+        ],
+        "grade": "Counted"
+      }
+    ]
+  },
+  "links": [
+    [
+      "Bhāgavata 3.11",
+      "Brāhma first → Pādma last in first half → Vārāha in second",
+      "Explicit endpoints",
+      "The arrow spans an entire half-life between the first two names.",
+      "TK09"
+    ],
+    [
+      "Viṣṇu 1.3",
+      "Pādma at first half’s end → Vārāha first in second",
+      "Explicit",
+      "Only this boundary is fixed here.",
+      "TK05"
+    ],
+    [
+      "Kūrma 5",
+      "Pādma 7 → Vārāha 8 in the edited reading",
+      "Variant",
+      "Other readings lack one or both numbers. See §§77–78.",
+      "TK03 TK04 TK20 TK21"
+    ],
+    [
+      "Liṅga 1.19–20",
+      "Pādma anticipated → recalled",
+      "Viewpoint",
+      "A change of speaker alters the tense. No distance is given.",
+      "KT18 KT19"
+    ],
+    [
+      "Liṅga 1.70 and 1.7",
+      "Vārāha current, first among those → Vaivasvata, Manu 7",
+      "Same work",
+      "14 Manus. The elapsed eighth concerns two sages. The seventh wording in 1.24 remains separate.",
+      "KT13 KT14 KT15 KT17"
+    ],
+    [
+      "Vāyu 21,23–24",
+      "Padma 7 past → Vārāha current",
+      "Explicit names",
+      "The interval is unspecified. Preserve the seventh wording of 23.106.",
+      "KT21 KT22 KT23"
+    ],
+    [
+      "Viṣṇudharmottara 3.351",
+      "This Varāha / Vārāha → Mātsya",
+      "Successor reading",
+      "Kalpa is supplied by context after Mātsya. No ordinal or month is stated.",
+      "KT42 KT44"
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Brāhma composition and Sārasvata manifestation",
+      "Different events",
+      "The two passages do not measure elapsed Kalpas.",
+      "KC22 KC23 KC24"
+    ]
+  ],
+  "events": [
+    [
+      "Bhūśuṇḍi Pūrva",
+      "Sārasvata",
+      "Open",
+      "22",
+      "Rāma prophecy at Ayodhyā.",
+      "BH01"
+    ],
+    [
+      "Bhūśuṇḍi Dakṣiṇa",
+      "Future Sārasvata",
+      "Open",
+      "26",
+      "The addressees attain Rāma. No new birth is specified.",
+      "SP01"
+    ],
+    [
+      "Bhūśuṇḍi Paścima",
+      "Sārasvata",
+      "Open",
+      "30",
+      "Promise to Triyugā at a Rāma manifestation.",
+      "BH02"
+    ],
+    [
+      "Vāyu Uttara 9.48, 36.91",
+      "Unnamed here",
+      "Open",
+      "24",
+      "Rāvaṇa meets Daśarathi. The birth list gives yuga 24.",
+      "IC16 IDX12 IC29"
+    ],
+    [
+      "Viṣṇudharmottara 1.81",
+      "Past, unnamed",
+      "7",
+      "24",
+      "Rāma kills Kumbhakarṇa. Mārkaṇḍeya assigns his Kāmyaka telling to the past.",
+      "HX23 HX24"
+    ],
+    [
+      "Viṣṇudharmottara 1.81–82",
+      "Present, unnamed",
+      "7 by context",
+      "24",
+      "Lakṣmaṇa kills Kumbhakarṇa. Vālmīki’s telling is assigned to the present.",
+      "HX24 HX25 HX26"
+    ],
+    [
+      "Viṣṇudharmottara 1.74",
+      "Unnamed",
+      "Open",
+      "24",
+      "Composition by Vālmīki.",
+      "KT41"
+    ],
+    [
+      "Viṣṇudharmottara 3.351",
+      "Vārāha → Mātsya nearby",
+      "Open",
+      "Open",
+      "Four sons and Vālmīki’s poem. The deeds lack a named Kalpa of their own.",
+      "KT42 KT43 KT44"
+    ],
+    [
+      "Liṅga 1.24",
+      "Vārāha frame",
+      "Vaivasvata",
+      "Open",
+      "Parivarta 24 names Ṛkṣa and Śūlin. Excluded as Rāma evidence.",
+      "KT14 KT15 KT16"
+    ]
+  ],
+  "sources": [
+    {
+      "id": "KT01",
+      "work": "Liṅga",
+      "ref": "1.4.45",
+      "sa": "भवोद्भवस्तपश्चैव भव्यो रंभः क्रतुः पुनः।। ऋतुर्वह्निर्हव्यवाहः सावित्रः शुद्ध एव च।। ४.४५ ।।",
+      "detail": "Opening compound bhavodbhavaḥ. The count changes if divided into Bhava and Udbhava.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT02",
+      "work": "Liṅga",
+      "ref": "1.4.46",
+      "sa": "उशिकः कुशिकश्चैव गांधारो मुनि सत्तमाः।। ऋषभश्च तथा षड्जो मज्जालीयश्च मध्यमः।। ४.४६ ।।",
+      "detail": "Uśika through Madhyama. The source reads Majjālīya.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT03",
+      "work": "Liṅga",
+      "ref": "1.4.47",
+      "sa": "वैराजोवै निषादश्च मुख्यो वै मेघवाहनः।। पंचमाश्चित्रकश्चैव आकूतिर्ज्ञान एव च।। ४.४७ ।।",
+      "detail": "Mukhya precedes Meghavāhana. Pañcama follows it. The digital reading पंचमाश्चित्रकश्चैव differs from GRETIL pañcamaścitrakaścaiva.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT04",
+      "work": "Liṅga",
+      "ref": "1.4.48",
+      "sa": "मनः सुदर्शो बृंहश्च तथा वै श्वेतलोहितः।। रक्तश्च पीतवासाश्च असितः सर्वरूपकः।। ४.४८ ।।",
+      "detail": "Manas through Sarvarūpaka. The list gives the order. The later chapters supply numbers.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT05",
+      "work": "Liṅga",
+      "ref": "1.4.49–50,54",
+      "sa": "एवं कल्पास्तु संख्याता ब्रह्मणोऽव्यक्तजन्मनः।। कोटिकोटिसहस्राणि कल्पानां मुनिसत्तमाः।। ४.४९ ।। गतानि तावच्छेषाणि अहर्निश्यानि वै पुनः।। … असंख्याताश्च संक्षेपात् प्रधानादन्वधिष्ठितात्।। असंख्याताश्च कल्पाख्या ह्यसंख्यताः पितामहाः।। ४.५४ ।।",
+      "detail": "Kalpas beyond the named series are innumerable. No monthly reset is given here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT06",
+      "work": "Liṅga",
+      "ref": "1.4.36,42",
+      "sa": "चतुर्युगसहस्रं वै कल्पश्चैको द्विजोत्तमाः।। ४.३६ ।। … कल्पानां वै सहस्रं तु वर्षमेकमजस्य तु।। ४.४२ ।।",
+      "detail": "Two different scales. A thousand four-age cycles to a Kalpa and a thousand Kalpas to a year of Aja in this passage. Keep the 360-day model separate.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45693"
+    },
+    {
+      "id": "KT07",
+      "work": "Liṅga",
+      "ref": "1.11.2",
+      "sa": "एकोनत्रिंशकः कल्पो विज्ञेयः श्वेतलोहितः।। ११.२ ।।",
+      "detail": "Numbered in the chapter. 29 Śvetalohita",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45704"
+    },
+    {
+      "id": "KT08",
+      "work": "Liṅga",
+      "ref": "1.12.1",
+      "sa": "ततस्त्रिंशत्तमः कल्पो रक्तो नाम प्रकीर्तितः।। ब्रह्म यत्र महातेजा रक्तवर्णमधारयत्।। १२.१ ।।",
+      "detail": "Numbered in the chapter. 30 Rakta",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45706"
+    },
+    {
+      "id": "KT09",
+      "work": "Liṅga",
+      "ref": "1.13.1",
+      "sa": "एकत्रिंशत्तमः कल्पः पीतवासा इति स्मृतः।। ब्रह्म यत्र महाभागः पीतवासा बभूव ह।। १३.१ ।।",
+      "detail": "Numbered in the chapter. 31 Pītavāsas",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45707"
+    },
+    {
+      "id": "KT10",
+      "work": "Liṅga",
+      "ref": "1.14.1",
+      "sa": "ततस्तस्मिन्गते कल्पे पीतवर्णे स्वयंभुवः।। पुनरन्यः प्रवृत्तस्तु कल्पो नाम्नाऽसितस्तु सः।। १४.१ ।।",
+      "detail": "Asita follows Pīta. Position 32 follows by succession.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45708"
+    },
+    {
+      "id": "KT11",
+      "work": "Liṅga",
+      "ref": "1.16.24–26",
+      "sa": "श्रृणुष्वैतत्परं गुह्यमादिसर्गे यथा तथा।। एवं यो वर्तते कल्पो विश्वरूपस्त्वसौ मतः।। १६.२४ ।। ब्रह्मस्थानमिदं चापि यत्र प्राप्तं त्वया प्रभो।। त्वत्तः परतरं देव विष्णुना तत्पदं शुभम्।। १६.२५ ।। वैकुंठेन विशुद्धेन मम वामांगजेन वा।। तदाप्रभृति कल्पश्च त्रयस्त्रिंशत्तमो ह्ययम्।। १६.२६ ।।",
+      "detail": "Viśvarūpa is current in this speech. The 33rd is counted from the attainment of Brahmā’s station.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=207531"
+    },
+    {
+      "id": "KT12",
+      "work": "Liṅga",
+      "ref": "1.23.2–3,8,13,19,25",
+      "sa": "श्वेतकल्पो यदा ह्यसीदहमेव तदाभवम्।। श्वेतोष्णीषः श्वेतमाल्यः श्वेतांबरधरः सितः।। २३.२ ।। श्वेतास्थिः श्वेतरोमा च श्वेतासृक् श्वेतलोहितः।। तेन नाम्नाच विख्यातः श्वेतकल्पस्तदा ह्यसौ।। २३.३ ।। … मत्कृतेन च वर्णेन कल्पो वै लोहितः स्मृतः।। … यदाहं पुनरेवेह पीतवर्णो युगक्रमात्।। मत्कृतेन च नाम्ना वै पीतकल्पोऽभवत्तदा।। २३.१३ ।। … मत्कृतेन च वर्णेन संकल्पः कृष्ण उच्यते।। … यस्माच्च विश्वरूपो वै कल्पोऽयं समुदाहृतः।। विश्वरूपा तथा चेयं सावित्री समुदाहृता।। २३.२५।।",
+      "detail": "Compare Śveta, Lohita, Pīta, Kṛṣṇa and Viśvarūpa with the five closing names. Preserve संकल्पः in 19. The correspondence is by context.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45723"
+    },
+    {
+      "id": "KT13",
+      "work": "Liṅga",
+      "ref": "1.70.108–110",
+      "sa": "कालसंख्याविवृत्तस्य परार्धो ब्रह्मणः स्मृतः।। तावच्छेषोस्य कालोन्यस्तस्यांते प्रतिसृज्यते।। ७०.१०८ ।। कोटिकोटिसहस्राणि अहर्भूतानि यानि वै।। समतीतानि कल्पानां तावच्छेषाः परे तु ये।। यस्त्वयं वर्तते कल्पो वाराहस्तं निबोधत।। ७०.१०९ ।। प्रथमः सांप्रतस्तेषां कल्पोयं वर्तते द्विजाः।। यस्मिन्स्वायंभुवाद्यास्तु मनवस्ते चदुर्दश।। ७०.११० ।।",
+      "detail": "With a half remaining, the passage calls Vārāha current and first among those, with fourteen Manus starting with Svāyambhuva.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=205035"
+    },
+    {
+      "id": "KT14",
+      "work": "Liṅga",
+      "ref": "1.7.12,20–23,27–28",
+      "sa": "श्रृण्वंतु कल्पे वाराहे द्विजा वैवस्वतांतरे।। व्यासांश्च सांप्रतं रुद्रांस्तथा सर्वांतरेषु वै।। ७.१२ ।। … वैवस्वतांतरे कल्पे वाराहे ये च तान् पुनः।। अवतारान् प्रवक्ष्यामि तथा सर्वांतरेषु वै।। ७.२० ।। ऋषयः ऊचुः।। मन्वंतराणि वाराहे वक्तुमर्हसि सांप्रतम्।। तथैव चोर्ध्वकल्पेषु सिद्धान्वैवस्वतांतरे।। ७.२१ ।। रोमहर्षण उवाच।। मनुः स्वायंभुवस्त्वाद्यस्ततः स्वारोचिषो द्विजाः।। उत्तमस्तामसश्चैव रैवताश्चाक्षुषस्तथा।। ७.२२ ।।। वैवस्वतश्च सावर्णिर्धर्मः सावर्णिकः पुनः।। पिशंगश्चापिशंगाभः शबलो वर्णकस्तथा।। ७.२३ ।। … वैवस्वत ऋकारस्तु मनुः कृष्णः सुरेश्वरः।। ७.२७ ।। सप्तमस्तस्य वक्ष्यामि युगावर्तेषु योगिनः।। समतीतेषु कल्पेषु तथा चानागतेषु वै।। ७.२८ ।।",
+      "detail": "Vārāha and Vaivasvata are directly paired. Six names precede Vaivasvata. The subject is the teachers and Vyāsas.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45699"
+    },
+    {
+      "id": "KT15",
+      "work": "Liṅga",
+      "ref": "1.24.8–10",
+      "sa": "सप्तमे चैव वाराहे ततस्तस्मिन्पितामह।। २४.८ ।। कल्पेश्वरोऽथ भगवान् सर्वलोकप्रकाशनः।। मनुर्वैवस्वतश्चैव तव पौत्रो भविष्यति।। २४.९ ।। तदा चतुर्युगावस्थे तस्मिन्कल्पे युगांतिके।। अनुग्रहार्थं लोकानां ब्राह्मणानां हिताय च।। २४.१೦ ।।",
+      "detail": "Saptame beside Vārāhe in a prediction of Vaivasvata. Preserve the local wording, with the Manu sequence in 1.7 as a separate control.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45724"
+    },
+    {
+      "id": "KT16",
+      "work": "Liṅga",
+      "ref": "1.24.111–112",
+      "sa": "परिवर्ते चतुर्विंशे व्यासो ऋक्षो यदा विभो।। २४.१११ ।। तदाप्यहं भविष्यामि कलौ तस्मिन् युगांतिके।। शूली नाम महायोगी नैमिषे देववंदिते।। २४.११२ ।।",
+      "detail": "Ṛkṣa as Vyāsa and Śūlin as yogin in the 24th parivarta. No Daśarathi here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45724"
+    },
+    {
+      "id": "KT17",
+      "work": "Liṅga",
+      "ref": "1.70.170–172,191–192",
+      "sa": "अग्रे ससर्ज वै ब्रह्मा मानसानात्मनः समान्।। ऋभुः सनत्कुमारश्च द्वावेतावूर्ध्वरेतसौ।। ७०.१७० ।। पूर्वोत्पन्नौ पुरा तेभ्यः सर्वेषामपि पूर्वजौ।। व्यतीते त्वष्टमे कल्पे पुराणौ लोकसाक्षिणौ।। ७०.१७१ ।। तौ वाराहे तु भूर्लोके तेजः संक्षिप्य धिष्ठितौ।। तावुभौ मोक्षकर्माणावारोप्यात्मानमात्मनि।। ७०.१७२ ।। … ऋभुः सनत्कुमारश्च द्वावेतावूर्ध्वरेतसौ।। ७०.१९१ ।। पूर्वोत्पन्नौ परं तेभ्यः सर्वेषामपि पूर्वजौ।। व्यतीतेत्वष्टमे कल्पे पुराणौ लोकसाक्षिणौ।। ७०.१९२ ।।",
+      "detail": "An elapsed eighth is mentioned for Ṛbhu and Sanatkumāra, followed by Vārāha in 172. No stated ordinal of the latter follows from that grammar.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=205035"
+    },
+    {
+      "id": "KT18",
+      "work": "Liṅga",
+      "ref": "1.19.13",
+      "sa": "संमोहं त्यज भो विष्णो पालयैनं पितामहम्।। पाद्मे भविष्यति सुतः कल्पे तव पितामहः।। १९.१३ ।।",
+      "detail": "Pādma is future within the speech.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45717"
+    },
+    {
+      "id": "KT19",
+      "work": "Liṅga",
+      "ref": "1.20.1",
+      "sa": "कथं पाद्मे पुरा कल्पे ब्रह्मा पद्मोद्भवोऽभवत्।। भवं च दृष्टवांस्तेन ब्रह्मणा पुरुषोत्तमः।। २೦.१ ।।",
+      "detail": "The following question looks back to Pādma. The narrative viewpoint moves.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45719"
+    },
+    {
+      "id": "KT20",
+      "work": "Liṅga",
+      "ref": "1.37.17–20",
+      "sa": "जनार्दनो जगन्नाथः कल्पे वै मेघवाहने।। ३७.१७ ।। दिव्यं वर्षसहस्रं तु मेघो भूत्वावहद्धरम्।। नारायणो महादेवं बहुमानेन सादरम्।। ३७.१८ ।। दृष्ट्वा भावं महादेवो हरेः स्वात्मनि शंकरः।। प्रददौ तस्य सकलं स्रष्टुं वै ब्रह्मणा सह।। ३७.१९ ।। तदा तं कल्पमाहुर्वै मेघवाहनसंज्ञया।। हिरण्यगर्भस्तं दृष्ट्वा तस्य देहोद्भवस्तदा।। ३७.२೦ ।।",
+      "detail": "The Meghavāhana episode has Nārāyaṇa carry Śiva as a cloud for a thousand divine years. No ordinal here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45744"
+    },
+    {
+      "id": "KT21",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.11,21",
+      "sa": "मन्वन्तरस्य संहारे पश्चिमस्य महात्मनः। आसीत्तु सप्तमः कल्पः पद्मो नाम द्विजोत्तम। वाराहः साम्प्रतस्तेषां तस्य वक्ष्यामि विस्तरम् ।। २१.११ ।। … अयं यो वर्त्तते कल्पो वाराहः स तु कीर्त्त्यते। यस्मिन् स्वायम्भुवाद्याश्च मनवश्च चतुर्द्दश ।। २१.२१ ।।",
+      "detail": "Padma is seventh. Vārāha is current with fourteen Manus. No explicit eighth in these lines.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT22",
+      "work": "Vāyu",
+      "ref": "Pūrva 24.8–9",
+      "sa": "योऽतीतः सप्तमः कल्पो मया वः परिकीर्तितः। समुद्रैः सप्तभिर्गाढमेकीभूतैर्महार्णवैः । आसीदेकार्णवं घोरमविभागं तमोमयम् ।। २४.८ माययैकार्णवे तस्मिन् शङ्खचक्रगदाधरः। जीमूताभोऽम्बुजाक्षश्च किरीटी श्रीपतिर्हरिः ।। २४.९ ।।",
+      "detail": "The seventh is past. An ocean scene follows.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=214686"
+    },
+    {
+      "id": "KT23",
+      "work": "Vāyu",
+      "ref": "Pūrva 23.105–107",
+      "sa": "ततस्त्वं पझसंभूतः पझनाभः सनातनः। पद्माङ्कितस्तदा कल्पे ख्यातिं यास्यसि पुष्कलाम् ।। २३.१०५ ।। ततस्तस्मिंस्तदा कल्पे वाराहे सप्तमे प्रभोः। पुनर्विष्णुर्महातेजाः कालो लोकप्रकालनः। मनुर्वैवस्वतो नाम तव पुत्रो भविष्यति ।। २३.१०६ ।। तदा चतुर्युगावस्थे कल्पे तस्मिन् युगान्तके।",
+      "detail": "The locatives include Vārāha and seventh in a prediction about Vaivasvata. Compare Liṅga 1.24.8–9.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=369931"
+    },
+    {
+      "id": "KT24",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.26–29",
+      "sa": "भवस्तु प्रथमः कल्पो लोकादौ प्रथितः पुरा। ज्ञातव्यो भगवानत्र ह्यानन्दः साम्प्रतः स्वयम् ।। २१.२६ ।। ब्रह्मस्थानमिदं दिव्यं प्राप्तं वा दिव्यसम्भवम्। द्वितीयस्तु भुवः कल्पस्तृतीयस्तप उच्यते ।। २१.२७ ।। भवश्चतुर्थो विज्ञेयः पंचमो रम्भ एव च। ऋतुकल्पस्तथा षष्ठः सप्तमस्तु क्रतुः स्मृतः ।। २१.२८ ।। अष्टमस्तु भवेद्वह्निर्नवमो हव्यवहनः। सावित्रो दशमः कल्पो भुवस्त्वेकादशः स्मृतः ।। २१.२९ ।।",
+      "detail": "Bhava and Bhuvas recur. Ṛtu precedes Kratu.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT25",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.30–36",
+      "sa": "उशिको द्वादशस्तत्र कुशिकस्तु त्रयोदशः। चतुर्द्दशस्तु गन्धर्वो गन्धर्वो यत्र वै स्वरः। उत्पन्नस्तु यथा नादो गन्धर्वा यत्र चोत्थिताः ।। २१.३० ।। ऋषभस्तु ततः कल्पो ज्ञेयः पंचदशो द्विजाः। ऋषयो यत्र सम्भूताः स्वरो लोकमनोहरः ।। २१.३१ ।। षड्जस्तु षोडशः कल्पः षड्जना यत्र चर्षयः। शिशिरश्च वसन्तश्च निदाघो वर्ष एव च ।। २१.३२ ।। शरद्धेमन्त इत्येते मानसा ब्रह्मणः सुताः। उत्पन्नाः षड्ज संसिद्धाः पुत्राः कल्पे तु षोडशे ।। २१.३३ ।। यस्माज्जातैश्च तैः षडभिः सद्यो जातो महेश्वरः। तस्मात् समुत्थितः षड्जः स्वरस्तूदधिसन्निभः ।। २१.३४ ।। ततः सप्तदशः कल्पो मार्जालीय इति स्मृतः। मार्ज्जालीयं तु तत् कर्म यस्माद्ब्राह्ममकल्पयत् ।। २१.३५ ।। ततस्तु मध्यमो नाम कल्पोऽष्टादश उच्यते। यस्मिंस्तु मध्यमो नाम स्वरो धैवतपूजितः । उत्पन्नः सर्वभूतेषु मध्यमो वै स्वयंभुवः ।। २१.३६ ।।",
+      "detail": "Uśika through Madhyama. This witness reads Gandharva and Mārjālīya.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT26",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.37–40",
+      "sa": "ततस्त्वेकोनविंशस्तु कल्पो वैराजकः स्मृतः। … ततो विंशतिमः कल्पो निषादः परिकीर्त्तितः।",
+      "detail": "Vairājaka and Niṣāda.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT27",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.43–46",
+      "sa": "एकविंशतिमः कल्पो विज्ञेयः पञ्चमो द्विजाः। प्राणोऽपानः समानश्च उदानो व्यान एव च ।। २१.४३ ।। ब्रह्मणो मानसाः पुत्राः पञ्चैते ब्रह्मणः समाः। तैस्त्वर्थवादिभिर्युक्तैर्वाग्भिरिष्टो महेश्वरः ।। २१.४४ ।। यस्मात्परिगतैर्गीतः पञ्चभिस्तैर्महात्मभिः। स्वरस्तु पञ्चमः स्निग्धः तस्मात्कल्पस्तु पञ्चमः ।। २१.४५ ।। द्वाविंशस्तु तथा कल्पो विज्ञेयो मेघवाहनः। यत्र विष्णुर्महाबाहुर्मेघो भूत्वा महेश्वरम्। दिव्यं वर्षसहस्रन्तु अवहत् कृत्तिवाससम् ।। २१.४६ ।।",
+      "detail": "Pañcama 21 precedes Meghavāhana 22. The cloud episode matches Liṅga 1.37.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT28",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.48–56",
+      "sa": "त्रयोविंशतिमः कल्पो विज्ञेयश्चिन्तकस्तथा। प्रजापतिसुतः श्रीमान् चितिश्च मिथुनञ्च तौ ।। २१.४८ ।। ध्यायतो ब्रह्मणश्चैव यस्माच्चिन्ता समुत्थिता। तस्मात्तु चिन्तकः सो वै कल्पः प्रोक्तः स्वयम्भुवा ।। २१.४९ ।। चतुर्विंशतिमश्चापि ह्याकूतिः कल्प उच्यते। आकूतिश्च तथा देवी मिथुनं सम्बभूव ह ।। २१.५० ।। प्रजाः स्रष्टुं तथाकूतिं यस्मादाह प्रजापतिः। तस्मात् स पुरुषो ज्ञेय आकूतिः कल्पसंज्ञितः ।। २१.५१ ।। पञ्चविंशतिमः कल्पो विज्ञातिः परिकीर्त्तितः। विज्ञातिश्च तथा देवी मिथुनं सम्प्रसूयते ।। २१.५२ ।। ध्यायतः पुत्रकामस्य मनस्यध्यात्मसंज्ञितम्। विज्ञातं वै समासेन विज्ञातिस्तु ततः स्मृतः ।। २१.५३ ।। षड्‌विंशस्तु ततः कल्पो मन इत्यभिधीयते। देवी च शाङ्करी नाम मिथुनं सम्प्रसूयते ।। २१.५४ ।। प्रजा वै चिन्तमानस्य स्रष्टुकामस्य वै तदा। यस्मात् प्रजासम्भवनादुत्पन्नस्तु स्वयम्भुवा । तस्मात् प्रजासम्भवनाद्भावनासम्भवः स्मृतः ।। २१.५५ ।। सप्तविंशतिमः कल्पो भावो वै कल्पसंज्ञितः। पौर्णमासी तथा देवी मिथुनं समपद्यत ।। २१.५६ ।।",
+      "detail": "Cintaka through Bhāva. Ākūti is explicitly 24.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT29",
+      "work": "Vāyu",
+      "ref": "Pūrva 21.68",
+      "sa": "अष्टाविंशतिमः कल्पो बृहदित्यभिसंज्ञितः। ब्रह्मणः पुत्रकामस्य स्रष्ठुकामस्य वै प्रजाः। ध्यायमानस्य मनसा बृहत्साम रथन्तरम् ।। २१.६८ ।।",
+      "detail": "Bṛhat is 28. The Sāman is mentioned.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=312642"
+    },
+    {
+      "id": "KT30",
+      "work": "Vāyu",
+      "ref": "Pūrva 22.7–9,20",
+      "sa": "अष्टाविंशतिर्ये कल्पा नामतः परिकीर्तिताः। तैषां पुरस्ताद्वक्ष्यामि कल्पसंज्ञां, यथाक्रमम् ।। २२.७ ।। रथन्तरस्य साम्नस्तु उपरिष्टान्निबोधत। कल्पान्ते नाम धेयानि मन्त्रोत्पत्तिश्च यस्य या ।। २२.८ ।। एकोनविंशकः कल्पो विज्ञेयः श्रृतलोहितः। यस्मिंस्तत् परमध्यानं ध्यायतो ब्रह्मणस्तथा ।। २२.९ ।। … ततस्त्रिंशत्तमः कल्पो रक्तो नाम प्रकीर्त्तितः। रक्तो यत्र महातेजा रक्तवर्ण मधारयत् ।। २२.२० ।।",
+      "detail": "The digital witness says 28 already named, then reads 19 and श्रृतलोहितः before 30 Rakta. Retain the conflict at the expected 29th place.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=47262"
+    },
+    {
+      "id": "KT31",
+      "work": "Vāyu",
+      "ref": "Pūrva 23.1,20,33,43–44",
+      "sa": "एकत्रिंशत्तमः कल्पः पीतवासा इति स्मृतः। ब्रह्म यत्र महातेजाः पीतवर्णत्वमागतः ।। २३.१ ।। … ततस्तस्मिन् गते कल्पे पीतवर्णे स्वयम्भुवः। पुनरन्यः प्रवृत्तस्तु सितकल्पो हि नामतः ।। २३.२० ।। … ततस्तस्मिन् गते कल्पे कृष्णरुपे भयानके। अन्यः प्रवर्त्तितः कल्पो विश्वरुपस्तु नामतः ।। २३.३३ ।। … अयं यो वर्त्तते कल्पो विश्वरूपस्त्वसौ स्मृतः। यस्मिन् भवादयो देवाः षड्विंशन्मनवः स्मृताः ।। २३.४३ ।। ब्रह्मस्थानमिदं चापि यदा प्राप्तं त्वया विभो। तदाप्रभृति कल्पश्च त्रयस्त्रिंशत्तमो ह्ययम् ।। २३.४४ ।।",
+      "detail": "Pītavāsas 31, Sita in the next transition, then from a dark form to Viśvarūpa 33. Verse 43 reads 26 Manus in this speech. Keep it separate from the 14 of 21.21.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=369931"
+    },
+    {
+      "id": "KT32",
+      "work": "Matsya",
+      "ref": "290.3",
+      "sa": "प्रथमं श्वेतकल्पस्तु द्वितीयो नीललोहितः। वामदेवस्तृतीयस्तु ततोराथन्तरोऽपरः ।। २९०.३",
+      "detail": "The sequence begins with Śveta.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT33",
+      "work": "Matsya",
+      "ref": "290.4",
+      "sa": "रौरवः पञ्चमः प्रोक्तः षष्ठो देव इति स्मृतः। सप्तमोऽथ बृहत्कल्पः कन्दर्पोऽष्टम उच्यते ।। २९०.४",
+      "detail": "Raurava to Kandarpa.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT34",
+      "work": "Matsya",
+      "ref": "290.5",
+      "sa": "सद्योऽथ नवमः प्रोक्तः ईशानो दशमः स्मृतः। तम एकादशः प्रोक्तः तथा सारस्वतः परः ।। २९०.५",
+      "detail": "Tamas 11, then Sārasvata.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT35",
+      "work": "Matsya",
+      "ref": "290.6",
+      "sa": "त्रयोदश उदानस्तु गारुड़ोऽथ चतुर्दशः। कौर्मः पञ्चदशः प्रोक्तः पौर्णमास्यामजायत ।। २९०.६",
+      "detail": "Udāna 13 fixes the preceding position. Kaurma at the full moon.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT36",
+      "work": "Matsya",
+      "ref": "290.7",
+      "sa": "षोड़शो नारसिंहस्तु समानस्तु ततोऽपरः। आग्नेयोऽष्टादशः प्रोक्तः सोमकल्पस्तथापरः ।। २९०.७",
+      "detail": "Nārasiṃha to Soma.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT37",
+      "work": "Matsya",
+      "ref": "290.8",
+      "sa": "मानवो विंशतिः प्रोक्तस्तत् पुमानिति चापरः। वैकुण्ठश्चापरस्तद्वल्लक्ष्मीकल्पस्तथापरः ।। २९०.८",
+      "detail": "Mānava to Lakṣmī.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT38",
+      "work": "Matsya",
+      "ref": "290.9",
+      "sa": "चतुर्विंशतिमः प्रोक्तः सावित्री कल्पसंज्ञकः। पञ्चविंशस्ततो घोरो वाराहस्तु ततोऽपरः ।। २९०.९",
+      "detail": "Sāvitrī 24 and Ghora 25 precede Vārāha.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT39",
+      "work": "Matsya",
+      "ref": "290.10",
+      "sa": "सप्तविंशोऽथ वैराजो गौरि कल्पस्तथापरः। माहेश्वरस्तु स प्रोक्त स्त्रिपुरो यत्र घातितः ।। २९०.१०",
+      "detail": "Vairāja 27 fixes the preceding position. The witness prints गौरि.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT40",
+      "work": "Matsya",
+      "ref": "290.11",
+      "sa": "पितृकल्पस्तथान्ते तु या कुहूर्ब्रह्मणः परा। इत्येवं ब्रह्मणो मासः सर्वपातकनाशनः ।। २९०.११",
+      "detail": "Pitṛ ends the month of Brahmā.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=45654"
+    },
+    {
+      "id": "KT41",
+      "work": "Viṣṇudharmottara",
+      "ref": "1.74.37–39a",
+      "sa": "योसौ व्यासस्य शिष्योभूदारणेयः सुतः शुकः ॥ तेनैव देवदेवेन विष्णुना प्रभविष्णुना ॥ ३७ ॥ त्रेतायुगे चतुर्विंशे भृगुवंशोद्भवेन तु ॥ वाल्मीकिना तु रचितं स्वमेव चरितं शुभम् ॥ ३८ ॥ रामाख्यानं महापुण्यं श्रोतॄणां विष्णुलोकदम् ॥",
+      "detail": "The 24th Tretā qualifies the composition of the Rāma narrative.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=107965"
+    },
+    {
+      "id": "KT42",
+      "work": "Viṣṇudharmottara",
+      "ref": "3.351.32–35",
+      "sa": "श्वेतद्वीपे गतिस्तस्य मृतस्य च भविष्यति ।। ३२ ।। श्वेतद्वीपमवाप्यापि नरः स्वस्थो भविष्यसि ।। वराहस्यास्य कल्पस्य यावत्कालोऽवशिष्यते ।। ३३ वाराहे तु गते कल्पे ततो मात्स्यो भविष्यति ।। देवकार्याणि कार्याणि सुबहूनि यतस्त्वया ।। ३४ ।। प्रादुर्भावगतश्चाहमनुशास्यस्तथा त्वया ।। प्रादुर्भावाणि मे ब्रह्मन्व्यतीतानि सहस्रशः ।। ३५ ।।",
+      "detail": "The remainder of this Varāha Kalpa, then Mātsya after Vārāha. Kalpa is understood after Mātsya. Thousands refers to manifestations generally.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=113006"
+    },
+    {
+      "id": "KT43",
+      "work": "Viṣṇudharmottara",
+      "ref": "3.351.45–48",
+      "sa": "जामदग्न्येन रामेण लघ्वी वसुमती कृता ।। त्रिसप्त कृत्वः कर्तव्या क्षत्रभारप्रपीडिता ।। ४५ ।। दत्त्वा चतुर्धा पुत्राँश्च मया दशरथस्य च ।। रामेण रावणवधः कर्तव्यो जनतासुखम् ।। ४६ ।। कार्यं गन्धर्वनिधनं तथैव भरतात्मना ।। मेघनादवधः कार्यो लक्ष्मणेन तथा मया ।।४७।। शत्रुघ्नेन च कर्त्तव्यो लवणस्य वधस्तथा।। मया वाल्मीकिना कार्यं काव्यं रामायणं तथा ।।४८।।",
+      "detail": "Daśaratha’s four sons, the acts of Rāma, Bharata, Lakṣmaṇa and Śatrughna and the poem by Vālmīki are prospective. No new Kalpa name is attached to these deeds.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=113006"
+    },
+    {
+      "id": "KT44",
+      "work": "Viṣṇudharmottara",
+      "ref": "3.351.58–59",
+      "sa": "तद्गच्छ मानसी सिद्धिः सदा तेऽस्तु द्विजोत्तम ।। कल्पावसानमासाद्य मच्छरीरं प्रवेक्ष्यसि ।। ५८ ।। एतावदुक्त्वा वचनं तत्रैवान्तरधीयत ।। भगवान्नारदश्चक्रे पूजां तद्देशवासिनाम् ।।५९।।",
+      "detail": "The speech ends with entry into the deity at Kalpa end. No ordinal is supplied.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=113006"
+    },
+    {
+      "id": "BH01",
+      "work": "BHUSUNDI",
+      "ref": "81.14-3–15-3",
+      "sa": "प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति",
+      "detail": "Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified",
+      "url": ""
+    },
+    {
+      "id": "BH02",
+      "work": "BHUSUNDI",
+      "ref": "Paścima 8.19–20, print p24",
+      "sa": "तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि",
+      "detail": "Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved",
+      "url": ""
+    },
+    {
+      "id": "HX23",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.81.22–25a",
+      "sa": "समतीते यथा कल्पे षष्ठे मन्वन्तरे गते ॥ २३ ॥ सप्तमस्य चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ यदा रामेण समरे सगणो रावणो हतः ॥ २४ ॥ रामेणैव तदा राजन्कुम्भकर्णो निपातितः",
+      "detail": "A past Kalpa after the sixth Manvantara, the 24th Tretā of the seventh. Rāma kills Rāvaṇa and explicitly fells Kumbhakarṇa.",
+      "url": ""
+    },
+    {
+      "id": "HX24",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.81.25b–27",
+      "sa": "वर्तमाने तु यद्वृत्तं कल्पे … रामस्य चरितं बद्धं तदा वाल्मीकिना शुभम् ॥ अतीतकल्पे यद्वृत्तं मया तत्काम्यके वने ॥ २६ ॥ युधिष्ठिराय कथितं",
+      "detail": "Mārkaṇḍeya assigns Vālmīki’s account to the present Kalpa and his own telling to Yudhiṣṭhira in Kāmyaka to a past Kalpa.",
+      "url": ""
+    },
+    {
+      "id": "HX25",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.82.5–7",
+      "sa": "वर्तमाने तथा कल्पे षष्ठे मन्वन्तरे गते ॥ तस्यैव च चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ ६ ॥ यदा रामेण समरे सगणो रावणो हतः ॥ लक्ष्मणेन तथा राजन्कुम्भकर्णो निपातितः",
+      "detail": "Present Kalpa, after six, same 24th Tretā. The seventh is inferred from tasyaiva and 1.81.24. Rāma kills Rāvaṇa, Lakṣmaṇa fells Kumbhakarṇa. Preserve the unusual location between year lists.",
+      "url": ""
+    },
+    {
+      "id": "HX26",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.182 colophon",
+      "sa": "सप्तमवैवस्वतमन्वन्तरवर्णन",
+      "detail": "The chapter colophon identifies the seventh as Vaivasvata. This is an internal cross-reference, distinct from the numeral in the battle passage.",
+      "url": ""
+    },
+    {
+      "id": "IC16",
+      "work": "VAYU_PUR",
+      "ref": "Uttara 9.48",
+      "sa": "त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात्। रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान्",
+      "detail": "Rāvaṇa meets Daśarathi in the 24th Tretā. This adds a phase to the evidence of Uttara 36.91 while retaining distinct events.",
+      "url": ""
+    },
+    {
+      "id": "IC29",
+      "work": "VAYU_PUR",
+      "ref": "Uttara 36.71",
+      "sa": "यज्ञं प्रवर्तयामास चैत्ये वैवस्वतेऽन्तरे",
+      "detail": "Vaivasvata is contextual to the sacrifice. No explicit resumption of this locative at 36.91.",
+      "url": ""
+    },
+    {
+      "id": "IDX12",
+      "work": "VAYU_PUR",
+      "ref": "Uttara 36.91",
+      "sa": "चतुर्विंशे युगे रामो वसिष्ठेन पुरोधसा",
+      "detail": "24th yuga in the avatāra sequence. This passage supplies no Kalpa name.",
+      "url": ""
+    },
+    {
+      "id": "KC22",
+      "work": "BHUSUNDI",
+      "ref": "7.32",
+      "sa": "आदिरामायणं दिव्यं ब्राह्मे कल्पे विनिर्मितम् । तच्छ्रूयतां सुराः सर्वे श्रीरामचरितं शुभम्",
+      "detail": "Brāhma Kalpa is literary composition, not necessarily manifestation.",
+      "url": ""
+    },
+    {
+      "id": "KC23",
+      "work": "BHUSUNDI",
+      "ref": "8.4–5",
+      "sa": "भुवनस्य क्षयश्चापि नाधुनैव भविष्यति । कल्पं सारस्वतं नाम युगं त्रेताभिधं तथा । प्रायेणैषां विनाशाय द्विजधर्मत्रयीद्रुहाम् । भविष्यति स्वयं रामः प्रादुर्भूतः क्वचिद्भुवि",
+      "detail": "Predicted Sārasvata Kalpa and Tretā Yuga manifestation.",
+      "url": ""
+    },
+    {
+      "id": "KC24",
+      "work": "BHUSUNDI",
+      "ref": "92.50–51",
+      "sa": "अथ दाशरथे गेहे सर्वसंपद्विभूषिते । भ्रातृभिः सहितो जातो रसिकेन्द्रशिखामणिः । कल्पं सारस्वतं प्राप्य साक्षात् पूर्णः शुभाकृतिः । मैथिलीनयनानन्ददायी पौरुषभूषणः",
+      "detail": "Explicit Daśaratha household with brothers, Sārasvata Kalpa; corroborates 8.4–5.",
+      "url": ""
+    },
+    {
+      "id": "SP01",
+      "work": "BHUSUNDI",
+      "ref": "Dakṣiṇa 4.75–79, p. 13, v. 76",
+      "sa": "यदा सारस्वतो नाम कल्पो विप्रा भविष्यति । तदा षड्विंशके त्रेतायुगे मां समवाप्स्यथ ॥ ७६ ॥",
+      "detail": "Rāma promises the addressed brahmins that they will attain him in the 26th Tretā in a future Sārasvata. The verb describes their attainment.",
+      "url": ""
+    },
+    {
+      "id": "TK03",
+      "work": "KURMA",
+      "ref": "Pūrva 5.22–23 · GRETIL",
+      "sa": "ekamatra vyatītaṃ tu parārdhaṃ brahmaṇo dvijāḥ / sāṃprataṃ vartate tadvat tasya kalpo 'yamaṣṭamaḥ // yo 'tītaḥ saptamaḥ kalpaḥ pādma ityucyate budhaiḥ / vārāho vartate kalpaḥ",
+      "detail": "One half has passed. This reading calls Pādma seventh and the present Vārāha eighth. The arithmetic depends on where the ordinal starts.",
+      "url": ""
+    },
+    {
+      "id": "TK04",
+      "work": "KURMA",
+      "ref": "Pūrva 5.16, 22–23 · revision 46788",
+      "sa": "त्रीणि कल्पशतानि स्युः तथा षष्टिर्द्विजोत्तमाः । ब्रह्मणः कथितं वर्षं परार्द्धं तच्छतं विदुः … सांप्रतं वर्त्तते त्वर्द्धं तस्य कल्पोऽयमग्रतः … योऽतीतः सोऽन्तिमः कल्पः पाद्म इत्युच्यते बुधैः । वाराहो वर्त्तते कल्पः",
+      "detail": "Agrataḥ and antimaḥ replace the two ordinals. The website also has parārddhaṃ in 16 where GRETIL has parākhyaṃ. No silent correction.",
+      "url": ""
+    },
+    {
+      "id": "TK05",
+      "work": "VISNU_PURANA",
+      "ref": "1.3.5, 25–28",
+      "sa": "āyurvarṣaśataṃ smṛtam / tatparākhyaṃ tadarddha ca parārdhamabhidhiyate … ekamasya vyatītaṃ tu parārdhaṃ brahmaṇo 'nagha / tasyāntebhūnmahākalpaḥ pādma ityabhiviśrutaḥ // dvitīyasya parārdhasya vartamānasya vai dvija / vārāha iti kalpoyaḥ prathamaḥ parikīrtitaḥ",
+      "detail": "Pādma ends the elapsed half. Vārāha is expressly first in the second. The 360 multiplier is supplied separately.",
+      "url": ""
+    },
+    {
+      "id": "TK09",
+      "work": "BHAGAVATA_PUR",
+      "ref": "3.11.32–36",
+      "sa": "paramāyur vayaḥ-śatam … yad ardham āyuṣas tasya parārdham abhidhīyate / pūrvaḥ parārdho 'pakrānto hy aparo 'dya pravartate … brāhmo nāma … yaṃ pādmam abhicakṣate … vārāha iti vikhyāto",
+      "detail": "Brāhma at the beginning of the first half, Pādma at its end, Vārāha in the second. Distinguish the explicit prathamaḥ in Viṣṇu.",
+      "url": ""
+    },
+    {
+      "id": "TK20",
+      "work": "KURMA",
+      "ref": "Pūrva 5.22d · apparatus p. 40",
+      "sa": "[अं]तिमः … अग्रजः … आदिमः",
+      "detail": "Variants for the present Kalpa. The Malayalam witness म₁ has ādimaḥ according to the apparatus. Do not read agrajaḥ as agrataḥ.",
+      "url": ""
+    },
+    {
+      "id": "TK21",
+      "work": "KURMA",
+      "ref": "Pūrva 5.23a–c · apparatus p. 40",
+      "sa": "सोऽन्तिमः … आदितश्चरमः कल्पः … पद्म … वराहो",
+      "detail": "Separate entries at different loci. दे₉ and दे₁₀ give the previous Kalpa as last. म₁ and दे₉ have पद्म for पाद्म. See §78. दे₁₀ and न₁ lack 23cd.",
+      "url": ""
+    }
+  ],
+  "natal": [
+    [
+      "Vālmīki",
+      "CE and received remain separate. The external present-Kalpa attribution supplies no internal name.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Adhyātma",
+      "Tretā opening. No local Kalpa or Manu added.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Ānanda",
+      "Sāra, Manohara 9 and 12 remain distinct. The rings have no dates.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Sārasvata attested. Manu and identity of the three promises remain open.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Adbhuta",
+      "No named Kalpa added to the second battle.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "The eleventh birth is a recurrence count.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Vedānta",
+      "No new time marker.",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ]
+  ]
+}
