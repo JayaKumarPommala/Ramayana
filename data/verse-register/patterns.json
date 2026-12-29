@@ -7019,5 +7019,25 @@
       "91"
     ],
     "formula": "S = (M − D) mod 360; M ∈ [80°,93°20′), D ∈ [96°,108°)"
+  },
+  {
+    "id": "P405",
+    "category": "conditional",
+    "title": "Reverse Moon and Mercury domains",
+    "topic": "Independent Rāma birth charts",
+    "claim": "Meṣa Sun plus bright Navamī constrains Moon to 96°–138°. If exactly the supplied five of seven are exalted, Mercury is outside Kanyā.",
+    "limit": "Moon Cancer, shared counting of the five and equal stellar sectors are separate hypotheses. The actual stellar zero and node positions remain unknown.",
+    "refs": [
+      "D02",
+      "G35",
+      "G36",
+      "M01",
+      "M02",
+      "R03"
+    ],
+    "sections": [
+      "92"
+    ],
+    "formula": "M = S + D; S ∈ [0°,30°), D ∈ [96°,108°), M ∈ [96°,138°)"
   }
 ]

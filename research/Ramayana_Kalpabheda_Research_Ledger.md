@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.81 • 29 December 2026
+**Version:** 1.82 • 29 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -7361,3 +7361,26 @@ Using the existing diagnostic convention, measure Sun S and Moon M in degrees fr
 If the Moon's Cancer position is additionally accepted, Punarvasu intersects Cancer in its fourth equal pāda, M ∈ [90°,93°20′), and bright S ∈ (342°,357°20′) or dark S ∈ (162°,177°20′). This is a hypothesis about placement and geometry, not a stated degree, obliquity or proof of rising conjunction. Jupiter Cancer, Moon Cancer and their dual rising should be distinguished from the explicit rising relationship.
 
 The source-local conclusion is a conditional contradiction, not a historical impossibility. The sign zero and stellar boundaries may differ, or the interpretative assumptions, transmission, event semantics or model could differ. No assumption is silently changed to make the five fit. Mercury's sign, Rāhu and Ketu, inclination and actual positions are undetermined. The user-supplied two node exaltation axes do not set either node at birth. The input examples and boundary checks are reproduced by rama_birth_constraints_v191.py and its structured log. No definite new natal longitude or unique remaining chart was found.
+
+## 92. Reverse constraints for the remaining birth-chart positions
+
+The independent witness selector in [Rāma birth charts](https://jayakumarpommala.github.io/Ramayana/#astronomy/exaltation-charts) now shows a reverse constraint panel for each account. This section retains §91's shared-zero diagnostic, and explores the relative stellar-to-sign offset as an unknown. No historical zero, date, planetary rate, ephemeris, horizon latitude, obliquity or numerical orbital constant was introduced. The supplied seven-graha and traditional five mapping are hypotheses for relevant accounts.
+
+Let S be Sun and M Moon ecliptic longitude in the sign frame. Under the usual 30° sign and 12° tithi definitions, Sun in Meṣa gives S ∈ [0°,30°). Śukla Navamī gives M − S ∈ [96°,108°). Therefore M ∈ [96°,138°), straddling Karkaṭa and Siṃha. If M is independently stipulated in Karkaṭa, M ∈ [96°,120°) and S ∈ [0°,24°). These are constraints on longitude, not the exact peak degrees or physical planetary motion.
+
+Let d be the offset of the 27 equal-sector Punarvasu start from the sign frame, so Punarvasu is [80° + d, 93°20′ + d). The same conditions are satisfiable exactly when **2°40′ < d < 58°**, modulo a full turn on the relevant branch. If M must also be in Karkaṭa, this narrows to **2°40′ < d < 40°**. The strict boundaries matter. d = 0 is excluded. This is a permitted range for an unknown reference offset, not a measured ayanāṃśa, proof that the nakṣatras were equal sectors, or a numerical adjustment to a physical constant.
+
+For Vālmīki received, the text does not specify the fortnight. If the user’s Meṣa Sun and reading Moon within Karkaṭa lagna are both accepted, Kṛṣṇa Navamī is excluded under the standard tithi definition and the bright branch is required. The Moon-in-Cancer placement is an interpretation of the rising-together clause and cannot be transferred to Adhyātma or Manohara. Manohara 9's gurugaurāṃśvoḥ and prākpakṣa remain open.
+
+If *exactly* five out of the seven grahas are exalted and those five are the user-supplied Sun, Mars, Jupiter, Venus and Saturn, then Budha cannot be in its exaltation sign Kanyā and Candra cannot be in its exaltation sign Vṛṣabha. This is a conditional logical exclusion, not a source-stated Mercury sign. It does not apply to Ānanda Sāra or Bhūśuṇḍi where a natal five-count was not independently established. Rāhu and Ketu do not acquire natal signs from their alternative exaltation conventions.
+
+| Witness | Reverse-engineered conditional Moon | Budha and nodes |
+| --- | --- | --- |
+| Vālmīki received | Karkaṭa 6°–30° if Cancer Moon, bright Navamī and Meṣa Sun are accepted. Upper bound excluded. | Budha outside Kanyā only if exactly five of seven; nodes unresolved. |
+| Adhyātma | Karkaṭa 6° through Siṃha 18°, upper bound excluded, from explicit Meṣa Sun and bright Navamī. | Budha outside Kanyā only under the conditional five; nodes unresolved. |
+| Ānanda Manohara 9 | Same Moon range if prākpakṣa means bright; compound does not independently establish a Cancer Moon. | Budha outside Kanyā only under the conditional five; nodes unresolved. |
+| Ānanda Manohara 12 | Same Moon range only if the traditional Meṣa Sun hypothesis is applied. | Budha outside Kanyā only under the conditional five; nodes unresolved. |
+| Bhūśuṇḍi | No Sun sign or natal five-count independently established. | Budha and nodes unresolved. |
+| Ānanda Sāra, Vālmīki CE register, Adbhuta, Yogavāsiṣṭha, Vedānta | Insufficient registered natal constraints for this calculation. | Unresolved. |
+
+Two distinct logical longitude assignments were tested to demonstrate that even accepting these hypotheses does not determine Mercury or the nodes. They are algebraic witnesses only. They do not validate simultaneous physical planetary motions or visibility. The executable reverse_birth_v192.py logs both and checks the open and closed bounds and an intentional error fixture.

@@ -606,3 +606,20 @@ assert(elem('e91wheel').innerHTML.includes('Candra ?')&&elem('e91wheel').innerHT
 elem('e90case').value='adh';elem('e90case').onchange();assert(elem('e91wheel').innerHTML.includes('Sūrya · stated'));
 elem('e90case').value='an_sara';elem('e90case').onchange();assert(!elem('e91wheel').innerHTML.includes('Maṅgala ?'));
 console.log('§91 twelve-sign chart displays only local or conditional placements.');
+// §92. Never propagate one witness's constraints into another.
+call("research('exaltation-charts')");
+const rev92=JSON.parse(D.audits['reverse_birth_v192.json']);
+assert.equal(rev92.rows.length,10);
+for(const row of rev92.rows){
+ elem('e90case').value=row.id;elem('e90case').onchange();
+ assert(elem('e92mode').textContent.includes(row.mode));
+ assert(elem('e92domains').innerHTML.includes(row.mercury));
+ assert(elem('e92domains').innerHTML.includes(row.nodes));
+}
+assert(rev92.rows.find(r=>r.id==='adh').moon.includes('[96°,138°)'));
+assert(rev92.rows.find(r=>r.id==='val_received').phase.includes('bright follows only'));
+assert.equal(rev92.rows.find(r=>r.id==='bhusundi').mercury,'unknown');
+assert.notEqual(rev92.examples[0].mercury,rev92.examples[1].mercury);
+assert.notEqual(rev92.examples[0].rahu,rev92.examples[1].rahu);
+call("astroFindings('92')");assert.equal(elem('astroSection').value,'92');
+console.log('§92 passed ten source-local reverse constraints and underdetermination examples.');
