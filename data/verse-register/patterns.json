@@ -6979,5 +6979,24 @@
       "89"
     ],
     "formula": ""
+  },
+  {
+    "id": "P403",
+    "category": "conditional",
+    "title": "Traditional five exaltations",
+    "topic": "Independent Rāma birth charts",
+    "claim": "A user-supplied five-graha mapping applies as a working hypothesis to each passage with an unnamed count of five.",
+    "limit": "Individual membership and exact degrees remain unproved; source-local and other hypotheses stay distinct.",
+    "refs": [
+      "D02",
+      "G35",
+      "G36",
+      "M01",
+      "M02"
+    ],
+    "sections": [
+      "90"
+    ],
+    "formula": "C(7,5)=21; C(6,4)=15"
   }
 ]

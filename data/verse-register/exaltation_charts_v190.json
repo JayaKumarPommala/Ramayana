@@ -1,0 +1,198 @@
+{
+  "parameters": [
+    [
+      "Sūrya",
+      "Meṣa",
+      10,
+      "Tulā"
+    ],
+    [
+      "Candra",
+      "Vṛṣabha",
+      3,
+      "Vṛścika"
+    ],
+    [
+      "Maṅgala",
+      "Makara",
+      28,
+      "Karkaṭa"
+    ],
+    [
+      "Budha",
+      "Kanyā",
+      15,
+      "Mīna"
+    ],
+    [
+      "Bṛhaspati",
+      "Karkaṭa",
+      5,
+      "Makara"
+    ],
+    [
+      "Śukra",
+      "Mīna",
+      27,
+      "Kanyā"
+    ],
+    [
+      "Śani",
+      "Tulā",
+      20,
+      "Meṣa"
+    ]
+  ],
+  "traditional_five": [
+    "Sūrya",
+    "Maṅgala",
+    "Bṛhaspati",
+    "Śukra",
+    "Śani"
+  ],
+  "cases": [
+    {
+      "id": "val_received",
+      "title": "Vālmīki · received · Rāma",
+      "ref": "Bāla 1.18.8–10",
+      "sanskrit": "नक्षत्रेऽदितिदैवत्ये स्वोच्चसंस्थेषु पञ्चसु । ग्रहेषु कर्कटे लग्ने वाक्पताविन्दुना सह ।",
+      "url": "https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga18/balaroman18.htm",
+      "five": true,
+      "sun": false,
+      "lagna": "Karkaṭa",
+      "moon": "Rising with Jupiter; Cancer sign conditional on interpreting both as within lagna",
+      "note": "Five are unnamed. The traditional assignment is conditional. Fortnight unstated.",
+      "refs": "R03"
+    },
+    {
+      "id": "val_ce",
+      "title": "Vālmīki · critical-edition register · Rāma",
+      "ref": "Bāla 1.17 · register C05",
+      "sanskrit": "",
+      "url": "",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "The current register has no natal exaltation count. The critical apparatus was not checked in this run.",
+      "refs": "C05"
+    },
+    {
+      "id": "adh",
+      "title": "Adhyātma · Rāma",
+      "ref": "Bāla 1.3.14–15",
+      "sanskrit": "मधुमासे सिते पक्षे नवम्यां कर्कटे शुभे । पुनर्वस्वृक्षसहिते उच्चस्थे ग्रहपञ्चके ॥ मेषं पूषणि सम्प्राप्ते पुष्पवृष्टिसमाकुले ।",
+      "url": "https://sanskritdocuments.org/doc_raama/adhyaatmaRamBal.html",
+      "five": true,
+      "sun": true,
+      "lagna": "Karkaṭa is a candidate, word lagna absent",
+      "moon": "unknown",
+      "note": "Sun in Meṣa is explicit, Sun’s membership among five is inferred under supplied rules.",
+      "refs": "D02;G35;G36"
+    },
+    {
+      "id": "an_sara",
+      "title": "Ānanda · Sāra 2.4 · Rāma",
+      "ref": "Sāra 2.4",
+      "sanskrit": "चैत्रमासि नवम्यां मधगे रवौ",
+      "url": "https://satsangdhara.net/anand/anand-01-02.htm",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "No five-graha count or Sun sign here. The solar wording needs further collation.",
+      "refs": "A01"
+    },
+    {
+      "id": "an_m9",
+      "title": "Ānanda · Manohara 9 · Rāma",
+      "ref": "Manohara 9.96–98",
+      "sanskrit": "चैत्रे नवम्यां प्राक्पक्षे दिवा पुण्ये पुनर्वसौ ॥ उदये गुरुगौरांश्वोः स्वोच्चस्थे ग्रहपंचके । मेषे पूषणि संप्राप्ते लग्ने कर्कटकाह्वये ॥",
+      "url": "https://archive.org/download/srimad-ananda-ramayana/page/n682.jpg",
+      "five": true,
+      "sun": true,
+      "lagna": "Karkaṭa",
+      "moon": "gurugaurāṃśvoḥ unresolved",
+      "note": "Sun in Meṣa is explicit. Read the compound as printed; Moon and Jupiter are not forced by it.",
+      "refs": "M01"
+    },
+    {
+      "id": "an_m12",
+      "title": "Ānanda · Manohara 12 · Rāma",
+      "ref": "Manohara 12.4–5",
+      "sanskrit": "चैत्रे मासि सिते पक्षे नवम्यां परमे दिने । पुनर्वस्वर्क्षसंयुक्त प्रोच्चस्थे ग्रहपंचके ॥ मध्याह्ने प्रकटो जातः श्रीरामो राजसद्मनि ।",
+      "url": "https://bharatkosha.org/hi/granth/ananda-ramayana-hindi/adhyay/%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%83-%E0%A5%AF-2",
+      "five": true,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "Five exalted unnamed. Rāma observance passage; edition locator and collation remain open.",
+      "refs": "M02"
+    },
+    {
+      "id": "bhusundi",
+      "title": "Bhūśuṇḍi · Rāma",
+      "ref": "Pūrva 10.2; 12.17",
+      "sanskrit": "चैत्रस्य शुक्लपक्षे तु नवम्यां श्रीपुनर्वसौ । अभिजिन्नामयोगेऽसौ कौसल्यानन्दनोऽभवत् ॥",
+      "url": "https://archive.org/details/wg632/page/n156/mode/1up",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "All grahas in their own houses occur at a festival in 12.17. Own house and exaltation are different relationships.",
+      "refs": "BH04;BH05"
+    },
+    {
+      "id": "adbhuta",
+      "title": "Adbhuta · Rāma",
+      "ref": "Existing independent chart",
+      "sanskrit": "",
+      "url": "",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "No relevant natal five-graha statement established in the existing register.",
+      "refs": ""
+    },
+    {
+      "id": "yoga",
+      "title": "Yogavāsiṣṭha · Rāma",
+      "ref": "Existing independent chart",
+      "sanskrit": "",
+      "url": "",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "No relevant natal five-graha statement established in the existing register.",
+      "refs": ""
+    },
+    {
+      "id": "vedanta",
+      "title": "Vedānta Rāmāyaṇa · Rāma",
+      "ref": "Existing independent chart",
+      "sanskrit": "",
+      "url": "",
+      "five": false,
+      "sun": false,
+      "lagna": "unknown",
+      "moon": "unknown",
+      "note": "No relevant natal five-graha statement established in the existing register.",
+      "refs": ""
+    }
+  ],
+  "node_hypotheses": [
+    [
+      "A",
+      "Vṛṣabha",
+      "Vṛścika"
+    ],
+    [
+      "B",
+      "Mithuna",
+      "Dhanu"
+    ]
+  ],
+  "note": "Paramocca is a reference peak, never an observed birth degree. Five classical grahas and the nominated traditional set are user-supplied hypotheses. Node axes are alternatives, not inferred placements."
+}

@@ -1,5 +1,7 @@
 # Independent birth charts — three-layer constraint engine
 
+**Update §90.** The old aggregate Ānanda display below is historical. Use the independent witness rows in §90 and the interactive exaltation chart.
+
 No birth year or angular calibration. Blank signs are unknown, not empty sky.
 Sign boxes are a named layout only; they do not establish degree boundaries.
 
@@ -1656,3 +1658,36 @@ Seven Rāmāyaṇa charts and the external Bhaviṣya record remain unchanged.
 | Rāmatāpanī passages checked | Unstated | Rāma identified and narrated | No periodicity located |
 
 Natal charts unchanged.
+
+## §90 · Traditional exaltation table applied independently
+
+The seven-graha table and candidate five Sun, Mars, Jupiter, Venus, Saturn were supplied by the user and are supported as a conventional system by [Bṛhat Jātaka 1.13](https://www.wisdomlib.org/hinduism/book/brihat-jataka-by-varahamihira-sanskrit-english/d/doc1501576.html). Paramocca is a reference point, not an observed natal degree. These signs are a named working hypothesis. An unnamed five-count does not by itself establish membership, a seven-graha universe, fixed degrees, a physical ephemeris or an exactly measured conjunction. The signs and stellar sectors do not automatically have a shared zero. The existing equal-sector Navamī/Punarvasu/Sun-in-Meṣa tension remains conditional and unresolved.
+
+| Graha | Exaltation sign | Peak degree | Opposite debilitation |
+| --- | --- | --- | --- |
+| Sūrya | Meṣa | 10° | Tulā |
+| Candra | Vṛṣabha | 3° | Vṛścika |
+| Maṅgala | Makara | 28° | Karkaṭa |
+| Budha | Kanyā | 15° | Mīna |
+| Bṛhaspati | Karkaṭa | 5° | Makara |
+| Śukra | Mīna | 27° | Kanyā |
+| Śani | Tulā | 20° | Meṣa |
+
+The conditional five-graha chart for each eligible account independently is Sūrya Meṣa; Maṅgala Makara; Bṛhaspati Karkaṭa; Śukra Mīna; Śani Tulā. The text does not enumerate those identities. A simple set enumeration over the seven supplied grahas gives 21 groups of five, and 15 contain Sun. It checks membership only. It does not establish physical or calendar feasibility. The traditional five is one member of each appropriate set.
+
+| Independent witness | Own text | Application and remaining unknowns |
+| --- | --- | --- |
+| Vālmīki · received · Rāma | Bāla 1.18.8–10 · five unnamed | Five are unnamed. The traditional assignment is conditional. Fortnight unstated. |
+| Vālmīki · critical-edition register · Rāma | Bāla 1.17 · register C05 · no five-count established | The current register has no natal exaltation count. The critical apparatus was not checked in this run. |
+| Adhyātma · Rāma | Bāla 1.3.14–15 · five unnamed | Sun in Meṣa is explicit, Sun’s membership among five is inferred under supplied rules. |
+| Ānanda · Sāra 2.4 · Rāma | Sāra 2.4 · no five-count established | No five-graha count or Sun sign here. The solar wording needs further collation. |
+| Ānanda · Manohara 9 · Rāma | Manohara 9.96–98 · five unnamed | Sun in Meṣa is explicit. Read the compound as printed; Moon and Jupiter are not forced by it. |
+| Ānanda · Manohara 12 · Rāma | Manohara 12.4–5 · five unnamed | Five exalted unnamed. Rāma observance passage; edition locator and collation remain open. |
+| Bhūśuṇḍi · Rāma | Pūrva 10.2; 12.17 · no five-count established | All grahas in their own houses occur at a festival in 12.17. Own house and exaltation are different relationships. |
+| Adbhuta · Rāma | Existing independent chart · no five-count established | No relevant natal five-graha statement established in the existing register. |
+| Yogavāsiṣṭha · Rāma | Existing independent chart · no five-count established | No relevant natal five-graha statement established in the existing register. |
+| Vedānta Rāmāyaṇa · Rāma | Existing independent chart · no five-count established | No relevant natal five-graha statement established in the existing register. |
+
+The received Vālmīki *vākpatau indunā saha* states rising together. Reading both planets in Cancer is a textual interpretation alongside the Cancer lagna, not an independently measured longitude. The Manohara compound gurugaurāṃśvoḥ remains unresolved. Manohara 12 is an observance context and its scanned edition locator needs checking. The earlier aggregate Ānanda chart is historical and must not be used to transfer fields among passages. No fields were copied from Rāma to other people.
+
+For nodes, retain the user-supplied alternate axes Vṛṣabha/Vṛścika and Mithuna/Dhanu as separate hypotheses. These are not planetary coordinates, no nodes are inserted into the classical five, and no nodal textual attribution is authenticated in this run. The unrelated Balarāma hypothesis was not assessed. See the audit script and logs.

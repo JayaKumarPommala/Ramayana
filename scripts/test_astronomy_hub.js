@@ -569,3 +569,20 @@ for(const {detail:t} of phases76){
 elem('kxQuery').value='KX39';elem('kxQuery').oninput();assert(elem('kxAll').innerHTML.includes('वाल्मीकिना'));
 call("astroFindings('86')");assert.equal(elem('astroSection').value,'86');
 console.log('§86 passed 37 comparisons, six shifts, day boundaries and source checks.');
+// §90. Each source keeps its own text and optional conditional mapping.
+call("research('exaltation-charts')");
+const e90=JSON.parse(D.audits['exaltation_charts_v190.json']);
+assert.equal(e90.cases.length,10);assert.equal(e90.parameters.length,7);
+assert(elem('e90verse').innerHTML.includes('स्वोच्चसंस्थेषु'));
+for(const c of e90.cases){
+ elem('e90case').value=c.id;elem('e90mode').value='attested';elem('e90case').onchange();
+ assert(elem('e90meta').textContent.includes(c.ref));
+ assert.equal((elem('e90chart').innerHTML.match(/ · explicit/g)||[]).length,c.sun?1:0);
+ elem('e90mode').value='traditional';elem('e90mode').onchange();
+ assert.equal((elem('e90chart').innerHTML.match(/ · conditional/g)||[]).length,c.five?(c.sun?4:5):0)
+}
+for(const [k,out] of [['A','Rāhu Vṛṣabha, Ketu Vṛścika'],['B','Rāhu Mithuna, Ketu Dhanu'],['none','unknown']]){
+ elem('e90nodes').value=k;elem('e90nodes').onchange();assert(elem('e90nodeout').textContent.includes(out))
+}
+call("astroFindings('90')");assert.equal(elem('astroSection').value,'90');
+console.log('§90 passed ten independent charts and two separate nodal hypotheses.');
