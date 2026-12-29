@@ -1,0 +1,6586 @@
+{
+  "manus": [
+    {
+      "n": 1,
+      "manu": "Svāyambhuva",
+      "indra": "Viśvabhuk",
+      "sages": [
+        "Marīci",
+        "Atri",
+        "Aṅgiras",
+        "Pulaha",
+        "Kratu",
+        "Pulastya",
+        "Vasiṣṭha"
+      ],
+      "source": "Vāyu P.31.10–11 + Brahma 5.8–11",
+      "note": "Vāyu names the first Indra. Brahma supplies the separate seven. Bhāgavata gives Yajña the ruling function.",
+      "refs": [
+        "OM01",
+        "OB01",
+        "OX01",
+        "OX02"
+      ],
+      "bmanu": "Svāyambhuva",
+      "bindra": "Yajña (role)",
+      "bref": "4.1.8"
+    },
+    {
+      "n": 2,
+      "manu": "Svārociṣa",
+      "indra": "Vipaścit",
+      "sages": [
+        "Ūrja",
+        "Stambha",
+        "Prāṇa",
+        "Dattoli",
+        "Ṛṣabha",
+        "Niścara",
+        "Arvarīvān"
+      ],
+      "source": "Viṣṇu 3.1.9–11",
+      "note": "The critical text separates Ūrja and Stambha. Dattoli is the reading here.",
+      "refs": [
+        "OM02",
+        "OB02"
+      ],
+      "bmanu": "Svārociṣa",
+      "bindra": "Rocana",
+      "bref": "8.1.19–20"
+    },
+    {
+      "n": 3,
+      "manu": "Uttama",
+      "indra": "Suśānti",
+      "sages": [
+        "Kaukuruṇḍi",
+        "Dālbhya",
+        "Śaṅkha",
+        "Pravahaṇa",
+        "Śiva",
+        "Sita",
+        "Sasmita"
+      ],
+      "source": "Viṣṇu 3.1.13–15 + Matsya 9.13–14",
+      "note": "Viṣṇu gives seven sons of Vasiṣṭha collectively. The displayed names are the adjoining seven in Matsya. Their identification with the sons is unproved.",
+      "refs": [
+        "OM03",
+        "OB03",
+        "OX03",
+        "OX13",
+        "OX14"
+      ],
+      "bmanu": "Uttama",
+      "bindra": "Satyajit",
+      "bref": "8.1.23–24"
+    },
+    {
+      "n": 4,
+      "manu": "Tāmasa",
+      "indra": "Śibi",
+      "sages": [
+        "Jyotirdhāman",
+        "Pṛthu",
+        "Kāvya",
+        "Caitra",
+        "Agni",
+        "Vanaka",
+        "Pīvara"
+      ],
+      "source": "Viṣṇu 3.1.16–18",
+      "note": "The editions vary. These are the critical text’s Kāvya and Vanaka.",
+      "refs": [
+        "OM04",
+        "OB04"
+      ],
+      "bmanu": "Tāmasa",
+      "bindra": "Triśikha",
+      "bref": "8.1.27–28"
+    },
+    {
+      "n": 5,
+      "manu": "Raivata",
+      "indra": "Vibhu",
+      "sages": [
+        "Vedabāhu",
+        "Yajus",
+        "Hiraṇyaroman",
+        "Vedaśrī",
+        "Ūrdhvabāhu",
+        "Parjanya",
+        "Satyanetra"
+      ],
+      "source": "Vāyu U.1.53–54 + Viṣṇu 3.1.20–22",
+      "note": "Vāyu pairs seven sages with lineages. Viṣṇu has six clear names including Sudhāman, followed by a claim of seven. Mahāmuni may be an epithet.",
+      "refs": [
+        "OM05",
+        "OB05",
+        "OX05",
+        "OX15"
+      ],
+      "bmanu": "Raivata",
+      "bindra": "Vibhu",
+      "bref": "8.5.2–3"
+    },
+    {
+      "n": 6,
+      "manu": "Cākṣuṣa",
+      "indra": "Manojava",
+      "sages": [
+        "Sumedhas",
+        "Virajas",
+        "Haviṣmat",
+        "Uttama",
+        "Madhu",
+        "Atināman",
+        "Sahiṣṇu"
+      ],
+      "source": "Viṣṇu 3.1.26–28",
+      "note": "Uttama occurs as a sage here. Do not transfer the third Manu’s office.",
+      "refs": [
+        "OM06",
+        "OB06"
+      ],
+      "bmanu": "Cākṣuṣa",
+      "bindra": "Mantradruma",
+      "bref": "8.5.7–8"
+    },
+    {
+      "n": 7,
+      "manu": "Vaivasvata",
+      "indra": "Purandara",
+      "sages": [
+        "Vasiṣṭha",
+        "Kāśyapa",
+        "Atri",
+        "Jamadagni",
+        "Gautama",
+        "Viśvāmitra",
+        "Bharadvāja"
+      ],
+      "source": "Viṣṇu 3.1.30–32",
+      "note": "Śrāddhadeva, son of Vivasvat, is the seventh Manu. Compare the Kaśyapa form and order in Bhāgavata 8.13.5.",
+      "refs": [
+        "OM07",
+        "OB07"
+      ],
+      "bmanu": "Vaivasvata",
+      "bindra": "Purandara",
+      "bref": "8.13.1–5"
+    },
+    {
+      "n": 8,
+      "manu": "Sāvarṇi",
+      "indra": "Bali",
+      "sages": [
+        "Dīptimat",
+        "Gālava",
+        "Rāma",
+        "Kṛpa",
+        "Drauṇi",
+        "Vyāsa",
+        "Ṛśyaśṛṅga"
+      ],
+      "source": "Viṣṇu 3.2.13–18",
+      "note": "Bali is Virocana’s son. Rāma here is unqualified. The verse does not say Dāśarathi. The speaker calls Vyāsa his son.",
+      "refs": [
+        "OM08",
+        "OB08"
+      ],
+      "bmanu": "Sāvarṇi",
+      "bindra": "Bali",
+      "bref": "8.13.11–16"
+    },
+    {
+      "n": 9,
+      "manu": "Dakṣasāvarṇi",
+      "indra": "Adbhuta",
+      "sages": [
+        "Savana",
+        "Dyutimat",
+        "Bhavya",
+        "Vasu",
+        "Medhātithi",
+        "Jyotiṣmat",
+        "Satya"
+      ],
+      "source": "Viṣṇu 3.2.20–23",
+      "note": "Adbhuta is the ruler’s name. The same word in a work title does not date the work.",
+      "refs": [
+        "OM09",
+        "OB09"
+      ],
+      "bmanu": "Dakṣasāvarṇi",
+      "bindra": "Adbhuta",
+      "bref": "8.13.18–19"
+    },
+    {
+      "n": 10,
+      "manu": "Brahmasāvarṇi",
+      "indra": "Śānti",
+      "sages": [
+        "Haviṣmat",
+        "Sukṛti",
+        "Satya",
+        "Apāṃmūrti",
+        "Nābhāga",
+        "Apratimaujas",
+        "Satyaketu"
+      ],
+      "source": "Viṣṇu 3.2.25–27",
+      "note": "Preserve Apāṃmūrti in this reading. Bhāgavata has a different Indra.",
+      "refs": [
+        "OM10",
+        "OB10"
+      ],
+      "bmanu": "Brahmasāvarṇi",
+      "bindra": "Śambhu",
+      "bref": "8.13.21–22"
+    },
+    {
+      "n": 11,
+      "manu": "Dharmasāvarṇi",
+      "indra": "Vṛṣa",
+      "sages": [
+        "Niścara",
+        "Agnitejas",
+        "Vapuṣmat",
+        "Viṣṇu",
+        "Āruṇi",
+        "Haviṣmat",
+        "Anagha"
+      ],
+      "source": "Viṣṇu 3.2.29–31",
+      "note": "Viṣṇu occupies a sage slot here. The word alone does not assert an avatāra.",
+      "refs": [
+        "OM11",
+        "OB11"
+      ],
+      "bmanu": "Dharmasāvarṇi",
+      "bindra": "Vaidhṛta",
+      "bref": "8.13.24–25"
+    },
+    {
+      "n": 12,
+      "manu": "Sāvarṇi, son of Rudra",
+      "indra": "Ṛtadhāman",
+      "sages": [
+        "Tapasvin",
+        "Sutapas",
+        "Tapomūrti",
+        "Taporati",
+        "Tapodhṛti",
+        "Dyuti",
+        "Tapodhana"
+      ],
+      "source": "Viṣṇu 3.2.33–35",
+      "note": "The wording rudraputras tu sāvarṇiḥ gives the lineage.",
+      "refs": [
+        "OM12",
+        "OB12"
+      ],
+      "bmanu": "Rudrasāvarṇi",
+      "bindra": "Ṛtadhāman",
+      "bref": "8.13.27–28"
+    },
+    {
+      "n": 13,
+      "manu": "Raucya",
+      "indra": "Divaspati",
+      "sages": [
+        "Nirmoha",
+        "Tattvadarśin",
+        "Niṣprakampa",
+        "Nirutsuka",
+        "Dhṛtimat",
+        "Avyaya",
+        "Sutapas"
+      ],
+      "source": "Viṣṇu 3.2.37–40",
+      "note": "Bhāgavata gives Devasāvarṇi at this position.",
+      "refs": [
+        "OM13",
+        "OB13"
+      ],
+      "bmanu": "Devasāvarṇi",
+      "bindra": "Divaspati",
+      "bref": "8.13.30–31"
+    },
+    {
+      "n": 14,
+      "manu": "Bhautya",
+      "indra": "Śuci",
+      "sages": [
+        "Agnibāhu",
+        "Śuci",
+        "Śukra",
+        "Māgadha",
+        "Agnīdhra",
+        "Yukta",
+        "Jita"
+      ],
+      "source": "Viṣṇu 3.2.42–44",
+      "note": "Śuci occurs as Indra and in the sage list. Keep these roles distinct.",
+      "refs": [
+        "OM14",
+        "OB14"
+      ],
+      "bmanu": "Indrasāvarṇi",
+      "bindra": "Śuci",
+      "bref": "8.13.33–34"
+    }
+  ],
+  "cycles": [
+    {
+      "n": 1,
+      "vyasa": "svayaṃ-prabhuḥ",
+      "yogi": "Śveta",
+      "parallel": [
+        "svayaṃ-prabhuḥ",
+        "Śveta"
+      ],
+      "kurma": [
+        "Svāyaṃbhuva-Manu",
+        "Śveta"
+      ],
+      "visnu": "Svayambhū",
+      "relation": "śiṣya",
+      "names": [
+        "Śveta",
+        "Śvetaśikha",
+        "Śvetāsya",
+        "Śvetalohita"
+      ],
+      "place": "Himavat · Chāgala",
+      "note": "The first Vyāsa is described as the lord himself. Kūrma gives Manu Svāyaṃbhuva.",
+      "refs": [
+        "OL01",
+        "OS01",
+        "OV01",
+        "OY02",
+        "OP11"
+      ]
+    },
+    {
+      "n": 2,
+      "vyasa": "Prajāpati–Sadya",
+      "yogi": "Sutāra",
+      "parallel": [
+        "Prajāpati–Satya",
+        "Sutāra"
+      ],
+      "kurma": [
+        "Prajāpati",
+        "Subhānu"
+      ],
+      "visnu": "Prajāpati",
+      "relation": "śiṣya",
+      "names": [
+        "Dundubhi",
+        "Śatarūpa",
+        "Ṛcīka",
+        "Ketumat"
+      ],
+      "place": "—",
+      "note": "Sadya and Satya are different readings.",
+      "refs": [
+        "OL02",
+        "OS02",
+        "OV02",
+        "OY05",
+        "OP11"
+      ]
+    },
+    {
+      "n": 3,
+      "vyasa": "Bhārgava",
+      "yogi": "Damana",
+      "parallel": [
+        "Bhārgava",
+        "Damana"
+      ],
+      "kurma": [
+        "Uśanas",
+        "Damana"
+      ],
+      "visnu": "Uśanas",
+      "relation": "putra",
+      "names": [
+        "Vikośa",
+        "Vikeśa",
+        "Vipāśa",
+        "Śāpanāśana"
+      ],
+      "place": "—",
+      "note": "The detailed accounts have Damana. The short list has Madana.",
+      "refs": [
+        "OL03",
+        "OS03",
+        "OV03",
+        "OY05",
+        "OP12",
+        "OS00",
+        "OL00"
+      ]
+    },
+    {
+      "n": 4,
+      "vyasa": "Aṅgiras",
+      "yogi": "Suhotra",
+      "parallel": [
+        "Aṅgiras",
+        "Suhotra"
+      ],
+      "kurma": [
+        "Bṛhaspati",
+        "Suhotra"
+      ],
+      "visnu": "Bṛhaspati",
+      "relation": "putra",
+      "names": [
+        "Sumukha",
+        "Durmukha",
+        "Durdara",
+        "Duratikrama"
+      ],
+      "place": "—",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL04",
+        "OS04",
+        "OV03",
+        "OY05",
+        "OP12"
+      ]
+    },
+    {
+      "n": 5,
+      "vyasa": "Savitṛ",
+      "yogi": "Kaṅka",
+      "parallel": [
+        "Savitṛ",
+        "Kaṅka"
+      ],
+      "kurma": [
+        "Savitṛ",
+        "Kaṅkaṇa"
+      ],
+      "visnu": "Savitṛ",
+      "relation": "śiṣya",
+      "names": [
+        "Sanaka",
+        "Sanandana",
+        "Sanātana",
+        "Sanatkumāra"
+      ],
+      "place": "—",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL05",
+        "OS05",
+        "OV03",
+        "OY05",
+        "OP12"
+      ]
+    },
+    {
+      "n": 6,
+      "vyasa": "Mṛtyu",
+      "yogi": "Logākṣi",
+      "parallel": [
+        "Mṛtyu",
+        "Lokākṣi"
+      ],
+      "kurma": [
+        "Mṛtyu",
+        "Lokākṣi"
+      ],
+      "visnu": "Mṛtyu",
+      "relation": "śiṣya",
+      "names": [
+        "Sudhāman",
+        "Virajas",
+        "Śaṅkhapādraja†"
+      ],
+      "place": "—",
+      "note": "Śaṅkhapādraja is left undivided. The separate Śiva summary has Śaṃkha and Āṇḍaja.",
+      "refs": [
+        "OL06",
+        "OS06",
+        "OV03",
+        "OY05",
+        "OP12",
+        "OS30"
+      ]
+    },
+    {
+      "n": 7,
+      "vyasa": "Śatakratu",
+      "yogi": "Jaigīṣavya",
+      "parallel": [
+        "Śatakratu",
+        "Jaigīṣavya"
+      ],
+      "kurma": [
+        "Indra",
+        "Jaigīṣavya"
+      ],
+      "visnu": "Indra",
+      "relation": "putra",
+      "names": [
+        "Sārasvata",
+        "Megha",
+        "Meghavāha",
+        "Suvāhana"
+      ],
+      "place": "—",
+      "note": "Śatakratu is in the Vyāsa list. The numeral here counts cycles, not Manus.",
+      "refs": [
+        "OL07",
+        "OS07",
+        "OV04",
+        "OY05",
+        "OP13"
+      ]
+    },
+    {
+      "n": 8,
+      "vyasa": "Vasiṣṭha",
+      "yogi": "Dadhivāhana",
+      "parallel": [
+        "Vasiṣṭha",
+        "Dadhivāhana"
+      ],
+      "kurma": [
+        "Vasiṣṭha",
+        "Dadhivāha"
+      ],
+      "visnu": "Vasiṣṭha",
+      "relation": "putra",
+      "names": [
+        "Kapila",
+        "Āsuri",
+        "Pañcaśikha",
+        "Bāṣkala"
+      ],
+      "place": "—",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL08",
+        "OS08",
+        "OV04",
+        "OY06",
+        "OP13"
+      ]
+    },
+    {
+      "n": 9,
+      "vyasa": "Sārasvata",
+      "yogi": "Ṛṣabha",
+      "parallel": [
+        "Sārasvata",
+        "Ṛṣabha"
+      ],
+      "kurma": [
+        "Sārasvata",
+        "Vṛṣabha"
+      ],
+      "visnu": "Sārasvata",
+      "relation": "putra",
+      "names": [
+        "Parāśara",
+        "Garga",
+        "Bhārgava",
+        "Āṅgirasa"
+      ],
+      "place": "—",
+      "note": "Sārasvata is a Vyāsa here, not a Kalpa designation.",
+      "refs": [
+        "OL09",
+        "OS09",
+        "OV04",
+        "OY06",
+        "OP13"
+      ]
+    },
+    {
+      "n": 10,
+      "vyasa": "Tripād",
+      "yogi": "—",
+      "parallel": [
+        "Tridhāman",
+        "—"
+      ],
+      "kurma": [
+        "Tridhāman",
+        "Bhṛgu"
+      ],
+      "visnu": "Tridhāman",
+      "relation": "putra",
+      "names": [
+        "Balabandhu",
+        "Nirāmitra",
+        "Ketuśṛṅga",
+        "Tapodhana†"
+      ],
+      "place": "Himavat · Bhṛgutuṅga",
+      "note": "Kūrma explicitly names Bhṛgu. Liṅga gives Bhṛgutuṅga as place. Śatarudra mentions bhṛgvādyāḥ of sons. Tapodhana can be descriptive.",
+      "refs": [
+        "OL10",
+        "OS10",
+        "OV04",
+        "OY06",
+        "OP13",
+        "OX10"
+      ]
+    },
+    {
+      "n": 11,
+      "vyasa": "Trivrata",
+      "yogi": "Ugra",
+      "parallel": [
+        "Trivṛt",
+        "Tapas"
+      ],
+      "kurma": [
+        "Trivṛṣa",
+        "Ugra"
+      ],
+      "visnu": "Trivṛṣa",
+      "relation": "putra",
+      "names": [
+        "Lambodara",
+        "Lambākṣa",
+        "Lambakeśa",
+        "Pralambaka"
+      ],
+      "place": "Gaṅgādvāra",
+      "note": "Śatarudra has tapo ’ham. The Ugra reading belongs to other passages.",
+      "refs": [
+        "OL11",
+        "OS11",
+        "OV05",
+        "OY06",
+        "OP14",
+        "OX27"
+      ]
+    },
+    {
+      "n": 12,
+      "vyasa": "Śatatejas",
+      "yogi": "Atri",
+      "parallel": [
+        "Śatatejas",
+        "Atri"
+      ],
+      "kurma": [
+        "Śatatejas",
+        "Atri"
+      ],
+      "visnu": "Bhāradvāja",
+      "relation": "putra",
+      "names": [
+        "Sarvajña",
+        "Samabuddhi",
+        "Sādhya",
+        "Sarva"
+      ],
+      "place": "Haituka forest",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL12",
+        "OS12",
+        "OV05",
+        "OY07",
+        "OP14",
+        "OX27"
+      ]
+    },
+    {
+      "n": 13,
+      "vyasa": "Dharma–Nārāyaṇa",
+      "yogi": "Vāli",
+      "parallel": [
+        "Dharma–Nārāyaṇa",
+        "Bali"
+      ],
+      "kurma": [
+        "Dharma",
+        "Balī"
+      ],
+      "visnu": "Antarikṣa",
+      "relation": "putra",
+      "names": [
+        "Sudhāman",
+        "Kāśyapa",
+        "Vāsiṣṭha",
+        "Virajas"
+      ],
+      "place": "Vālakhilya hermitage · Gandhamādana",
+      "note": "Vāli, Bali and the summary Subālaka remain distinct readings.",
+      "refs": [
+        "OL13",
+        "OS13",
+        "OV05",
+        "OY07",
+        "OP14",
+        "OL00"
+      ]
+    },
+    {
+      "n": 14,
+      "vyasa": "Tarakṣu",
+      "yogi": "Gautama",
+      "parallel": [
+        "Rakṣa",
+        "Gautama"
+      ],
+      "kurma": [
+        "Tarakṣu",
+        "Gautama"
+      ],
+      "visnu": "Varṇin",
+      "relation": "putra",
+      "names": [
+        "Atri",
+        "Devasada",
+        "Śravaṇa",
+        "Śraviṣṭhaka"
+      ],
+      "place": "Gautama forest",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL14",
+        "OS14",
+        "OV05",
+        "OY07",
+        "OP14",
+        "OX27"
+      ]
+    },
+    {
+      "n": 15,
+      "vyasa": "Traiyyāruṇi",
+      "yogi": "Vedaśiras",
+      "parallel": [
+        "Trayyāruṇi",
+        "Vedaśiras"
+      ],
+      "kurma": [
+        "Tryāruṇi",
+        "Vedaśīrṣa"
+      ],
+      "visnu": "Trayyāruṇa",
+      "relation": "putra",
+      "names": [
+        "Kuṇi",
+        "Kuṇibāhu",
+        "Kuśarīra",
+        "Kunetraka"
+      ],
+      "place": "Himavat · Sarasvatī",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL15",
+        "OS15",
+        "OV06",
+        "OY07",
+        "OP15"
+      ]
+    },
+    {
+      "n": 16,
+      "vyasa": "devaḥ",
+      "yogi": "Gokarṇa",
+      "parallel": [
+        "devaḥ",
+        "Gokarṇa"
+      ],
+      "kurma": [
+        "Dhanañjaya",
+        "Gokarṇa"
+      ],
+      "visnu": "Dhanaṃjaya",
+      "relation": "putra",
+      "names": [
+        "Kāśyapa",
+        "Uśanas",
+        "Cyavana",
+        "Bṛhaspati"
+      ],
+      "place": "Gokarṇa forest",
+      "note": "Devaḥ does not identify a unique personal name. Vāyu reads Sañjaya.",
+      "refs": [
+        "OL16",
+        "OS16",
+        "OV06",
+        "OY08",
+        "OP15",
+        "OX16"
+      ]
+    },
+    {
+      "n": 17,
+      "vyasa": "Devakṛtañjaya",
+      "yogi": "Guhāvāsin",
+      "parallel": [
+        "Devakṛtañjaya",
+        "Guhāvāsin"
+      ],
+      "kurma": [
+        "Kṛtañjaya",
+        "Guhāvāsa"
+      ],
+      "visnu": "Kratuṃjaya",
+      "relation": "putra",
+      "names": [
+        "Utathya",
+        "Vāmadeva",
+        "Mahāyoga",
+        "Mahābala"
+      ],
+      "place": "Himavat · Mahālaya",
+      "note": "The numeral of disciples in 24.80 concerns a wider group.",
+      "refs": [
+        "OL17",
+        "OS17",
+        "OV06",
+        "OY08",
+        "OP15"
+      ]
+    },
+    {
+      "n": 18,
+      "vyasa": "Ṛtañjaya",
+      "yogi": "Śikhaṇḍin",
+      "parallel": [
+        "Ṛtañjaya",
+        "Śikhaṇḍin"
+      ],
+      "kurma": [
+        "Ṛtañjaya",
+        "Śikhaṇḍin"
+      ],
+      "visnu": "Ṛṇajya",
+      "relation": "putra",
+      "names": [
+        "Vācaśravas",
+        "Ṛcīka",
+        "Śyāvāśva",
+        "Yatīśvara"
+      ],
+      "place": "Śikhaṇḍin peak and forest",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL18",
+        "OS18",
+        "OV06",
+        "OY08",
+        "OP15"
+      ]
+    },
+    {
+      "n": 19,
+      "vyasa": "Bharadvāja",
+      "yogi": "Jaṭāmālin",
+      "parallel": [
+        "Bharadvāja",
+        "Jaṭī–Mālī"
+      ],
+      "kurma": [
+        "Bharadvāja",
+        "Jaṭāmālin"
+      ],
+      "visnu": "Bharadvāja",
+      "relation": "putra",
+      "names": [
+        "Hiraṇyanābha",
+        "Kauśalya",
+        "Lokākṣī",
+        "Kuthumi"
+      ],
+      "place": "Himavat · Jaṭāyu",
+      "note": "Kauśalya may qualify Hiraṇyanābha. The positions are lexical readings.",
+      "refs": [
+        "OL19",
+        "OS19",
+        "OV07",
+        "OY08",
+        "OP16"
+      ]
+    },
+    {
+      "n": 20,
+      "vyasa": "Gautama",
+      "yogi": "Aṭṭahāsa",
+      "parallel": [
+        "Gautama",
+        "Aṭṭahāsa"
+      ],
+      "kurma": [
+        "Gautama",
+        "Aṭṭahāsa"
+      ],
+      "visnu": "Gautama",
+      "relation": "putra",
+      "names": [
+        "Sumantu",
+        "Barbarī",
+        "Kabandha",
+        "Kuśikaṃdhara"
+      ],
+      "place": "Aṭṭahāsa mountain",
+      "note": "Retain each text’s wording and keep names separate across roles.",
+      "refs": [
+        "OL20",
+        "OS20",
+        "OV07",
+        "OY08",
+        "OP16"
+      ]
+    },
+    {
+      "n": 21,
+      "vyasa": "Vācaśravas",
+      "yogi": "Dāruka",
+      "parallel": [
+        "Vācaḥśravas",
+        "Dāruka"
+      ],
+      "kurma": [
+        "Rājaśravas",
+        "Dāruka"
+      ],
+      "visnu": "Haryātmā/Vena–Vājaśravas?",
+      "relation": "putra",
+      "names": [
+        "Plakṣa",
+        "Dārbhāyaṇi",
+        "Ketumat",
+        "Gautama"
+      ],
+      "place": "Devadāru forest",
+      "note": "The Rājaśravas and Vācaśravas readings differ. Viṣṇu 3.3.16–17 has an unresolved name division.",
+      "refs": [
+        "OL21",
+        "OS21",
+        "OV07",
+        "OY08",
+        "OP17",
+        "OP16",
+        "OX27"
+      ]
+    },
+    {
+      "n": 22,
+      "vyasa": "Śuṣmāyaṇa",
+      "yogi": "Lāṅgalī",
+      "parallel": [
+        "Śuṣmāyaṇa",
+        "Lāṅgalī"
+      ],
+      "kurma": [
+        "Śuṣmāyaṇa",
+        "Lāṅgalin"
+      ],
+      "visnu": "Soma–Śuṣmāyaṇa?",
+      "relation": "putra",
+      "names": [
+        "Bhallavī",
+        "Madhupiṅga",
+        "Śvetaketu",
+        "Kuśa"
+      ],
+      "place": "Vārāṇasī",
+      "note": "The short labels preserve Śuṣmāyaṇa. Viṣṇu includes Soma.",
+      "refs": [
+        "OL22",
+        "OS22",
+        "OV07",
+        "OY08",
+        "OP17",
+        "OP16"
+      ]
+    },
+    {
+      "n": 23,
+      "vyasa": "Tṛṇabindu",
+      "yogi": "Śveta",
+      "parallel": [
+        "Tṛṇabindu",
+        "Śveta"
+      ],
+      "kurma": [
+        "Tṛṇabindu",
+        "Śveta"
+      ],
+      "visnu": "Tṛṇabindu",
+      "relation": "śiṣya",
+      "names": [
+        "Uśika",
+        "Bṛhadaśva",
+        "Devala",
+        "Kavi"
+      ],
+      "place": "Kālañjara",
+      "note": "Śveta returns. Reusing a name does not merge the first and 23rd episodes.",
+      "refs": [
+        "OL23",
+        "OS23",
+        "OV08",
+        "OY09",
+        "OP17"
+      ]
+    },
+    {
+      "n": 24,
+      "vyasa": "Ṛkṣa",
+      "yogi": "Śūlī",
+      "parallel": [
+        "Yakṣa",
+        "Śūlī"
+      ],
+      "kurma": [
+        "Vālmīki",
+        "Śūlī"
+      ],
+      "visnu": "Ṛkṣa–Vālmīki",
+      "relation": "śiṣya",
+      "names": [
+        "Śālihotra",
+        "Agniveśa",
+        "Yuvanāśva",
+        "Śaradvasu"
+      ],
+      "place": "Naimiṣa",
+      "note": "Liṅga and Vāyu read Ṛkṣa. Śatarudra reads Yakṣa with the same Śūlī, place and four pupils. Kūrma places Vālmīki between 23 and 25.",
+      "refs": [
+        "OL24",
+        "OS24",
+        "OV08",
+        "OY09",
+        "OP18",
+        "OX27",
+        "OX24"
+      ]
+    },
+    {
+      "n": 25,
+      "vyasa": "Śakti",
+      "yogi": "Daṇḍī–Muṇḍīśvara",
+      "parallel": [
+        "Śakti",
+        "Daṇḍī–Muṇḍīśvara"
+      ],
+      "kurma": [
+        "Śakti",
+        "Ḍiṇḍī–Muṇḍī"
+      ],
+      "visnu": "Śakti",
+      "relation": "putra",
+      "names": [
+        "Chagala",
+        "Kuṇḍakarṇa",
+        "Kubhāṇḍa",
+        "Pravāhaka"
+      ],
+      "place": "—",
+      "note": "Daṇḍī and Muṇḍīśvara occur together in one numbered episode. Grouping Ḍiṇḍī and Muṇḍī in the Kūrma list is a comparison.",
+      "refs": [
+        "OL25",
+        "OS25",
+        "OV08",
+        "OY09",
+        "OP18",
+        "OX27"
+      ]
+    },
+    {
+      "n": 26,
+      "vyasa": "Parāśara",
+      "yogi": "Sahiṣṇu",
+      "parallel": [
+        "Parāśara",
+        "Sahiṣṇu"
+      ],
+      "kurma": [
+        "Parāśara",
+        "Sahiṣṇu"
+      ],
+      "visnu": "Parāśara",
+      "relation": "putra",
+      "names": [
+        "Ulūka",
+        "Vidyutas",
+        "Śambūka",
+        "Āśvalāyana"
+      ],
+      "place": "Bhadravaṭa",
+      "note": "Śambūka is listed among sons. No identity with the epic ascetic follows.",
+      "refs": [
+        "OL26",
+        "OS26",
+        "OV08",
+        "OY09",
+        "OP18",
+        "OX27"
+      ]
+    },
+    {
+      "n": 27,
+      "vyasa": "Jātūkarṇya",
+      "yogi": "Somaśarman",
+      "parallel": [
+        "Jātūkarṇya",
+        "Somaśarman"
+      ],
+      "kurma": [
+        "Jātūkarṇa",
+        "Somaśarman"
+      ],
+      "visnu": "Jātukarṇa",
+      "relation": "śiṣya",
+      "names": [
+        "Akṣapāda",
+        "Kumāra",
+        "Ulūka",
+        "Vatsa"
+      ],
+      "place": "Prabhāsa",
+      "note": "Kūrma 50 jumps to 28. The Kūrma 52 witness names Jātūkarṇa at 27.",
+      "refs": [
+        "OL27",
+        "OS27",
+        "OV09",
+        "OY09",
+        "OP19",
+        "OX27"
+      ]
+    },
+    {
+      "n": 28,
+      "vyasa": "Dvaipāyana",
+      "yogi": "Lakulī",
+      "parallel": [
+        "Dvaipāyana",
+        "Lakulī"
+      ],
+      "kurma": [
+        "Kṛṣṇadvaipāyana",
+        "Nakulīśa"
+      ],
+      "visnu": "Kṛṣṇadvaipāyana",
+      "relation": "putra",
+      "names": [
+        "Kuśika",
+        "Garga",
+        "Mitra",
+        "Kauruṣya"
+      ],
+      "place": "Meru cave · Kāyāvatāra",
+      "note": "Dvaipāyana is Parāśara’s son. Kṛṣṇa son of Vasudeva is separately mentioned. The detailed Lakulī and summary Nakulīśa forms differ.",
+      "refs": [
+        "OL28",
+        "OS28",
+        "OV09",
+        "OY09",
+        "OP19",
+        "OL00",
+        "OY10"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "title": "Vālmīki",
+      "kalpa": "Unnamed internally",
+      "manu": "7 · strong correspondence",
+      "cycle": "Tretā · 24 external only",
+      "grade": "CE and received both match",
+      "note": "CE 7.1.5 and received 7.1.5 isolate the same seven in one verse. Purandara occurs separately in each witness. The genealogy gives Vaivasvata as ancestor. The battle comparison in Viṣṇudharmottara remains external.",
+      "refs": [
+        "OR01",
+        "OR02",
+        "OR03",
+        "OR04",
+        "OM07",
+        "OB07",
+        "KC01",
+        "KC02",
+        "KC03",
+        "KC04",
+        "HX22",
+        "HX23",
+        "HX24",
+        "HX25",
+        "HX26",
+        "KT41"
+      ]
+    },
+    {
+      "title": "Adhyātma",
+      "kalpa": "Open",
+      "manu": "Open",
+      "cycle": "Tretā · paryāya 28",
+      "grade": "Explicit recurrence",
+      "note": "The comparable gathering mentions the seven collectively. A former Matsya episode supplies no present office. Paryāya 28 has no stated shared origin with the Dvāpara series.",
+      "refs": [
+        "OR05",
+        "KC05",
+        "KC06",
+        "KC07",
+        "KC08",
+        "SE05"
+      ]
+    },
+    {
+      "title": "Ānanda",
+      "kalpa": "Multiple Kalpas",
+      "manu": "Open",
+      "cycle": "Tretā · ordinal open",
+      "grade": "Ritual correspondence",
+      "note": "Manohara invokes all seven followed by Arundhatī. Sāra gives Vaivasvata ancestry. The ritual cannot date the narrated birth. Sāra, Manohara 9 and 12 retain separate readings.",
+      "refs": [
+        "OR06",
+        "OM07",
+        "OB07",
+        "KC09",
+        "KC10",
+        "SE09",
+        "SE10",
+        "SE11"
+      ]
+    },
+    {
+      "title": "Bhūśuṇḍi",
+      "kalpa": "Sārasvata for the promises",
+      "manu": "Open",
+      "cycle": "22 / 26 / 30 locally",
+      "grade": "Larger gathering",
+      "note": "The Pūrva assembly contains the seven within a longer list. The promises have distinct recipients. The 26th refers to attaining Rāma. No common starting point or birth count is proved.",
+      "refs": [
+        "OR07",
+        "BH01",
+        "SP01",
+        "BH02",
+        "BH03",
+        "KC22",
+        "KC23",
+        "SE14"
+      ]
+    },
+    {
+      "title": "Adbhuta",
+      "kalpa": "Open",
+      "manu": "7 for Kṛṣṇa only",
+      "cycle": "28 for Kṛṣṇa only",
+      "grade": "Different event",
+      "note": "The prediction gives an end-of-Dvāpara setting for the Yadu birth. The later second opponent supplies no second birth or dated Rāma event.",
+      "refs": [
+        "OR08",
+        "IC06",
+        "IC07",
+        "SE17",
+        "SE18"
+      ]
+    },
+    {
+      "title": "Yogavāsiṣṭha",
+      "kalpa": "Open",
+      "manu": "Open",
+      "cycle": "Tretā · 11th Rāma birth",
+      "grade": "Different counters",
+      "note": "The sage is remembered as 32nd and the manifestation called tenth. The 11th Rāma birth and the 12th composition have different subjects. No equivalence with office 10, 11 or 28.",
+      "refs": [
+        "OR10",
+        "OR11",
+        "OR12",
+        "SE21",
+        "SE22",
+        "SE23",
+        "SE24"
+      ]
+    },
+    {
+      "title": "Vedānta",
+      "kalpa": "Open",
+      "manu": "Open",
+      "cycle": "Open",
+      "grade": "Allegorical use",
+      "note": "Vasiṣṭha is named in a symbolic genealogy. The inner meanings of Ayodhyā and Daśaratha give no ruling Manu or timed office.",
+      "refs": [
+        "OR09",
+        "SE19",
+        "SE20",
+        "IC08"
+      ]
+    }
+  ],
+  "people": {
+    "Svāyambhuva": {
+      "id": "manu_svayambhuva",
+      "names": [
+        "Svāyambhuva"
+      ],
+      "refs": [
+        "OM01",
+        "OX02",
+        "OB01"
+      ]
+    },
+    "Viśvabhuk": {
+      "id": "o82_visvabhuk",
+      "names": [
+        "Viśvabhuk"
+      ],
+      "refs": [
+        "OM01"
+      ]
+    },
+    "Marīci": {
+      "id": "marici",
+      "names": [
+        "Marīci"
+      ],
+      "refs": [
+        "OX01"
+      ]
+    },
+    "Atri": {
+      "id": "atri",
+      "names": [
+        "Atri"
+      ],
+      "refs": [
+        "OX01",
+        "OM07",
+        "OB07",
+        "OY07",
+        "OL12",
+        "OS12",
+        "OL14",
+        "OR01",
+        "OR02",
+        "OR05",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Aṅgiras": {
+      "id": "o82_angiras",
+      "names": [
+        "Aṅgiras"
+      ],
+      "refs": [
+        "OX01",
+        "OL04",
+        "OS04",
+        "OR12",
+        "OR05",
+        "OR07",
+        "OR11"
+      ]
+    },
+    "Pulaha": {
+      "id": "o82_pulaha",
+      "names": [
+        "Pulaha"
+      ],
+      "refs": [
+        "OX01",
+        "OR07"
+      ]
+    },
+    "Kratu": {
+      "id": "o82_kratu",
+      "names": [
+        "Kratu"
+      ],
+      "refs": [
+        "OX01",
+        "OR07"
+      ]
+    },
+    "Pulastya": {
+      "id": "pulastya",
+      "names": [
+        "Pulastya"
+      ],
+      "refs": [
+        "OX01",
+        "OR12",
+        "OR07",
+        "OR11"
+      ]
+    },
+    "Vasiṣṭha": {
+      "id": "vasistha",
+      "names": [
+        "Vasiṣṭha"
+      ],
+      "refs": [
+        "OX01",
+        "OM07",
+        "OB07",
+        "OV04",
+        "OP13",
+        "OL08",
+        "OS08",
+        "OR01",
+        "OR02",
+        "OR06",
+        "OR07",
+        "OR09"
+      ]
+    },
+    "Svārociṣa": {
+      "id": "manu_svarocisha",
+      "names": [
+        "Svārociṣa"
+      ],
+      "refs": [
+        "OM02",
+        "OX02",
+        "OB02"
+      ]
+    },
+    "Vipaścit": {
+      "id": "o82_vipascit",
+      "names": [
+        "Vipaścit"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Ūrja": {
+      "id": "o82_urja",
+      "names": [
+        "Ūrja"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Stambha": {
+      "id": "o82_stambha",
+      "names": [
+        "Stambha"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Prāṇa": {
+      "id": "o82_prana",
+      "names": [
+        "Prāṇa"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Dattoli": {
+      "id": "o82_dattoli",
+      "names": [
+        "Dattoli"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Ṛṣabha": {
+      "id": "o82_rsabha",
+      "names": [
+        "Ṛṣabha"
+      ],
+      "refs": [
+        "OM02",
+        "OX27",
+        "OL09",
+        "OS09"
+      ]
+    },
+    "Niścara": {
+      "id": "o82_niscara",
+      "names": [
+        "Niścara"
+      ],
+      "refs": [
+        "OM02",
+        "OM11"
+      ]
+    },
+    "Arvarīvān": {
+      "id": "o82_arvarivan",
+      "names": [
+        "Arvarīvān"
+      ],
+      "refs": [
+        "OM02"
+      ]
+    },
+    "Uttama": {
+      "id": "o82_uttama",
+      "names": [
+        "Uttama"
+      ],
+      "refs": [
+        "OM03",
+        "OX14",
+        "OM06",
+        "OX02",
+        "OB03"
+      ]
+    },
+    "Suśānti": {
+      "id": "o82_susanti",
+      "names": [
+        "Suśānti"
+      ],
+      "refs": [
+        "OM03",
+        "OX14"
+      ]
+    },
+    "Kaukuruṇḍi": {
+      "id": "o82_kaukurundi",
+      "names": [
+        "Kaukuruṇḍi"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Dālbhya": {
+      "id": "o82_dalbhya",
+      "names": [
+        "Dālbhya"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Śaṅkha": {
+      "id": "o82_sankha",
+      "names": [
+        "Śaṅkha"
+      ],
+      "refs": [
+        "OX03",
+        "OR07"
+      ]
+    },
+    "Pravahaṇa": {
+      "id": "o82_pravahana",
+      "names": [
+        "Pravahaṇa"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Śiva": {
+      "id": "o82_siva",
+      "names": [
+        "Śiva"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Sita": {
+      "id": "o82_sita",
+      "names": [
+        "Sita"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Sasmita": {
+      "id": "o82_sasmita",
+      "names": [
+        "Sasmita"
+      ],
+      "refs": [
+        "OX03"
+      ]
+    },
+    "Ūrjā": {
+      "id": "o82_urja_27",
+      "names": [
+        "Ūrjā"
+      ],
+      "refs": [
+        "OX13"
+      ]
+    },
+    "Rajas": {
+      "id": "o82_rajas",
+      "names": [
+        "Rajas"
+      ],
+      "refs": [
+        "OX13"
+      ]
+    },
+    "Gotra": {
+      "id": "o82_gotra",
+      "names": [
+        "Gotra"
+      ],
+      "refs": [
+        "OX13"
+      ]
+    },
+    "Ūrdhvabāhu": {
+      "id": "o82_urdhvabahu",
+      "names": [
+        "Ūrdhvabāhu"
+      ],
+      "refs": [
+        "OX13",
+        "OX14",
+        "OM05",
+        "OX05",
+        "OX15"
+      ]
+    },
+    "Savana": {
+      "id": "o82_savana",
+      "names": [
+        "Savana"
+      ],
+      "refs": [
+        "OX13",
+        "OX14",
+        "OM09"
+      ]
+    },
+    "Anagha": {
+      "id": "o82_anagha",
+      "names": [
+        "Anagha"
+      ],
+      "refs": [
+        "OX13",
+        "OX14",
+        "OM11"
+      ]
+    },
+    "Sutapas": {
+      "id": "o82_sutapas",
+      "names": [
+        "Sutapas"
+      ],
+      "refs": [
+        "OX13",
+        "OX14",
+        "OM12",
+        "OM13"
+      ]
+    },
+    "Śukra": {
+      "id": "o82_sukra",
+      "names": [
+        "Śukra"
+      ],
+      "refs": [
+        "OX13",
+        "OX14",
+        "OM14"
+      ]
+    },
+    "Rajordhva": {
+      "id": "o82_rajordhva",
+      "names": [
+        "Rajordhva"
+      ],
+      "refs": [
+        "OX14"
+      ]
+    },
+    "Tāmasa": {
+      "id": "tamasa_manu",
+      "names": [
+        "Tāmasa"
+      ],
+      "refs": [
+        "OM04",
+        "OX02",
+        "OB04"
+      ]
+    },
+    "Śibi": {
+      "id": "o82_sibi",
+      "names": [
+        "Śibi"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Jyotirdhāman": {
+      "id": "o82_jyotirdhaman",
+      "names": [
+        "Jyotirdhāman"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Pṛthu": {
+      "id": "o82_prthu",
+      "names": [
+        "Pṛthu"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Kāvya": {
+      "id": "o82_kavya",
+      "names": [
+        "Kāvya"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Caitra": {
+      "id": "o82_caitra",
+      "names": [
+        "Caitra"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Agni": {
+      "id": "o82_agni",
+      "names": [
+        "Agni"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Vanaka": {
+      "id": "o82_vanaka",
+      "names": [
+        "Vanaka"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Pīvara": {
+      "id": "o82_pivara",
+      "names": [
+        "Pīvara"
+      ],
+      "refs": [
+        "OM04"
+      ]
+    },
+    "Raivata": {
+      "id": "raivata_manu",
+      "names": [
+        "Raivata"
+      ],
+      "refs": [
+        "OM05",
+        "OX05",
+        "OX02",
+        "OB05"
+      ]
+    },
+    "Vibhu": {
+      "id": "o82_vibhu",
+      "names": [
+        "Vibhu"
+      ],
+      "refs": [
+        "OM05",
+        "OX05",
+        "OX15",
+        "OB05"
+      ]
+    },
+    "Hiraṇyaroman": {
+      "id": "o82_hiranyaroman",
+      "names": [
+        "Hiraṇyaroman"
+      ],
+      "refs": [
+        "OM05",
+        "OX05",
+        "OX15"
+      ]
+    },
+    "Vedaśrī": {
+      "id": "o82_vedasri",
+      "names": [
+        "Vedaśrī"
+      ],
+      "refs": [
+        "OM05",
+        "OX05",
+        "OX15"
+      ]
+    },
+    "Vedabāhu": {
+      "id": "o82_vedabahu",
+      "names": [
+        "Vedabāhu"
+      ],
+      "refs": [
+        "OM05",
+        "OX05"
+      ]
+    },
+    "Sudhāman": {
+      "id": "o82_sudhaman",
+      "names": [
+        "Sudhāman"
+      ],
+      "refs": [
+        "OM05",
+        "OX15",
+        "OL06",
+        "OL13"
+      ]
+    },
+    "Parjanya": {
+      "id": "o82_parjanya",
+      "names": [
+        "Parjanya"
+      ],
+      "refs": [
+        "OM05",
+        "OX05",
+        "OX15"
+      ]
+    },
+    "Yajus": {
+      "id": "o82_yajus",
+      "names": [
+        "Yajus"
+      ],
+      "refs": [
+        "OX05"
+      ]
+    },
+    "Satyanetra": {
+      "id": "o82_satyanetra",
+      "names": [
+        "Satyanetra"
+      ],
+      "refs": [
+        "OX05",
+        "OX15"
+      ]
+    },
+    "Davabāhu": {
+      "id": "o82_davabahu",
+      "names": [
+        "Davabāhu"
+      ],
+      "refs": [
+        "OX15"
+      ]
+    },
+    "Cākṣuṣa": {
+      "id": "cakshusha_manu",
+      "names": [
+        "Cākṣuṣa"
+      ],
+      "refs": [
+        "OM06",
+        "OX02",
+        "OB06"
+      ]
+    },
+    "Manojava": {
+      "id": "o82_manojava",
+      "names": [
+        "Manojava"
+      ],
+      "refs": [
+        "OM06"
+      ]
+    },
+    "Sumedhas": {
+      "id": "o82_sumedhas",
+      "names": [
+        "Sumedhas"
+      ],
+      "refs": [
+        "OM06"
+      ]
+    },
+    "Virajas": {
+      "id": "o82_virajas",
+      "names": [
+        "Virajas"
+      ],
+      "refs": [
+        "OM06",
+        "OL06",
+        "OL13"
+      ]
+    },
+    "Haviṣmat": {
+      "id": "o82_havismat",
+      "names": [
+        "Haviṣmat"
+      ],
+      "refs": [
+        "OM06",
+        "OM10",
+        "OM11"
+      ]
+    },
+    "Madhu": {
+      "id": "o82_madhu",
+      "names": [
+        "Madhu"
+      ],
+      "refs": [
+        "OM06"
+      ]
+    },
+    "Atināman": {
+      "id": "o82_atinaman",
+      "names": [
+        "Atināman"
+      ],
+      "refs": [
+        "OM06"
+      ]
+    },
+    "Sahiṣṇu": {
+      "id": "o82_sahisnu",
+      "names": [
+        "Sahiṣṇu"
+      ],
+      "refs": [
+        "OM06",
+        "OY09",
+        "OL26",
+        "OS26"
+      ]
+    },
+    "Vaivasvata": {
+      "id": "manu_vaivasvata",
+      "names": [
+        "Vaivasvata"
+      ],
+      "refs": [
+        "OM07",
+        "OX02",
+        "OB07",
+        "OP00",
+        "OL00",
+        "OS29",
+        "OR08"
+      ]
+    },
+    "Purandara": {
+      "id": "o82_purandara",
+      "names": [
+        "Purandara"
+      ],
+      "refs": [
+        "OM07",
+        "OB07",
+        "OR03",
+        "OR04"
+      ]
+    },
+    "Kāśyapa": {
+      "id": "kasyapa",
+      "names": [
+        "Kāśyapa"
+      ],
+      "refs": [
+        "OM07",
+        "OL13",
+        "OL16"
+      ]
+    },
+    "Jamadagni": {
+      "id": "o82_jamadagni",
+      "names": [
+        "Jamadagni"
+      ],
+      "refs": [
+        "OM07",
+        "OB07",
+        "OR01",
+        "OR02",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Gautama": {
+      "id": "gautama",
+      "names": [
+        "Gautama"
+      ],
+      "refs": [
+        "OM07",
+        "OB07",
+        "OV07",
+        "OY07",
+        "OP16",
+        "OL14",
+        "OS14",
+        "OL20",
+        "OS20",
+        "OL21",
+        "OR01",
+        "OR02",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Viśvāmitra": {
+      "id": "visvamitra",
+      "names": [
+        "Viśvāmitra"
+      ],
+      "refs": [
+        "OM07",
+        "OB07",
+        "OR01",
+        "OR02",
+        "OR05",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Bharadvāja": {
+      "id": "bharadvaja",
+      "names": [
+        "Bharadvāja"
+      ],
+      "refs": [
+        "OM07",
+        "OB07",
+        "OV07",
+        "OP16",
+        "OL19",
+        "OS19",
+        "OR01",
+        "OR02",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Sāvarṇi": {
+      "id": "manu_savarni",
+      "names": [
+        "Sāvarṇi"
+      ],
+      "refs": [
+        "OM08",
+        "OB08"
+      ]
+    },
+    "Bali": {
+      "id": "o82_bali",
+      "names": [
+        "Bali"
+      ],
+      "refs": [
+        "OM08",
+        "OB08",
+        "OS13"
+      ]
+    },
+    "Dīptimat": {
+      "id": "o82_diptimat",
+      "names": [
+        "Dīptimat"
+      ],
+      "refs": [
+        "OM08",
+        "OB08"
+      ]
+    },
+    "Gālava": {
+      "id": "o82_galava",
+      "names": [
+        "Gālava"
+      ],
+      "refs": [
+        "OM08",
+        "OB08",
+        "OR02"
+      ]
+    },
+    "Rāma": {
+      "id": "o82_rama",
+      "names": [
+        "Rāma"
+      ],
+      "refs": [
+        "OM08",
+        "OB08"
+      ]
+    },
+    "Kṛpa": {
+      "id": "o82_krpa",
+      "names": [
+        "Kṛpa"
+      ],
+      "refs": [
+        "OM08",
+        "OB08"
+      ]
+    },
+    "Drauṇi": {
+      "id": "o82_drauni",
+      "names": [
+        "Drauṇi"
+      ],
+      "refs": [
+        "OM08",
+        "OP20"
+      ]
+    },
+    "Vyāsa": {
+      "id": "vyasa",
+      "names": [
+        "Vyāsa"
+      ],
+      "refs": [
+        "OM08",
+        "OR12",
+        "OR07",
+        "OR10",
+        "OR11"
+      ]
+    },
+    "Ṛśyaśṛṅga": {
+      "id": "o82_rsyasrnga",
+      "names": [
+        "Ṛśyaśṛṅga"
+      ],
+      "refs": [
+        "OM08"
+      ]
+    },
+    "Dakṣasāvarṇi": {
+      "id": "manu_9",
+      "names": [
+        "Dakṣasāvarṇi"
+      ],
+      "refs": [
+        "OM09",
+        "OB09"
+      ]
+    },
+    "Adbhuta": {
+      "id": "o82_adbhuta",
+      "names": [
+        "Adbhuta"
+      ],
+      "refs": [
+        "OM09",
+        "OB09"
+      ]
+    },
+    "Dyutimat": {
+      "id": "o82_dyutimat",
+      "names": [
+        "Dyutimat"
+      ],
+      "refs": [
+        "OM09"
+      ]
+    },
+    "Bhavya": {
+      "id": "o82_bhavya",
+      "names": [
+        "Bhavya"
+      ],
+      "refs": [
+        "OM09"
+      ]
+    },
+    "Vasu": {
+      "id": "o82_vasu",
+      "names": [
+        "Vasu"
+      ],
+      "refs": [
+        "OM09"
+      ]
+    },
+    "Medhātithi": {
+      "id": "o82_medhatithi",
+      "names": [
+        "Medhātithi"
+      ],
+      "refs": [
+        "OM09",
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Jyotiṣmat": {
+      "id": "o82_jyotismat",
+      "names": [
+        "Jyotiṣmat"
+      ],
+      "refs": [
+        "OM09"
+      ]
+    },
+    "Satya": {
+      "id": "o82_satya",
+      "names": [
+        "Satya"
+      ],
+      "refs": [
+        "OM09",
+        "OM10",
+        "OS02"
+      ]
+    },
+    "Brahmasāvarṇi": {
+      "id": "o82_brahmasavarni",
+      "names": [
+        "Brahmasāvarṇi"
+      ],
+      "refs": [
+        "OM10",
+        "OB10"
+      ]
+    },
+    "Śānti": {
+      "id": "o82_santi",
+      "names": [
+        "Śānti"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Sukṛti": {
+      "id": "o82_sukrti",
+      "names": [
+        "Sukṛti"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Apāṃmūrti": {
+      "id": "o82_apammurti",
+      "names": [
+        "Apāṃmūrti"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Nābhāga": {
+      "id": "o82_nabhaga",
+      "names": [
+        "Nābhāga"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Apratimaujas": {
+      "id": "o82_apratimaujas",
+      "names": [
+        "Apratimaujas"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Satyaketu": {
+      "id": "o82_satyaketu",
+      "names": [
+        "Satyaketu"
+      ],
+      "refs": [
+        "OM10"
+      ]
+    },
+    "Dharmasāvarṇi": {
+      "id": "o82_dharmasavarni",
+      "names": [
+        "Dharmasāvarṇi"
+      ],
+      "refs": [
+        "OM11",
+        "OB11"
+      ]
+    },
+    "Vṛṣa": {
+      "id": "o82_vrsa",
+      "names": [
+        "Vṛṣa"
+      ],
+      "refs": [
+        "OM11"
+      ]
+    },
+    "Agnitejas": {
+      "id": "o82_agnitejas",
+      "names": [
+        "Agnitejas"
+      ],
+      "refs": [
+        "OM11"
+      ]
+    },
+    "Vapuṣmat": {
+      "id": "o82_vapusmat",
+      "names": [
+        "Vapuṣmat"
+      ],
+      "refs": [
+        "OM11"
+      ]
+    },
+    "Viṣṇu": {
+      "id": "vishnu",
+      "names": [
+        "Viṣṇu"
+      ],
+      "refs": [
+        "OM11",
+        "OR07"
+      ]
+    },
+    "Āruṇi": {
+      "id": "o82_aruni",
+      "names": [
+        "Āruṇi"
+      ],
+      "refs": [
+        "OM11"
+      ]
+    },
+    "Sāvarṇi, son of Rudra": {
+      "id": "o82_savarni_son_of_rudra",
+      "names": [
+        "Sāvarṇi, son of Rudra"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Ṛtadhāman": {
+      "id": "o82_rtadhaman",
+      "names": [
+        "Ṛtadhāman"
+      ],
+      "refs": [
+        "OM12",
+        "OB12"
+      ]
+    },
+    "Tapasvin": {
+      "id": "o82_tapasvin",
+      "names": [
+        "Tapasvin"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Tapomūrti": {
+      "id": "o82_tapomurti",
+      "names": [
+        "Tapomūrti"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Taporati": {
+      "id": "o82_taporati",
+      "names": [
+        "Taporati"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Tapodhṛti": {
+      "id": "o82_tapodhrti",
+      "names": [
+        "Tapodhṛti"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Dyuti": {
+      "id": "o82_dyuti",
+      "names": [
+        "Dyuti"
+      ],
+      "refs": [
+        "OM12"
+      ]
+    },
+    "Tapodhana": {
+      "id": "o82_tapodhana",
+      "names": [
+        "Tapodhana"
+      ],
+      "refs": [
+        "OM12",
+        "OL10"
+      ]
+    },
+    "Raucya": {
+      "id": "o82_raucya",
+      "names": [
+        "Raucya"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Divaspati": {
+      "id": "o82_divaspati",
+      "names": [
+        "Divaspati"
+      ],
+      "refs": [
+        "OM13",
+        "OB13"
+      ]
+    },
+    "Nirmoha": {
+      "id": "o82_nirmoha",
+      "names": [
+        "Nirmoha"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Tattvadarśin": {
+      "id": "o82_tattvadarsin",
+      "names": [
+        "Tattvadarśin"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Niṣprakampa": {
+      "id": "o82_nisprakampa",
+      "names": [
+        "Niṣprakampa"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Nirutsuka": {
+      "id": "o82_nirutsuka",
+      "names": [
+        "Nirutsuka"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Dhṛtimat": {
+      "id": "o82_dhrtimat",
+      "names": [
+        "Dhṛtimat"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Avyaya": {
+      "id": "o82_avyaya",
+      "names": [
+        "Avyaya"
+      ],
+      "refs": [
+        "OM13"
+      ]
+    },
+    "Bhautya": {
+      "id": "manu_bhautya",
+      "names": [
+        "Bhautya"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Śuci": {
+      "id": "o82_suci",
+      "names": [
+        "Śuci"
+      ],
+      "refs": [
+        "OM14",
+        "OB14"
+      ]
+    },
+    "Agnibāhu": {
+      "id": "o82_agnibahu",
+      "names": [
+        "Agnibāhu"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Māgadha": {
+      "id": "o82_magadha",
+      "names": [
+        "Māgadha"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Agnīdhra": {
+      "id": "o82_agnidhra",
+      "names": [
+        "Agnīdhra"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Yukta": {
+      "id": "o82_yukta",
+      "names": [
+        "Yukta"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Jita": {
+      "id": "o82_jita",
+      "names": [
+        "Jita"
+      ],
+      "refs": [
+        "OM14"
+      ]
+    },
+    "Yajña": {
+      "id": "o82_yajna",
+      "names": [
+        "Yajña"
+      ],
+      "refs": [
+        "OB01"
+      ]
+    },
+    "Rocana": {
+      "id": "o82_rocana",
+      "names": [
+        "Rocana"
+      ],
+      "refs": [
+        "OB02"
+      ]
+    },
+    "Satyajit": {
+      "id": "o82_satyajit",
+      "names": [
+        "Satyajit"
+      ],
+      "refs": [
+        "OB03"
+      ]
+    },
+    "Pramada": {
+      "id": "o82_pramada",
+      "names": [
+        "Pramada"
+      ],
+      "refs": [
+        "OB03"
+      ]
+    },
+    "Triśikha": {
+      "id": "o82_trisikha",
+      "names": [
+        "Triśikha"
+      ],
+      "refs": [
+        "OB04"
+      ]
+    },
+    "Mantradruma": {
+      "id": "o82_mantradruma",
+      "names": [
+        "Mantradruma"
+      ],
+      "refs": [
+        "OB06"
+      ]
+    },
+    "Kaśyapa": {
+      "id": "kasyapa",
+      "names": [
+        "Kaśyapa"
+      ],
+      "refs": [
+        "OB07",
+        "OR01",
+        "OR02",
+        "OR05",
+        "OR06",
+        "OR07"
+      ]
+    },
+    "Droṇaputra": {
+      "id": "o82_dronaputra",
+      "names": [
+        "Droṇaputra"
+      ],
+      "refs": [
+        "OB08"
+      ]
+    },
+    "Ṛṣyaśṛṅga": {
+      "id": "o82_rsyasrnga_131",
+      "names": [
+        "Ṛṣyaśṛṅga"
+      ],
+      "refs": [
+        "OB08",
+        "OR07"
+      ]
+    },
+    "Bādarāyaṇa": {
+      "id": "o82_badarayana",
+      "names": [
+        "Bādarāyaṇa"
+      ],
+      "refs": [
+        "OB08"
+      ]
+    },
+    "Śambhu": {
+      "id": "o82_sambhu",
+      "names": [
+        "Śambhu"
+      ],
+      "refs": [
+        "OB10"
+      ]
+    },
+    "Vaidhṛta": {
+      "id": "o82_vaidhrta",
+      "names": [
+        "Vaidhṛta"
+      ],
+      "refs": [
+        "OB11"
+      ]
+    },
+    "Rudrasāvarṇi": {
+      "id": "o82_rudrasavarni",
+      "names": [
+        "Rudrasāvarṇi"
+      ],
+      "refs": [
+        "OB12"
+      ]
+    },
+    "Devasāvarṇi": {
+      "id": "o82_devasavarni",
+      "names": [
+        "Devasāvarṇi"
+      ],
+      "refs": [
+        "OB13"
+      ]
+    },
+    "Indrasāvarṇi": {
+      "id": "o82_indrasavarni",
+      "names": [
+        "Indrasāvarṇi"
+      ],
+      "refs": [
+        "OB14"
+      ]
+    },
+    "Svāyaṃbhuva-Manu": {
+      "id": "o82_svayambhuva_manu",
+      "names": [
+        "Svāyaṃbhuva-Manu"
+      ],
+      "refs": [
+        "OV01"
+      ]
+    },
+    "Prajāpati": {
+      "id": "o82_prajapati",
+      "names": [
+        "Prajāpati"
+      ],
+      "refs": [
+        "OV02",
+        "OP11",
+        "OL02",
+        "OS02"
+      ]
+    },
+    "Uśanas": {
+      "id": "o82_usanas",
+      "names": [
+        "Uśanas"
+      ],
+      "refs": [
+        "OV03",
+        "OP12",
+        "OL16"
+      ]
+    },
+    "Bṛhaspati": {
+      "id": "o82_brhaspati",
+      "names": [
+        "Bṛhaspati"
+      ],
+      "refs": [
+        "OV03",
+        "OP12",
+        "OL16"
+      ]
+    },
+    "Savitṛ": {
+      "id": "o82_savitr",
+      "names": [
+        "Savitṛ"
+      ],
+      "refs": [
+        "OV03",
+        "OP12",
+        "OL05",
+        "OS05"
+      ]
+    },
+    "Mṛtyu": {
+      "id": "o82_mrtyu",
+      "names": [
+        "Mṛtyu"
+      ],
+      "refs": [
+        "OV03",
+        "OP12",
+        "OL06",
+        "OS06"
+      ]
+    },
+    "Indra": {
+      "id": "indra",
+      "names": [
+        "Indra"
+      ],
+      "refs": [
+        "OV04",
+        "OP13"
+      ]
+    },
+    "Sārasvata": {
+      "id": "o82_sarasvata",
+      "names": [
+        "Sārasvata"
+      ],
+      "refs": [
+        "OV04",
+        "OP13",
+        "OL07",
+        "OL09",
+        "OS09"
+      ]
+    },
+    "Tridhāman": {
+      "id": "o82_tridhaman",
+      "names": [
+        "Tridhāman"
+      ],
+      "refs": [
+        "OV04",
+        "OP13",
+        "OS10"
+      ]
+    },
+    "Trivṛṣa": {
+      "id": "o82_trivrsa",
+      "names": [
+        "Trivṛṣa"
+      ],
+      "refs": [
+        "OV05",
+        "OP14"
+      ]
+    },
+    "Śatatejas": {
+      "id": "o82_satatejas",
+      "names": [
+        "Śatatejas"
+      ],
+      "refs": [
+        "OV05",
+        "OL12",
+        "OS12"
+      ]
+    },
+    "Dharma": {
+      "id": "o82_dharma",
+      "names": [
+        "Dharma"
+      ],
+      "refs": [
+        "OV05",
+        "OL13",
+        "OS13"
+      ]
+    },
+    "Tarakṣu": {
+      "id": "o82_taraksu",
+      "names": [
+        "Tarakṣu"
+      ],
+      "refs": [
+        "OV05",
+        "OL14"
+      ]
+    },
+    "Tryāruṇi": {
+      "id": "o82_tryaruni",
+      "names": [
+        "Tryāruṇi"
+      ],
+      "refs": [
+        "OV06"
+      ]
+    },
+    "Dhanañjaya": {
+      "id": "o82_dhananjaya",
+      "names": [
+        "Dhanañjaya"
+      ],
+      "refs": [
+        "OV06"
+      ]
+    },
+    "Kṛtañjaya": {
+      "id": "o82_krtanjaya",
+      "names": [
+        "Kṛtañjaya"
+      ],
+      "refs": [
+        "OV06"
+      ]
+    },
+    "Ṛtañjaya": {
+      "id": "o82_rtanjaya",
+      "names": [
+        "Ṛtañjaya"
+      ],
+      "refs": [
+        "OV06",
+        "OL18",
+        "OS18"
+      ]
+    },
+    "Rājaśravas": {
+      "id": "o82_rajasravas",
+      "names": [
+        "Rājaśravas"
+      ],
+      "refs": [
+        "OV07"
+      ]
+    },
+    "Śuṣmāyaṇa": {
+      "id": "o82_susmayana",
+      "names": [
+        "Śuṣmāyaṇa"
+      ],
+      "refs": [
+        "OV07",
+        "OP17",
+        "OL22",
+        "OS22"
+      ]
+    },
+    "Tṛṇabindu": {
+      "id": "o82_trnabindu",
+      "names": [
+        "Tṛṇabindu"
+      ],
+      "refs": [
+        "OV08",
+        "OX27",
+        "OP17",
+        "OL23",
+        "OS23"
+      ]
+    },
+    "Vālmīki": {
+      "id": "valmiki",
+      "names": [
+        "Vālmīki"
+      ],
+      "refs": [
+        "OV08",
+        "OX27",
+        "OP18",
+        "OR12",
+        "OR11"
+      ]
+    },
+    "Śakti": {
+      "id": "o82_sakti",
+      "names": [
+        "Śakti"
+      ],
+      "refs": [
+        "OV08",
+        "OP18",
+        "OL25",
+        "OS25"
+      ]
+    },
+    "Parāśara": {
+      "id": "parasara",
+      "names": [
+        "Parāśara"
+      ],
+      "refs": [
+        "OV08",
+        "OP18",
+        "OL09",
+        "OL26",
+        "OS26",
+        "OR07"
+      ]
+    },
+    "Kṛṣṇadvaipāyana": {
+      "id": "o82_krsnadvaipayana",
+      "names": [
+        "Kṛṣṇadvaipāyana"
+      ],
+      "refs": [
+        "OV09",
+        "OX27",
+        "OP19",
+        "OP20",
+        "OL29"
+      ]
+    },
+    "Śveta": {
+      "id": "o82_sveta",
+      "names": [
+        "Śveta"
+      ],
+      "refs": [
+        "OY02",
+        "OY09",
+        "OL01",
+        "OS01",
+        "OL23",
+        "OS23"
+      ]
+    },
+    "Subhānu": {
+      "id": "o82_subhanu",
+      "names": [
+        "Subhānu"
+      ],
+      "refs": [
+        "OY05"
+      ]
+    },
+    "Damana": {
+      "id": "o82_damana",
+      "names": [
+        "Damana"
+      ],
+      "refs": [
+        "OY05",
+        "OL03",
+        "OS03"
+      ]
+    },
+    "Suhotra": {
+      "id": "o82_suhotra",
+      "names": [
+        "Suhotra"
+      ],
+      "refs": [
+        "OY05",
+        "OL04",
+        "OS04"
+      ]
+    },
+    "Kaṅkaṇa": {
+      "id": "o82_kankana",
+      "names": [
+        "Kaṅkaṇa"
+      ],
+      "refs": [
+        "OY05"
+      ]
+    },
+    "Lokākṣi": {
+      "id": "o82_lokaksi",
+      "names": [
+        "Lokākṣi"
+      ],
+      "refs": [
+        "OY05",
+        "OS06"
+      ]
+    },
+    "Jaigīṣavya": {
+      "id": "o82_jaigisavya",
+      "names": [
+        "Jaigīṣavya"
+      ],
+      "refs": [
+        "OY05",
+        "OL07",
+        "OS07"
+      ]
+    },
+    "Dadhivāha": {
+      "id": "o82_dadhivaha",
+      "names": [
+        "Dadhivāha"
+      ],
+      "refs": [
+        "OY06"
+      ]
+    },
+    "Vṛṣabha": {
+      "id": "o82_vrsabha",
+      "names": [
+        "Vṛṣabha"
+      ],
+      "refs": [
+        "OY06"
+      ]
+    },
+    "Bhṛgu": {
+      "id": "o82_bhrgu",
+      "names": [
+        "Bhṛgu"
+      ],
+      "refs": [
+        "OY06",
+        "OX10",
+        "OR12",
+        "OR05",
+        "OR07",
+        "OR11"
+      ]
+    },
+    "Ugra": {
+      "id": "o82_ugra",
+      "names": [
+        "Ugra"
+      ],
+      "refs": [
+        "OY06",
+        "OL11"
+      ]
+    },
+    "Balī": {
+      "id": "o82_bali_173",
+      "names": [
+        "Balī"
+      ],
+      "refs": [
+        "OY07"
+      ]
+    },
+    "Vedaśīrṣa": {
+      "id": "o82_vedasirsa",
+      "names": [
+        "Vedaśīrṣa"
+      ],
+      "refs": [
+        "OY07"
+      ]
+    },
+    "Gokarṇa": {
+      "id": "o82_gokarna",
+      "names": [
+        "Gokarṇa"
+      ],
+      "refs": [
+        "OY08",
+        "OX16",
+        "OL16",
+        "OS16"
+      ]
+    },
+    "Guhāvāsa": {
+      "id": "o82_guhavasa",
+      "names": [
+        "Guhāvāsa"
+      ],
+      "refs": [
+        "OY08"
+      ]
+    },
+    "Śikhaṇḍin": {
+      "id": "o82_sikhandin",
+      "names": [
+        "Śikhaṇḍin"
+      ],
+      "refs": [
+        "OY08",
+        "OL18",
+        "OS18"
+      ]
+    },
+    "Jaṭāmālin": {
+      "id": "o82_jatamalin",
+      "names": [
+        "Jaṭāmālin"
+      ],
+      "refs": [
+        "OY08",
+        "OL19"
+      ]
+    },
+    "Aṭṭahāsa": {
+      "id": "o82_attahasa",
+      "names": [
+        "Aṭṭahāsa"
+      ],
+      "refs": [
+        "OY08",
+        "OL20",
+        "OS20"
+      ]
+    },
+    "Dāruka": {
+      "id": "o82_daruka",
+      "names": [
+        "Dāruka"
+      ],
+      "refs": [
+        "OY08",
+        "OL21",
+        "OS21"
+      ]
+    },
+    "Lāṅgalin": {
+      "id": "o82_langalin",
+      "names": [
+        "Lāṅgalin"
+      ],
+      "refs": [
+        "OY08"
+      ]
+    },
+    "Śūlī": {
+      "id": "o82_suli",
+      "names": [
+        "Śūlī"
+      ],
+      "refs": [
+        "OY09",
+        "OX10",
+        "OX24",
+        "OL24",
+        "OS24"
+      ]
+    },
+    "Ḍiṇḍī": {
+      "id": "o82_dindi",
+      "names": [
+        "Ḍiṇḍī"
+      ],
+      "refs": [
+        "OY09"
+      ]
+    },
+    "Muṇḍī": {
+      "id": "o82_mundi",
+      "names": [
+        "Muṇḍī"
+      ],
+      "refs": [
+        "OY09"
+      ]
+    },
+    "Somaśarman": {
+      "id": "o82_somasarman",
+      "names": [
+        "Somaśarman"
+      ],
+      "refs": [
+        "OY09",
+        "OL27",
+        "OS27"
+      ]
+    },
+    "Nakulīśa": {
+      "id": "o82_nakulisa",
+      "names": [
+        "Nakulīśa"
+      ],
+      "refs": [
+        "OY09",
+        "OY10",
+        "OX10",
+        "OL00"
+      ]
+    },
+    "Sutejas": {
+      "id": "o82_sutejas",
+      "names": [
+        "Sutejas"
+      ],
+      "refs": [
+        "OX27"
+      ]
+    },
+    "Sucakṣus": {
+      "id": "o82_sucaksus",
+      "names": [
+        "Sucakṣus"
+      ],
+      "refs": [
+        "OX27"
+      ]
+    },
+    "Vācaśravas": {
+      "id": "o82_vacasravas",
+      "names": [
+        "Vācaśravas"
+      ],
+      "refs": [
+        "OX27",
+        "OL18",
+        "OL21"
+      ]
+    },
+    "Jātūkarṇa": {
+      "id": "o82_jatukarna",
+      "names": [
+        "Jātūkarṇa"
+      ],
+      "refs": [
+        "OX27"
+      ]
+    },
+    "Subhāva": {
+      "id": "o82_subhava",
+      "names": [
+        "Subhāva"
+      ],
+      "refs": [
+        "OX10"
+      ]
+    },
+    "Svayambhū": {
+      "id": "o82_svayambhu",
+      "names": [
+        "Svayambhū"
+      ],
+      "refs": [
+        "OP11"
+      ]
+    },
+    "Bhāradvāja": {
+      "id": "o82_bharadvaja",
+      "names": [
+        "Bhāradvāja"
+      ],
+      "refs": [
+        "OP14"
+      ]
+    },
+    "Antarikṣa": {
+      "id": "o82_antariksa",
+      "names": [
+        "Antarikṣa"
+      ],
+      "refs": [
+        "OP14"
+      ]
+    },
+    "Varṇin": {
+      "id": "o82_varnin",
+      "names": [
+        "Varṇin"
+      ],
+      "refs": [
+        "OP14"
+      ]
+    },
+    "Trayyāruṇa": {
+      "id": "o82_trayyaruna",
+      "names": [
+        "Trayyāruṇa"
+      ],
+      "refs": [
+        "OP15"
+      ]
+    },
+    "Dhanaṃjaya": {
+      "id": "o82_dhanamjaya",
+      "names": [
+        "Dhanaṃjaya"
+      ],
+      "refs": [
+        "OP15"
+      ]
+    },
+    "Kratuṃjaya": {
+      "id": "o82_kratumjaya",
+      "names": [
+        "Kratuṃjaya"
+      ],
+      "refs": [
+        "OP15"
+      ]
+    },
+    "Ṛṇajya": {
+      "id": "o82_rnajya",
+      "names": [
+        "Ṛṇajya"
+      ],
+      "refs": [
+        "OP15"
+      ]
+    },
+    "Haryātmā": {
+      "id": "o82_haryatma",
+      "names": [
+        "Haryātmā"
+      ],
+      "refs": [
+        "OP16"
+      ]
+    },
+    "Vena": {
+      "id": "o82_vena",
+      "names": [
+        "Vena"
+      ],
+      "refs": [
+        "OP17"
+      ]
+    },
+    "Vājaśravas": {
+      "id": "o82_vajasravas",
+      "names": [
+        "Vājaśravas"
+      ],
+      "refs": [
+        "OP17"
+      ]
+    },
+    "Soma": {
+      "id": "o82_soma",
+      "names": [
+        "Soma"
+      ],
+      "refs": [
+        "OP17"
+      ]
+    },
+    "Ṛkṣa": {
+      "id": "o82_rksa",
+      "names": [
+        "Ṛkṣa"
+      ],
+      "refs": [
+        "OP18",
+        "OX24",
+        "OL24"
+      ]
+    },
+    "Jātukarṇa": {
+      "id": "o82_jatukarna_205",
+      "names": [
+        "Jātukarṇa"
+      ],
+      "refs": [
+        "OP19"
+      ]
+    },
+    "Madana": {
+      "id": "o82_madana",
+      "names": [
+        "Madana"
+      ],
+      "refs": [
+        "OL00",
+        "OS00"
+      ]
+    },
+    "Subālaka": {
+      "id": "o82_subalaka",
+      "names": [
+        "Subālaka"
+      ],
+      "refs": [
+        "OL00"
+      ]
+    },
+    "Sañjaya": {
+      "id": "o82_sanjaya",
+      "names": [
+        "Sañjaya"
+      ],
+      "refs": [
+        "OX16"
+      ]
+    },
+    "Supālaka": {
+      "id": "o82_supalaka",
+      "names": [
+        "Supālaka"
+      ],
+      "refs": [
+        "OS00"
+      ]
+    },
+    "Lakulīśvara": {
+      "id": "o82_lakulisvara",
+      "names": [
+        "Lakulīśvara"
+      ],
+      "refs": [
+        "OS00"
+      ]
+    },
+    "Śaṃkha": {
+      "id": "o82_samkha",
+      "names": [
+        "Śaṃkha"
+      ],
+      "refs": [
+        "OS30"
+      ]
+    },
+    "Āṇḍaja": {
+      "id": "o82_andaja",
+      "names": [
+        "Āṇḍaja"
+      ],
+      "refs": [
+        "OS30"
+      ]
+    },
+    "Śvetaśikha": {
+      "id": "o82_svetasikha",
+      "names": [
+        "Śvetaśikha"
+      ],
+      "refs": [
+        "OL01"
+      ]
+    },
+    "Śvetāsya": {
+      "id": "o82_svetasya",
+      "names": [
+        "Śvetāsya"
+      ],
+      "refs": [
+        "OL01"
+      ]
+    },
+    "Śvetalohita": {
+      "id": "o82_svetalohita",
+      "names": [
+        "Śvetalohita"
+      ],
+      "refs": [
+        "OL01"
+      ]
+    },
+    "Sadya": {
+      "id": "o82_sadya",
+      "names": [
+        "Sadya"
+      ],
+      "refs": [
+        "OL02"
+      ]
+    },
+    "Sutāra": {
+      "id": "o82_sutara",
+      "names": [
+        "Sutāra"
+      ],
+      "refs": [
+        "OL02",
+        "OS02"
+      ]
+    },
+    "Dundubhi": {
+      "id": "o82_dundubhi",
+      "names": [
+        "Dundubhi"
+      ],
+      "refs": [
+        "OL02"
+      ]
+    },
+    "Śatarūpa": {
+      "id": "o82_satarupa",
+      "names": [
+        "Śatarūpa"
+      ],
+      "refs": [
+        "OL02"
+      ]
+    },
+    "Ṛcīka": {
+      "id": "o82_rcika",
+      "names": [
+        "Ṛcīka"
+      ],
+      "refs": [
+        "OL02",
+        "OL18"
+      ]
+    },
+    "Ketumat": {
+      "id": "o82_ketumat",
+      "names": [
+        "Ketumat"
+      ],
+      "refs": [
+        "OL02",
+        "OL21"
+      ]
+    },
+    "Bhārgava": {
+      "id": "o82_bhargava",
+      "names": [
+        "Bhārgava"
+      ],
+      "refs": [
+        "OL03",
+        "OS03",
+        "OL09"
+      ]
+    },
+    "Vikośa": {
+      "id": "o82_vikosa",
+      "names": [
+        "Vikośa"
+      ],
+      "refs": [
+        "OL03"
+      ]
+    },
+    "Vikeśa": {
+      "id": "o82_vikesa",
+      "names": [
+        "Vikeśa"
+      ],
+      "refs": [
+        "OL03"
+      ]
+    },
+    "Vipāśa": {
+      "id": "o82_vipasa",
+      "names": [
+        "Vipāśa"
+      ],
+      "refs": [
+        "OL03"
+      ]
+    },
+    "Śāpanāśana": {
+      "id": "o82_sapanasana",
+      "names": [
+        "Śāpanāśana"
+      ],
+      "refs": [
+        "OL03"
+      ]
+    },
+    "Sumukha": {
+      "id": "o82_sumukha",
+      "names": [
+        "Sumukha"
+      ],
+      "refs": [
+        "OL04"
+      ]
+    },
+    "Durmukha": {
+      "id": "o82_durmukha",
+      "names": [
+        "Durmukha"
+      ],
+      "refs": [
+        "OL04"
+      ]
+    },
+    "Durdara": {
+      "id": "o82_durdara",
+      "names": [
+        "Durdara"
+      ],
+      "refs": [
+        "OL04"
+      ]
+    },
+    "Duratikrama": {
+      "id": "o82_duratikrama",
+      "names": [
+        "Duratikrama"
+      ],
+      "refs": [
+        "OL04"
+      ]
+    },
+    "Kaṅka": {
+      "id": "o82_kanka",
+      "names": [
+        "Kaṅka"
+      ],
+      "refs": [
+        "OL05",
+        "OS05"
+      ]
+    },
+    "Sanaka": {
+      "id": "o82_sanaka",
+      "names": [
+        "Sanaka"
+      ],
+      "refs": [
+        "OL05"
+      ]
+    },
+    "Sanandana": {
+      "id": "o82_sanandana",
+      "names": [
+        "Sanandana"
+      ],
+      "refs": [
+        "OL05"
+      ]
+    },
+    "Sanātana": {
+      "id": "o82_sanatana",
+      "names": [
+        "Sanātana"
+      ],
+      "refs": [
+        "OL05"
+      ]
+    },
+    "Sanatkumāra": {
+      "id": "sanatkumara",
+      "names": [
+        "Sanatkumāra"
+      ],
+      "refs": [
+        "OL05"
+      ]
+    },
+    "Logākṣi": {
+      "id": "o82_logaksi",
+      "names": [
+        "Logākṣi"
+      ],
+      "refs": [
+        "OL06"
+      ]
+    },
+    "Śaṅkhapādraja": {
+      "id": "o82_sankhapadraja",
+      "names": [
+        "Śaṅkhapādraja"
+      ],
+      "refs": [
+        "OL06"
+      ]
+    },
+    "Śatakratu": {
+      "id": "o82_satakratu",
+      "names": [
+        "Śatakratu"
+      ],
+      "refs": [
+        "OL07",
+        "OS07"
+      ]
+    },
+    "Megha": {
+      "id": "o82_megha",
+      "names": [
+        "Megha"
+      ],
+      "refs": [
+        "OL07"
+      ]
+    },
+    "Meghavāha": {
+      "id": "o82_meghavaha",
+      "names": [
+        "Meghavāha"
+      ],
+      "refs": [
+        "OL07"
+      ]
+    },
+    "Suvāhana": {
+      "id": "o82_suvahana",
+      "names": [
+        "Suvāhana"
+      ],
+      "refs": [
+        "OL07"
+      ]
+    },
+    "Dadhivāhana": {
+      "id": "o82_dadhivahana",
+      "names": [
+        "Dadhivāhana"
+      ],
+      "refs": [
+        "OL08",
+        "OS08"
+      ]
+    },
+    "Kapila": {
+      "id": "o82_kapila",
+      "names": [
+        "Kapila"
+      ],
+      "refs": [
+        "OL08",
+        "OR07"
+      ]
+    },
+    "Āsuri": {
+      "id": "o82_asuri",
+      "names": [
+        "Āsuri"
+      ],
+      "refs": [
+        "OL08"
+      ]
+    },
+    "Pañcaśikha": {
+      "id": "o82_pancasikha",
+      "names": [
+        "Pañcaśikha"
+      ],
+      "refs": [
+        "OL08"
+      ]
+    },
+    "Bāṣkala": {
+      "id": "o82_baskala",
+      "names": [
+        "Bāṣkala"
+      ],
+      "refs": [
+        "OL08"
+      ]
+    },
+    "Garga": {
+      "id": "o82_garga",
+      "names": [
+        "Garga"
+      ],
+      "refs": [
+        "OL09",
+        "OL28",
+        "OR07"
+      ]
+    },
+    "Āṅgirasa": {
+      "id": "o82_angirasa",
+      "names": [
+        "Āṅgirasa"
+      ],
+      "refs": [
+        "OL09"
+      ]
+    },
+    "Tripād": {
+      "id": "o82_tripad",
+      "names": [
+        "Tripād"
+      ],
+      "refs": [
+        "OL10"
+      ]
+    },
+    "Balabandhu": {
+      "id": "o82_balabandhu",
+      "names": [
+        "Balabandhu"
+      ],
+      "refs": [
+        "OL10"
+      ]
+    },
+    "Nirāmitra": {
+      "id": "o82_niramitra",
+      "names": [
+        "Nirāmitra"
+      ],
+      "refs": [
+        "OL10"
+      ]
+    },
+    "Ketuśṛṅga": {
+      "id": "o82_ketusrnga",
+      "names": [
+        "Ketuśṛṅga"
+      ],
+      "refs": [
+        "OL10"
+      ]
+    },
+    "Trivrata": {
+      "id": "o82_trivrata",
+      "names": [
+        "Trivrata"
+      ],
+      "refs": [
+        "OL11"
+      ]
+    },
+    "Lambodara": {
+      "id": "o82_lambodara",
+      "names": [
+        "Lambodara"
+      ],
+      "refs": [
+        "OL11"
+      ]
+    },
+    "Lambākṣa": {
+      "id": "o82_lambaksa",
+      "names": [
+        "Lambākṣa"
+      ],
+      "refs": [
+        "OL11"
+      ]
+    },
+    "Lambakeśa": {
+      "id": "o82_lambakesa",
+      "names": [
+        "Lambakeśa"
+      ],
+      "refs": [
+        "OL11"
+      ]
+    },
+    "Pralambaka": {
+      "id": "o82_pralambaka",
+      "names": [
+        "Pralambaka"
+      ],
+      "refs": [
+        "OL11"
+      ]
+    },
+    "Trivṛt": {
+      "id": "o82_trivrt",
+      "names": [
+        "Trivṛt"
+      ],
+      "refs": [
+        "OS11"
+      ]
+    },
+    "Tapas": {
+      "id": "o82_tapas",
+      "names": [
+        "Tapas"
+      ],
+      "refs": [
+        "OS11"
+      ]
+    },
+    "Sarvajña": {
+      "id": "o82_sarvajna",
+      "names": [
+        "Sarvajña"
+      ],
+      "refs": [
+        "OL12"
+      ]
+    },
+    "Samabuddhi": {
+      "id": "o82_samabuddhi",
+      "names": [
+        "Samabuddhi"
+      ],
+      "refs": [
+        "OL12"
+      ]
+    },
+    "Sādhya": {
+      "id": "o82_sadhya",
+      "names": [
+        "Sādhya"
+      ],
+      "refs": [
+        "OL12"
+      ]
+    },
+    "Sarva": {
+      "id": "o82_sarva",
+      "names": [
+        "Sarva"
+      ],
+      "refs": [
+        "OL12"
+      ]
+    },
+    "Nārāyaṇa": {
+      "id": "o82_narayana",
+      "names": [
+        "Nārāyaṇa"
+      ],
+      "refs": [
+        "OL13",
+        "OS13"
+      ]
+    },
+    "Vāli": {
+      "id": "o82_vali",
+      "names": [
+        "Vāli"
+      ],
+      "refs": [
+        "OL13"
+      ]
+    },
+    "Vāsiṣṭha": {
+      "id": "o82_vasistha",
+      "names": [
+        "Vāsiṣṭha"
+      ],
+      "refs": [
+        "OL13"
+      ]
+    },
+    "Devasada": {
+      "id": "o82_devasada",
+      "names": [
+        "Devasada"
+      ],
+      "refs": [
+        "OL14"
+      ]
+    },
+    "Śravaṇa": {
+      "id": "o82_sravana",
+      "names": [
+        "Śravaṇa"
+      ],
+      "refs": [
+        "OL14"
+      ]
+    },
+    "Śraviṣṭhaka": {
+      "id": "o82_sravisthaka",
+      "names": [
+        "Śraviṣṭhaka"
+      ],
+      "refs": [
+        "OL14"
+      ]
+    },
+    "Rakṣa": {
+      "id": "o82_raksa",
+      "names": [
+        "Rakṣa"
+      ],
+      "refs": [
+        "OS14"
+      ]
+    },
+    "Traiyyāruṇi": {
+      "id": "o82_traiyyaruni",
+      "names": [
+        "Traiyyāruṇi"
+      ],
+      "refs": [
+        "OL15"
+      ]
+    },
+    "Vedaśiras": {
+      "id": "o82_vedasiras",
+      "names": [
+        "Vedaśiras"
+      ],
+      "refs": [
+        "OL15",
+        "OS15"
+      ]
+    },
+    "Kuṇi": {
+      "id": "o82_kuni",
+      "names": [
+        "Kuṇi"
+      ],
+      "refs": [
+        "OL15"
+      ]
+    },
+    "Kuṇibāhu": {
+      "id": "o82_kunibahu",
+      "names": [
+        "Kuṇibāhu"
+      ],
+      "refs": [
+        "OL15"
+      ]
+    },
+    "Kuśarīra": {
+      "id": "o82_kusarira",
+      "names": [
+        "Kuśarīra"
+      ],
+      "refs": [
+        "OL15"
+      ]
+    },
+    "Kunetraka": {
+      "id": "o82_kunetraka",
+      "names": [
+        "Kunetraka"
+      ],
+      "refs": [
+        "OL15"
+      ]
+    },
+    "Trayyāruṇi": {
+      "id": "o82_trayyaruni",
+      "names": [
+        "Trayyāruṇi"
+      ],
+      "refs": [
+        "OS15"
+      ]
+    },
+    "Cyavana": {
+      "id": "o82_cyavana",
+      "names": [
+        "Cyavana"
+      ],
+      "refs": [
+        "OL16",
+        "OR01",
+        "OR07"
+      ]
+    },
+    "Devakṛtañjaya": {
+      "id": "o82_devakrtanjaya",
+      "names": [
+        "Devakṛtañjaya"
+      ],
+      "refs": [
+        "OL17",
+        "OS17"
+      ]
+    },
+    "Guhāvāsin": {
+      "id": "o82_guhavasin",
+      "names": [
+        "Guhāvāsin"
+      ],
+      "refs": [
+        "OL17",
+        "OS17"
+      ]
+    },
+    "Utathya": {
+      "id": "o82_utathya",
+      "names": [
+        "Utathya"
+      ],
+      "refs": [
+        "OL17"
+      ]
+    },
+    "Vāmadeva": {
+      "id": "o82_vamadeva",
+      "names": [
+        "Vāmadeva"
+      ],
+      "refs": [
+        "OL17",
+        "OR05",
+        "OR07"
+      ]
+    },
+    "Mahāyoga": {
+      "id": "o82_mahayoga",
+      "names": [
+        "Mahāyoga"
+      ],
+      "refs": [
+        "OL17"
+      ]
+    },
+    "Mahābala": {
+      "id": "o82_mahabala",
+      "names": [
+        "Mahābala"
+      ],
+      "refs": [
+        "OL17"
+      ]
+    },
+    "Śyāvāśva": {
+      "id": "o82_syavasva",
+      "names": [
+        "Śyāvāśva"
+      ],
+      "refs": [
+        "OL18"
+      ]
+    },
+    "Yatīśvara": {
+      "id": "o82_yatisvara",
+      "names": [
+        "Yatīśvara"
+      ],
+      "refs": [
+        "OL18"
+      ]
+    },
+    "Hiraṇyanābha": {
+      "id": "o82_hiranyanabha",
+      "names": [
+        "Hiraṇyanābha"
+      ],
+      "refs": [
+        "OL19"
+      ]
+    },
+    "Kauśalya": {
+      "id": "o82_kausalya",
+      "names": [
+        "Kauśalya"
+      ],
+      "refs": [
+        "OL19"
+      ]
+    },
+    "Lokākṣī": {
+      "id": "o82_lokaksi_289",
+      "names": [
+        "Lokākṣī"
+      ],
+      "refs": [
+        "OL19"
+      ]
+    },
+    "Kuthumi": {
+      "id": "o82_kuthumi",
+      "names": [
+        "Kuthumi"
+      ],
+      "refs": [
+        "OL19"
+      ]
+    },
+    "Jaṭī": {
+      "id": "o82_jati",
+      "names": [
+        "Jaṭī"
+      ],
+      "refs": [
+        "OS19"
+      ]
+    },
+    "Mālī": {
+      "id": "o82_mali",
+      "names": [
+        "Mālī"
+      ],
+      "refs": [
+        "OS19"
+      ]
+    },
+    "Sumantu": {
+      "id": "o82_sumantu",
+      "names": [
+        "Sumantu"
+      ],
+      "refs": [
+        "OL20"
+      ]
+    },
+    "Barbarī": {
+      "id": "o82_barbari",
+      "names": [
+        "Barbarī"
+      ],
+      "refs": [
+        "OL20"
+      ]
+    },
+    "Kabandha": {
+      "id": "o82_kabandha",
+      "names": [
+        "Kabandha"
+      ],
+      "refs": [
+        "OL20"
+      ]
+    },
+    "Kuśikaṃdhara": {
+      "id": "o82_kusikamdhara",
+      "names": [
+        "Kuśikaṃdhara"
+      ],
+      "refs": [
+        "OL20"
+      ]
+    },
+    "Plakṣa": {
+      "id": "o82_plaksa",
+      "names": [
+        "Plakṣa"
+      ],
+      "refs": [
+        "OL21"
+      ]
+    },
+    "Dārbhāyaṇi": {
+      "id": "o82_darbhayani",
+      "names": [
+        "Dārbhāyaṇi"
+      ],
+      "refs": [
+        "OL21"
+      ]
+    },
+    "Vācaḥśravas": {
+      "id": "o82_vacahsravas",
+      "names": [
+        "Vācaḥśravas"
+      ],
+      "refs": [
+        "OS21"
+      ]
+    },
+    "Lāṅgalī": {
+      "id": "o82_langali",
+      "names": [
+        "Lāṅgalī"
+      ],
+      "refs": [
+        "OL22",
+        "OS22"
+      ]
+    },
+    "Bhallavī": {
+      "id": "o82_bhallavi",
+      "names": [
+        "Bhallavī"
+      ],
+      "refs": [
+        "OL22"
+      ]
+    },
+    "Madhupiṅga": {
+      "id": "o82_madhupinga",
+      "names": [
+        "Madhupiṅga"
+      ],
+      "refs": [
+        "OL22"
+      ]
+    },
+    "Śvetaketu": {
+      "id": "o82_svetaketu",
+      "names": [
+        "Śvetaketu"
+      ],
+      "refs": [
+        "OL22"
+      ]
+    },
+    "Kuśa": {
+      "id": "o82_kusa",
+      "names": [
+        "Kuśa"
+      ],
+      "refs": [
+        "OL22"
+      ]
+    },
+    "Uśika": {
+      "id": "o82_usika",
+      "names": [
+        "Uśika"
+      ],
+      "refs": [
+        "OL23"
+      ]
+    },
+    "Bṛhadaśva": {
+      "id": "o82_brhadasva",
+      "names": [
+        "Bṛhadaśva"
+      ],
+      "refs": [
+        "OL23"
+      ]
+    },
+    "Devala": {
+      "id": "o82_devala",
+      "names": [
+        "Devala"
+      ],
+      "refs": [
+        "OL23",
+        "OR07"
+      ]
+    },
+    "Kavi": {
+      "id": "o82_kavi",
+      "names": [
+        "Kavi"
+      ],
+      "refs": [
+        "OL23"
+      ]
+    },
+    "Śālihotra": {
+      "id": "o82_salihotra",
+      "names": [
+        "Śālihotra"
+      ],
+      "refs": [
+        "OL24"
+      ]
+    },
+    "Agniveśa": {
+      "id": "o82_agnivesa",
+      "names": [
+        "Agniveśa"
+      ],
+      "refs": [
+        "OL24"
+      ]
+    },
+    "Yuvanāśva": {
+      "id": "yuvanasva",
+      "names": [
+        "Yuvanāśva"
+      ],
+      "refs": [
+        "OL24"
+      ]
+    },
+    "Śaradvasu": {
+      "id": "o82_saradvasu",
+      "names": [
+        "Śaradvasu"
+      ],
+      "refs": [
+        "OL24"
+      ]
+    },
+    "Yakṣa": {
+      "id": "o82_yaksa",
+      "names": [
+        "Yakṣa"
+      ],
+      "refs": [
+        "OS24"
+      ]
+    },
+    "Daṇḍī": {
+      "id": "o82_dandi",
+      "names": [
+        "Daṇḍī"
+      ],
+      "refs": [
+        "OL25",
+        "OS25"
+      ]
+    },
+    "Muṇḍīśvara": {
+      "id": "o82_mundisvara",
+      "names": [
+        "Muṇḍīśvara"
+      ],
+      "refs": [
+        "OL25",
+        "OS25"
+      ]
+    },
+    "Chagala": {
+      "id": "o82_chagala",
+      "names": [
+        "Chagala"
+      ],
+      "refs": [
+        "OL25"
+      ]
+    },
+    "Kuṇḍakarṇa": {
+      "id": "o82_kundakarna",
+      "names": [
+        "Kuṇḍakarṇa"
+      ],
+      "refs": [
+        "OL25"
+      ]
+    },
+    "Kubhāṇḍa": {
+      "id": "o82_kubhanda",
+      "names": [
+        "Kubhāṇḍa"
+      ],
+      "refs": [
+        "OL25"
+      ]
+    },
+    "Pravāhaka": {
+      "id": "o82_pravahaka",
+      "names": [
+        "Pravāhaka"
+      ],
+      "refs": [
+        "OL25"
+      ]
+    },
+    "Ulūka": {
+      "id": "o82_uluka",
+      "names": [
+        "Ulūka"
+      ],
+      "refs": [
+        "OL26",
+        "OL27"
+      ]
+    },
+    "Vidyutas": {
+      "id": "o82_vidyutas",
+      "names": [
+        "Vidyutas"
+      ],
+      "refs": [
+        "OL26"
+      ]
+    },
+    "Śambūka": {
+      "id": "o82_sambuka",
+      "names": [
+        "Śambūka"
+      ],
+      "refs": [
+        "OL26"
+      ]
+    },
+    "Āśvalāyana": {
+      "id": "o82_asvalayana",
+      "names": [
+        "Āśvalāyana"
+      ],
+      "refs": [
+        "OL26"
+      ]
+    },
+    "Jātūkarṇya": {
+      "id": "o82_jatukarnya",
+      "names": [
+        "Jātūkarṇya"
+      ],
+      "refs": [
+        "OL27",
+        "OS27"
+      ]
+    },
+    "Akṣapāda": {
+      "id": "o82_aksapada",
+      "names": [
+        "Akṣapāda"
+      ],
+      "refs": [
+        "OL27"
+      ]
+    },
+    "Kumāra": {
+      "id": "o82_kumara",
+      "names": [
+        "Kumāra"
+      ],
+      "refs": [
+        "OL27"
+      ]
+    },
+    "Vatsa": {
+      "id": "o82_vatsa",
+      "names": [
+        "Vatsa"
+      ],
+      "refs": [
+        "OL27",
+        "OR07"
+      ]
+    },
+    "Dvaipāyana": {
+      "id": "o82_dvaipayana",
+      "names": [
+        "Dvaipāyana"
+      ],
+      "refs": [
+        "OL28",
+        "OS28"
+      ]
+    },
+    "Lakulī": {
+      "id": "o82_lakuli",
+      "names": [
+        "Lakulī"
+      ],
+      "refs": [
+        "OL28",
+        "OS28"
+      ]
+    },
+    "Kuśika": {
+      "id": "o82_kusika",
+      "names": [
+        "Kuśika"
+      ],
+      "refs": [
+        "OL28"
+      ]
+    },
+    "Mitra": {
+      "id": "o82_mitra",
+      "names": [
+        "Mitra"
+      ],
+      "refs": [
+        "OL28"
+      ]
+    },
+    "Kauruṣya": {
+      "id": "o82_kaurusya",
+      "names": [
+        "Kauruṣya"
+      ],
+      "refs": [
+        "OL28"
+      ]
+    },
+    "Agastya": {
+      "id": "agastya",
+      "names": [
+        "Agastya"
+      ],
+      "refs": [
+        "OR01",
+        "OR02",
+        "OR05",
+        "OR07"
+      ]
+    },
+    "Raibhya": {
+      "id": "o82_raibhya",
+      "names": [
+        "Raibhya"
+      ],
+      "refs": [
+        "OR01"
+      ]
+    },
+    "Kaṇva": {
+      "id": "o82_kanva",
+      "names": [
+        "Kaṇva"
+      ],
+      "refs": [
+        "OR01",
+        "OR02",
+        "OR05",
+        "OR07"
+      ]
+    },
+    "Dhaumya": {
+      "id": "o82_dhaumya",
+      "names": [
+        "Dhaumya"
+      ],
+      "refs": [
+        "OR01",
+        "OR02",
+        "OR07"
+      ]
+    },
+    "Kavaṣa": {
+      "id": "o82_kavasa",
+      "names": [
+        "Kavaṣa"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Raudreya": {
+      "id": "o82_raudreya",
+      "names": [
+        "Raudreya"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Namuci": {
+      "id": "o82_namuci",
+      "names": [
+        "Namuci"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Pramucu": {
+      "id": "o82_pramucu",
+      "names": [
+        "Pramucu"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Pṛṣadgu": {
+      "id": "o82_prsadgu",
+      "names": [
+        "Pṛṣadgu"
+      ],
+      "refs": [
+        "OR01"
+      ]
+    },
+    "Yavakrīta": {
+      "id": "o82_yavakrita",
+      "names": [
+        "Yavakrīta"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Svastyātreya": {
+      "id": "o82_svastyatreya",
+      "names": [
+        "Svastyātreya"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Kauśika": {
+      "id": "o82_kausika",
+      "names": [
+        "Kauśika"
+      ],
+      "refs": [
+        "OR01",
+        "OR02"
+      ]
+    },
+    "Gārgya": {
+      "id": "o82_gargya",
+      "names": [
+        "Gārgya"
+      ],
+      "refs": [
+        "OR02"
+      ]
+    },
+    "Nṛṣadgu": {
+      "id": "o82_nrsadgu",
+      "names": [
+        "Nṛṣadgu"
+      ],
+      "refs": [
+        "OR02"
+      ]
+    },
+    "Śakra": {
+      "id": "o82_sakra",
+      "names": [
+        "Śakra"
+      ],
+      "refs": [
+        "OR03"
+      ]
+    },
+    "Śarabhaṅga": {
+      "id": "o82_sarabhanga",
+      "names": [
+        "Śarabhaṅga"
+      ],
+      "refs": [
+        "OR03"
+      ]
+    },
+    "Mahendra": {
+      "id": "o82_mahendra",
+      "names": [
+        "Mahendra"
+      ],
+      "refs": [
+        "OR04"
+      ]
+    },
+    "Asita": {
+      "id": "o82_asita",
+      "names": [
+        "Asita"
+      ],
+      "refs": [
+        "OR05",
+        "OR07"
+      ]
+    },
+    "Durvāsas": {
+      "id": "o82_durvasas",
+      "names": [
+        "Durvāsas"
+      ],
+      "refs": [
+        "OR05",
+        "OR07"
+      ]
+    },
+    "Arundhatī": {
+      "id": "arundhati",
+      "names": [
+        "Arundhatī"
+      ],
+      "refs": [
+        "OR06"
+      ]
+    },
+    "Kauṇḍinya": {
+      "id": "o82_kaundinya",
+      "names": [
+        "Kauṇḍinya"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Yoga": {
+      "id": "o82_yoga",
+      "names": [
+        "Yoga"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śāṅkhyāyana": {
+      "id": "o82_sankhyayana",
+      "names": [
+        "Śāṅkhyāyana"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Likhita": {
+      "id": "o82_likhita",
+      "names": [
+        "Likhita"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śarkarākṣa": {
+      "id": "o82_sarkaraksa",
+      "names": [
+        "Śarkarākṣa"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Dṛḍhavrata": {
+      "id": "o82_drdhavrata",
+      "names": [
+        "Dṛḍhavrata"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śuka": {
+      "id": "o82_suka",
+      "names": [
+        "Śuka"
+      ],
+      "refs": [
+        "OR07",
+        "OR10"
+      ]
+    },
+    "Śānta": {
+      "id": "o82_santa",
+      "names": [
+        "Śānta"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Sutīkṣṇa": {
+      "id": "o82_sutiksna",
+      "names": [
+        "Sutīkṣṇa"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Vida": {
+      "id": "o82_vida",
+      "names": [
+        "Vida"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Jāmadagnya": {
+      "id": "o82_jamadagnya",
+      "names": [
+        "Jāmadagnya"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Sukala": {
+      "id": "o82_sukala",
+      "names": [
+        "Sukala"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Mudgala": {
+      "id": "o82_mudgala",
+      "names": [
+        "Mudgala"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Suvarcas": {
+      "id": "o82_suvarcas",
+      "names": [
+        "Suvarcas"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Sauvida": {
+      "id": "o82_sauvida",
+      "names": [
+        "Sauvida"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Paila": {
+      "id": "o82_paila",
+      "names": [
+        "Paila"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śātani": {
+      "id": "o82_satani",
+      "names": [
+        "Śātani"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śākaṭāyana": {
+      "id": "o82_sakatayana",
+      "names": [
+        "Śākaṭāyana"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Saṃkarākṣa": {
+      "id": "o82_samkaraksa",
+      "names": [
+        "Saṃkarākṣa"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śamīka": {
+      "id": "o82_samika",
+      "names": [
+        "Śamīka"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Kaṇāda": {
+      "id": "o82_kanada",
+      "names": [
+        "Kaṇāda"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Patañjali": {
+      "id": "o82_patanjali",
+      "names": [
+        "Patañjali"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Jaimini": {
+      "id": "o82_jaimini",
+      "names": [
+        "Jaimini"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Pippalāda": {
+      "id": "o82_pippalada",
+      "names": [
+        "Pippalāda"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Śāṇḍilya": {
+      "id": "o82_sandilya",
+      "names": [
+        "Śāṇḍilya"
+      ],
+      "refs": [
+        "OR07"
+      ]
+    },
+    "Varatantu": {
+      "id": "varatantu",
+      "names": [
+        "Varatantu"
+      ],
+      "refs": [
+        "OR07",
+        "OR09"
+      ]
+    },
+    "Nārada": {
+      "id": "narada",
+      "names": [
+        "Nārada"
+      ],
+      "refs": [
+        "OR07",
+        "OR08"
+      ]
+    },
+    "Kṛṣṇa": {
+      "id": "o82_krsna",
+      "names": [
+        "Kṛṣṇa"
+      ],
+      "refs": [
+        "OR08"
+      ]
+    },
+    "Devakī": {
+      "id": "o82_devaki",
+      "names": [
+        "Devakī"
+      ],
+      "refs": [
+        "OR08"
+      ]
+    },
+    "Vasudeva": {
+      "id": "o82_vasudeva",
+      "names": [
+        "Vasudeva"
+      ],
+      "refs": [
+        "OR08"
+      ]
+    },
+    "Tumburu": {
+      "id": "o82_tumburu",
+      "names": [
+        "Tumburu"
+      ],
+      "refs": [
+        "OR08"
+      ]
+    },
+    "Daśaratha": {
+      "id": "dasharatha",
+      "names": [
+        "Daśaratha"
+      ],
+      "refs": [
+        "OR09"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "OM01",
+      "work": "Vāyu",
+      "ref": "Pūrva 31.10–11",
+      "sa": "आसन् स्वायम्भुवस्यैते अन्तरे सोमपायिनः। त्विषिमन्तो गणा ह्येते वीर्यवन्तो महाबलाः ।। ३१.१० ।। तेषामिन्द्रः सदा ह्यासीद्विश्वभुक् प्रथमो विभुः। असुरा येतदा तेषामासन् दायादबान्धवाः ।। ३१.११ ।।",
+      "detail": "Viśvabhuk is called the first Indra. Keep the name and the Bhāgavata office description separate.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=355756"
+    },
+    {
+      "id": "OX01",
+      "work": "Brahma",
+      "ref": "5.8–11a",
+      "sa": "मरीचिरत्रिर्भगवानङ्गिराः पुलहः क्रतुः। पुलस्त्यश्च वशिष्ठश्च सप्तैते ब्रह्मणः सुताः।। ५.८ ।। उत्तरस्यां दिशि तथा द्विजाः सप्तर्षयस्तथा। … एतद्वै प्रथमं विप्रा मन्वन्तरमुदाहृतम्।",
+      "detail": "Seven sons of Brahmā. The closing half-line marks the first interval.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=46141"
+    },
+    {
+      "id": "OM02",
+      "work": "Viṣṇu",
+      "ref": "3.1.9–11",
+      "sa": "ata ūrdhvaṃ pravakṣyāmi manoḥ svārociṣasya tu manvantarādhipān samyag devarṣīṃs tatsutāṃs tathā // pārāvatāḥ satuṣitā devāḥ svārociṣe 'ntare vipaścit tatra devendro maitreyāsīn mahābalaḥ // ūrjaḥ stambhas tathā prāṇo dattolir ṛṣabhas tathā niścaraś cārvarīvāṃś ca tatra saptarṣayo 'bhavan //",
+      "detail": "The critical text separates Ūrja and Stambha. Dattoli is the reading here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.9"
+    },
+    {
+      "id": "OM03",
+      "work": "Viṣṇu",
+      "ref": "3.1.13–15",
+      "sa": "tṛtīye 'py antare brahmann uttamo nāma yo manuḥ suśāntir nāma devendro maitreyābhūt sureśvaraḥ // sudhāmānas tathā satyāḥ śivāś cāsan pratardanāḥ vaśavartinaś ca pañcaite gaṇā dvādaśakāḥ smṛtāḥ // vasiṣṭhatanayās tatra sapta saptarṣayo 'bhavan ajaḥ paraśudivyādyās tathottamamanoḥ sutāḥ //",
+      "detail": "Viṣṇu gives seven sons of Vasiṣṭha collectively. The displayed names are the adjoining seven in Matsya. Their identification with the sons is unproved.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.13"
+    },
+    {
+      "id": "OX03",
+      "work": "Matsya",
+      "ref": "9.11–14, digital numbering",
+      "sa": "औत्तमीयं प्रवक्ष्यामि तथा मन्वन्तरं शुभम्। मनुर्नामौत्तमिर्यत्र दशपुत्रानजीजनत्।। ९.११ ।। ईष ऊर्जश्च तर्जश्च शुचिः शुक्रस्तथैव च। मधुश्च माधवश्चैव नभस्योऽथ नभास्तथा।। ९.१२ ।। सहः कनीयानेतेषामुदारः कीर्त्तिवर्द्धनः। भावनास्तत्र देवाः स्युरूर्जाः सप्तर्षयः स्मृताः।। ९.१३ ।। कौकुरुण्डिश्च दाल्भ्यश्च शङ्खः प्रवहणः शिवः। सितश्च सस्मितश्चैव सप्तैते योगवर्द्वनाः।। ९.१४ ।।",
+      "detail": "Ūrjāḥ is followed by seven yogavardhanas before the fourth Manu. This adjacent group is a candidate. Śiva is a name in the group and Sita is masculine.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=117612"
+    },
+    {
+      "id": "OX13",
+      "work": "Viṣṇu",
+      "ref": "1.10.12–13",
+      "sa": "ūrjāyāṃ ca vasiṣṭhasya saptājāyanta vai sutāḥ // rajo gotrordhvabāhuś ca savanaś cānaghas tathā sutapāḥ śukra ity ete sarve saptarṣayo 'malāḥ //",
+      "detail": "Ūrjā’s seven sons by Vasiṣṭha. A separate candidate for 3.1.15, without an Uttama label in this genealogy. The division of gotrordhvabāhu is interpretive.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_1,10.12"
+    },
+    {
+      "id": "OX14",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.10–12",
+      "sa": "तृतीयेऽप्यन्तरे विप्रा उत्तमो नाम वै मनुः । सुशान्तिस्तत्र देवेन्द्रो बभूवामित्रकर्षणः ।। ५१.१० सुधामानस्तथा सत्यः शिवाश्चाथ प्रतर्दनाः । वशवर्त्तिनश्च पञ्चैते गणा द्वादशकाः स्मृताः ।। ५१.११ रजोर्ध्वश्चोर्ध्वबाहुश्च सवनश्चानघस्तथा । सुतपाः शुक्र इत्येते सप्त सप्तर्षयोऽभवन् ।। ५१.१२",
+      "detail": "Explicit Uttama context. The opening rajordhva is difficult to divide and is left open. This reading differs from the two candidate lists.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=46938"
+    },
+    {
+      "id": "OM04",
+      "work": "Viṣṇu",
+      "ref": "3.1.16–18",
+      "sa": "tāmasasyāntare devāḥ surūpā harayas tathā satyāś ca sudhiyaś caiva saptaviṃśatikā gaṇāḥ // śibir indras tathā cāsīc śatayajñopalakṣaṇaḥ saptarṣayaś ca ye teṣāṃ tatra nāmāni me śṛṇu // jyotirdhāmā pṛthuḥ kāvyaś caitro 'gnir vanakas tathā pīvaraś carṣayo hy ete sapta tatrāpi cāntare //",
+      "detail": "The editions vary. These are the critical text’s Kāvya and Vanaka.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.16"
+    },
+    {
+      "id": "OM05",
+      "work": "Viṣṇu",
+      "ref": "3.1.20–22",
+      "sa": "pañcame cāpi maitreya raivato nāma nāmataḥ manur vibhuś ca tatrendro devāṃś caivāntare śṛṇu // amitābhā bhūtarayā vaikuṇṭhāḥ sasumedhasaḥ ete devagaṇās tatra caturdaśa caturdaśa // hiraṇyaromā vedaśrīr ūrdhvabāhus tathāparaḥ vedabāhuḥ sudhāmā ca parjanyaś ca mahāmuniḥ ete saptarṣayo vipra tatrāsan raivate 'ntare //",
+      "detail": "Vāyu pairs seven sages with lineages. Viṣṇu has six clear names including Sudhāman, followed by a claim of seven. Mahāmuni may be an epithet.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.20"
+    },
+    {
+      "id": "OX05",
+      "work": "Vāyu",
+      "ref": "Uttara 1.53–54",
+      "sa": "विभुरिन्द्रस्तदा तेषामासीद्विक्रान्तपौरुषः । पौलस्त्यो वेदबाहुश्च यजुर्नामा च काश्यपः ॥५३॥ हिरण्यरोमाङ्गिरसो वेदश्रीश्चैव भार्गवः । ऊर्द्ध्वबाहुश्च वासिष्ठः पर्जन्यः पौलहस्तथा । सत्यनेत्रस्तथात्रेय ऋषयो रैवतान्तरे ॥५४॥",
+      "detail": "The seven are paired respectively with Paulastya, Kāśyapa, Āṅgirasa, Bhārgava, Vāsiṣṭha, Paulaha and Ātreya.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=219448"
+    },
+    {
+      "id": "OX15",
+      "work": "Brahmāṇḍa",
+      "ref": "Pūrva 36.61–63a",
+      "sa": "विभुरिंद्रस्तथा तेषामासीद्वि क्रांतपौरुषः ।। पौलस्त्यो दवबाहुश्च सुधामा नाम काश्यपः ।। ३६.६१ ।। हिरण्यरोमांगिरसो वेदश्रीश्चैव भार्गवः ।। ऊर्ध्वबाहुश्च वाशिष्ठः पर्जन्यः पौलहस्तथा ।। ३६.६२ ।। सत्यनेत्रस्तथात्रेय ऋषयो रैवतेंऽतरे ।।",
+      "detail": "The corresponding seven here include Davabāhu and Sudhāmā. Satyanetra is explicit.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=402677"
+    },
+    {
+      "id": "OM06",
+      "work": "Viṣṇu",
+      "ref": "3.1.26–28",
+      "sa": "ṣaṣṭhe manvantare cāsīc cākṣuṣākhyas tathā manuḥ manojavas tathaivendro devān api nibodha me // āpyāḥ prasūtā bhavyāś ca pṛthugāś ca divaukasaḥ mahānubhāvā lekhāś ca pañcaite hy aṣṭakā gaṇāḥ // sumedhā virajāś caiva haviṣmān uttamo madhuḥ atināmā sahiṣṇuś ca saptāsann iti carṣayaḥ //",
+      "detail": "Uttama occurs as a sage here. Do not transfer the third Manu’s office.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.26"
+    },
+    {
+      "id": "OM07",
+      "work": "Viṣṇu",
+      "ref": "3.1.30–32",
+      "sa": "vivasvataḥ suto vipra śrāddhadevo mahādyutiḥ manuḥ saṃvartate dhīmān sāmprataṃ saptame 'ntare // ādityavasurudrādyā devāś cātra mahāmune puraṃdaras tathaivātra maitreya tridaśeśvaraḥ // vasiṣṭhaḥ kāśyapo 'thātrir jamadagniḥ sagautamaḥ viśvāmitrabharadvājau sapta saptarṣayo 'tra tu //",
+      "detail": "Śrāddhadeva, son of Vivasvat, is the seventh Manu. Compare the Kaśyapa form and order in Bhāgavata 8.13.5.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.30"
+    },
+    {
+      "id": "OM08",
+      "work": "Viṣṇu",
+      "ref": "3.2.13–18",
+      "sa": "chāyāsaṃjñāsuto yo 'sau dvitīyaḥ kathito manuḥ pūrvajasya savarṇo 'sau sāvarṇis tena kathyate // tasya manvantaraṃ hy etat sāvarṇikam athāṣṭamam tac chṛṇuṣva mahābhāga bhaviṣyaṃ kathayāmi te // sāvarṇis tu manur yo 'sau maitreya bhavitā tataḥ sutapāś cāmitābhāś ca mukhyāś cāpi tadā surāḥ // teṣāṃ gaṇas tu devānām ekaiko viṃśakaḥ smṛtaḥ saptarṣīn api vakṣyāmi bhaviṣyān munisattama // dīptimān gālavo rāmaḥ kṛpo drauṇis tathāparaḥ matputraś ca tathā vyāsa ṛśyaśṛṅgaś ca saptamaḥ // viṣṇuprasādād anaghaḥ pātālāntaragocaraḥ virocanasutas teṣāṃ balir indro bhaviṣyati //",
+      "detail": "Bali is Virocana’s son. Rāma here is unqualified. The verse does not say Dāśarathi. The speaker calls Vyāsa his son.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.13"
+    },
+    {
+      "id": "OM09",
+      "work": "Viṣṇu",
+      "ref": "3.2.20–23",
+      "sa": "navamo dakṣasāvarṇir maitreya bhavitā manuḥ // pārā marīcigarbhāś ca sudharmāṇas tathā tridhā bhaviṣyanti tadā devā ekaiko dvādaśo gaṇaḥ // teṣām indro mahāvīryo bhaviṣyaty adbhuto dvija // savano dyutimān bhavyo vasur medhātithis tathā jyotiṣmān saptamaḥ satyas tatraite ca maharṣayaḥ //",
+      "detail": "Adbhuta is the ruler’s name. The same word in a work title does not date the work.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.20"
+    },
+    {
+      "id": "OM10",
+      "work": "Viṣṇu",
+      "ref": "3.2.25–27",
+      "sa": "daśamo brahmasāvarṇir bhaviṣyati mune manuḥ sudhāmāno viruddhāś ca śatasaṃkhyās tathā surāḥ // teṣām indraś ca bhavitā śāntir nāma mahābalaḥ saptarṣayo bhaviṣyanti ye tadā tāñ chṛṇuṣva ca // haviṣmān sukṛtiḥ satyo hy apāṃmūrtis tathāparaḥ nābhāgo 'pratimaujāś ca satyaketus tathaiva ca //",
+      "detail": "Preserve Apāṃmūrti in this reading. Bhāgavata has a different Indra.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.25"
+    },
+    {
+      "id": "OM11",
+      "work": "Viṣṇu",
+      "ref": "3.2.29–31",
+      "sa": "ekādaśaś ca bhavitā dharmasāvarṇiko manuḥ // vihaṃgamāḥ kāmagamā nirmāṇarucayas tathā gaṇās tv ete tadā mukhyā devānāṃ ca bhaviṣyatām ekaikas triṃśakas teṣāṃ gaṇaś cendraś ca vai vṛṣaḥ // niścaraś cāgnitejāś ca vapuṣmān viṣṇur āruṇiḥ haviṣmān anaghaś caite bhavyāḥ saptarṣayas tathā //",
+      "detail": "Viṣṇu occupies a sage slot here. The word alone does not assert an avatāra.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.29"
+    },
+    {
+      "id": "OM12",
+      "work": "Viṣṇu",
+      "ref": "3.2.33–35",
+      "sa": "rudraputras tu sāvarṇir bhavitā dvādaśo manuḥ ṛtadhāmā ca tatrendro bhavitā śṛṇu me surān // haritā lohitā devās tathā sumanaso dvija sukarmāṇaḥ supārāś ca daśakāḥ pañca vai gaṇāḥ // tapasvī sutapāś caiva tapomūrtis taporatiḥ tapodhṛtir dyutiś cānyaḥ saptamas tu tapodhanaḥ //",
+      "detail": "The wording rudraputras tu sāvarṇiḥ gives the lineage.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.33"
+    },
+    {
+      "id": "OM13",
+      "work": "Viṣṇu",
+      "ref": "3.2.37–40",
+      "sa": "trayodaśo raucyanāmā bhaviṣyati mune manuḥ // sutrāmāṇaḥ sukarmāṇaḥ sudharmāṇas tathā surāḥ trayas triṃśadvibhedās te devānāṃ ye tu vai gaṇāḥ // divaspatir mahāvīryas teṣām indro bhaviṣyati // nirmohas tattvadarśī ca niṣprakampo nirutsukaḥ dhṛtimān avyayaś cānyaḥ saptamaḥ sutapā muniḥ saptarṣayas tv ime tasya putrān api nibodha me //",
+      "detail": "Bhāgavata gives Devasāvarṇi at this position.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.37"
+    },
+    {
+      "id": "OM14",
+      "work": "Viṣṇu",
+      "ref": "3.2.42–44",
+      "sa": "bhautyaś caturdaśaś cātra maitreya bhavitā manuḥ śucir indraḥ suragaṇās tatra pañca śṛṇuṣva tān // cākṣuṣāś ca pavitrāś ca kaniṣṭhā bhrājirās tathā vācāvṛddhāś ca vai devāḥ saptarṣīn api me śṛṇu // agnibāhuḥ śuciḥ śukro māgadho 'gnīdhra eva ca yuktas tathā jitaś cānyo manuputrān ataḥ śṛṇu //",
+      "detail": "Śuci occurs as Indra and in the sage list. Keep these roles distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,2.42"
+    },
+    {
+      "id": "OX02",
+      "work": "Viṣṇu",
+      "ref": "3.1.6–8",
+      "sa": "svāyaṃbhuvo manuḥ pūrvaṃ manuḥ svārociṣas tathā uttamas tāmasaś caiva raivataś cākṣuṣas tathā // ṣaḍ ete manavo 'tītāḥ sāmprataṃ tu raveḥ sutaḥ vaivasvato 'yaṃ yasyaitat saptamaṃ vartate 'ntaram // svāyaṃbhuvaṃ tu kathitaṃ kalpādāv antaraṃ mayā devās tatrarṣayaś caiva yathāvat kathitā mayā //",
+      "detail": "Six Manus have passed. Vaivasvata is seventh. The speaker refers the first list back to an earlier account.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,1.6"
+    },
+    {
+      "id": "OB01",
+      "work": "Bhāgavata",
+      "ref": "4.1.8",
+      "sa": "तुषिता नाम ते देवा आसन् स्वायम्भुवान्तरे । मरीचिमिश्रा ऋषयो यज्ञः सुरगणेश्वरः ॥ ८ ॥",
+      "detail": "Yajña is suragaṇeśvara. This is a role description.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=362641"
+    },
+    {
+      "id": "OB02",
+      "work": "Bhāgavata",
+      "ref": "8.1.19–20",
+      "sa": "स्वारोचिषो द्वितीयस्तु मनुरग्नेः सुतोऽभवत्। द्युमत्सुषेणरोचिष्मत्प्रमुखास्तस्य चात्मजाः १९। तत्रेन्द्रो रोचनस्त्वासीद्देवाश्च तुषितादयः। ऊर्जस्तम्भादयः सप्त ऋषयो ब्रह्मवादिनः २०।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342571"
+    },
+    {
+      "id": "OB03",
+      "work": "Bhāgavata",
+      "ref": "8.1.23–24",
+      "sa": "तृतीय उत्तमो नाम प्रियव्रतसुतो मनुः। पवनः सृञ्जयो यज्ञ होत्राद्यास्तत्सुता नृप २३। वसिष्ठतनयाः सप्त ऋषयः प्रमदादयः। सत्या वेदश्रुता भद्रा देवा इन्द्रस्तु सत्यजित् २४।",
+      "detail": "Vasiṣṭha’s sons are headed by Pramada. The other six names are not given here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342571"
+    },
+    {
+      "id": "OB04",
+      "work": "Bhāgavata",
+      "ref": "8.1.27–28",
+      "sa": "चतुर्थ उत्तमभ्राता मनुर्नाम्ना च तामसः। पृथुः ख्यातिर्नरः केतुरित्याद्या दश तत्सुताः २७। सत्यका हरयो वीरा देवास्त्रिशिख ईश्वरः। ज्योतिर्धामादयः सप्त ऋषयस्तामसेऽन्तरे २८।",
+      "detail": "Triśikha is styled īśvara here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342571"
+    },
+    {
+      "id": "OB05",
+      "work": "Bhāgavata",
+      "ref": "8.5.2–3",
+      "sa": "पञ्चमो रैवतो नाम मनुस्तामससोदरः । बलिविन्ध्यादयस्तस्य सुता हार्जुनपूर्वकाः ॥ २ ॥ विभुरिन्द्रः सुरगणा राजन्भूतरयादयः । हिरण्यरोमा वेदशिरा ऊर्ध्वबाह्वादयो द्विजाः ॥ ३ ॥",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=214684"
+    },
+    {
+      "id": "OB06",
+      "work": "Bhāgavata",
+      "ref": "8.5.7–8",
+      "sa": "षष्ठश्च चक्षुषः पुत्रः चाक्षुषो नाम वै मनुः । पूरु पूरुष सुद्युम्न प्रमुखाश्चाक्षुषात्मजाः ॥ ७ ॥ इन्द्रो मन्त्रद्रुमस्तत्र देवा आप्यादयो गणाः । मुनयस्तत्र वै राजन् हविष्मद् वीरकादयः ॥ ८ ॥",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=214684"
+    },
+    {
+      "id": "OB07",
+      "work": "Bhāgavata",
+      "ref": "8.13.1–5",
+      "sa": "मनुर्विवस्वतः पुत्रः श्राद्धदेव इति श्रुतः। सप्तमो वर्तमानो यस्तदपत्यानि मे शृणु १। इक्ष्वाकुर्नभगश्चैव धृष्टः शर्यातिरेव च। नरिष्यन्तोऽथ नाभागः सप्तमो दिष्ट उच्यते २। तरूषश्च पृषध्रश्च दशमो वसुमान्स्मृतः। मनोर्वैवस्वतस्यैते दशपुत्राः परन्तप ३। आदित्या वसवो रुद्रा विश्वेदेवा मरुद्गणाः। अश्विनावृभवो राजन्निन्द्रस्तेषां पुरन्दरः ४। कश्यपोऽत्रिर्वसिष्ठश्च विश्वामित्रोऽथ गौतमः। जमदग्निर्भरद्वाज इति सप्तर्षयः स्मृताः ५।",
+      "detail": "The seven names match the Vālmīki group, with a different order.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB08",
+      "work": "Bhāgavata",
+      "ref": "8.13.11–16",
+      "sa": "अष्टमेऽन्तर आयाते सावर्णिर्भविता मनुः। निर्मोकविरजस्काद्याः सावर्णितनया नृप ११। तत्र देवाः सुतपसो विरजा अमृतप्रभाः। तेषां विरोचनसुतो बलिरिन्द्रो भविष्यति १२। दत्त्वेमां याचमानाय विष्णवे यः पदत्रयम्। राद्धमिन्द्र पदं हित्वा ततः सिद्धिमवाप्स्यति १३। योऽसौ भगवता बद्धः प्रीतेन सुतले पुनः। निवेशितोऽधिके स्वर्गादधुनास्ते स्वराडिव १४। गालवो दीप्तिमान्रामो द्रोणपुत्रः कृपस्तथा। ऋष्यशृङ्गः पितास्माकं भगवान्बादरायणः १५। इमे सप्तर्षयस्तत्र भविष्यन्ति स्वयोगतः। इदानीमासते राजन्स्वे स्व आश्रममण्डले १६।",
+      "detail": "The sages already dwell in their āśramas but their appointment is future. A person’s presence cannot by itself establish the period of office.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB09",
+      "work": "Bhāgavata",
+      "ref": "8.13.18–19",
+      "sa": "नवमो दक्षसावर्णिर्मनुर्वरुणसम्भवः। भूतकेतुर्दीप्तकेतुरित्याद्यास्तत्सुता नृप १८। पारा मरीचिगर्भाद्या देवा इन्द्रो ऽद्भुतः स्मृतः। द्युतिमत्प्रमुखास्तत्र भविष्यन्त्यृषयस्ततः १९।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB10",
+      "work": "Bhāgavata",
+      "ref": "8.13.21–22",
+      "sa": "दशमो ब्रह्मसावर्णिरुपश्लोकसुतो मनुः। तत्सुता भूरिषेणाद्या हविष्मत्प्रमुखा द्विजाः २१। हविष्मान्सुकृतः सत्यो जयो मूर्तिस्तदा द्विजाः। सुवासनविरुद्धाद्या देवाः शम्भुः सुरेश्वरः २२।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB11",
+      "work": "Bhāgavata",
+      "ref": "8.13.24–25",
+      "sa": "मनुर्वै धर्मसावर्णिरेकादशम आत्मवान्। अनागतास्तत्सुताश्च सत्यधर्मादयो दश २४। विहङ्गमाः कामगमा निर्वाणरुचयः सुराः। इन्द्रश्च वैधृतस्तेषामृषयश्चारुणादयः २५।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB12",
+      "work": "Bhāgavata",
+      "ref": "8.13.27–28",
+      "sa": "भविता रुद्र सावर्णी राजन्द्वादशमो मनुः। देववानुपदेवश्च देवश्रेष्ठादयः सुताः २७। ऋतधामा च तत्रेन्द्रो देवाश्च हरितादयः। ऋषयश्च तपोमूर्तिस्तपस्व्याग्नीध्रकादयः २८।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB13",
+      "work": "Bhāgavata",
+      "ref": "8.13.30–31",
+      "sa": "मनुस्त्रयोदशो भाव्यो देवसावर्णिरात्मवान्। चित्रसेनविचित्राद्या देवसावर्णिदेहजाः ३०। देवाः सुकर्मसुत्राम संज्ञा इन्द्रो दिवस्पतिः। निर्मोकतत्त्वदर्शाद्या भविष्यन्त्यृषयस्तदा ३१।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OB14",
+      "work": "Bhāgavata",
+      "ref": "8.13.33–34",
+      "sa": "मनुर्वा इन्द्र सावर्णिश्चतुर्दशम एष्यति। उरुगम्भीरबुधाद्या इन्द्र सावर्णिवीर्यजाः ३३। पवित्राश्चाक्षुषा देवाः शुचिरिन्द्रो भविष्यति। अग्निर्बाहुः शुचिः शुद्धो मागधाद्यास्तपस्विनः ३४।",
+      "detail": "Independent Bhāgavata list. Retain its own spellings and any abbreviated sage group.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=342577"
+    },
+    {
+      "id": "OV01",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.1",
+      "sa": "sūta uvāca asmin manvantare pūrvaṃ vartamāne mahān vibhuḥ / dvāpare prathame vyāso manuḥ svāyaṃbhuvo mataḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV02",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.2",
+      "sa": "bibheda bahudhā vedaṃ niyogād brahmaṇaḥ prabhoḥ / dvitīye dvāpare caiva vedavyāsaḥ prajāpatiḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV03",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.3",
+      "sa": "tṛtīye cośanā vyāsaścaturthe syād bṛhaspatiḥ / savitā pañcame vyāsaḥ ṣaṣṭhe mṛtyuḥ prakīrtitaḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV04",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.4",
+      "sa": "saptame ca tathaivendro vasiṣṭhaścāṣṭame mataḥ / sārasvataśca navame tridhāmā daśame smṛtaḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV05",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.5",
+      "sa": "ekādaśe tu trivṛṣaḥ śatatejāstataḥ paraḥ / trayodaśe tathā dharmastarakṣustu caturdaśe //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV06",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.6",
+      "sa": "tryāruṇirvai pañcadaśe ṣoḍaśe tu dhanañjayaḥ / kṛtañjayaḥ saptadaśe hyaṣṭādaśe ṛtañjayaḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV07",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.7",
+      "sa": "tato vyāso bharadvājastasmādūrdhvaṃ tu gautamaḥ / rājaśravāścaikaviṃśastasmācchuṣmāyaṇaḥ paraḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV08",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.8",
+      "sa": "tṛṇabindustrayoviṃśe vālmīkistatparaḥ smṛtaḥ / pañcaviśe tathā śaktiḥ ṣaḍviṃśe tu parāśaraḥ //",
+      "detail": "Vālmīki follows Tṛṇabindu 23 and precedes Śakti 25. The ordinal is bracketed.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OV09",
+      "work": "Kūrma",
+      "ref": "Pūrva 50.9",
+      "sa": "saptaviṃśe tathā vyāso jātūkarṇo mahāmuniḥ / aṣṭāviṃśe punaḥ prāpte hyasmin vai dvāpare dvijāḥ / parāśarasuto vyāsaḥ kṛṣṇadvaipāyano 'bhavat //",
+      "detail": "The witness moves to 28 with no 27th name here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY01",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.1",
+      "sa": "sūta uvāca vedavyāsāvatārāṇi dvāpare kathitāni tu / mahādevāvatārāṇi kalau śṛṇuta suvratāḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY02",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.2",
+      "sa": "ādye kaliyuge śveto devadevo mahādyutiḥ / nāmnā hitāya viprāṇāmabhūd vaivasvate 'ntare //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY03",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.3",
+      "sa": "himavacchikhare ramye chagale parvatottame / tasya śiṣyāḥ śikhāyuktā vabhūvuramitaprabhāḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY04",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.4",
+      "sa": "śvetaḥ śvetaśikhaścaiva śvetāsyaḥ śvetalohitaḥ / catvāraste mahātmāno brāhmaṇā vedapāragāḥ //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY05",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.5",
+      "sa": "subhāno damanaścātha suhotraḥ kaṅkaṇastathā / lokākṣiratha yogīndro jaigīṣavyastu saptame //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY06",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.6",
+      "sa": "aṣṭame dadhivāhaḥ syānnavame vṛṣabhaḥ prabhuḥ / bhṛgustu daśame proktastasmādugraḥ paraḥ smṛtaḥ //",
+      "detail": "Bhṛgu is expressly tenth, between Vṛṣabha and Ugra.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY07",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.7",
+      "sa": "dvādaśe 'triḥ samākhyāto balī cātha trayodaśe / caturdaśe gautamastu vedaśīrṣā tataḥ param //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY08",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.8",
+      "sa": "gokarṇaścābhavat tasmād guhāvāsaḥ śikhaṇḍyatha / jaṭāmālyaṭṭahāsaśca dāruko lāṅgalī kramāt //",
+      "detail": "Enumerated series in the GRETIL text. Keep explicit and counted positions distinct.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY09",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.9",
+      "sa": "śvetastathā paraḥ śūlī ḍiṇḍī muṇḍī ca vai kramāt / sahiṣṇuḥ somaśarmā ca nakulīśo 'ntime prabhuḥ //",
+      "detail": "The two words Ḍiṇḍī and Muṇḍī are grouped by comparison with Liṅga 24.115. The segmentation is conditional.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OY10",
+      "work": "Kūrma",
+      "ref": "Pūrva 51.10",
+      "sa": "vaivasvate 'ntare śaṃbhoravatārāstriśūlinaḥ / aṣṭāviṃśatirākhyātā hyante kaliyuge prabhoḥ / tīrthe kāyāvatāre syād deveśo nakulīśvaraḥ //",
+      "detail": "The text counts 28 manifestations in Vaivasvata and uses ante kaliyuge.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kUrmapurANa.htm"
+    },
+    {
+      "id": "OX27",
+      "work": "Kūrma",
+      "ref": "Pūrva 52.5–9",
+      "sa": "एकादशे तु ऋषभः सुतेजा द्वादशे स्मृतः । त्रयोदशे तथा धर्मः सुचक्षुस्तु चतुर्दशे ।। ५२.५ त्रय्‌यारुणिर्वै पञ्चदशे षोडशे तु धनंजयः । कृतंजयः सप्तदशे ह्यष्टादशे ऋतंजयः ।। ५२.६ ततो व्यासो भरद्वाजस्तस्मादूर्ध्वं तु गौतमः । वाचश्रवाश्चैकविंशेस्तस्माच्छुष्मायणः परः ।। ५२.७ तृणबिन्दुस्त्रयोविंशे वाल्मीकिस्तत्परः स्मृतः । पञ्चविशे तथा प्राप्ते यस्मिन् वै द्वापरे द्विजाः।। ५२.८ सप्तविंशे तथा व्यासो जातूकर्णो महामुनिः । अष्टाविंशे पुनः प्राप्ते ह्यस्मिन् वै द्वापरे द्विजाः । पराशरसुतो व्यासः कृष्णद्वैपायनोऽभवत् । स एव सर्ववेदानां पुराणानां प्रदर्शकः ।५२.९",
+      "detail": "This witness calls 11 Ṛṣabha, 12 Sutejas, 14 Sucakṣus and 21 Vācaśravas. It places Vālmīki after 23 and names Jātūkarṇa at 27. It lacks the other text’s 25–26 sequence.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=46939"
+    },
+    {
+      "id": "OX10",
+      "work": "Kūrma",
+      "ref": "Pūrva 53.5–10",
+      "sa": "सुभावो दमनश्चाथ सुहोत्रः कङ्कणस्तथा । लोकाक्षिस्त्वथ योगीन्द्रो जैगीषव्यस्तु सप्तमे ।। ५३.५ अष्टमे दधिवाहः स्यान्नवमे ऋषभः प्रभुः । भृगुस्तु दशमे प्रोक्तस्तस्मादुग्रः पुरः स्मृतः ।। ५३.६ द्वादशेऽति समाख्यातो बाली वाथ त्रयोदशे । चतुर्दशे गौतमस्तु वेदद्रर्शी ततः परम् ।। ५३.७ गोकर्णश्चाभवत् तस्माद्‌ गुहावासः शिखण्डधृक् । जटामाल्यट्टहासश्च दारुको लाङ्गली क्रमात् ।। ५३.८ श्वेतस्तथा परः शूली डिण्डी मुण्डी च वै क्रमात् । सहिष्णुः सोमशर्मा च नकुलीशोऽन्तिमे प्रभुः ।। ५३.९ वैवस्वतेऽन्तरे शंभोरवतारास्त्रिशूलिनः । अष्टाविंशतिराख्याता ह्यन्ते कलियुगे प्रभोः । तीर्थे कार्यावतारे स्याद् देवेशो नकुलीश्वरः ।। तत्र देवादिदेवस्य चत्वारः सुतपोधनाः । शिष्या बभूवुश्चान्येषां प्रत्येकं मुनिपुंगवाः ।। ५३.१०",
+      "detail": "This digital parallel also says Bhṛgu tenth. It has Subhāva at the earlier position.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=46941"
+    },
+    {
+      "id": "OP00",
+      "work": "Viṣṇu",
+      "ref": "3.3.9–10",
+      "sa": "aṣṭāviṃśatikṛtvo vai vedo vyasto maharṣibhiḥ vaivasvate 'ntare tasmin dvāpareṣu punaḥ punaḥ // vedavyāsā vyatītā ye aṣṭāviṃśati sattama caturdhā yaiḥ kṛto vedo dvāpareṣu punaḥ punaḥ //",
+      "detail": "Vaivasvata is explicit. The unit is a Dvāpara.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.9"
+    },
+    {
+      "id": "OP11",
+      "work": "Viṣṇu",
+      "ref": "3.3.11",
+      "sa": "dvāpare prathame vyastāḥ svayaṃ vedāḥ svayaṃbhuvā dvitīye dvāpare caiva vedavyāsaḥ prajāpatiḥ //",
+      "detail": "Viṣṇu critical Sanskrit, read within the 28 Dvāparas of 3.3.9–10.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.11"
+    },
+    {
+      "id": "OP12",
+      "work": "Viṣṇu",
+      "ref": "3.3.12",
+      "sa": "tṛtīye cośanā vyāsaś caturthe ca bṛhaspatiḥ savitā pañcame vyāso mṛtyuḥ ṣaṣṭhe smṛtaḥ prabhuḥ //",
+      "detail": "Viṣṇu critical Sanskrit, read within the 28 Dvāparas of 3.3.9–10.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.12"
+    },
+    {
+      "id": "OP13",
+      "work": "Viṣṇu",
+      "ref": "3.3.13",
+      "sa": "saptame ca tathaivendro vasiṣṭhaś cāṣṭame smṛtaḥ sārasvataś ca navame tridhāmā daśame smṛtaḥ //",
+      "detail": "Viṣṇu critical Sanskrit, read within the 28 Dvāparas of 3.3.9–10.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.13"
+    },
+    {
+      "id": "OP14",
+      "work": "Viṣṇu",
+      "ref": "3.3.14",
+      "sa": "ekādaśe tu trivṛṣā bhāradvājas tataḥ param trayodaśe cāntarikṣo varṇī cāpi caturdaśe //",
+      "detail": "Viṣṇu critical Sanskrit, read within the 28 Dvāparas of 3.3.9–10.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.14"
+    },
+    {
+      "id": "OP15",
+      "work": "Viṣṇu",
+      "ref": "3.3.15",
+      "sa": "trayyāruṇaḥ pañcadaśe ṣoḍaśe tu dhanaṃjayaḥ kratuṃjayaḥ saptadaśe ṛṇajyo 'ṣṭādaśe smṛtaḥ //",
+      "detail": "Viṣṇu critical Sanskrit, read within the 28 Dvāparas of 3.3.9–10.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.15"
+    },
+    {
+      "id": "OP16",
+      "work": "Viṣṇu",
+      "ref": "3.3.16",
+      "sa": "tato vyāso bharadvājo bharadvājāt tu gautamaḥ gautamād uttamo vyāso haryātmā yo 'bhidhīyate //",
+      "detail": "After Gautama comes the expression Haryātmā. Compare the next verse before counting.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.16"
+    },
+    {
+      "id": "OP17",
+      "work": "Viṣṇu",
+      "ref": "3.3.17",
+      "sa": "atha haryātmano venaḥ smṛto vājaśravās tu yaḥ somaḥ śuṣmāyaṇas tasmāt tṛṇabindur iti smṛtaḥ //",
+      "detail": "Vena, Vājaśravas, Soma and Śuṣmāyaṇa pose a segmentation problem. The table flags 21–22 as an interval. No unique assignment from this line alone.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.17"
+    },
+    {
+      "id": "OP18",
+      "work": "Viṣṇu",
+      "ref": "3.3.18",
+      "sa": "ṛkṣo 'bhūd bhārgavas tasmād vālmīkir yo 'bhidhīyate tasmād asmatpitā śaktir vyāsas tasmād ahaṃ mune //",
+      "detail": "Bhārgava Ṛkṣa is named Vālmīki, followed by Śakti and the speaker. No Rāma event is dated.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.18"
+    },
+    {
+      "id": "OP19",
+      "work": "Viṣṇu",
+      "ref": "3.3.19",
+      "sa": "jātukarṇo 'bhavan mattaḥ kṛṣṇadvaipāyanas tataḥ aṣṭāviṃśatir ity ete vedavyāsāḥ purātanāḥ //",
+      "detail": "Jātukarṇa and Kṛṣṇadvaipāyana close a list explicitly numbered 28.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.19"
+    },
+    {
+      "id": "OP20",
+      "work": "Viṣṇu",
+      "ref": "3.3.20–21",
+      "sa": "eko vedaś caturdhā tu yaiḥ kṛto dvāparādiṣu // bhaviṣye dvāpare cāpi drauṇir vyāso bhaviṣyati vyatīte mama putre 'smin kṛṣṇadvaipāyane munau //",
+      "detail": "Drauṇi belongs to the future Dvāpara, outside the 28 counted here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa-crit.htm#ViP_3,3.20"
+    },
+    {
+      "id": "OL00",
+      "work": "Liṅga",
+      "ref": "1.7.28–35",
+      "sa": "svarātmānaḥ samākhyātāś cāntareśāḥ samāsataḥ vaivasvata ṛkārastu manuḥ kṛṣṇaḥ sureśvaraḥ // saptamastasya vakṣyāmi yugāvarteṣu yoginaḥ samatīteṣu kalpeṣu tathā cānāgateṣu vai // vārāhaḥ sāmprataṃ jñeyaḥ saptamāntarataḥ kramāt yogāvatārāṃś ca vibhoḥ śiṣyāṇāṃ saṃtatis tathā // samprekṣya sarvakāleṣu tathāvarteṣu yoginām ādye śvetaḥ kalau rudraḥ sutāro madanas tathā // suhotraḥ kaṅkaṇaścaiva lokākṣir munisattamāḥ jaigīṣavyo mahātejā bhagavān dadhivāhanaḥ // ṛṣabhaś ca munirdhīmān ugraścātriḥ subālakaḥ gautamaścātha bhagavān sarvadevanamaskṛtaḥ // vedaśīrṣaś ca gokarṇo guhāvāsī śikhaṇḍabhṛt jaṭāmālyaṭṭahāsaś ca dāruko lāṅgalī tathā // mahākāyamuniḥ śūlī daṇḍī muṇḍīśvaraḥ svayam sahiṣṇuḥ somaśarmā ca nakulīśo jagadguruḥ //",
+      "detail": "The seventh interval, Vārāha and the summary lineage. Compare Madana, Subālaka and Nakulīśa with the detailed forms below. GRETIL numbering differs from the digital Devanāgarī text.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.7.28"
+    },
+    {
+      "id": "OL29",
+      "work": "Liṅga",
+      "ref": "1.24.139–141",
+      "sa": "ityetadvai mayā proktam avatāreṣu lakṣaṇam manvādikṛṣṇaparyantam aṣṭāviṃśad yugakramāt // tatra śrutisamūhānāṃ vibhāgo dharmalakṣaṇaḥ bhaviṣyati tadā kalpe kṛṣṇadvaipāyano yadā // niśamyaivaṃ mahātejā mahādevena kīrtitam rudrāvatāraṃ bhagavān praṇipatya maheśvaram //",
+      "detail": "The conclusion counts 28 in Yuga order and names Kṛṣṇadvaipāyana.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.139"
+    },
+    {
+      "id": "OS29",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.51–52",
+      "sa": "वैवस्वतेऽन्तरे सम्यक् प्रोक्ता हि परमात्मना ।। योगेश्वरावताराश्च सर्वावर्तेषु सुव्रताः।।५१।। व्यासाश्चैवाष्टविंशत्का द्वापरेद्वापरे विभो।। योगेश्वरावतारश्च प्रारंभे च कलौ कलौ ।।५२।।",
+      "detail": "Here each Vyāsa belongs to Dvāpara and each Yogeśvara to the beginning of Kali. Liṅga’s yugāntike and Kūrma’s ante are preserved separately.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OX24",
+      "work": "Vāyu",
+      "ref": "Pūrva 23.194–195a",
+      "sa": "परिवर्त्ते चतुर्विंशे ऋक्षो व्यासो भविष्यति। तत्राऽहं भविता ब्रह्मन् कलौ तस्मिन् युगान्तिके। शूली नाम महायोगी नैमिषे योगि वन्दिते ।। २३.१९४ ।। तत्रापि मम ते पुत्रा भविष्यन्ति तपस्विनः। शलिहोत्रोऽग्निवेश्यश्च युवनाश्चः शरद्वसुः ।",
+      "detail": "Explicit Ṛkṣa, Śūlī, Naimiṣa and the group called sons. Preserve the digital spellings.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=369931"
+    },
+    {
+      "id": "OX16",
+      "work": "Vāyu",
+      "ref": "Pūrva 23.160–161a",
+      "sa": "ततः षोडशमे चापि परिवर्त्ते क्रमागते। व्यासस्तु सञ्जयो नाम भविष्यति तदा प्रभुः ।। २३.१६० ।। तदाप्यहं भविष्यामि गोकर्णो नाम नामतः।",
+      "detail": "Vāyu names Sañjaya here. Kūrma gives Dhanañjaya. Liṅga gives devaḥ.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=369931"
+    },
+    {
+      "id": "OS00",
+      "work": "Śiva",
+      "ref": "Vāyavīya Uttara 7.2.9.1–7",
+      "sa": "yugāvarteṣu sarveṣu yogācāryacchalena tu // 1ab/ avatārānhi śarvasya śiṣyāṃśca bhagavanvada // 1cd/ śvetaḥ sutāro madanaḥ suhotraḥ kaṅka eva ca // 2ab/ laugākṣiśca mahāmāyo jaigīṣavyastathaiva ca // 2cd/ dadhivāhaśca ṛṣabho munirugro 'trireva ca // 3ab/ supālako gautamaśca tathā vedaśirā muniḥ // 3cd/ gokarṇaśca guhāvāsī śikhaṇḍī cāparaḥ smṛtaḥ // 4ab/ jaṭāmālī cāṭṭahāso dāruko lāṃgulī tathā // 4cd/ mahākālaśca śūlī ca ḍaṃḍī muṇḍīśa eva ca // 5ab/ saviṣṇussomaśarmā ca lakulīśvara eva ca // 5cd/ ete vārāha kalpe 'sminsaptamasyāṃtaro manoḥ // 6ab/ aṣṭāviṃśatisaṃkhyātā yogācāryā yugakramāt // 6cd/ śiṣyāḥ pratyekameteṣāṃ catvāraśśāṃtacetasaḥ // 7ab/ śvetādayaśca ruṣyāṃtāṃstānbravīmi yathākramam // 7cd/",
+      "detail": "Explicit Vārāha, seventh Manu, 28 teachers and four pupils each. The short list contains Madana and Supālaka.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zivapurANabooks-1-and-7.htm"
+    },
+    {
+      "id": "OS30",
+      "work": "Śiva",
+      "ref": "Vāyavīya Uttara 7.2.9.10–12",
+      "sa": "sanatkumārassanakaḥ sanaṃdaśca sanātanaḥ // 10ab/ sudhāmā virajāścaiva śaṃkhaścāṃḍaja eva ca // 10cd/ sārasvataśca meghaśca meghavāhassuvāhakaḥ // 11ab/ kapilaścāsuriḥ pañcaśikho bāṣkala eva ca // 11cd/ parāśarāśca gargaśca bhārgavaścāṃgirāstathā // 12ab/ balabandhurnirāmitrāḥ ketuśṛṃgastapodhanaḥ // 12cd/",
+      "detail": "At six the parallel has Śaṃkha and Āṇḍaja. Do not replace the compressed reading of Liṅga with these names.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zivapurANabooks-1-and-7.htm"
+    },
+    {
+      "id": "OL01",
+      "work": "Liṅga",
+      "ref": "1.24.12–15",
+      "sa": "dvāpare prathame brahman yadā vyāsaḥ svayaṃ prabhuḥ tadāhaṃ brāhmaṇārthāya kalau tasmin yugāntike // bhaviṣyāmi śikhāyuktaḥ śveto nāma mahāmuniḥ himavacchikhare ramye chāgale parvatottame // tatra śiṣyāḥ śikhāyuktā bhaviṣyanti tadā mama śvetaḥ śvetaśikhaścaiva śvetāsyaḥ śvetalohitaḥ // catvārastu mahātmāno brāhmaṇā vedapāragāḥ tataste brahmabhūyiṣṭhā dṛṣṭvā brahmagatiṃ parām //",
+      "detail": "Cycle 1. The first Vyāsa is described as the lord himself. Kūrma gives Manu Svāyaṃbhuva.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.12"
+    },
+    {
+      "id": "OS01",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.5–7",
+      "sa": "द्वापरे प्रथमे ब्रह्मन्यदा व्यासः स्वयंप्रभुः ।।५।। तदाहं ब्राह्मणार्थाय कलौ तस्मिन्युगान्तिके।। भविष्यामि शिवायुक्तः श्वेतो नाम महामुनिः ।।६।। हिमवच्छिखरे रम्ये छागले पर्वतोत्तमे।। तदा शिष्याः शिखायुक्ता भविष्यन्ति विधे मम ।।७।।",
+      "detail": "Cycle 1. svayaṃ-prabhuḥ and Śveta. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL02",
+      "work": "Liṅga",
+      "ref": "1.24.16–19",
+      "sa": "matsamīpaṃ gamiṣyanti dhyānayogaparāyaṇāḥ tataḥ punaryadā brahman dvitīye dvāpare prabhuḥ // prajāpatiryadā vyāsaḥ sadyo nāma bhaviṣyati tadā lokahitārthāya sutāro nāma nāmataḥ // bhaviṣyāmi kalau tasmin śiṣyānugrahakāmyayā tatrāpi mama te śiṣyā nāmataḥ parikīrtitāḥ // dundubhiḥ śatarūpaś ca ṛcīkaḥ ketumāṃstadā prāpya yogaṃ tathā dhyānaṃ sthāpya brahma ca bhūtale //",
+      "detail": "Cycle 2. Sadya and Satya are different readings.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.16"
+    },
+    {
+      "id": "OS02",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.11–12",
+      "sa": "द्वितीये द्वापरे व्यासः सत्यो नाम प्रजापतिः ।। यदा तदा भविष्यामि सुतारो नामतः कलौ ।। ११ ।। तत्रापि मे भविष्यन्ति शिष्या वेदविदो द्विजाः ।। दुन्दुभिः शतरूपश्च हृषीकः केतुमांस्तथा ।।१२।।",
+      "detail": "Cycle 2. Prajāpati–Satya and Sutāra. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL03",
+      "work": "Liṅga",
+      "ref": "1.24.20–22",
+      "sa": "rudralokaṃ gamiṣyanti sahacāritvameva ca tṛtīye dvāpare caiva yadā vyāsastu bhārgavaḥ // tadāpyahaṃ bhaviṣyāmi damanastu yugāntike tatrāpi ca bhaviṣyanti catvāro mama putrakāḥ // vikośaś ca vikeśaś ca vipāśaḥ śāpanāśanaḥ te 'pi tenaiva mārgeṇa yogoktena mahaujasaḥ //",
+      "detail": "Cycle 3. The detailed accounts have Damana. The short list has Madana.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.20"
+    },
+    {
+      "id": "OS03",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.14–15",
+      "sa": "तृतीये द्वापरे चैव यदा व्यासस्तु भार्गवः ।। तदाप्यहं भविष्यामि दमनस्तु पुरान्तिके ।।१४।। तत्रापि च भविष्यन्ति चत्वारो मम पुत्रकाः ।। विशोकश्च विशेषश्च विपापः पापनाशनः ।। १५ ।।",
+      "detail": "Cycle 3. Bhārgava and Damana. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL04",
+      "work": "Liṅga",
+      "ref": "1.24.23–25",
+      "sa": "rudralokaṃ gamiṣyanti punarāvṛttidurlabham caturthe dvāpare caiva yadā vyāso 'ṅgirāḥ smṛtaḥ // tadāpyahaṃ bhaviṣyāmi suhotro nāma nāmataḥ tatrāpi mama te putrāś catvāro 'pi tapodhanāḥ // dvijaśreṣṭhā bhaviṣyanti yogātmāno dṛḍhavratāḥ sumukho durmukhaścaiva durdaro duratikramaḥ //",
+      "detail": "Cycle 4. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.23"
+    },
+    {
+      "id": "OS04",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.17–18",
+      "sa": "चतुर्थे द्वापरे चैव यदा व्यासोंऽगिराः स्मृतः ।। तदाप्यहं भविष्यामि सुहोत्रो नाम नामतः ।।१७।। तत्रापि मम ते पुत्राश्चत्वारो योगसाधकाः ।। भविष्यंति महात्मानस्तन्नामानि ब्रुवे विधे।।१८।।",
+      "detail": "Cycle 4. Aṅgiras and Suhotra. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL05",
+      "work": "Liṅga",
+      "ref": "1.24.27–30",
+      "sa": "rudralokaṃ gamiṣyanti punarāvṛttidurlabham pañcame dvāpare caiva vyāsastu savitā yadā // tadā cāpi bhaviṣyāmi kaṅko nāma mahātapāḥ anugrahārthaṃ lokānāṃ yogātmaikakalāgatiḥ // catvārastu mahābhāgā vimalāḥ śuddhayonayaḥ śiṣyā mama bhaviṣyanti yogātmāno dṛḍhavratāḥ // sanakaḥ sanandanaś caiva prabhuryaś ca sanātanaḥ vibhuḥ sanatkumāraś ca nirmamā nirahaṃkṛtāḥ //",
+      "detail": "Cycle 5. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.27"
+    },
+    {
+      "id": "OS05",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.20–22",
+      "sa": "पञ्चमे द्वापरे चैव व्यासस्तु सविता स्मृतः ।। तदा योगी भविष्यामि कंको नाम महातपाः ।।3.4.२०।। तत्रापि मम ते पुत्राश्चत्वारो योगसाधकाः ।। भविष्यन्ति महात्मानस्तन्नामानि शृणुष्व मे ।। २१ ।। सनकः सनातनश्चैव प्रभुर्यश्च सनन्दनः ।। विभुः सनत्कुमारश्च निर्मलो निरहंकृतिः ।।२२।।",
+      "detail": "Cycle 5. Savitṛ and Kaṅka. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL06",
+      "work": "Liṅga",
+      "ref": "1.24.31–33",
+      "sa": "matsamīpamupeṣyanti punarāvṛttidurlabham parīvarte punaḥ ṣaṣṭhe mṛtyurvyāso yadā vibhuḥ // tadāpyahaṃ bhaviṣyāmi logākṣīr nāma nāmataḥ tatrāpi mama te śiṣyā yogātmāno dṛḍhavratāḥ // bhaviṣyanti mahābhāgāś catvāro lokasaṃmatāḥ sudhāmā virajāścaiva śaṅkhapādraja eva ca //",
+      "detail": "Cycle 6. Śaṅkhapādraja is left undivided. The separate Śiva summary has Śaṃkha and Āṇḍaja.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.31"
+    },
+    {
+      "id": "OS06",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.24–26",
+      "sa": "परिवर्ते पुनः षष्ठे द्वापरे लोककारकः ।। कर्ता वेदविभागस्य मृत्युर्व्यासो भविष्यति ।।२४।। तदाऽप्यहं भविष्यामि लोकाक्षिर्नाम नामतः ।। व्यासस्य सुसाहा य्यार्थं निवृत्तिपथवर्द्धनः ।। २५ ।। तत्रापि शिष्याश्चत्वारो भविष्यन्ति दृढव्रताः ।। सुधामा विरजाश्चैव संजयो विजयस्तथा ।। २६ ।।",
+      "detail": "Cycle 6. Mṛtyu and Lokākṣi. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL07",
+      "work": "Liṅga",
+      "ref": "1.24.35–38",
+      "sa": "matsamīpaṃ gamiṣyanti punarāvṛttidurlabham saptame parivarte tu yadā vyāsaḥ śatakratuḥ // vibhunāmā mahātejāḥ prathitaḥ pūrvajanmani tadāpyahaṃ bhaviṣyāmi kalau tasmin yugāntike // jaigīṣavyo vibhuḥ khyātaḥ sarveṣāṃ yogināṃ varaḥ tatrāpi mama te putrā bhaviṣyanti yuge tathā // sārasvataś ca meghaś ca meghavāhaḥ suvāhanaḥ te 'pi tenaiva mārgeṇa dhyānayogaparāyaṇāḥ //",
+      "detail": "Cycle 7. Śatakratu is in the Vyāsa list. The numeral here counts cycles, not Manus.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.35"
+    },
+    {
+      "id": "OS07",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.27–30",
+      "sa": "सप्तमे परिवर्ते तु यदा व्यासः शतक्रतुः ।। तदाप्यहं भविष्यामि जैगीषव्यो विभुर्विधे ।। २७ ।। योगं संद्रढयिष्यामि महायोगविचक्षणः ।। काश्यां गुहान्तरे संस्थो दिव्यदेशे कुशास्तरिः ।। २८ ।। साहाय्यं च करिष्यामि व्यासस्य हि शतक्रतोः ।। उद्धरिष्यामि भक्तांश्च संसारभयतो विधे ।।२९।। तत्रापि मम चत्वारो भविष्यन्ति सुता युगे ।। सारस्वतश्च योगीशो मेघवाहः सुवाहनः ।।3.4.३०।।",
+      "detail": "Cycle 7. Śatakratu and Jaigīṣavya. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL08",
+      "work": "Liṅga",
+      "ref": "1.24.39–42",
+      "sa": "gamiṣyanti mahātmāno rudralokaṃ nirāmayam vasiṣṭhaścāṣṭame vyāsaḥ parīvarte bhaviṣyati // yadā tadā bhaviṣyāmi nāmnāhaṃ dadhivāhanaḥ tatrāpi mama te putrā yogātmāno dṛḍhavratāḥ // bhaviṣyanti mahāyogā yeṣāṃ nāsti samo bhuvi kapilaścāsuriścaiva tathā pañcaśikho muniḥ // bāṣkalaś ca mahāyogī dharmātmāno mahaujasaḥ prāpya māheśvaraṃ yogaṃ jñānino dagdhakilbiṣāḥ //",
+      "detail": "Cycle 8. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.39"
+    },
+    {
+      "id": "OS08",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.31–33",
+      "sa": "अष्टमे परिवर्ते हि वसिष्ठो मुनिसत्तमः ।। कर्त्ता वेदविभागस्य वेदव्यासो भविष्यति ।।३१।। तत्राप्यहं भविष्यामि नामतो दधिवाहनः ।। व्यासस्य हि करिष्यामि साहाय्यं योगवित्तम ।। ३२ ।। कपिलश्चासुरिः पञ्चशिखः शाल्वलपूर्वकः ।। चत्वारो योगिनः पुत्रा भविष्यन्ति समा मम ।। ३३ ।।",
+      "detail": "Cycle 8. Vasiṣṭha and Dadhivāhana. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL09",
+      "work": "Liṅga",
+      "ref": "1.24.43–45",
+      "sa": "matsamīpaṃ gamiṣyanti punarāvṛttidurlabham parivarte tu navame vyāsaḥ sārasvato yadā // tadāpyahaṃ bhaviṣyāmi ṛṣabho nāma nāmataḥ tatrāpi mama te putrā bhaviṣyanti mahaujasaḥ // parāśaraś ca gargaś ca bhārgavāṅgirasau tadā bhaviṣyanti mahātmāno brāhmaṇā vedapāragāḥ //",
+      "detail": "Cycle 9. Sārasvata is a Vyāsa here, not a Kalpa designation.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.43"
+    },
+    {
+      "id": "OS09",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.4.34–36",
+      "sa": "नवमे परिवर्ते तु तस्मिन्नेव युगे विधे ।। भविष्यति मुनिश्रेष्ठो व्यासः सारस्वताह्वयः ।।३४।। व्यासस्य ध्यायतस्तस्य निवृत्तिपथवृद्धये ।। तदाप्यहं भविष्यामि ऋषभो नामतः स्मृतः ।।३५।। पराशरश्च गर्गश्च भार्गवो गिरिशस्तथा ।। चत्वारस्तत्र शिष्या मे भविष्यन्ति सुयोगिनः ।।३६।।",
+      "detail": "Cycle 9. Sārasvata and Ṛṣabha. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103530"
+    },
+    {
+      "id": "OL10",
+      "work": "Liṅga",
+      "ref": "1.24.48–50",
+      "sa": "daśame dvāpare vyāsaḥ tripādvai nāma nāmataḥ yadā bhaviṣyate vipras tadāhaṃ bhavitā muniḥ // himavacchikhare ramye bhṛgutuṅge nagottame nāmnā bhṛgostu śikharaṃ prathitaṃ devapūjitam // tatrāpi mama te putrā bhaviṣyanti dṛḍhavratāḥ balabandhurnirāmitraḥ ketuśṛṅgastapodhanaḥ //",
+      "detail": "Cycle 10. Kūrma explicitly names Bhṛgu. Liṅga gives Bhṛgutuṅga as place. Śatarudra mentions bhṛgvādyāḥ of sons. Tapodhana can be descriptive.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.48"
+    },
+    {
+      "id": "OS10",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.1–2",
+      "sa": "दशमे द्वापरे व्यासस्त्रिधामा नामतो मुनि ।। हिमवच्छिखरे रम्ये भृगुतुंगे नगोत्तमे ।। १ ।। तत्रापि मम पुत्राश्च भृग्वाद्याः श्रुतिसंमिताः ।। बलबन्धुर्नरामित्रः केतुशृंगस्तपोधनः ।।२।।",
+      "detail": "Cycle 10. Tridhāman and —. No distinct teacher name here.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL11",
+      "work": "Liṅga",
+      "ref": "1.24.52–54",
+      "sa": "ekādaśe dvāpare tu vyāsastu trivrato yadā tadāpyahaṃ bhaviṣyāmi gaṅgādvāre kalau tathā // ugro nāma mahātejāḥ sarvalokeṣu viśrutaḥ tatrāpi mama te putrā bhaviṣyanti mahaujasaḥ // lambodaraś ca lambākṣo lambakeśaḥ pralambakaḥ prāpya māheśvaraṃ yogaṃ rudralokaṃ gatā hi te //",
+      "detail": "Cycle 11. Śatarudra has tapo ’ham. The Ugra reading belongs to other passages.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.52"
+    },
+    {
+      "id": "OS11",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.3–4",
+      "sa": "एकादशे द्वापरे तु व्यासश्च त्रिवृतो यदा ।। गंगाद्वारे कलौ नाम्ना तपोऽहं भविता तदा।।३।। लम्बोदरश्च लम्बाक्षः केशलम्वः प्रलम्बकः ।। तत्रापि पुत्राश्चत्वारो भविष्यन्ति दृढव्रताः ।। ४ ।।",
+      "detail": "Cycle 11. Trivṛt and Tapas. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL12",
+      "work": "Liṅga",
+      "ref": "1.24.55–58",
+      "sa": "dvādaśe parivarte tu śatatejā yadā muniḥ bhaviṣyati mahātejā vyāsastu kavisattamaḥ // tadāpyahaṃ bhaviṣyāmi kalāviha yugāntike haitukaṃ vanamāsādya atrirnāmnā pariśrutaḥ // tatrāpi mama te putrā bhasmasnānānulepanāḥ bhaviṣyanti mahāyogā rudralokaparāyaṇāḥ // sarvajñaḥ samabuddhiś ca sādhyaḥ sarvastathaiva ca prāpya māheśvaraṃ yogaṃ rudralokaṃ gatā hi te //",
+      "detail": "Cycle 12. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.55"
+    },
+    {
+      "id": "OS12",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.5–7",
+      "sa": "द्वादशे परिवर्त्ते तु शततेजाश्च वेदकृत् ।। तत्राप्यहं भविष्यामि द्वापरान्ते कलाविह ।। ५ ।। हेमकंचुकमासाद्य नाम्ना ह्यत्रिः परिप्लुतः ।। व्यासस्यैव साहाय्यार्थं निवृत्तिपथरोषणः ।। ६ ।। सर्वज्ञः समबुद्धिश्च साध्यः शर्वसुयोगिनः ।। तत्रेति पुत्राश्चत्वारो भविष्यन्ति महामुने।।७।।",
+      "detail": "Cycle 12. Śatatejas and Atri. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL13",
+      "work": "Liṅga",
+      "ref": "1.24.59–61",
+      "sa": "trayodaśe punaḥ prāpte parivarte krameṇa tu dharmo nārāyaṇo nāma vyāsastu bhavitā yadā // tadāpyahaṃ bhaviṣyāmi vālirnāma mahāmuniḥ vālakhilyāśrame puṇye parvate gandhamādane // tatrāpi mama te putrā bhaviṣyanti tapodhanāḥ sudhāmā kāśyapaścaiva vāsiṣṭho virajāstathā //",
+      "detail": "Cycle 13. Vāli, Bali and the summary Subālaka remain distinct readings.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.59"
+    },
+    {
+      "id": "OS13",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.8–9",
+      "sa": "त्रयोदशे युगे तस्मिन्धर्मो नारायणः सदा ।। व्यासस्तदाहं भविता बलिर्नाम महामुनिः ।।८।। बालखिल्याश्रमे गंधमादने पर्वतोत्तमे ।। सुधामा काश्यपश्चैव वसिष्ठो विरजाः शुभाः ।।९।।",
+      "detail": "Cycle 13. Dharma–Nārāyaṇa and Bali. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL14",
+      "work": "Liṅga",
+      "ref": "1.24.63–65",
+      "sa": "yadā vyāsastarakṣustu paryāye tu caturdaśe tatrāpi punarevāhaṃ bhaviṣyāmi yugāntike // vaṃśe tvaṅgirasāṃ śreṣṭhe gautamo nāma nāmataḥ bhaviṣyati mahāpuṇyaṃ gautamaṃ nāma tadvanam // tatrāpi mama te putrā bhaviṣyanti kalau tadā atrirdevasadaścaiva śravaṇo 'tha śraviṣṭhakaḥ //",
+      "detail": "Cycle 14. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.63"
+    },
+    {
+      "id": "OS14",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.10–11",
+      "sa": "यदा व्यासस्तु रक्षाख्यः पर्याये तु चतुर्दशे ।। वंश आङ्गिरसे तत्र भविताहं च गौतमः ।। 3.5.१० ।। तत्रापि मम ते पुत्रा भविष्यन्ति कलौ तदा ।। अत्रिर्दवशदश्चैव श्रवणोथ श्रविष्कटः ।।११।।",
+      "detail": "Cycle 14. Rakṣa and Gautama. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL15",
+      "work": "Liṅga",
+      "ref": "1.24.67–70",
+      "sa": "tataḥ pañcadaśe prāpte parivarte kramāgate traiyyāruṇiryadā vyāso dvāpare samapadyata // tadāpyahaṃ bhaviṣyāmi nāmnā vedaśirā dvijaḥ tatra vedaśiro nāma astraṃ tatpārameśvaram // bhaviṣyati mahāvīryaṃ vedaśīrṣaś ca parvataḥ himavatpṛṣṭhamāsādya sarasvatyāṃ nagottame // tatrāpi mama te putrā bhaviṣyanti tapodhanāḥ kuṇiś ca kuṇibāhuś ca kuśarīraḥ kunetrakaḥ //",
+      "detail": "Cycle 15. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.67"
+    },
+    {
+      "id": "OS15",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.12–14",
+      "sa": "व्यासः पञ्चदशे त्रय्यारुणिर्वै द्वापरे यदा ।। तदाहं भविता वेदशिरा वेदशिरस्तथा ।।१२।। महावीर्यं तदस्त्रं च वेदशीर्षश्च पर्वतः ।। हिमवत्पृष्ठमासाद्य सरस्वत्यास्तथोत्तरे ।।१३।।। तत्रापि मम चत्वारो भविष्यन्ति सुता दृढाः ।। कुणिश्च कुणिबाहुश्च कुशरीरः कुनेत्रकः ।।१४।।",
+      "detail": "Cycle 15. Trayyāruṇi and Vedaśiras. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL16",
+      "work": "Liṅga",
+      "ref": "1.24.72–74",
+      "sa": "vyāso yuge ṣoḍaśe tu yadā devo bhaviṣyati tatra yogapradānāya bhaktānāṃ ca yatātmanām // tadāpyahaṃ bhaviṣyāmi gokarṇo nāma nāmataḥ bhaviṣyati supuṇyaṃ ca gokarṇaṃ nāma tadvanam // tatrāpi mama te putrā bhaviṣyanti ca yoginaḥ kāśyapo hyuśanāścaiva cyavano 'tha bṛhaspatiḥ //",
+      "detail": "Cycle 16. Devaḥ does not identify a unique personal name. Vāyu reads Sañjaya.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.72"
+    },
+    {
+      "id": "OS16",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.15–17",
+      "sa": "व्यासो युगे षोडशे तु यदा देवो भविष्यति ।। तदा योगप्रदानाय गोकर्णो भविता ह्यहम् ।। १५ ।। तत्रैव च सुपुण्यं च गोकर्णं नाम तद्वनम्।। तत्रापि योगिनः पुत्र भविष्यंतित्यम्बुसंमिताः ।।१६।। काश्यपोप्युशनाश्चैव च्यवनोऽथ बृहस्पतिः ।। तेपि तेनैव मार्गेण गमिष्यन्ति शिवालयम् ।।१७।।",
+      "detail": "Cycle 16. devaḥ and Gokarṇa. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL17",
+      "work": "Liṅga",
+      "ref": "1.24.76–80",
+      "sa": "tataḥ saptadaśe caiva parivarte kramāgate yadā bhaviṣyati vyāso nāmnā devakṛtañjayaḥ // tadāpyahaṃ bhaviṣyāmi guhāvāsīti nāmataḥ himavacchikhare ramye mahottuṅge mahālaye // siddhakṣetraṃ mahāpuṇyaṃ bhaviṣyati mahālayam tatrāpi mama te putrā yogajñā brahmavādinaḥ // bhaviṣyanti mahātmāno nirmamā nirahaṃkṛtāḥ utathyo vāmadevaś ca mahāyogo mahābalaḥ // teṣāṃ śatasahasraṃ tu śiṣyāṇāṃ dhyānayoginām bhaviṣyanti tadā kāle sarve te dhyānayuñjakāḥ //",
+      "detail": "Cycle 17. The numeral of disciples in 24.80 concerns a wider group.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.76"
+    },
+    {
+      "id": "OS17",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.18–19",
+      "sa": "परिवर्त्ते सप्तदशे व्यासो देवकृतंजयः ।। गुहावासीति नाम्नाहं हिमवच्छिखरे शुभे ।। १८ ।। महालये महोत्तुंगे शिवक्षेत्रं हिमाल यम् ।। उतथ्यो वामदेवश्च महायोगो महाबलः ।। १९ ।।",
+      "detail": "Cycle 17. Devakṛtañjaya and Guhāvāsin. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL18",
+      "work": "Liṅga",
+      "ref": "1.24.85–89",
+      "sa": "mama prasādādyāsyanti rudralokaṃ gatajvarāḥ tato 'ṣṭādaśame caiva parivarte yadā vibho // tadā ṛtañjayo nāma vyāsastu bhavitā muniḥ tadāpyahaṃ bhaviṣyāmi śikhaṇḍī nāma nāmataḥ // siddhakṣetre mahāpuṇye devadānavapūjite himavacchikhare ramye śikhaṇḍī nāma parvataḥ // śikhaṇḍino vanaṃ cāpi yatra siddhaniṣevitam tatrāpi mama te putrā bhaviṣyanti tapodhanāḥ // vācaśravā ṛcīkaś ca śyāvāśvaś ca yatīśvaraḥ yogātmāno mahātmānaḥ sarve te vedapāragāḥ //",
+      "detail": "Cycle 18. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.85"
+    },
+    {
+      "id": "OS18",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.20–22",
+      "sa": "परिवर्त्तेऽष्टादशे तु यदा व्यास ऋतंजयः ।। शिखाण्डीनामतोहं तद्धिमवच्छिखरे शुभे ।। 3.5.२० ।। सिद्धक्षेत्रे महापुण्ये शिखण्डी नाम पर्वतः ।। शिखण्डिनो वनं वापि यत्र सिद्धनिषेवितम् ।। २१ ।। वाचःश्रवा रुचीकश्च स्यावास्यश्च यतीश्वरः ।। एते पुत्रा भविष्यन्ति तत्रापि च तपोधनाः ।। २२ ।।",
+      "detail": "Cycle 18. Ṛtañjaya and Śikhaṇḍin. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL19",
+      "work": "Liṅga",
+      "ref": "1.24.90–93",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokāya saṃvṛtāḥ atha ekonaviṃśe tu parivarte kramāgate // vyāsastu bhavitā nāmnā bharadvājo mahāmuniḥ tadāpyahaṃ bhaviṣyāmi jaṭāmālī ca nāmataḥ // himavacchikhare ramye jaṭāyuryatra parvataḥ tatrāpi mama te putrā bhaviṣyanti mahaujasaḥ // hiraṇyanābhaḥ kauśalyo lokākṣī kuthumis tathā īśvarā yogadharmāṇaḥ sarve te hyūrdhvaretasaḥ //",
+      "detail": "Cycle 19. Kauśalya may qualify Hiraṇyanābha. The positions are lexical readings.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.90"
+    },
+    {
+      "id": "OS19",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.23–24",
+      "sa": "एकोनविंशे व्यासस्तु भरद्वाजो महामुनिः ।। तदाप्यहं भविष्यामि जटी माली च नामतः ।। २३ ।। हिमवच्छिखरे तत्र पुत्रा मेऽम्बुधिसंहिताः ।। हिरण्यनामा कौशल्यो लोकाक्षी प्रधिमिस्तथा ।। २४ ।।",
+      "detail": "Cycle 19. Bharadvāja and Jaṭī–Mālī. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL20",
+      "work": "Liṅga",
+      "ref": "1.24.94–98",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokāya saṃsthitāḥ tato viṃśatimaścaiva parivarto yadā tadā // gautamastu tadā vyāso bhaviṣyati mahāmuniḥ tadāpyahaṃ bhaviṣyāmi aṭṭahāsastu nāmataḥ // aṭṭahāsapriyāścaiva bhaviṣyanti tadā narāḥ tatraiva himavatpṛṣṭhe aṭṭahāso mahāgiriḥ // devadānavayakṣendrasiddhacāraṇasevitaḥ tatrāpi mama te putrā bhaviṣyanti mahaujasaḥ // yogātmāno mahātmāno dhyāyino niyatavratāḥ sumanturbarbarī vidvān kabandhaḥ kuśikaṃdharaḥ //",
+      "detail": "Cycle 20. Retain each text’s wording and keep names separate across roles.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.94"
+    },
+    {
+      "id": "OS20",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.25–27",
+      "sa": "परिवर्त्ते विंशतिमे भविता व्यास गौतमः ।। तत्राट्टहासनामाहमट्टहासप्रिया नराः ।। २५ ।। तत्रैव हिमवत्पृष्ठे अट्टहासो महागिरिः ।। देवमानुषयक्षेन्द्रसिद्धचारणसेवितः ।। २६ ।। तत्रापि मम ते पुत्रा भवि ष्यन्ति सुयोगिनः।। सुमन्तुर्बबरिर्विद्वान् कबंधः कुशिकन्धरः।।२७।।",
+      "detail": "Cycle 20. Gautama and Aṭṭahāsa. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL21",
+      "work": "Liṅga",
+      "ref": "1.24.99–102",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokāya te gatāḥ ekaviṃśe punaḥ prāpte parivarte kramāgate // vācaśravāḥ smṛto vyāso yadā sa ṛṣisattamaḥ tadāpyahaṃ bhaviṣyāmi dāruko nāma nāmataḥ // tasmādbhaviṣyate puṇyaṃ devadāruvanaṃ śubham tatrāpi mama te putrā bhaviṣyanti mahaujasaḥ // plakṣo dārbhāyaṇiścaiva ketumān gautamas tathā yogātmāno mahātmāno niyatā ūrdhvaretasaḥ //",
+      "detail": "Cycle 21. The Rājaśravas and Vācaśravas readings differ. Viṣṇu 3.3.16–17 has an unresolved name division.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.99"
+    },
+    {
+      "id": "OS21",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.28–29",
+      "sa": "एकविंशे युगे तस्मिन् व्यासो वाचःश्रवा यदा।। तदाहं दारुको नाम तस्माद्दारुवनं शुभम् ।। २८ ।। तत्रापि मम ते पुत्रा भविष्यन्ति सुयोगिनः ।। प्लक्षो दार्भायणिश्चैव केतुमान् गौतमस्तथा ।। २९ ।।",
+      "detail": "Cycle 21. Vācaḥśravas and Dāruka. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL22",
+      "work": "Liṅga",
+      "ref": "1.24.103–106",
+      "sa": "naiṣṭhikaṃ vratamāsthāya rudralokāya te gatāḥ dvāviṃśe parivarte tu vyāsaḥ śuṣmāyaṇo yadā // tadāpyahaṃ bhaviṣyāmi vārāṇasyāṃ mahāmuniḥ nāmnā vai lāṅgalī bhīmo yatra devāḥ savāsavāḥ // drakṣyanti māṃ kalau tasmin bhavaṃ caiva halāyudham tatrāpi mama te putrā bhaviṣyanti sudhārmikāḥ // bhallavī madhupiṅgaś ca śvetaketuḥ kuśas tathā prāpya māheśvaraṃ yogaṃ te 'pi dhyānaparāyaṇāḥ //",
+      "detail": "Cycle 22. The short labels preserve Śuṣmāyaṇa. Viṣṇu includes Soma.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.103"
+    },
+    {
+      "id": "OS22",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.30–32",
+      "sa": "द्वाविंशे परिवर्ते तु व्यासः शुष्मायणो यदा ।। तदाप्यहं भविष्यामि वाराणस्यां महामुनिः ।। 3.5.३० ।। नाम्ना वै लांगली भीमो यत्र देवाः सवासवाः ।। द्रक्ष्यंति मां कलौ तस्मिन्भवं चैव हलायुधम् ।। ३१ ।। तत्रापि मम ते पुत्रा भविष्यंति सुधार्मिकाः ।। भल्लवी मधुपिंगश्च श्वेतकेतुस्तथैव च ।। ३२ ।।",
+      "detail": "Cycle 22. Śuṣmāyaṇa and Lāṅgalī. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL23",
+      "work": "Liṅga",
+      "ref": "1.24.107–110",
+      "sa": "vimalā brahmabhūyiṣṭhā rudralokāya saṃsthitāḥ parivarte trayoviṃśe tṛṇabinduryadā muniḥ // vyāso hi bhavitā brahmaṃs tadāhaṃ bhavitā punaḥ śveto nāma mahākāyo muniputrastu dhārmikaḥ // tatra kālaṃ jariṣyāmi tadā girivarottame tena kālañjaro nāma bhaviṣyati sa parvataḥ // tatrāpi mama te śiṣyā bhaviṣyanti tapasvinaḥ uśiko bṛhadaśvaś ca devalaḥ kavireva ca //",
+      "detail": "Cycle 23. Śveta returns. Reusing a name does not merge the first and 23rd episodes.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.107"
+    },
+    {
+      "id": "OS23",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.33–34",
+      "sa": "परिवर्ते त्रयोविंशे तृणबिन्दुर्यदा मुनिः ।। श्वेतो नाम तदाहं वै गिरौ कालंजरे शुभे ।। ३३ ।। तत्रापि मम ते पुत्रा भविष्यन्ति तपस्विनः ।। उशिको बृहदश्वश्च देवलः कविरेव च ।। ३४ ।।",
+      "detail": "Cycle 23. Tṛṇabindu and Śveta. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL24",
+      "work": "Liṅga",
+      "ref": "1.24.111–113",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokāya te gataḥ parivarte caturviṃśe vyāsa ṛkṣo yadā vibho // tadāpyahaṃ bhaviṣyāmi kalau tasmin yugāntike śūlī nāma mahāyogī naimiṣe devavandite // tatrāpi mama te śiṣyā bhaviṣyanti tapodhanāḥ śālihotro 'gniveśaś ca yuvanāśvaḥ śaradvasuḥ //",
+      "detail": "Cycle 24. Liṅga and Vāyu read Ṛkṣa. Śatarudra reads Yakṣa with the same Śūlī, place and four pupils. Kūrma places Vālmīki between 23 and 25.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.111"
+    },
+    {
+      "id": "OS24",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.35–36",
+      "sa": "परिवर्ते चतुर्विंशे व्यासो यक्षो यदा विभुः ।। शूली नाम महायोगी तद्युगे नैमिषे तदा ।। ३५ ।। तत्रापि मम ते शिष्या भविष्यन्ति तपस्विनः ।। शालिहोत्रोऽग्निवेशश्च युवनाश्वः शरद्वसुः ।। ३६ ।।",
+      "detail": "Cycle 24. Yakṣa and Śūlī. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL25",
+      "work": "Liṅga",
+      "ref": "1.24.114–116",
+      "sa": "te 'pi tenaiva mārgeṇa rudralokāya saṃsthitāḥ pañcaviṃśe punaḥ prāpte parivarte kramāgate // vāsiṣṭhastu yadā vyāsaḥ śaktirnāmnā bhaviṣyati tadāpyahaṃ bhaviṣyāmi daṇḍī muṇḍīśvaraḥ prabhuḥ // tatrāpi mama te putrā bhaviṣyanti tapodhanāḥ chagalaḥ kuṇḍakarṇaś ca kubhāṇḍaś ca pravāhakaḥ //",
+      "detail": "Cycle 25. Daṇḍī and Muṇḍīśvara occur together in one numbered episode. Grouping Ḍiṇḍī and Muṇḍī in the Kūrma list is a comparison.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.114"
+    },
+    {
+      "id": "OS25",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.37–38",
+      "sa": "पंचविंशे यदा व्यासः शक्तिर्नाम्ना भविष्यति ।। तदाप्यहं महायोगी दण्डी मुण्डीश्वरः प्रभुः ।। ३७ ।। तत्रापि मम ते शिष्या भविष्यन्ति तपस्विनः ।। छगलः कुण्डकर्णश्च कुम्भाण्डश्च प्रवाहकः ।। ३८ ।।",
+      "detail": "Cycle 25. Śakti and Daṇḍī–Muṇḍīśvara. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL26",
+      "work": "Liṅga",
+      "ref": "1.24.117–119",
+      "sa": "prāpya māheśvaraṃ yogam amṛtatvāya te gatāḥ ṣaḍviṃśe parivarte tu yadā vyāsaḥ parāśaraḥ // tadāpyahaṃ bhaviṣyāmi sahiṣṇurnāma nāmataḥ puraṃ bhadravaṭaṃ prāpya kalau tasmin yugāntike // tatrāpi mama te putrā bhaviṣyanti sudhārmikāḥ ulūko vidyutaścaiva śaṃbūko hyāśvalāyanaḥ //",
+      "detail": "Cycle 26. Śambūka is listed among sons. No identity with the epic ascetic follows.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.117"
+    },
+    {
+      "id": "OS26",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.39–40",
+      "sa": "व्यासः पराशरो यर्हि षड्विंशे भविताप्यहम् ।। पुरं भद्रवटं प्राप्य सहिष्णुर्नाम नामतः ।।३९।। तत्रापि मम ते शिष्या भविष्यन्ति तपस्विनः ।। उलूको विद्युतश्चैव शम्बूको ह्याश्वलायनः ।।3.5.४०।।",
+      "detail": "Cycle 26. Parāśara and Sahiṣṇu. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL27",
+      "work": "Liṅga",
+      "ref": "1.24.120–123",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokāya te gatāḥ saptaviṃśe punaḥ prāpte parivarte kramāgate // jātūkarṇyo yadā vyāso bhaviṣyati tapodhanaḥ tadāpyahaṃ bhaviṣyāmi somaśarmā dvijottamaḥ // prabhāsatīrthamāsādya yogātmā yogaviśrutaḥ tatrāpi mama te śiṣyā bhaviṣyanti tapodhanāḥ // akṣapādaḥ kumāraś ca ulūko vatsa eva ca yogātmāno mahātmāno vimalāḥ śuddhabuddhayaḥ //",
+      "detail": "Cycle 27. Kūrma 50 jumps to 28. The Kūrma 52 witness names Jātūkarṇa at 27.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.120"
+    },
+    {
+      "id": "OS27",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.41–42",
+      "sa": "सप्तविंशे यदा व्यासो जातूकर्ण्यो भविष्यति ।। प्रभासतीर्थमाश्रित्य सोमशर्मा तदाप्यहम् ।। ४१ ।। तत्रापि मम ते शिष्या भविष्यंति तपस्विनः ।। अक्षपादः कुमारश्चोलूको वत्सस्तथैव च ।। ४२ ।।",
+      "detail": "Cycle 27. Jātūkarṇya and Somaśarman. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OL28",
+      "work": "Liṅga",
+      "ref": "1.24.124–131",
+      "sa": "prāpya māheśvaraṃ yogaṃ rudralokaṃ tato gatāḥ aṣṭāviṃśe punaḥ prāpte parivarte kramāgate // parāśarasutaḥ śrīmān viṣṇurlokapitāmahaḥ yadā bhaviṣyati vyāso nāmnā dvaipāyanaḥ prabhuḥ // tadā ṣaṣṭhena cāṃśena kṛṣṇaḥ puruṣasattamaḥ vasudevādyaduśreṣṭho vāsudevo bhaviṣyati // tadāpyahaṃ bhaviṣyāmi yogātmā yogamāyayā lokavismayanārthāya brahmacāriśarīrakaḥ // śmaśāne mṛtam utsṛṣṭaṃ dṛṣṭvā kāyam anāthakam brāhmaṇānāṃ hitārthāya praviṣṭo yogamāyayā // divyāṃ meruguhāṃ puṇyāṃ tvayā sārdhaṃ ca viṣṇunā bhaviṣyāmi tadā brahmaṃl lakulī nāma nāmataḥ // kāyāvatāra ityevaṃ siddhakṣetraṃ ca vai tadā bhaviṣyati suvikhyātaṃ yāvad bhūmir dhariṣyati // tatrāpi mama te putrā bhaviṣyanti tapasvinaḥ kuśikaś caiva gargaś ca mitraḥ kauruṣya eva ca //",
+      "detail": "Cycle 28. Dvaipāyana is Parāśara’s son. Kṛṣṇa son of Vasudeva is separately mentioned. The detailed Lakulī and summary Nakulīśa forms differ.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_liGgapurANa1-108.htm#LiP_1.24.124"
+    },
+    {
+      "id": "OS28",
+      "work": "Śiva",
+      "ref": "Śatarudra 3.5.43–49",
+      "sa": "अष्टाविंशे द्रापरे तु पराशरसुतो हरिः।। यदा व्यासो भविष्यामि नाम्ना द्वैपायनः प्रमुः।।४३।। तदा षष्ठेन चांशेन कृष्णः पुरुषसत्तमः ।। वसुदेवसुतः श्रेष्ठो वासुदेवो भविष्यति।।४४।। तदाप्यहं भविष्यामि योगात्मा योगमायया ।। लोकविस्मापनार्थाय ब्रह्मचारिशरीरकः ।।४५।। श्मशाने मृतमुत्सृज्य दृष्ट्वा कायमनामयम्।। ब्राह्मणानां हितार्थाय प्रविष्टो योगमायया ।।४६।। दिव्यां मेरुगुहां पुण्यां त्वया सार्द्धं च विष्णुना।। भविष्यामि तदा ब्रह्मँल्लकुली नामनामतः ।।४७।। कायावतार इत्येवं सिद्धक्षेत्रं परं तदा।। भविष्यति सुविख्यातं यावद्भूमिर्धरिष्यति ।। ४८ ।। तत्रापि मम ते शिष्या भविष्यन्ति तपस्विनः ।। कुशिकश्चैव गर्गश्च मित्रः कौरुष्य एव च ।। ४९ ।।",
+      "detail": "Cycle 28. Dvaipāyana and Lakulī. Compare the corresponding Liṅga passage.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=103532"
+    },
+    {
+      "id": "OR12",
+      "work": "Yogavāsiṣṭha",
+      "ref": "Mumukṣu 2.3.21–27",
+      "sa": "इमं व्यासङ्ग तत्र द्वात्रिंशं संस्मराम्यहम् । यथासंभवविज्ञानदृशा संलश्यमानया ।। २१ द्वादशाल्पधियस्तत्र कुलाकारेहितैः समाः । दश सर्वे समाकाराः शिष्टाः कुलविलक्षणाः ।। २२ अद्यपयन्ये भविष्यन्ति व्यासवाल्मीकयस्तथा । भृग्वङ्गिरःपुलस्त्याश्च तथैवाप्यन्यथैव च ।। २३ नराः सुरर्षिदेवानां गणाः संभूय भूरिशः । उत्पद्यन्ते विलीयन्ते कदाचिच्च पृथक्पृथक् ।। २४ ब्राह्मी द्वासप्ततिस्त्रैता आसीदस्ति भविष्यति । स एवान्यश्च लोकाश्च त्वं चाहं चेति वेदयहम्।।२५ क्रमेणास्य मुनेरित्थं व्यासस्याद्भुतकर्मणः । संलक्ष्यतेऽवतारोऽयं दशमो दीर्घदर्शिनः ।। २६ अभूम व्यासवाल्मीकियुक्ता वयमनेकशः । अभूम वयमेवेमे बहुशश्च पृथक्पृथक् ।। २७",
+      "detail": "The digital reading has vyāsaṅga, 32, a division into classes, a difficult 72 expression and daśama. Compare MU 2.3.20–26. Keep these counts separate.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=114397"
+    },
+    {
+      "id": "OR01",
+      "work": "Vālmīki CE",
+      "ref": "Uttara 7.1.1–6",
+      "sa": "prāptarājyasya rāmasya rākṣasānāṃ vadhe kṛte ājagmur ṛṣayaḥ sarve rāghavaṃ pratinanditum kauśiko 'tha yavakrīto raibhyaś cyavana eva ca kaṇvo medhātitheḥ putraḥ pūrvasyāṃ diśi ye śritāḥ svastyātreyaś ca bhagavān namuciḥ pramucus tathā ājagmus te sahāgastyā ye śritā dakṣiṇāṃ diśam pṛṣadguḥ kavaṣo dhaumyo raudreyaś ca mahān ṛṣiḥ te 'py ājagmuḥ saśiṣyā vai ye śritāḥ paścimāṃ diśam vasiṣṭhaḥ kaśyapo 'thātrir viśvāmitro 'tha gautamaḥ jamadagnir bharadvājas te 'pi saptamaharṣayaḥ saṃprāpyaite mahātmāno rāghavasya niveśanam viṣṭhitāḥ pratihārārthaṃ hutāśanasamaprabhāḥ",
+      "detail": "The entire named group stands in one verse, 7.1.5. Saptamaharṣayaḥ receives its context from the visit to Rāma.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+    },
+    {
+      "id": "OR02",
+      "work": "Vālmīki received",
+      "ref": "Uttara 7.1.1–7",
+      "sa": "प्राप्तराज्यस्य रामस्य राक्षसानां वधे कृते । आजग्मुर्ऋषयः सर्वे राघवं प्रतिनन्दितुम् कौशिको ऽथ यवक्रीतो गार्ग्यो गालव एव च । कण्वो मेधातिथेः पुत्रः पूर्वस्यां दिशि ये श्रिताः स्वस्त्यात्रेयो ऽथ भगवान्नमुचिः प्रमुचिस्तथा । आजग्मुस्ते सहागस्त्या ये श्रिता दक्षिणां दिशम् नृषद्गुः कवषो धौम्यो रौद्रेयश्च महानृषिः । ते ऽप्याजग्मुः सशिष्या वै ये श्रिताः पश्चिमां दिशम् वसिष्ठः कश्यपो ऽथात्रिर्विश्वामित्रः सगौतमः । जमदग्निर्भरद्वाजस्ते ऽपि सप्तर्षयस्तथा उदीच्यां दिशि सप्तैते नित्यमेव निवासिनः सम्प्राप्य ते महात्मानो राघवस्य निवेशनम् । विष्टिताः प्रतिहारार्थं हुताशनसमप्रभाः । वेदवेदाङ्गविदुषो नानाशास्त्रविशारदाः",
+      "detail": "The seven occupy 7.1.5. Verse 6 locates them in the north. Earlier eastern names differ from CE.",
+      "url": "https://sa.wikisource.org/wiki/रामायणम्/उत्तरकाण्डम्/सर्गः_१"
+    },
+    {
+      "id": "OR03",
+      "work": "Vālmīki CE",
+      "ref": "Yuddha 6.111.23",
+      "sa": "vaidehi dṛśyate cātra śarabhaṅgāśramo mahān upayātaḥ sahasrākṣo yatra śakraḥ puraṃdaraḥ",
+      "detail": "On the return, Śakra Purandara is named in a recollection of Śarabhaṅga. A separate event from the sages’ visit.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+    },
+    {
+      "id": "OR04",
+      "work": "Vālmīki received",
+      "ref": "Yuddha 6.123.1–7",
+      "sa": "प्रतिप्रयातेकाकुत्स्थेमहेन्द्रःपाकशासनः । अब्रवीत्परमप्रीतोराघवंप्राञ्जलिंस्थितम् अमोघंदर्शनंराम तवास्माकंनरर्षभ । प्रीतियुक्ताःस्मतेनत्वंब्रूहियन्मनसेप्सितम् एवमुक्तोमहेन्द्रेणप्रसन्नेनमहात्मना । सुप्रसन्नमनाहृष्टोवचनंप्राहराघवः यदिप्रीतिस्समुत्पन्नामयितेविबुधेश्वर । वक्ष्यामिकुरुमेसत्यंवचनंवदतांवर ममहेतोःपराक्रान्तायेगतायमसादनम् । तेसर्वेजीवितंप्राप्यसमुततिष्ठन्तुवानराः मत्कृतेविप्रयुक्तायेपुत्रैर्दारैश्चवानराः । तान्प्रीतमनसःसर्वान्द्रष्टुमिच्छामिमानद विक्रान्ताश्चापिशूराश्च न मृत्युंगणयन्ति च । कृतयत्नाविपन्नाश्चजीवयैनान् पुरन्दर",
+      "detail": "Mahendra speaks. Rāma addresses Purandara while requesting the restoration of the fallen vānaras.",
+      "url": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "id": "OR05",
+      "work": "Adhyātma",
+      "ref": "Uttara 7.1.6–8",
+      "sa": "राक्षसानां वधं कृत्वा राज्ये राम उपस्थिते आययुर्मुनयः सर्वे श्रीराममभिवन्दितुम् विश्वामित्रोऽसितः कण्वो दुर्वासा भृगुरङ्गिराः कश्यपो वामदेवोऽत्रिस्तथा सप्तर्षयोऽमलाः अगस्त्यः सह शिष्यैश्च मुनिभिः सहितोऽभ्यगात् द्वारमासाद्य रामस्य द्वारपालमथाब्रवीत्",
+      "detail": "The visiting sages include nine named figures before tathā saptarṣayo. The seven are mentioned collectively.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/UttaraKanda.tex"
+    },
+    {
+      "id": "OR06",
+      "work": "Ānanda",
+      "ref": "Manohara, digital 113.42–49",
+      "sa": "punaḥ somasyottare sadā samīpe gautamāya namaḥ gautamamāvāhayāmi īśānyaṃ bharadvājāya namaḥ bharadvājamāvāhayāmi pūrve viśvāmitrāya namaḥ viśvāmitramāvāhayāmi āgneyyāṃ kaśyapāya namaḥ kaśyapamāvāhayāmi dakṣiṇe jamadagnayenamaḥ jamadagnimāvāhayāmi nairṛtyāṃ vasiṣṭhāya namaḥ vasiṣṭhamāvāhayāmi paścime atraye namaḥ atrimāvāhayāmi vāyavyāṃ arundhatyai namaḥ aruṃdhatīmāvāhāyāmi",
+      "detail": "The seven receive directional invocations. Arundhatī follows. Āvāhayāmi denotes invocation, with no claim of physical attendance.",
+      "url": "https://indike.org/pramana/in.lit.ramayana.upajivya.ananda.113"
+    },
+    {
+      "id": "OR07",
+      "work": "Bhūśuṇḍi",
+      "ref": "Pūrva 96.3–13",
+      "sa": "राज्यसिंहासनासीने नृपाणां महतां गुरौ देवे दशरथे सर्वे मुनयः समुपाययुः कश्यपोऽत्रिवशिष्ठश्च पुलस्त्यः पुलहः क्रतुः अङ्गिरा भृगुरोजस्वी दुर्वासा गर्ग एव च कौण्डिन्यश्च्यवनो योगो विश्वामित्रोऽथ देवलः शाङ्ख्यायन१स्तथा शङ्खो लिखितः कण्व एव च अगस्त्यश्चासितो विष्णुः शर्कराक्षो दृढव्रतः वामदेवः शुकः शान्तः सुतीक्ष्णश्च पराशरः विदो वत्सो जामदग्न्यो जमदग्निस्तपोनिधिः सुकलश्च भरद्वाजो मुद्गलो धौम्य एव च सुवर्चाः सौविदः पैलः शातनिः शाकटायनः संकराक्षः शमीकश्च ऋष्यशृङ्गो महामुनिः कणादः कपिलो व्यासो गौतमश्च पतञ्जलिः जैमिनिः पिप्पलादश्च शाण्डिल्यो मुनिपुङ्गवः वरतन्तुर्वरेण्यश्च नारदाद्याः सुरर्षयः ब्रह्मर्षयस्तथा सर्वे दिव्यज्ञानविलोचनाः वशिष्ठमग्रतः कृत्वा सर्व एव समाययुः तेषामासनपाद्यादिविधिभिर्नतकन्धरः सपर्यां महतीं चक्रे राघवो धर्मवित्त्तमः पूर्वं दशरथं सर्वे उपसन्ना मुनीश्वराः ततः कौतूहलाक्रान्ता रामं ददृशुरद्भूतम् ते रामेणाद्भुतां पूजां कृत्वा समभिवादिताः",
+      "detail": "A longer assembly comes to Daśaratha and sees Rāma. All seven names occur across 4–9, together with Vyāsa, Ṛṣyaśṛṅga and many others. No exclusive appointment.",
+      "url": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/11/"
+    },
+    {
+      "id": "OR08",
+      "work": "Adbhuta",
+      "ref": "7.30–32",
+      "sa": "गानबंधौ च यद्गानं न चैतेनासि पारगः ॥ तुंबुरोः सदृशो नासि गानेगानेन नारद मनोर्वैवस्वतस्याहमष्टाविंशतिमे युगे ॥ द्वापरांते भविष्यामि यदुवंशकुलोद्भवः देवक्यां वसुदेवस्य कृष्णनाम्ना महामुने तदानीं मां समागम्य स्मारयेतद्यथातथम्",
+      "detail": "Manu Vaivasvata and cycle 28 occur explicitly. Verses 31–32 make the predicted figure Kṛṣṇa of the Yadu line, born to Devakī and Vasudeva.",
+      "url": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "OR09",
+      "work": "Vedānta",
+      "ref": "Bāla 7.1–3",
+      "sa": "वरतन्तुरुवाच अयोध्या सुमतिः प्रोक्ता सरयूः सा सुवासना निश्चलत्वतटा प्रोक्ता निर्मानजलपूरिता शक्तिस्वभावजः पुत्रो वसिष्ठ इति कथ्यते आत्मप्रकाशः सविता विचाराद्याश्च तत्सुताः विचारतनयो ब्रह्मन्नात्मज्ञानं सुनिर्मलम् स वै दशरथः प्रोक्तस्तस्यच्छाया तु कौशला",
+      "detail": "Vasiṣṭha and Daśaratha are embedded in a sequence of allegorical identifications. No Indra or board of seven is installed.",
+      "url": "https://raw.githubusercontent.com/vishvAsa/rAmAyaNam/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "OR10",
+      "work": "Mokṣopāya",
+      "ref": "2.1.7–9",
+      "sa": "yo 'yam añjanavarṇābho niviṣṭo hemaviṣṭare / pārśve tava pitur vyāso bhagavān bhāskaradyutiḥ // asyābhūd induvadanas tanayo nayakovidaḥ / śuko nāma mahāprājño yajño mūrtyeva saṃsthitaḥ // pravicārayato lokayātrām alam imāṃ hṛdi / taveva kila tasyāpi viveka udabhūd bhṛśam //",
+      "detail": "Vyāsa sits beside the addressee’s father. Śuka is his son.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "OR11",
+      "work": "Mokṣopāya",
+      "ref": "2.3.19–28",
+      "sa": "sarvatas sadṛśāḥ kecit kulakramamanoguṇaiḥ / kecid ardhena sadṛśāḥ kecic cātivilakṣaṇāḥ // imaṃ vyāsamuniṃ tatra dvātriṃśaṃ saṃsmarāmy aham / yathāsambhavayā jñānadṛśā darśasamānayā // dvādaśānyadhiyas tatra kulākārehitais samāḥ / daśa sarvasamākārāś śiṣṭāḥ kulavilakṣaṇāḥ // adyāpy anye bhaviṣyanti vyāsavālmīkayas tathā / bhṛgvaṅgiraḥpulastyāś ca tathaivāthānya eva ca // nānāsurarṣidevānāṃ gaṇās sambhūya bhūriśaḥ / utpadyante vilīyante kadācic ca pṛthak pṛthak // brahmadvāsaptates tretā āsīd asti bhaviṣyati / sa evānyaś ca lokaś ca tvaṃ cāhaṃ ceti vedmy aham // krameṇāsya muner itthaṃ vyāsasyādbhutakarmaṇaḥ / saṃlakṣyate 'vatāro 'yaṃ daśamo dīrghadarśinaḥ // abhūma vyāsavālmīkiyuktā vayam anekaśaḥ / abhūma vayam eveme nānākārās samāśayāḥ // bhāvyam adyāpy aneneha nanu vārāṣṭakaṃ punaḥ / bhūyo 'pi bhārataṃ nāma svetihāsaṃ kariṣyati // kṛtvā vedavibhāgaṃ ca nītvānena kulaṃ prathām / brahmatvaṃ ca tato gatvā bhāvyaṃ vaidehamokṣiṇā //",
+      "detail": "Thirty-second in recollection and tenth manifestation are both present. Future Vyāsas and Vālmīkis, further occurrences and Veda division are mentioned.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "BH01",
+      "work": "BHUSUNDI",
+      "ref": "81.14-3–15-3",
+      "sa": "प्राप्ते सारस्वते कल्पे द्वाविंशतितमे युगे त्रेतायां सरयूतीरे त्रिंशद्योजनमण्डले । अयोध्यायां ब्रह्मपुर्यां स्वयं रामो भविष्यति",
+      "detail": "Sārasvata, twenty-second yuga, Tretā; Rāma prophecy in Ayodhyā; counter origin not specified",
+      "url": "https://archive.org/details/wg632/page/n477/mode/1up"
+    },
+    {
+      "id": "BH02",
+      "work": "BHUSUNDI",
+      "ref": "Paścima 8.19–20, print p24",
+      "sa": "तस्मात्सारस्वते कल्पे त्रिंशे त्रेताभिधे युगे । रामावतारे सम्प्राप्य कृतकृत्या भविष्यसि",
+      "detail": "Sārasvata, thirtieth Tretā; distinct promised manifestation to Triyugā; print image checked, identity with Pūrva unresolved",
+      "url": "https://archive.org/details/wg634/page/n37/mode/1up"
+    },
+    {
+      "id": "BH03",
+      "work": "BHUSUNDI",
+      "ref": "102.8",
+      "sa": "वैवस्वतो नाम मनुर्भवतां कुलवर्त्तकः",
+      "detail": "Vaivasvata lineage progenitor; not reigning Manu",
+      "url": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/14/"
+    },
+    {
+      "id": "HX22",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.81.6–10",
+      "sa": "एत एव महाराज मनवस्तु चतुर्दश … कल्पेकल्पे त्वया ज्ञेया … क्वचित्किंचिद्विभिन्नाश्च",
+      "detail": "Vajra asks whether the Manus recur. Mārkaṇḍeya affirms the fourteen across Kalpas while allowing differences. The preceding printed list is abbreviated or defective.",
+      "url": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n143/mode/1up"
+    },
+    {
+      "id": "HX23",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.81.22–25a",
+      "sa": "समतीते यथा कल्पे षष्ठे मन्वन्तरे गते ॥ २३ ॥ सप्तमस्य चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ यदा रामेण समरे सगणो रावणो हतः ॥ २४ ॥ रामेणैव तदा राजन्कुम्भकर्णो निपातितः",
+      "detail": "A past Kalpa after the sixth Manvantara, the 24th Tretā of the seventh. Rāma kills Rāvaṇa and explicitly fells Kumbhakarṇa.",
+      "url": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up"
+    },
+    {
+      "id": "HX24",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.81.25b–27",
+      "sa": "वर्तमाने तु यद्वृत्तं कल्पे … रामस्य चरितं बद्धं तदा वाल्मीकिना शुभम् ॥ अतीतकल्पे यद्वृत्तं मया तत्काम्यके वने ॥ २६ ॥ युधिष्ठिराय कथितं",
+      "detail": "Mārkaṇḍeya assigns Vālmīki’s account to the present Kalpa and his own telling to Yudhiṣṭhira in Kāmyaka to a past Kalpa.",
+      "url": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up"
+    },
+    {
+      "id": "HX25",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.82.5–7",
+      "sa": "वर्तमाने तथा कल्पे षष्ठे मन्वन्तरे गते ॥ तस्यैव च चतुर्विंशे राजंस्त्रेतायुगे तदा ॥ ६ ॥ यदा रामेण समरे सगणो रावणो हतः ॥ लक्ष्मणेन तथा राजन्कुम्भकर्णो निपातितः",
+      "detail": "Present Kalpa, after six, same 24th Tretā. The seventh is inferred from tasyaiva and 1.81.24. Rāma kills Rāvaṇa, Lakṣmaṇa fells Kumbhakarṇa. Preserve the unusual location between year lists.",
+      "url": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n144/mode/1up"
+    },
+    {
+      "id": "HX26",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.182 colophon",
+      "sa": "सप्तमवैवस्वतमन्वन्तरवर्णन",
+      "detail": "The chapter colophon identifies the seventh as Vaivasvata. This is an internal cross-reference, distinct from the numeral in the battle passage.",
+      "url": "https://archive.org/details/viShNudharmottara_scan/viShNudharmottara_scan/page/n280/mode/1up"
+    },
+    {
+      "id": "IC06",
+      "work": "ADBHUTA_RAM",
+      "ref": "5.1",
+      "sa": "भरद्वाज शृणुष्वाथ सीताजन्मनि कारणम् । पुरा त्रेतायुगे कश्चित्कौशिको नाम वै द्विजः",
+      "detail": "A Tretā of Kauśika in the prehistory of Sītā’s birth. No direct date for Rāma.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "IC07",
+      "work": "ADBHUTA_RAM",
+      "ref": "7.31",
+      "sa": "मनोर्वैवस्वतस्याहमष्टाविंशतिमे युगे ॥ द्वापरांते भविष्यामि यदुवंशकुलोद्भवः",
+      "detail": "Vaivasvata 28, end of Dvāpara, applies to the Yadu manifestation.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "IC08",
+      "work": "VEDANTA_RAM",
+      "ref": "1.7, 3.46.p1, 32.p2",
+      "sa": "वेदान्तरामायणमेतदुज्ज्वलं … इति श्रीवेदान्तरामायणे बालकाण्डे शिवसहायबुधविरचिते … श्रीमद्वेदांतरामायणं समाप्तिगमगादिदम्",
+      "detail": "Title, author formula and final colophon support a separately bounded Sanskrit work.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "KC01",
+      "work": "VAL_CE",
+      "ref": "R_2.102.005;R_2.102.006",
+      "sa": "vivasvān kaśyapāj jajñe manur vaivasvataḥ smṛtaḥ / sa tu prajāpatiḥ pūrvam ikṣvākus tu manoḥ sutaḥ",
+      "detail": "Vaivasvata → Ikṣvāku genealogy; not a statement of the ruling Manu.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+    },
+    {
+      "id": "KC02",
+      "work": "VAL_REC",
+      "ref": "2.110.6;2.110.7",
+      "sa": "विवस्वान्काश्यपात् जज्ञे मनुर्वैवस्वत: स्वयम्। स तु प्रजापतिः पूर्वमिक्ष्वाकुस्तु मनो: सुतः",
+      "detail": "Received genealogy independently names Vaivasvata; no Kalpa or ordinal.",
+      "url": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "id": "KC03",
+      "work": "VAL_CE",
+      "ref": "R_7.017.031;R_7.065.019;R_7.065.020;R_7.065.023;R_7.067.018;R_7.068.001",
+      "sa": "eṣā vedavatī nāma pūrvam āsīt kṛte yuge / tretāyugam anuprāpya vadhārthaṃ tasya rakṣasaḥ / sītotpanneti sītaiṣā mānuṣaiḥ punar ucyate",
+      "detail": "Tretā Sītā; Dvāpara language in Śambūka debate and earlier Tretā story are contextual tensions, not a numbered date.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm"
+    },
+    {
+      "id": "KC04",
+      "work": "VAL_REC",
+      "ref": "7.17.42;7.17.43;7.74.23;7.74.24;7.74.25;7.74.27;7.76.51",
+      "sa": "एषा वेदवती नाम पूर्वमासीत्कृते युगे । त्रेतायुगमनुप्राप्य वधार्थं तस्य रक्षसः",
+      "detail": "Tretā Sītā; Dvāpara discussion and earlier Tretā retained as variant/context, not assigned ordinal.",
+      "url": "https://github.com/lakshaykumar-smartdata/Valmiki_Ramayan_Dataset/tree/main/data/kandas"
+    },
+    {
+      "id": "KC05",
+      "work": "ADH",
+      "ref": "5.1.48;5.1.49;5.1.50;5.1.51;5.1.52;5.1.53",
+      "sa": "पुराहं ब्रह्मणा प्रोक्ता ह्यष्टाविंशतिपर्यये त्रेतायुगे दाशरथी रामो नारायणोऽव्ययः",
+      "detail": "28th recurrence explicitly applies to this Daśaratha Rāma, Sītā, abduction and Hanumān event; no named Kalpa or ruling Manu.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/SundaraKanda.tex"
+    },
+    {
+      "id": "KC06",
+      "work": "ADH",
+      "ref": "6.10.46;6.10.47;6.10.48;6.10.49",
+      "sa": "मत्स्यो भूत्वा पुरा कल्पे मनुं वैवस्वतं प्रभुः ररक्ष सकलापद्भ्यो राघवो भक्तवत्सलः",
+      "detail": "Matsya rescues Vaivasvata in a former Kalpa; Varāha manifestation later listed but no current Kalpa named.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/YuddhaKanda.tex"
+    },
+    {
+      "id": "KC07",
+      "work": "ADH",
+      "ref": "2.2.29;2.5.14;2.5.15;2.4.77",
+      "sa": "इक्ष्वाकूणां कुले रामः परमात्मा जनिष्यते इति ज्ञातं मया पूर्वं ब्रह्मणा कथितं पुरा",
+      "detail": "Ikṣvāku lineage; older Matsya/Vaivasvata account and prior heard Rāmāyaṇas do not identify this ruling Manu.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/AyodhyaKanda.tex"
+    },
+    {
+      "id": "KC08",
+      "work": "ADH",
+      "ref": "4.6.55;4.8.48",
+      "sa": "त्रेतायुगे दाशरथिर्भूत्वा नारायणोऽव्ययः भूभारहरणार्थाय विचरिष्यति कानने",
+      "detail": "Independent in-work confirmations of Tretā, not additional ordinal evidence.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/KishkindhaKanda.tex"
+    },
+    {
+      "id": "KC09",
+      "work": "AN_SAT",
+      "ref": "1.1.8@1:8;1.6.1@1:1;1.13.203@1:202",
+      "sa": "सूर्यपुत्रः श्राद्धदेवो मनुर्वैवस्वतस्त्विति । स एव प्रोच्यते तस्य ईक्ष्वाकुः पुत्रः प्रतापवान्",
+      "detail": "Śrāddhadeva Vaivasvata ancestry; Tretā Rāma and reign. No named Kalpa or ordinal.",
+      "url": "https://satsangdhara.net/anand/anand-01-01.htm"
+    },
+    {
+      "id": "KC10",
+      "work": "AN_SAT_YATRA",
+      "ref": "2.1.3@1:3;2.1.4@1:4;2.1.8@1:8;2.4.81@1:81;2.4.82@1:82",
+      "sa": "स्वपुत्रबन्धुपुत्राश्च कथं स्त्रीभिः सुयोजिताः । दशवर्षसहस्राणि दशवर्षशतानि च",
+      "detail": "Tretā reign, previous Vālmīki composition attribution and Manu as ancestor; attribution is not identity of every episode.",
+      "url": "https://satsangdhara.net/anand/anand-02-01.htm"
+    },
+    {
+      "id": "KC22",
+      "work": "BHUSUNDI",
+      "ref": "7.32",
+      "sa": "आदिरामायणं दिव्यं ब्राह्मे कल्पे विनिर्मितम् । तच्छ्रूयतां सुराः सर्वे श्रीरामचरितं शुभम्",
+      "detail": "Brāhma Kalpa is literary composition, not necessarily manifestation.",
+      "url": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/"
+    },
+    {
+      "id": "KC23",
+      "work": "BHUSUNDI",
+      "ref": "8.4–5",
+      "sa": "भुवनस्य क्षयश्चापि नाधुनैव भविष्यति । कल्पं सारस्वतं नाम युगं त्रेताभिधं तथा । प्रायेणैषां विनाशाय द्विजधर्मत्रयीद्रुहाम् । भविष्यति स्वयं रामः प्रादुर्भूतः क्वचिद्भुवि",
+      "detail": "Predicted Sārasvata Kalpa and Tretā Yuga manifestation.",
+      "url": "https://vishvasa.github.io/rAmAyaNam/kAvyam/pramANa-sankalanam/upajivya_bhusundiramayana/sarva-prastutiH/01/"
+    },
+    {
+      "id": "KT41",
+      "work": "Viṣṇudharmottara",
+      "ref": "1.74.37–39a",
+      "sa": "योसौ व्यासस्य शिष्योभूदारणेयः सुतः शुकः ॥ तेनैव देवदेवेन विष्णुना प्रभविष्णुना ॥ ३७ ॥ त्रेतायुगे चतुर्विंशे भृगुवंशोद्भवेन तु ॥ वाल्मीकिना तु रचितं स्वमेव चरितं शुभम् ॥ ३८ ॥ रामाख्यानं महापुण्यं श्रोतॄणां विष्णुलोकदम् ॥",
+      "detail": "The 24th Tretā qualifies the composition of the Rāma narrative.",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=107965"
+    },
+    {
+      "id": "SE05",
+      "work": "ADH",
+      "ref": "Bāla 1.7.22–29, especially 26–27",
+      "sa": "त्रेतामुखे दाशरथिर्भूत्वा रामोऽहमव्ययः । उत्पत्स्ये परया शक्त्या तदा द्रक्ष्यसि मां ततः",
+      "detail": "The earlier promise to Bhārgava places the future birth of Daśarathi at the opening of Tretā. No numerical fraction is specified.",
+      "url": "https://github.com/stotrasamhita/AdhyatmaRamayanam/blob/master/TeX/BalaKanda.tex#L1604-L1626"
+    },
+    {
+      "id": "SE09",
+      "work": "AN_SAT",
+      "ref": "Sāra 1.3.68–71, segment 360–363, compare digital 3.368–371",
+      "sa": "त्रेतायुगे दाशरथिः भूत्वा रामोऽहमव्ययः … तदा द्रक्ष्यसि मां पुनः",
+      "detail": "The meeting promise in this witness says in Tretā. Its wording gives no finer placement.",
+      "url": "https://satsangdhara.net/anand/anand-01-03.htm"
+    },
+    {
+      "id": "SE10",
+      "work": "AN_PR",
+      "ref": "Pūrṇa 7.27–29, digital 149.27–29, print p.783",
+      "sa": "पुनः पुनः कल्पभेदाज्जाताः श्रीराघवस्य च । अवताराः कोटिशोऽत्र तेषु भेदः क्वचित्क्वचित्",
+      "detail": "Viṣṇudāsa asks why accounts differ. Rāmadāsa explicitly describes repeated Rāghava manifestations by crores across Kalpas. He does not enumerate them.",
+      "url": "https://archive.org/details/srimad-ananda-ramayana/page/n799/mode/1up"
+    },
+    {
+      "id": "SE11",
+      "work": "AN_PR",
+      "ref": "Pūrṇa 7.30–31, digital 149.30–31, print p.784",
+      "sa": "न सर्वे सदृशाः कृताः । रामायणान्यपि तथा पुरा वाल्मीकिनैव हि … शतकोटिमिता तेषां सर्वेषां गणना कृता",
+      "detail": "The grammar turns to multiple Rāmāyaṇas attributed to Vālmīki. The following count cannot safely serve as a census of incarnations.",
+      "url": "https://archive.org/details/srimad-ananda-ramayana/page/n800/mode/1up"
+    },
+    {
+      "id": "SE14",
+      "work": "BHUSUNDI",
+      "ref": "Pūrva 83.1, 10–12, print p.351",
+      "sa": "ब्रह्मकल्पं समारभ्य यावदद्य वयं स्थिताः । प्राप्ते सारस्वते कल्पे मुक्तशापा इहाधुना … लतारूपं परित्यज्य वयं जाता यथास्थिताः",
+      "detail": "The same daughters identify their release in Sārasvata. Brahmakalpa begins their waiting interval.",
+      "url": "https://archive.org/details/wg632/page/n482/mode/1up"
+    },
+    {
+      "id": "SE17",
+      "work": "ADBHUTA_RAM",
+      "ref": "17.66–68, Sītā’s report",
+      "sa": "एवं स रावणो देवि सहस्र वदनो महान् ॥ पुष्करद्वीपमासाद्य वर्तते जनकात्मजे । तस्यानुजो दशास्योऽयं लंकायां जानकि स्थितः",
+      "detail": "Sītā reports the distinction between the thousand-faced figure of Puṣkara and his younger brother at Laṅkā. Anuja is a kinship term.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md#L5210-L5250"
+    },
+    {
+      "id": "SE18",
+      "work": "ADBHUTA_RAM",
+      "ref": "18.1–4, 8–11",
+      "sa": "पत्या मे बाहुवीर्येण दशास्यो रावणो हतः … राघवो वचनं श्रुत्वा सीताया … मुनयोऽद्यैव गंतव्यं रावणस्य जयाय वै",
+      "detail": "Sītā remembers her husband’s earlier victory. Rāghava hears her and calls for a new expedition today. The scene continues without a new birth.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_adbhuta/sarva-prastutiH/02.md"
+    },
+    {
+      "id": "SE19",
+      "work": "VEDANTA_RAM",
+      "ref": "Bāla, sopāna 7.1–3",
+      "sa": "अयोध्या सुमतिः प्रोक्ता सरयूः सा सुवासना … आत्मज्ञानं सुनिर्मलम् स वै दशरथः प्रोक्तः",
+      "detail": "Varatantu maps Ayodhyā, Sarayū and Daśaratha to inner qualities. The passage supplies its own interpretive frame.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md"
+    },
+    {
+      "id": "SE20",
+      "work": "VEDANTA_RAM",
+      "ref": "Bāla, sopāna 7.10–17 and 7.42.p1",
+      "sa": "मध्याह्ने समभावं च तस्मिन् जातो रमापतिः । कौशल्यायां जगत्स्वामी … स राम इति विख्यातो विवेको मोक्षदायकः",
+      "detail": "Birth language accompanies the identification of Rāma as liberating discernment. The text names noon and equanimity together. No literal clock time or separate event is imposed.",
+      "url": "https://github.com/vishvAsa/rAmAyaNam/blob/content/kAvyam/pramANa-sankalanam/upajivya_vedantaramayana/sarva-prastutiH/01.md#L3380-L3480"
+    },
+    {
+      "id": "SE21",
+      "work": "YV",
+      "ref": "Nirvāṇa Pūrva 6.1.22.22–25",
+      "sa": "वाल्मीकिनाम्ना जीवेन तेनैवान्येन वा कृतम् । एतच्च द्वादशं वारं क्रियते विस्मृतिं गतम्",
+      "detail": "The twelfth occurrence concerns making the work. The preceding Rāmāyaṇa designation supplies the antecedent. Retain the anomalous printed web numbering before 25.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "SE22",
+      "work": "MOKSOPAYA",
+      "ref": "MU 6.23.22–25",
+      "sa": "itihāsaṃ mahāścaryam anyaṃ rāmāyaṇābhidham … etat tad dvādaśaṃ vāraṃ kriyate vismṛtiṃ gatam",
+      "detail": "The parallel description of a Rāmāyaṇa concerns transmission and composition. It has separate numbering from Yogavāsiṣṭha.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "SE23",
+      "work": "YV",
+      "ref": "Nirvāṇa Pūrva 6.1.22.26–30",
+      "sa": "द्वितीयमेतस्य समं भारतं नाम नामतः … एतत्तु सप्तमं वारं क्रियते … अधुनैकादशं जन्म रामनाम्नो भविष्यति",
+      "detail": "The intervening seventh occurrence belongs to the Bhārata. The eleventh counts the birth under the name Rāma, not an eleventh Manu.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "SE24",
+      "work": "MOKSOPAYA",
+      "ref": "MU 6.23.26–30",
+      "sa": "etat tu saptamaṃ vāraṃ kriyate vismṛtiṃ gatam … rākṣasakṣataye viṣṇor mahīm avatariṣyataḥ / adhunaikādaśaṃ janma rāmanāmno bhaviṣyati",
+      "detail": "Parallel seventh composition and eleventh birth. The text itself does not give dates or names for ten earlier lives here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "SP01",
+      "work": "BHUSUNDI",
+      "ref": "Dakṣiṇa 4.75–79, p. 13, v. 76",
+      "sa": "यदा सारस्वतो नाम कल्पो विप्रा भविष्यति । तदा षड्विंशके त्रेतायुगे मां समवाप्स्यथ ॥ ७६ ॥",
+      "detail": "Rāma promises the addressed brahmins that they will attain him in the 26th Tretā in a future Sārasvata. The verb describes their attainment.",
+      "url": "https://archive.org/details/wg633/page/n40/mode/1up"
+    },
+    {
+      "id": "TK13",
+      "work": "VISNUDHARMOTTARA",
+      "ref": "1.73.34b–36 · scan n135",
+      "sa": "चतुर्युगैकसप्तत्या मन्वन्तरमिहोच्यते … कल्पस्तु राम विज्ञेयो मनवस्तु चतुर्दश … आदिमध्यान्तरालेषु मनूनां … कृतमानप्रमाणेन सन्धिर्भवति मानद … चतुर्युगसहस्रं तु कल्पमाहुर्मनीषिणः",
+      "detail": "71 cycles per Manu, 14 Manus, a Kṛta-length junction, 1,000 cycle lengths per Kalpa. The number of junctions follows by subtraction. Locate the intervening line by words as the online numbering jumps to 39.",
+      "url": "https://sa.wikisource.org/wiki/विष्णुधर्मोत्तरपुराणम्/_खण्डः_१/अध्यायः_०७३"
+    }
+  ],
+  "new": 142,
+  "natal": [
+    [
+      "Vālmīki",
+      "CE and received both match",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Adhyātma",
+      "Explicit recurrence",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Ānanda",
+      "Ritual correspondence",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Larger gathering",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Adbhuta",
+      "Different event",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Different counters",
+      "Unchanged",
+      "No birth observation added."
+    ],
+    [
+      "Vedānta",
+      "Allegorical use",
+      "Unchanged",
+      "No birth observation added."
+    ]
+  ]
+}

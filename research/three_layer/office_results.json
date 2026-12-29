@@ -1,0 +1,145 @@
+{
+  "groups": {
+    "Vālmīki CE": {
+      "assets": 7,
+      "units": 18761,
+      "maxSages": 7,
+      "example": [
+        "ce-7",
+        "R_7.001.005",
+        "R_7.001.005"
+      ],
+      "hits": [
+        [
+          "all seven",
+          "ce-7",
+          "R_7.001.005",
+          "R_7.001.005"
+        ]
+      ]
+    },
+    "Vālmīki received": {
+      "assets": 10,
+      "units": 23359,
+      "maxSages": 7,
+      "example": [
+        "val-rec-7",
+        "7.1.5",
+        "7.1.5"
+      ],
+      "hits": [
+        [
+          "all seven",
+          "val-rec-7",
+          "7.1.5",
+          "7.1.5"
+        ]
+      ]
+    },
+    "Adhyātma": {
+      "assets": 7,
+      "units": 4249,
+      "maxSages": 3,
+      "example": [
+        "adh",
+        "1.4.14",
+        "1.4.21"
+      ],
+      "hits": []
+    },
+    "Ānanda": {
+      "assets": 15,
+      "units": 17335,
+      "maxSages": 7,
+      "example": [
+        "pr-manohara",
+        "113.42",
+        "113.48"
+      ],
+      "hits": [
+        [
+          "all seven",
+          "pr-manohara",
+          "113.42",
+          "113.48"
+        ]
+      ]
+    },
+    "Bhūśuṇḍi": {
+      "assets": 29,
+      "units": 11297,
+      "maxSages": 7,
+      "example": [
+        "bhu-11",
+        "९६.४",
+        "९६.९"
+      ],
+      "hits": [
+        [
+          "all seven",
+          "bhu-11",
+          "९६.४",
+          "९६.९"
+        ]
+      ]
+    },
+    "Adbhuta": {
+      "assets": 4,
+      "units": 1362,
+      "maxSages": 2,
+      "example": [
+        "adbhuta01",
+        "५.१८",
+        "५.१८"
+      ],
+      "hits": []
+    },
+    "Vedānta": {
+      "assets": 3,
+      "units": 960,
+      "maxSages": 2,
+      "example": [
+        "vedantaramayana01",
+        "२.३",
+        "२.११"
+      ],
+      "hits": []
+    },
+    "Yogavāsiṣṭha · Mokṣopāya": {
+      "assets": 1,
+      "units": 24306,
+      "maxSages": 3,
+      "example": [
+        "mu",
+        "1.32.16",
+        "1.32.22"
+      ],
+      "hits": []
+    }
+  },
+  "overlaps": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "conditional": {
+    "22": 448,
+    "24": 450,
+    "26": 452,
+    "28": 454,
+    "30": 456
+  },
+  "slots": 98,
+  "natalChanges": 0
+}

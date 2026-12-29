@@ -6009,5 +6009,213 @@
       "81"
     ],
     "formula": ""
+  },
+  {
+    "id": "P348",
+    "category": "derived",
+    "topic": "Manus, sages and teachers",
+    "title": "Seven visitors in one verse",
+    "claim": "Both Vālmīki witnesses isolate the Vaivasvata group. Bhāgavata 8.13.5 has the same set in a different order.",
+    "limit": "The agreement supports a seventh-Manu context. No unique Kalpa follows.",
+    "refs": [
+      "OR01",
+      "OR02",
+      "OM07",
+      "OB07"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": "7 of 7"
+  },
+  {
+    "id": "P349",
+    "category": "observed",
+    "topic": "Manus, sages and teachers",
+    "title": "Purandara as a second clue",
+    "claim": "The CE names Śakra Purandara. In the received battle narrative Rāma directly addresses Purandara.",
+    "limit": "The name can serve as an epithet. These are separate scenes.",
+    "refs": [
+      "OR03",
+      "OR04",
+      "OM07"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P350",
+    "category": "excluded",
+    "topic": "Manus, sages and teachers",
+    "title": "A ritual and a large assembly",
+    "claim": "Ānanda has seven invocations and Bhūśuṇḍi includes the seven among many guests.",
+    "limit": "Neither passage identifies seven incumbents for the birth event.",
+    "refs": [
+      "OR06",
+      "OR07"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P351",
+    "category": "observed",
+    "topic": "Manus, sages and teachers",
+    "title": "Sages can precede their office",
+    "claim": "Bhāgavata describes the future eighth group as already dwelling in their hermitages.",
+    "limit": "A meeting does not date the appointment.",
+    "refs": [
+      "OB08",
+      "OM08"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P352",
+    "category": "variants",
+    "topic": "Manus, sages and teachers",
+    "title": "The contested third and fifth groups",
+    "claim": "Viṣṇu gives a family at three and six clear personal names at five. Matsya and Vāyu provide comparative lists.",
+    "limit": "The alternatives remain separate.",
+    "refs": [
+      "OM03",
+      "OB03",
+      "OX03",
+      "OX14",
+      "OM05",
+      "OX05",
+      "OX15"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P353",
+    "category": "derived",
+    "topic": "Manus, sages and teachers",
+    "title": "Vālmīki between 23 and 25",
+    "claim": "Kūrma places Vālmīki after Tṛṇabindu and before Śakti. Viṣṇu names Ṛkṣa as Vālmīki.",
+    "limit": "The referent is a Dvāpara office. The poet’s identity is an additional question.",
+    "refs": [
+      "OV08",
+      "OX27",
+      "OP18"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": "23 + 1 = 25 − 1 = 24"
+  },
+  {
+    "id": "P354",
+    "category": "variants",
+    "topic": "Manus, sages and teachers",
+    "title": "Ṛkṣa and Yakṣa",
+    "claim": "Liṅga and Vāyu read Ṛkṣa. Śatarudra reads Yakṣa alongside Śūlī in Naimiṣa.",
+    "limit": "Agreement in teacher and pupils cannot settle the spelling.",
+    "refs": [
+      "OL24",
+      "OX24",
+      "OS24"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P355",
+    "category": "observed",
+    "topic": "Manus, sages and teachers",
+    "title": "Bhṛgu is tenth in Kūrma",
+    "claim": "The teacher is named explicitly in Kūrma. Liṅga gives Bhṛgutuṅga as a place.",
+    "limit": "Preserve the gap in Liṅga’s naming formula.",
+    "refs": [
+      "OY06",
+      "OX10",
+      "OL10",
+      "OS10"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P356",
+    "category": "variants",
+    "topic": "Manus, sages and teachers",
+    "title": "When the yogin appears",
+    "claim": "Śatarudra gives the beginning of Kali. Liṅga uses yugāntike and Kūrma has ante.",
+    "limit": "No exact time within Kali is imposed across witnesses.",
+    "refs": [
+      "OS29",
+      "OL24",
+      "OY10"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P357",
+    "category": "conditional",
+    "topic": "Manus, sages and teachers",
+    "title": "Cycle labels do not fix a birth",
+    "claim": "Only a locally established Manu and cycle permit calculation of a Tretā ordinal.",
+    "limit": "No junctions or elapsed years enter this formula.",
+    "refs": [
+      "TK13",
+      "HX23",
+      "HX25"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": "T = 71 × (m − 1) + t"
+  },
+  {
+    "id": "P358",
+    "category": "excluded",
+    "topic": "Manus, sages and teachers",
+    "title": "An explicit date can belong to another figure",
+    "claim": "Adbhuta locates Kṛṣṇa in Vaivasvata 28 at the end of Dvāpara.",
+    "limit": "The prediction does not date Rāma.",
+    "refs": [
+      "OR08"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P359",
+    "category": "unresolved",
+    "topic": "Manus, sages and teachers",
+    "title": "Recurrence of Vyāsa",
+    "claim": "Mokṣopāya describes the 32nd recollected Vyāsa and a tenth manifestation.",
+    "limit": "The 72 expression and the origin of both counts require separate collation.",
+    "refs": [
+      "OR10",
+      "OR11",
+      "OR12",
+      "SE23",
+      "SE24"
+    ],
+    "sections": [
+      "82"
+    ],
+    "formula": ""
   }
 ]

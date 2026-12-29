@@ -1,0 +1,8 @@
+{"stage": "identity", "level": "info", "event": "lexical overlap with the 14 displayed groups", "detail": [2, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0]}
+{"stage": "boundary", "level": "info", "event": "expected rejection", "detail": [0, 24]}
+{"stage": "boundary", "level": "info", "event": "expected rejection", "detail": [15, 1]}
+{"stage": "boundary", "level": "info", "event": "expected rejection", "detail": [7, 0]}
+{"stage": "boundary", "level": "info", "event": "expected rejection", "detail": [7, 72]}
+{"stage": "register", "level": "info", "event": "validated", "detail": {"sages": 98, "cycles": 28, "works": 7, "sources": 181}}
+{"stage": "screen", "level": "info", "event": "units per group", "detail": {"Vālmīki CE": 18761, "Vālmīki received": 23359, "Adhyātma": 4249, "Ānanda": 17335, "Bhūśuṇḍi": 11297, "Adbhuta": 1362, "Vedānta": 960, "Yogavāsiṣṭha · Mokṣopāya": 24306}}
+{"stage": "result", "level": "info", "event": "complete", "detail": {"hits": 4, "natalChanges": 0}}

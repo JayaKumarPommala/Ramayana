@@ -464,3 +464,28 @@ elem('kt26').onclick();assert(elem('ktEvidence').innerHTML.includes('वार�
 elem('ktQ').value='KT42';elem('ktQ').oninput();assert(elem('ktList').innerHTML.includes('मात्स्यो'));
 call("astroFindings('81')");assert.equal(elem('astroSection').value,'81');
 console.log('§81 names, sources, 33 selections and ordinal comparisons passed.');
+// §82. Compare names without propagating a date from one work to another.
+const reg72=JSON.parse(D.audits['office_register.json']),oc72=JSON.parse(D.audits['three_layer/office_results.json']);
+assert.equal(reg72.manus.length,14);assert.equal(reg72.cycles.length,28);assert.equal(reg72.works.length,7);
+assert.equal(reg72.manus.flatMap(x=>x.sages).length,98);
+assert.deepEqual(oc72.overlaps.map((v,i)=>v===7?i+1:0).filter(Boolean),[7]);
+assert.equal(Object.values(oc72.groups).flatMap(g=>g.hits).length,4);
+assert(reg72.sources.every(s=>s.url.startsWith('https://')&&D.facts.some(x=>x.fact_id===s.id&&x.original_sanskrit_key===s.sa)));
+assert.equal(oc72.natalChanges,0);
+call("research('chronological-register')");
+assert(elem('coBody').innerHTML.includes('Purandara'));
+for(const [button,limit] of [['Manus',14],['Cycles',28],['Works',7]]){
+ elem('co'+button).onclick();
+ for(let n=1;n<=limit;n++){
+  elem('coPick').value=String(n);elem('coPick').onchange();
+  assert(elem('coBody').innerHTML.includes('lang="sa"'));
+  assert(!elem('coBody').innerHTML.includes('undefined'));
+  if(button==='Cycles'&&n===24)assert(elem('coBody').innerHTML.includes('व्यासो यक्षो')&&elem('coBody').innerHTML.includes('ṛkṣo'));
+  if(button==='Cycles'&&n===10)assert(elem('coBody').innerHTML.includes('Bhṛgu')&&elem('coBody').innerHTML.includes('Name open'));
+ }
+}
+elem('coSources').onclick();assert(elem('coCount').textContent==='181 of 181 records');
+elem('coPerson').value='Śūlī';elem('coPerson').onchange();assert(elem('coList').innerHTML.includes('OS24'));
+elem('coPerson').value='';elem('coQ').value='OR07';elem('coQ').oninput();assert(elem('coCount').textContent==='1 of 181 records');
+call("astroFindings('82')");assert.equal(elem('astroSection').value,'82');
+console.log('§82 passed 49 register selections, source integrity, variants and name search.');

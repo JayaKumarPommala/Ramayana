@@ -1346,3 +1346,127 @@ Matsya positions 12 → 26 are 14 steps apart. The return of 16 steps assumes an
 | Adbhuta | No named Kalpa added to the second battle. | Unchanged | No birth coordinates in the new passages. |
 | Yogavāsiṣṭha | The eleventh birth is a recurrence count. | Unchanged | No birth coordinates in the new passages. |
 | Vedānta | No new time marker. | Unchanged | No birth coordinates in the new passages. |
+
+## §82 · Offices in fourteen Manvantaras and twenty-eight teaching cycles
+
+The two Vālmīki groups agree with the seventh seven by name. The received text explicitly calls them Saptarṣis. A group’s visit is evidence of presence. Its appointment is a different claim. The first ruler and sages are separate reports. At three the Matsya group is provisional. At five the seven are from Vāyu. See §82 for the edition readings.
+
+| Manu no. | Manu | Indra | Seven name positions | Roster sources | IDs |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Svāyambhuva | Viśvabhuk | Marīci, Atri, Aṅgiras, Pulaha, Kratu, Pulastya, Vasiṣṭha | Vāyu P.31.10–11 + Brahma 5.8–11 | OM01 OB01 OX01 OX02 |
+| 2 | Svārociṣa | Vipaścit | Ūrja, Stambha, Prāṇa, Dattoli, Ṛṣabha, Niścara, Arvarīvān | Viṣṇu 3.1.9–11 | OM02 OB02 |
+| 3 | Uttama | Suśānti | Kaukuruṇḍi, Dālbhya, Śaṅkha, Pravahaṇa, Śiva, Sita, Sasmita | Viṣṇu 3.1.13–15 + Matsya 9.13–14 | OM03 OB03 OX03 OX13 OX14 |
+| 4 | Tāmasa | Śibi | Jyotirdhāman, Pṛthu, Kāvya, Caitra, Agni, Vanaka, Pīvara | Viṣṇu 3.1.16–18 | OM04 OB04 |
+| 5 | Raivata | Vibhu | Vedabāhu, Yajus, Hiraṇyaroman, Vedaśrī, Ūrdhvabāhu, Parjanya, Satyanetra | Vāyu U.1.53–54 + Viṣṇu 3.1.20–22 | OM05 OB05 OX05 OX15 |
+| 6 | Cākṣuṣa | Manojava | Sumedhas, Virajas, Haviṣmat, Uttama, Madhu, Atināman, Sahiṣṇu | Viṣṇu 3.1.26–28 | OM06 OB06 |
+| 7 | Vaivasvata | Purandara | Vasiṣṭha, Kāśyapa, Atri, Jamadagni, Gautama, Viśvāmitra, Bharadvāja | Viṣṇu 3.1.30–32 | OM07 OB07 |
+| 8 | Sāvarṇi | Bali | Dīptimat, Gālava, Rāma, Kṛpa, Drauṇi, Vyāsa, Ṛśyaśṛṅga | Viṣṇu 3.2.13–18 | OM08 OB08 |
+| 9 | Dakṣasāvarṇi | Adbhuta | Savana, Dyutimat, Bhavya, Vasu, Medhātithi, Jyotiṣmat, Satya | Viṣṇu 3.2.20–23 | OM09 OB09 |
+| 10 | Brahmasāvarṇi | Śānti | Haviṣmat, Sukṛti, Satya, Apāṃmūrti, Nābhāga, Apratimaujas, Satyaketu | Viṣṇu 3.2.25–27 | OM10 OB10 |
+| 11 | Dharmasāvarṇi | Vṛṣa | Niścara, Agnitejas, Vapuṣmat, Viṣṇu, Āruṇi, Haviṣmat, Anagha | Viṣṇu 3.2.29–31 | OM11 OB11 |
+| 12 | Sāvarṇi, son of Rudra | Ṛtadhāman | Tapasvin, Sutapas, Tapomūrti, Taporati, Tapodhṛti, Dyuti, Tapodhana | Viṣṇu 3.2.33–35 | OM12 OB12 |
+| 13 | Raucya | Divaspati | Nirmoha, Tattvadarśin, Niṣprakampa, Nirutsuka, Dhṛtimat, Avyaya, Sutapas | Viṣṇu 3.2.37–40 | OM13 OB13 |
+| 14 | Bhautya | Śuci | Agnibāhu, Śuci, Śukra, Māgadha, Agnīdhra, Yukta, Jita | Viṣṇu 3.2.42–44 | OM14 OB14 |
+
+| No. | Bhāgavata Manu | Ruler | Passage | Comparison with main row |
+| --- | --- | --- | --- | --- |
+| 1 | Svāyambhuva | Yajña (role) | 4.1.8 | Vāyu names the first Indra. Brahma supplies the separate seven. Bhāgavata gives Yajña the ruling function. |
+| 2 | Svārociṣa | Rocana | 8.1.19–20 | The critical text separates Ūrja and Stambha. Dattoli is the reading here. |
+| 3 | Uttama | Satyajit | 8.1.23–24 | Viṣṇu gives seven sons of Vasiṣṭha collectively. The displayed names are the adjoining seven in Matsya. Their identification with the sons is unproved. |
+| 4 | Tāmasa | Triśikha | 8.1.27–28 | The editions vary. These are the critical text’s Kāvya and Vanaka. |
+| 5 | Raivata | Vibhu | 8.5.2–3 | Vāyu pairs seven sages with lineages. Viṣṇu has six clear names including Sudhāman, followed by a claim of seven. Mahāmuni may be an epithet. |
+| 6 | Cākṣuṣa | Mantradruma | 8.5.7–8 | Uttama occurs as a sage here. Do not transfer the third Manu’s office. |
+| 7 | Vaivasvata | Purandara | 8.13.1–5 | Śrāddhadeva, son of Vivasvat, is the seventh Manu. Compare the Kaśyapa form and order in Bhāgavata 8.13.5. |
+| 8 | Sāvarṇi | Bali | 8.13.11–16 | Bali is Virocana’s son. Rāma here is unqualified. The verse does not say Dāśarathi. The speaker calls Vyāsa his son. |
+| 9 | Dakṣasāvarṇi | Adbhuta | 8.13.18–19 | Adbhuta is the ruler’s name. The same word in a work title does not date the work. |
+| 10 | Brahmasāvarṇi | Śambhu | 8.13.21–22 | Preserve Apāṃmūrti in this reading. Bhāgavata has a different Indra. |
+| 11 | Dharmasāvarṇi | Vaidhṛta | 8.13.24–25 | Viṣṇu occupies a sage slot here. The word alone does not assert an avatāra. |
+| 12 | Rudrasāvarṇi | Ṛtadhāman | 8.13.27–28 | The wording rudraputras tu sāvarṇiḥ gives the lineage. |
+| 13 | Devasāvarṇi | Divaspati | 8.13.30–31 | Bhāgavata gives Devasāvarṇi at this position. |
+| 14 | Indrasāvarṇi | Śuci | 8.13.33–34 | Śuci occurs as Indra and in the sage list. Keep these roles distinct. |
+
+Separate Dvāpara and Kali columns. The Kūrma name at 27 is from the parallel 52.9. The tenth yogin is explicit in Kūrma only among the detailed rows here.
+
+| Cycle | Liṅga Vyāsa | Liṅga Śiva | Śatarudra Vyāsa / Śiva | Kūrma Vyāsa / Śiva | Viṣṇu Vyāsa | IDs |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | svayaṃ-prabhuḥ | Śveta | svayaṃ-prabhuḥ / Śveta | Svāyaṃbhuva-Manu / Śveta | Svayambhū | OL01 OS01 OV01 OY02 OP11 |
+| 2 | Prajāpati–Sadya | Sutāra | Prajāpati–Satya / Sutāra | Prajāpati / Subhānu | Prajāpati | OL02 OS02 OV02 OY05 OP11 |
+| 3 | Bhārgava | Damana | Bhārgava / Damana | Uśanas / Damana | Uśanas | OL03 OS03 OV03 OY05 OP12 OS00 OL00 |
+| 4 | Aṅgiras | Suhotra | Aṅgiras / Suhotra | Bṛhaspati / Suhotra | Bṛhaspati | OL04 OS04 OV03 OY05 OP12 |
+| 5 | Savitṛ | Kaṅka | Savitṛ / Kaṅka | Savitṛ / Kaṅkaṇa | Savitṛ | OL05 OS05 OV03 OY05 OP12 |
+| 6 | Mṛtyu | Logākṣi | Mṛtyu / Lokākṣi | Mṛtyu / Lokākṣi | Mṛtyu | OL06 OS06 OV03 OY05 OP12 OS30 |
+| 7 | Śatakratu | Jaigīṣavya | Śatakratu / Jaigīṣavya | Indra / Jaigīṣavya | Indra | OL07 OS07 OV04 OY05 OP13 |
+| 8 | Vasiṣṭha | Dadhivāhana | Vasiṣṭha / Dadhivāhana | Vasiṣṭha / Dadhivāha | Vasiṣṭha | OL08 OS08 OV04 OY06 OP13 |
+| 9 | Sārasvata | Ṛṣabha | Sārasvata / Ṛṣabha | Sārasvata / Vṛṣabha | Sārasvata | OL09 OS09 OV04 OY06 OP13 |
+| 10 | Tripād | — | Tridhāman / — | Tridhāman / Bhṛgu | Tridhāman | OL10 OS10 OV04 OY06 OP13 OX10 |
+| 11 | Trivrata | Ugra | Trivṛt / Tapas | Trivṛṣa / Ugra | Trivṛṣa | OL11 OS11 OV05 OY06 OP14 OX27 |
+| 12 | Śatatejas | Atri | Śatatejas / Atri | Śatatejas / Atri | Bhāradvāja | OL12 OS12 OV05 OY07 OP14 OX27 |
+| 13 | Dharma–Nārāyaṇa | Vāli | Dharma–Nārāyaṇa / Bali | Dharma / Balī | Antarikṣa | OL13 OS13 OV05 OY07 OP14 OL00 |
+| 14 | Tarakṣu | Gautama | Rakṣa / Gautama | Tarakṣu / Gautama | Varṇin | OL14 OS14 OV05 OY07 OP14 OX27 |
+| 15 | Traiyyāruṇi | Vedaśiras | Trayyāruṇi / Vedaśiras | Tryāruṇi / Vedaśīrṣa | Trayyāruṇa | OL15 OS15 OV06 OY07 OP15 |
+| 16 | devaḥ | Gokarṇa | devaḥ / Gokarṇa | Dhanañjaya / Gokarṇa | Dhanaṃjaya | OL16 OS16 OV06 OY08 OP15 OX16 |
+| 17 | Devakṛtañjaya | Guhāvāsin | Devakṛtañjaya / Guhāvāsin | Kṛtañjaya / Guhāvāsa | Kratuṃjaya | OL17 OS17 OV06 OY08 OP15 |
+| 18 | Ṛtañjaya | Śikhaṇḍin | Ṛtañjaya / Śikhaṇḍin | Ṛtañjaya / Śikhaṇḍin | Ṛṇajya | OL18 OS18 OV06 OY08 OP15 |
+| 19 | Bharadvāja | Jaṭāmālin | Bharadvāja / Jaṭī–Mālī | Bharadvāja / Jaṭāmālin | Bharadvāja | OL19 OS19 OV07 OY08 OP16 |
+| 20 | Gautama | Aṭṭahāsa | Gautama / Aṭṭahāsa | Gautama / Aṭṭahāsa | Gautama | OL20 OS20 OV07 OY08 OP16 |
+| 21 | Vācaśravas | Dāruka | Vācaḥśravas / Dāruka | Rājaśravas / Dāruka | Haryātmā/Vena–Vājaśravas? | OL21 OS21 OV07 OY08 OP17 OP16 OX27 |
+| 22 | Śuṣmāyaṇa | Lāṅgalī | Śuṣmāyaṇa / Lāṅgalī | Śuṣmāyaṇa / Lāṅgalin | Soma–Śuṣmāyaṇa? | OL22 OS22 OV07 OY08 OP17 OP16 |
+| 23 | Tṛṇabindu | Śveta | Tṛṇabindu / Śveta | Tṛṇabindu / Śveta | Tṛṇabindu | OL23 OS23 OV08 OY09 OP17 |
+| 24 | Ṛkṣa | Śūlī | Yakṣa / Śūlī | Vālmīki / Śūlī | Ṛkṣa–Vālmīki | OL24 OS24 OV08 OY09 OP18 OX27 OX24 |
+| 25 | Śakti | Daṇḍī–Muṇḍīśvara | Śakti / Daṇḍī–Muṇḍīśvara | Śakti / Ḍiṇḍī–Muṇḍī | Śakti | OL25 OS25 OV08 OY09 OP18 OX27 |
+| 26 | Parāśara | Sahiṣṇu | Parāśara / Sahiṣṇu | Parāśara / Sahiṣṇu | Parāśara | OL26 OS26 OV08 OY09 OP18 OX27 |
+| 27 | Jātūkarṇya | Somaśarman | Jātūkarṇya / Somaśarman | Jātūkarṇa / Somaśarman | Jātukarṇa | OL27 OS27 OV09 OY09 OP19 OX27 |
+| 28 | Dvaipāyana | Lakulī | Dvaipāyana / Lakulī | Kṛṣṇadvaipāyana / Nakulīśa | Kṛṣṇadvaipāyana | OL28 OS28 OV09 OY09 OP19 OL00 OY10 |
+
+| Cycle | Liṅga place | Relation | Names in the Liṅga passage | Reading note |
+| --- | --- | --- | --- | --- |
+| 1 | Himavat · Chāgala | śiṣya | Śveta, Śvetaśikha, Śvetāsya, Śvetalohita | The first Vyāsa is described as the lord himself. Kūrma gives Manu Svāyaṃbhuva. |
+| 2 | — | śiṣya | Dundubhi, Śatarūpa, Ṛcīka, Ketumat | Sadya and Satya are different readings. |
+| 3 | — | putra | Vikośa, Vikeśa, Vipāśa, Śāpanāśana | The detailed accounts have Damana. The short list has Madana. |
+| 4 | — | putra | Sumukha, Durmukha, Durdara, Duratikrama | Retain each text’s wording and keep names separate across roles. |
+| 5 | — | śiṣya | Sanaka, Sanandana, Sanātana, Sanatkumāra | Retain each text’s wording and keep names separate across roles. |
+| 6 | — | śiṣya | Sudhāman, Virajas, Śaṅkhapādraja† | Śaṅkhapādraja is left undivided. The separate Śiva summary has Śaṃkha and Āṇḍaja. |
+| 7 | — | putra | Sārasvata, Megha, Meghavāha, Suvāhana | Śatakratu is in the Vyāsa list. The numeral here counts cycles, not Manus. |
+| 8 | — | putra | Kapila, Āsuri, Pañcaśikha, Bāṣkala | Retain each text’s wording and keep names separate across roles. |
+| 9 | — | putra | Parāśara, Garga, Bhārgava, Āṅgirasa | Sārasvata is a Vyāsa here, not a Kalpa designation. |
+| 10 | Himavat · Bhṛgutuṅga | putra | Balabandhu, Nirāmitra, Ketuśṛṅga, Tapodhana† | Kūrma explicitly names Bhṛgu. Liṅga gives Bhṛgutuṅga as place. Śatarudra mentions bhṛgvādyāḥ of sons. Tapodhana can be descriptive. |
+| 11 | Gaṅgādvāra | putra | Lambodara, Lambākṣa, Lambakeśa, Pralambaka | Śatarudra has tapo ’ham. The Ugra reading belongs to other passages. |
+| 12 | Haituka forest | putra | Sarvajña, Samabuddhi, Sādhya, Sarva | Retain each text’s wording and keep names separate across roles. |
+| 13 | Vālakhilya hermitage · Gandhamādana | putra | Sudhāman, Kāśyapa, Vāsiṣṭha, Virajas | Vāli, Bali and the summary Subālaka remain distinct readings. |
+| 14 | Gautama forest | putra | Atri, Devasada, Śravaṇa, Śraviṣṭhaka | Retain each text’s wording and keep names separate across roles. |
+| 15 | Himavat · Sarasvatī | putra | Kuṇi, Kuṇibāhu, Kuśarīra, Kunetraka | Retain each text’s wording and keep names separate across roles. |
+| 16 | Gokarṇa forest | putra | Kāśyapa, Uśanas, Cyavana, Bṛhaspati | Devaḥ does not identify a unique personal name. Vāyu reads Sañjaya. |
+| 17 | Himavat · Mahālaya | putra | Utathya, Vāmadeva, Mahāyoga, Mahābala | The numeral of disciples in 24.80 concerns a wider group. |
+| 18 | Śikhaṇḍin peak and forest | putra | Vācaśravas, Ṛcīka, Śyāvāśva, Yatīśvara | Retain each text’s wording and keep names separate across roles. |
+| 19 | Himavat · Jaṭāyu | putra | Hiraṇyanābha, Kauśalya, Lokākṣī, Kuthumi | Kauśalya may qualify Hiraṇyanābha. The positions are lexical readings. |
+| 20 | Aṭṭahāsa mountain | putra | Sumantu, Barbarī, Kabandha, Kuśikaṃdhara | Retain each text’s wording and keep names separate across roles. |
+| 21 | Devadāru forest | putra | Plakṣa, Dārbhāyaṇi, Ketumat, Gautama | The Rājaśravas and Vācaśravas readings differ. Viṣṇu 3.3.16–17 has an unresolved name division. |
+| 22 | Vārāṇasī | putra | Bhallavī, Madhupiṅga, Śvetaketu, Kuśa | The short labels preserve Śuṣmāyaṇa. Viṣṇu includes Soma. |
+| 23 | Kālañjara | śiṣya | Uśika, Bṛhadaśva, Devala, Kavi | Śveta returns. Reusing a name does not merge the first and 23rd episodes. |
+| 24 | Naimiṣa | śiṣya | Śālihotra, Agniveśa, Yuvanāśva, Śaradvasu | Liṅga and Vāyu read Ṛkṣa. Śatarudra reads Yakṣa with the same Śūlī, place and four pupils. Kūrma places Vālmīki between 23 and 25. |
+| 25 | — | putra | Chagala, Kuṇḍakarṇa, Kubhāṇḍa, Pravāhaka | Daṇḍī and Muṇḍīśvara occur together in one numbered episode. Grouping Ḍiṇḍī and Muṇḍī in the Kūrma list is a comparison. |
+| 26 | Bhadravaṭa | putra | Ulūka, Vidyutas, Śambūka, Āśvalāyana | Śambūka is listed among sons. No identity with the epic ascetic follows. |
+| 27 | Prabhāsa | śiṣya | Akṣapāda, Kumāra, Ulūka, Vatsa | Kūrma 50 jumps to 28. The Kūrma 52 witness names Jātūkarṇa at 27. |
+| 28 | Meru cave · Kāyāvatāra | putra | Kuśika, Garga, Mitra, Kauruṣya | Dvaipāyana is Parāśara’s son. Kṛṣṇa son of Vasudeva is separately mentioned. The detailed Lakulī and summary Nakulīśa forms differ. |
+
+| Work | Kalpa | Manvantara | Yuga or count | What can be inferred | IDs |
+| --- | --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | CE 7.1.5 and received 7.1.5 isolate the same seven in one verse. Purandara occurs separately in each witness. The genealogy gives Vaivasvata as ancestor. The battle comparison in Viṣṇudharmottara remains external. | OR01 OR02 OR03 OR04 OM07 OB07 KC01 KC02 KC03 KC04 HX22 HX23 HX24 HX25 HX26 KT41 |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | The comparable gathering mentions the seven collectively. A former Matsya episode supplies no present office. Paryāya 28 has no stated shared origin with the Dvāpara series. | OR05 KC05 KC06 KC07 KC08 SE05 |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Manohara invokes all seven followed by Arundhatī. Sāra gives Vaivasvata ancestry. The ritual cannot date the narrated birth. Sāra, Manohara 9 and 12 retain separate readings. | OR06 OM07 OB07 KC09 KC10 SE09 SE10 SE11 |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | The Pūrva assembly contains the seven within a longer list. The promises have distinct recipients. The 26th refers to attaining Rāma. No common starting point or birth count is proved. | OR07 BH01 SP01 BH02 BH03 KC22 KC23 SE14 |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | The prediction gives an end-of-Dvāpara setting for the Yadu birth. The later second opponent supplies no second birth or dated Rāma event. | OR08 IC06 IC07 SE17 SE18 |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | The sage is remembered as 32nd and the manifestation called tenth. The 11th Rāma birth and the 12th composition have different subjects. No equivalence with office 10, 11 or 28. | OR10 OR11 OR12 SE21 SE22 SE23 SE24 |
+| Vedānta | Open | Open | Open | Vasiṣṭha is named in a symbolic genealogy. The inner meanings of Ayodhyā and Daśaratha give no ruling Manu or timed office. | OR09 SE19 SE20 IC08 |
+
+| Chart family | New evidence | Natal change | Reason |
+| --- | --- | --- | --- |
+| Vālmīki | CE and received both match | Unchanged | No birth observation added. |
+| Adhyātma | Explicit recurrence | Unchanged | No birth observation added. |
+| Ānanda | Ritual correspondence | Unchanged | No birth observation added. |
+| Bhūśuṇḍi | Larger gathering | Unchanged | No birth observation added. |
+| Adbhuta | Different event | Unchanged | No birth observation added. |
+| Yogavāsiṣṭha | Different counters | Unchanged | No birth observation added. |
+| Vedānta | Allegorical use | Unchanged | No birth observation added. |
+
+T = 71 × (m − 1) + t. The seventh Manu and Tretā 24 give 450 conditionally. No dates or angles are added.
