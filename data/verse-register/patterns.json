@@ -5625,5 +5625,227 @@
       "79"
     ],
     "formula": ""
+  },
+  {
+    "id": "P327",
+    "category": "observed",
+    "topic": "Deity, reciter and time",
+    "title": "Twenty-two Gāyatrīs",
+    "claim": "Liṅga 2.48.5–26 prints a sequence of 22 petitions without written Oṃ. Rudra occurs twice.",
+    "limit": "Verse 27 refers to praṇava in installation. The printed boundary is not a ritual prohibition.",
+    "refs": [
+      "MS001",
+      "MS002",
+      "MS003",
+      "MS004",
+      "MS005",
+      "MS006",
+      "MS007",
+      "MS008",
+      "MS009",
+      "MS010",
+      "MS011",
+      "MS012",
+      "MS013",
+      "MS014",
+      "MS015",
+      "MS016",
+      "MS017",
+      "MS018",
+      "MS019",
+      "MS020",
+      "MS021",
+      "MS022"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": "26 − 5 + 1 = 22"
+  },
+  {
+    "id": "P328",
+    "category": "excluded",
+    "topic": "Deity, reciter and time",
+    "title": "Vaivasvata can name Yama",
+    "claim": "The closing petition of Liṅga 2.48.20 resolves the opening adjective.",
+    "limit": "A Manu date needs separate syntax.",
+    "refs": [
+      "MS016",
+      "MS070",
+      "MS089"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P329",
+    "category": "variants",
+    "topic": "Deity, reciter and time",
+    "title": "Two Padma Rāma formulas",
+    "claim": "Uttara 235.45 prints śrīrāmāya nama iti. Chapter 85 prints Oṃ and seed syllables.",
+    "limit": "No shared birth date or missing prefix is supplied.",
+    "refs": [
+      "MS024",
+      "MS025",
+      "MS026"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P330",
+    "category": "observed",
+    "topic": "Deity, reciter and time",
+    "title": "The reciter and the reign",
+    "claim": "Svāyambhuva recites the Vāsudeva formula in Kālikā and is remembered as a prior reciter in Viṣṇu.",
+    "limit": "Neither instance dates all invocations of Vāsudeva.",
+    "refs": [
+      "MS028",
+      "MS029"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P331",
+    "category": "observed",
+    "topic": "Deity, reciter and time",
+    "title": "The second and eighth Manus",
+    "claim": "Suratha lives under Svārociṣa and is promised a future birth as Sāvarṇi.",
+    "limit": "The prophecy is distinct from the setting of worship.",
+    "refs": [
+      "MS031",
+      "MS033",
+      "MS048",
+      "MS049"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P332",
+    "category": "excluded",
+    "topic": "Deity, reciter and time",
+    "title": "The 28th Yuga has a specific subject",
+    "claim": "The Vaivasvata verse concerns the enemies of Devī and Yaśodā’s daughter.",
+    "limit": "It cannot date another deity or select Tretā.",
+    "refs": [
+      "MS032",
+      "MS035"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P333",
+    "category": "observed",
+    "topic": "Deity, reciter and time",
+    "title": "Padma Kalpa and Sanatkumāra",
+    "claim": "The kavaca transmission has an explicit Padma Kalpa phrase.",
+    "limit": "The recipient and the deity are separate. No ordinal follows.",
+    "refs": [
+      "MS036"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P334",
+    "category": "variants",
+    "topic": "Deity, reciter and time",
+    "title": "Names of the fourteenth Manu",
+    "claim": "Devī Bhāgavata gives Viṣṇusāvarṇi. Mārkaṇḍeya gives Bhautya.",
+    "limit": "Do not impose a shared name or date the hymn from the colophon alone.",
+    "refs": [
+      "MS056",
+      "MS083",
+      "MS084",
+      "MS085"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P335",
+    "category": "derived",
+    "topic": "Deity, reciter and time",
+    "title": "Three Vāgbhava contexts",
+    "claim": "Manus 1, 3 and 6 are expressly linked with Vāgbhava recitation.",
+    "limit": "The six princes praise Vāgbhava together. No individual japa follows from the praise.",
+    "refs": [
+      "MS041",
+      "MS043",
+      "MS046",
+      "MS050"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P336",
+    "category": "conditional",
+    "topic": "Deity, reciter and time",
+    "title": "A duration applies to one rite",
+    "claim": "The time sequences of Padma and Varāha differ.",
+    "limit": "Only compare the local statements. No astronomical period is calibrated.",
+    "refs": [
+      "MS061",
+      "MS063",
+      "MS064"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P337",
+    "category": "unresolved",
+    "topic": "Deity, reciter and time",
+    "title": "The earlier formulas",
+    "claim": "Vāyu and Brahmāṇḍa describe mantras of former Kalpas.",
+    "limit": "Neither passage identifies an unchanged text of every mantra across Kalpas.",
+    "refs": [
+      "MS038",
+      "MS039",
+      "MS040"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P338",
+    "category": "excluded",
+    "topic": "Deity, reciter and time",
+    "title": "A line boundary can hide the opening marker",
+    "claim": "The preceding unit of the Mādhava and Vāsudeva examples supplies Oṃ.",
+    "limit": "An isolated closing petition does not prove a whole mantra was transmitted without Oṃ.",
+    "refs": [
+      "MS126",
+      "MS127",
+      "MS091"
+    ],
+    "sections": [
+      "80"
+    ],
+    "formula": ""
   }
 ]

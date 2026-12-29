@@ -1,0 +1,3 @@
+{"stage": "survey", "level": "INFO", "event": "classified", "hits": 562, "unique": 559}
+{"stage": "survey", "level": "INFO", "event": "index", "hits": 29987, "works": 27}
+{"stage": "survey", "level": "INFO", "event": "saved", "rows": 29987}

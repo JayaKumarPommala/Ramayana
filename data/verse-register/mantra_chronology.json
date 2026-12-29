@@ -1,0 +1,3376 @@
+{
+  "records": [
+    {
+      "id": "MS001",
+      "work": "Liṅga",
+      "ref": "2.48.5",
+      "name": "Śiva",
+      "sa": "तत्पुरुषाय विद्महे वाग्विशुद्धाय धीमहि॥ तन्नः शिवः प्रचोदयात्॥ ४८.५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L153",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS002",
+      "work": "Liṅga",
+      "ref": "2.48.6",
+      "name": "Gaurī",
+      "sa": "गणाम्बिकायै विद्महे कर्मसिद्ध्यै च धीमहि॥ तन्नो गौरी प्रचोदयात्॥ ४८.६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L174",
+      "people": [
+        "uma"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS003",
+      "work": "Liṅga",
+      "ref": "2.48.7",
+      "name": "Rudra",
+      "sa": "तत्पुरुषाय विद्महे महादेवाय धीमहि॥ तन्नो रुद्रः प्रचोदयात्॥ ४८.७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L195",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Gāyatrī",
+      "note": "First Rudra formula in this sequence.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS004",
+      "work": "Liṅga",
+      "ref": "2.48.8",
+      "name": "Danti",
+      "sa": "तत्पुरुषाय विद्महे वक्रतुण्डाय धीमहि॥ तन्नो दन्तिः प्रचोदयात्॥ ४८.८ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L216",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS005",
+      "work": "Liṅga",
+      "ref": "2.48.9",
+      "name": "Skanda",
+      "sa": "महासेनाय विद्महे वाग्विशुद्धाय धीमहि॥ तन्नः स्कन्दः प्रोचदयात्॥ ४८.९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L237",
+      "people": [
+        "skanda"
+      ],
+      "kind": "Gāyatrī",
+      "note": "The digital text prints the form of pracodayāt irregularly.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS006",
+      "work": "Liṅga",
+      "ref": "2.48.10",
+      "name": "Vṛṣa",
+      "sa": "तीक्ष्णश्रृङ्गाय विद्महे वेदपादाय धीमहि॥ तन्नो वृषः प्रचोदयात्॥ ४८.१० ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L258",
+      "people": [
+        "vrishabha"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS007",
+      "work": "Liṅga",
+      "ref": "2.48.11",
+      "name": "Nandī",
+      "sa": "हरिवक्त्राय विद्महे रुद्रवक्त्राय धीमहि॥ तन्नो नन्दी प्रचोदयात्॥ ४८.११ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L279",
+      "people": [
+        "nandin"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS008",
+      "work": "Liṅga",
+      "ref": "2.48.12",
+      "name": "Viṣṇu",
+      "sa": "नारायणाय विद्महे वासुदेवाय धीमहि॥ तन्नो विष्णुः प्रचोदयात्॥ ४८.१२ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L300",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS009",
+      "work": "Liṅga",
+      "ref": "2.48.13",
+      "name": "Lakṣmī",
+      "sa": "महाम्बिकायै विद्महे कर्मसिद्धैय च धीमहि॥ तन्नो लक्ष्मीः प्रचोदयात्॥ ४८.१३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L321",
+      "people": [
+        "lakshmi"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS010",
+      "work": "Liṅga",
+      "ref": "2.48.14",
+      "name": "Dharā",
+      "sa": "समुद्धृतायै विद्महे विष्णुनैकेन धीमहि॥ तन्नो धरा प्रचोदयात्॥ ४८.१४ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L342",
+      "people": [
+        "bhu"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS011",
+      "work": "Liṅga",
+      "ref": "2.48.15",
+      "name": "Garuḍa",
+      "sa": "वैनतेयाय विद्महे सुवर्णपक्षाय धीमहि॥ तन्नो गरुडः प्रचोदयात्॥ ४८.१५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L363",
+      "people": [
+        "garuda"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS012",
+      "work": "Liṅga",
+      "ref": "2.48.16",
+      "name": "Sraṣṭā",
+      "sa": "पद्मोद्भवाय विद्महे वेदवक्त्राय धीमहि॥ तन्नः स्रष्टा प्रचोदयात्॥ ४८.१६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L384",
+      "people": [
+        "brahma"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS013",
+      "work": "Liṅga",
+      "ref": "2.48.17",
+      "name": "Vācā",
+      "sa": "शिवास्यजायै विद्महे देवरूपायै धीमहि॥ तन्नो वाचा प्रचोदयात्॥ ४८.१७ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L405",
+      "people": [
+        "vac"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS014",
+      "work": "Liṅga",
+      "ref": "2.48.18",
+      "name": "Śakra",
+      "sa": "देवराजाय विद्महे वज्रहस्ताय धीमहि॥ तन्नः शक्रः प्रचोदयात्॥ ४८.१८ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L426",
+      "people": [
+        "indra"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS015",
+      "work": "Liṅga",
+      "ref": "2.48.19",
+      "name": "Vahni",
+      "sa": "रुद्रनेत्राय विद्महे शक्तिहस्ताय धीमहि॥ तन्नो वह्निः प्रचोदयात्॥ ४८.१९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L447",
+      "people": [
+        "agni"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS016",
+      "work": "Liṅga",
+      "ref": "2.48.20",
+      "name": "Yama",
+      "sa": "वैवस्वताय विद्महे दण्डहस्ताय धीमहि॥ तन्नो यमः प्रचोदयात्॥ ४८.२० ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L468",
+      "people": [
+        "yama"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Vaivasvatāya in the first clause resolves to Yama in the last. No Manu is numbered.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS017",
+      "work": "Liṅga",
+      "ref": "2.48.21",
+      "name": "Nirṛti",
+      "sa": "निशाचराय विद्महे खड्गहस्ताय धीमहि॥ तन्नो निर्ऋतिः प्रचोदयात्॥ ४८.२१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L489",
+      "people": [
+        "nirrti"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS018",
+      "work": "Liṅga",
+      "ref": "2.48.22",
+      "name": "Varuṇa",
+      "sa": "शुद्धहस्ताय विद्महे पाशहस्ताय धीमहि॥ तन्नो वरुणः प्रचोदयात्॥ ४८.२२ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L510",
+      "people": [
+        "varuna"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS019",
+      "work": "Liṅga",
+      "ref": "2.48.23",
+      "name": "Vāyu",
+      "sa": "सर्वप्राणाय विद्महे यष्टिहस्ताय धीमहि॥ तन्नो वायुः प्रचोदयात्॥ ४८.२३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L531",
+      "people": [
+        "vayu"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS020",
+      "work": "Liṅga",
+      "ref": "2.48.24",
+      "name": "Yakṣa",
+      "sa": "यक्षेश्वराय विद्महे गदाहस्ताय धीमहि॥ तन्नो यक्षः प्रचोदयात्॥ ४८.२४ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L552",
+      "people": [
+        "yaksha"
+      ],
+      "kind": "Gāyatrī",
+      "note": "The petition names Yakṣa. A more specific personal name would require further evidence.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS021",
+      "work": "Liṅga",
+      "ref": "2.48.25",
+      "name": "Rudra",
+      "sa": "सर्वेश्वराय विद्महे शूलहस्ताय धीमहि॥ तन्नो रुद्रः प्रचोदयात्॥ ४८.२५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L573",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Second Rudra formula. Its descriptors differ from verse 7.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS022",
+      "work": "Liṅga",
+      "ref": "2.48.26",
+      "name": "Durgā",
+      "sa": "कात्यायन्यै विद्महे कन्याकुमार्यै धीमहि॥ तन्नो दुर्गा प्रचोदयात्॥ ४८.२६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L594",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Index follows the final petition.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS023",
+      "work": "Liṅga",
+      "ref": "2.48.27, 31–33",
+      "name": "Hari’s forms · two Rāma names",
+      "sa": "एवं प्रभिद्य गायत्रीं तत्तदेवानुरूपतः॥ पूजयेत् स्थापयेत्तेषामासनं प्रणवं स्मृतम्॥ ४८.२७ ॥ … सर्वावर्तेषु रूपाणि जगतां च हिताय वै॥ मत्स्यः कूर्मोऽथ वाराहो नारसिंहोऽथ वामनः॥ ४८.३१ ॥ … रामो रामश्च कृष्णश्च बौद्धः कल्की तथैव च॥ तथान्यानि न देवस्य हरेः सापोद्भवानि च॥ ४८.३२ ॥ … तेषामपि च गायत्रीं कृत्वा स्ताप्य च पूजयेत्॥ गुह्यानि देवदेवस्य हरेर्नारायणस्य च॥ ४८.३३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shaivam/linga-purANam/02/048.md#L615",
+      "people": [
+        "vishnu",
+        "matsya",
+        "kurma",
+        "varaha",
+        "narasimha",
+        "vamana",
+        "krishna"
+      ],
+      "kind": "Prescription",
+      "note": "Rāmo rāmaś ca occurs in a list. No line here gives two dates or the full wording for either Rāma.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS024",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः २३५ · u94–99",
+      "name": "Rāma · Jānakī’s beloved",
+      "sa": "षडक्षरं महामंत्रं तारकं ब्रह्म उच्यते । ये जपंति हि मां भक्त्या तेषां मुक्तिर्न संशयः ४३। इंदीवरदलश्यामं पद्मपत्रविलोचनम् । शंखांगशार्ङ्गेषुधरं सर्वाभरणभूषितम् ४४। पीतवस्त्रं चतुर्बाहुं जानकीप्रियवल्लभम् । श्रीरामाय नम इत्येवमुच्चार्य्यं मन्त्रमुत्तमम् ४५।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336653",
+      "people": [
+        "rama_dasharathi",
+        "sita"
+      ],
+      "kind": "Formula in verse",
+      "note": "Uttara 235.43–45 calls the mantra six-syllabled. Preserve श्रीरामाय नम इति in context. The passage depicts four arms.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS025",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः २३५ · u136–137",
+      "name": "Rāma · Raghu lineage",
+      "sa": "षडक्षरं महामंत्रं रघूणां कुलवर्द्धनम् । जपन्वै सततं देवि सदानंदसुधाप्लुतम् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336653",
+      "people": [
+        "rama_dasharathi"
+      ],
+      "kind": "Description",
+      "note": "The same chapter returns to six syllables after 62. The lineage marker supports the identification.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS026",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०८५ · u42–43",
+      "name": "Rāma",
+      "sa": "ॐह्री ह्रीं रामाय नमः । इति मंत्रेण देवेशि पूजनं तत्र वै स्मृतम् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336514",
+      "people": [],
+      "kind": "Contrast",
+      "note": "Uttara 85 after 20 prints ॐ and seed syllables. This line alone leaves the particular Rāma open. No person ID is imposed.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS027",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०८५ · u44–44",
+      "name": "Kṛṣṇa · Govinda",
+      "sa": "ॐ क्लीं कृष्णाय गोविंदाय गोपीजनवल्लभाय नमः ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336514",
+      "people": [
+        "krishna"
+      ],
+      "kind": "Contrast",
+      "note": "The following formula has a different addressee.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS028",
+      "work": "Kālikā",
+      "ref": "32.42–46",
+      "name": "Vāsudeva · Keśava",
+      "sa": "सर्वव्यापिनमाधारं नारायणमजं विभुम् । जपन्नेतत्परं मन्त्रं सर्ववेदमयं मनुः ॥ ४२ ॥ … हिरण्यगर्भपुरुषप्रधानाव्यक्तरूपिणे । ॐ नमो वासुदेवाय शुद्धज्ञानस्वरूपिणे ॥ ४३ ॥ … इति जप्यं प्रजपतो मनोः स्वायम्भुवस्य तु । प्रससाद जगन्नाथः केशवो नाचिरादथ ॥ ४४ ॥ … ततः क्षुद्रझषो भूत्वा दूर्वादलसमप्रभः । कर्पूरकलिकायुग्म-तुल्यनेत्रयुगोज्ज्वलः ॥ ४५ ॥ … तपस्यन्तं महात्मानं मनुं स्वायम्भुवं मुनिम् । आससाद तदा क्षुद्रमत्स्यरूपी जनार्दनः ॥ ४६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/kAlikA-purANam/sarva-prastutiH/32.md#L666",
+      "people": [
+        "manu_svayambhuva",
+        "vishnu",
+        "matsya"
+      ],
+      "kind": "Formula in verse",
+      "note": "O396. The following verses name the reciter and the small fish. A person is identified, with no explicit reign date. See MS029 for a separate account of this japa.",
+      "kalpa": "—",
+      "manu": "Svāyambhuva · reciter",
+      "yuga": "—"
+    },
+    {
+      "id": "MS029",
+      "work": "Viṣṇu",
+      "ref": "विष्णुपुराणम्/प्रथमांशः/अध्यायः ११ · u126–129",
+      "name": "Vāsudeva",
+      "sa": "हिरण्यगर्भपुरुषप्रधानव्यक्तरूपिणे । ओं नमो वासुदेवाय शुद्धज्ञानस्वरूपिमे ॥ १,११.५५ ॥ एतज्जजाप भगवान् जप्यं स्वायंभुवो मनुः । पितामहस्तव पुरा तस्य तुष्टो जनार्दनः ॥ १,११.५६ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=203234",
+      "people": [
+        "vishnu",
+        "dhruva_uttanapada",
+        "manu_svayambhuva"
+      ],
+      "kind": "Formula in verse",
+      "note": "Viṣṇu 1.11.55–56 recalls Dhruva’s ancestor as a prior reciter. The digital ending स्वरूपिमे is retained.",
+      "kalpa": "—",
+      "manu": "Svāyambhuva · prior reciter",
+      "yuga": "—"
+    },
+    {
+      "id": "MS030",
+      "work": "Devī Bhāgavata",
+      "ref": "9.9.22, 27, 47–49",
+      "name": "Vasudhā · Pṛthivī",
+      "sa": "नित्यौ च स्थितिप्रलयौ काष्ठाकालेश्वरैः सह । नित्याधिष्ठातृदेवी सा वाराहे पूजिता सुरैः ॥ २२ ॥ … श्रीनारायण उवाच वाराहे च वराहश्च ब्रह्मणा संस्तुतः पुरा । उद्दधार महीं हत्वा हिरण्याक्षं रसातलम् ॥ २७ ॥ … श्रीनारायण उवाच आदौ च पृथिवी देवी वराहेण च पूजिता । ततो हि ब्रह्मणा पश्चामृजिता पृथिवी तदा ॥ ४७ ॥ … ततः सर्वैर्मुनीन्द्रैश्च मनुभिर्मानवादिभिः । ध्यानं च स्तवनं मन्त्रं शृणु वक्ष्यामि नारद ॥ ४८ ॥ … ॐ ह्रीं श्रीं क्लीं वसुधायै स्वाहेत्यनेन मन्त्रेण विष्णुना पूजिता पुरा । श्वेतपङ्‌कजवर्णाभां शरच्चन्द्रनिभाननाम् ॥ ४९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/09/09.md#L337",
+      "people": [
+        "bhu",
+        "vishnu",
+        "varaha",
+        "manu"
+      ],
+      "kind": "Formula in verse",
+      "note": "O374. Vārāhe occurs earlier. The mantra itself says purā. The plural manubhiḥ gives no individual ordinal. Varāha first worships Earth here. The chapter does not spell out Śvetavārāha in these lines.",
+      "kalpa": "Vārāhe · contextual, noun elided",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS031",
+      "work": "Devī Māhātmya",
+      "ref": "1 opening · blocks 4–6",
+      "name": "Mahāmāyā · Suratha",
+      "sa": "सावर्णिः सूर्यतनयो यो मनुः कथ्यतेऽष्टमः। निशामय तदुत्पत्तिं विस्तराद् गदतो मम॥ … महामायानुभावेन यथा मन्वन्तराधिपः। स बभूव महाभागः सावर्णिस्तनयो रवेः॥ … स्वारोचिषेऽन्तरे पूर्वं चैत्रवंशसमुद्भवः। सुरथो नाम राजाभूत्समस्ते क्षितिमण्डले॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/01_madhu-kaiTabha-vadhaH/_index.md#L91",
+      "people": [
+        "durga",
+        "suratha",
+        "manu_savarni",
+        "manu_svarocisha"
+      ],
+      "kind": "Narrative",
+      "note": "The frame names the eighth Manu and then sets Suratha’s earlier story in the second Manvantara.",
+      "kalpa": "—",
+      "manu": "Svārociṣa → Sāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS032",
+      "work": "Devī Māhātmya",
+      "ref": "11 · blocks 37–39",
+      "name": "Devī · Vindhyavāsinī",
+      "sa": "सर्वाबाधाप्रशमनं त्रैलोक्यस्याखिलेश्वरि। एवमेव त्वया कार्यमस्मद्वैरिविनाशनम्॥ … वैवस्वतेऽन्तरे प्राप्ते अष्टाविंशतिमे युगे। शुम्भो निशुम्भश्चैवान्यावुत्पत्स्येते महासुरौ॥ … नन्दगोपगृहे जाता यशोदागर्भसम्भवा। ततस्तौ नाशयिष्यामि विन्ध्याचलनिवासिनी॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/11_devI-stutiH.md#L1167",
+      "people": [
+        "durga",
+        "yashoda",
+        "nanda_gopa",
+        "shumbha",
+        "nishumbha",
+        "vindhyavasini"
+      ],
+      "kind": "Prophecy",
+      "note": "The gods petition Devī. The future enemies and the daughter of Yaśodā belong to the promised episode. No phase such as Tretā is supplied.",
+      "kalpa": "—",
+      "manu": "Vaivasvata",
+      "yuga": "28th Yuga · phase unstated"
+    },
+    {
+      "id": "MS033",
+      "work": "Devī Māhātmya",
+      "ref": "13 · block 21",
+      "name": "Devī’s boon to Suratha",
+      "sa": "एवं देव्या वरं लब्ध्वा सुरथः क्षत्रियर्षभः॥ सूर्याज्जन्म समासाद्य सावर्णिर्भविता मनुः॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/03_durgAsaptashatI/03_uttara-charitam/13_rAja-vaishya-varaH.md#L577",
+      "people": [
+        "durga",
+        "suratha",
+        "manu_savarni",
+        "surya"
+      ],
+      "kind": "Prophecy",
+      "note": "The solar birth and future Manu follow a boon. The closing Oṃ is indexed separately.",
+      "kalpa": "—",
+      "manu": "Sāvarṇi · future",
+      "yuga": "—"
+    },
+    {
+      "id": "MS034",
+      "work": "Saptashlokī Durgā",
+      "ref": "Supplement · opening dialogue",
+      "name": "Durgā",
+      "sa": "देवि त्वं भक्तसुलभे सर्वकार्यविधायिनी। कलौ हि कार्यसिद्ध्यर्थमुपायं ब्रूहि यत्नतः॥ … शृणु देव प्रवक्ष्यामि कलौ सर्वेष्टसाधनम्। मया तवैव स्नेहेनाप्यम्बास्तुतिः प्रकाश्यते॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/05_anubandhAH/01_shrIsaptashlokI_durgA.md#L18",
+      "people": [
+        "durga",
+        "shiva"
+      ],
+      "kind": "Ritual application",
+      "note": "A request about practice in Kali. The supplement is separate from the numbered narrative.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kali"
+    },
+    {
+      "id": "MS035",
+      "work": "Pāṭhavidhi",
+      "ref": "Recital · excerpt from block 2",
+      "name": "Ritual calendar",
+      "sa": "श्रीब्रह्मणोद्वितीयपरार्द्धे श्रीश्वेतवाराहकल्पे वैवस्वतमन्वन्तरे अष्टाविंशतितमे कलियुगे प्रथमचरणे",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mArkaNDeya-purANam/durgA-saptashatI/sarva-prastutiH/02_pAThavidhiH/_index.md#L43",
+      "people": [
+        "brahma",
+        "manu"
+      ],
+      "kind": "Calendar",
+      "note": "O452. Coordinates of the worshipper’s recital only. The full rubric is in the block audit.",
+      "kalpa": "Śvetavārāha",
+      "manu": "Vaivasvata",
+      "yuga": "28th Kali · first quarter"
+    },
+    {
+      "id": "MS036",
+      "work": "Brahmavaivarta",
+      "ref": "ब्रह्मवैवर्तपुराणम्/खण्डः ३ (गणपतिखण्डः)/अध्यायः ३८ · u109–114",
+      "name": "Padmālayā · Lakṣmī",
+      "sa": "पद्मनाभेन यद्दत्तं ब्रह्मणे नाभिपद्मके ।। ५२ ।। सम्प्राप्य कवचं ब्रह्मा तत्पद्मे ससृजे जगत् ।। पद्मालयावरं प्राप्य पाद्मश्च जगतां प्रभुः ।। पाद्येन पद्मकल्पे च कवचं परमाद्भुतम् ।।५४।। दत्तं सनत्कुमाराय प्रियपुत्राय धीमते ।। कुमारेण च यद्दत्तं पुष्कराय च नारद ।। ५५ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=122351",
+      "people": [
+        "lakshmi",
+        "brahma",
+        "vishnu",
+        "sanatkumara",
+        "pushkara"
+      ],
+      "kind": "Transmission",
+      "note": "Gaṇapati 38.52–55. The Padma Kalpa phrase is attached to the kavaca passed to Sanatkumāra. The digital donor reading पाद्येन is left open. No ordinal is given.",
+      "kalpa": "Padma",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS037",
+      "work": "Brahmavaivarta",
+      "ref": "ब्रह्मवैवर्तपुराणम्/खण्डः ३ (गणपतिखण्डः)/अध्यायः १३ · u141–144",
+      "name": "Ekadanta · Gaṇeśa",
+      "sa": "आविर्भावस्तिरोभावः स्वेच्छया यस्य मायया ।। नित्योऽयमेकदन्तश्च कवचं चास्य वत्सक ।।६६।। पूजाऽस्य नित्या स्तोत्रं च कल्पे कल्पेऽस्ति सन्ततम्।। अस्य वै जन्मनः पूर्वं मुनयश्च सिषेविरे।।६७।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410841",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Recurrence",
+      "note": "Gaṇapati 13.66–67 names the kavaca and recurring worship and praise. A rate of births cannot be read from it.",
+      "kalpa": "Kalpe kalpe · recurrence",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS038",
+      "work": "Brahmāṇḍa",
+      "ref": "ब्रह्माण्डपुराणम्/पूर्वभागः/अध्यायः २९ · u101–102",
+      "name": "Mantras of earlier Kalpas",
+      "sa": "आसन्मन्त्रा व्यतीतेषु ये कल्पेषु सहस्रशः ।। ते मंत्रा वै पुनस्तेषां प्रतिभायामुपस्थिताः ।। २९.५० ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=170537",
+      "people": [],
+      "kind": "Recurrence",
+      "note": "Pūrva 29.50 describes reappearance. No count of identical formulas follows.",
+      "kalpa": "Many past Kalpas",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS039",
+      "work": "Vāyu",
+      "ref": "वायुपुराणम्/पूर्वार्धम्/अध्यायः ५७ · u97–98",
+      "name": "Mantras of earlier Kalpas",
+      "sa": "आसन् मन्त्रा व्यतीतेषु ये कल्पेषु सहस्रशः। तेमन्त्रा वै पुनस्तेषां प्रतिभाससमुत्थिताः ।। ५७.४५ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=400308",
+      "people": [],
+      "kind": "Recurrence",
+      "note": "Pūrva 57.45 is a separate parallel. No specific deity is assigned.",
+      "kalpa": "Many past Kalpas",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS040",
+      "work": "Matsya",
+      "ref": "मत्स्यपुराणम्/अध्यायः १४५ · u121–122",
+      "name": "Mantras and the seers",
+      "sa": "ऋषिणां तपतां तेषां तपः परमदुश्चरम्।। १४५.६२ ।। मन्त्राः प्रादुर्भवन्त्यादौ पूर्वमन्वन्तरस्य ह।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=369411",
+      "people": [],
+      "kind": "Recurrence",
+      "note": "145.62–63 mentions a previous Manvantara without an ordinal.",
+      "kalpa": "—",
+      "manu": "Earlier · unnamed",
+      "yuga": "—"
+    },
+    {
+      "id": "MS041",
+      "work": "Devī Bhāgavata",
+      "ref": "10.1.8, 11, 15, 21",
+      "name": "Devī · Vāgbhava",
+      "sa": "मनुं स्वायम्भुवं नाम जनयामास मानसात् । स मानसो मनुः पुत्रो ब्रह्मणः परमेष्ठिनः ॥ ८ ॥ … उपासते स्म तां देवीं वाग्भवं स जपन् रहः । निराहारो जितश्वासो नियमव्रतकर्शितः ॥ ११ ॥ … वरयामास तान् हृत्स्थान् वरानमरदुर्लभान् । मनुरुवाच जय देवि विशालाक्षि जय सर्वान्तरस्थिते ॥ १५ ॥ … तदा प्रह्वाः सर्गकार्ये विघ्ना नश्यन्तु मे शिवे । वाग्भवस्यापि मन्त्रस्य ये केचिदुपसेविनः ॥ २१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/01.md#L127",
+      "people": [
+        "manu_svayambhuva",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Japa and praise. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "1 · Svāyambhuva",
+      "yuga": "—"
+    },
+    {
+      "id": "MS042",
+      "work": "Devī Bhāgavata",
+      "ref": "10.8.6, 8–11",
+      "name": "Tāriṇī · Stavarāja",
+      "sa": "द्वितीयश्च मनुः स्वारोचिष उक्तो मनीषिभिः । प्रियव्रतसुतः श्रीमानप्रमेयपराक्रमः ॥ ६ ॥ … जीर्णपत्राशनो भूत्वा तपः कर्तुमनुव्रतः । देव्या मूर्तिं मृण्मयीं च पूजयामास भक्तितः ॥ ८ ॥ … एवं द्वादश वर्षाणि वनस्थस्य तपस्यतः । देवी प्रादुरभूत्तात सहस्रार्कसमद्युतिः ॥ ९ ॥ … ततः प्रसन्ना देवेशी स्तवराजेन सुव्रता । ददौ स्वारोचिषायैव सर्वमन्वन्तराश्रयम् ॥ १० ॥ … आधिपत्यं जगद्धात्री तारिणीति प्रथामगात् । एवं स्वारोचिषमनुस्तारिण्याराधनात्ततः ॥ ११ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/08.md#L115",
+      "people": [
+        "manu_svarocisha",
+        "durga",
+        "tarini"
+      ],
+      "kind": "Manu and worship",
+      "note": "Earthen image and hymn. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "2 · Svārociṣa",
+      "yuga": "—"
+    },
+    {
+      "id": "MS043",
+      "work": "Devī Bhāgavata",
+      "ref": "10.8.13–15",
+      "name": "Devī · Vāgbhava",
+      "sa": "भुक्त्वा जगाम स्वर्लोकं निजमन्वन्तराश्रयात् । तृतीय उत्तमो नाम प्रियव्रतसुतो मनुः ॥ १३ ॥ … गङ्‌गाकूले तपस्तप्त्वा वाग्भवं सञ्जपन् रहः । वर्षाणि त्रीण्युपवसन् देव्यनुग्रहमाविशत् ॥ १४ ॥ … स्तुत्वा देवीं स्तोत्रवरैर्भक्तिभावितमानसः । राज्यं निष्कण्टकं लेभे सन्ततिं चिरकालिकीम् ॥ १५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/08.md#L220",
+      "people": [
+        "uttama_manu",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Japa on the Gaṅgā. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "3 · Uttama",
+      "yuga": "—"
+    },
+    {
+      "id": "MS044",
+      "work": "Devī Bhāgavata",
+      "ref": "10.8.17–19",
+      "name": "Maheśvarī · Kāmarājakūṭa",
+      "sa": "चतुर्थस्तामसो नाम प्रियव्रतसुतो मनुः । नर्मदादक्षिणे कूले समाराध्य जगन्मयीम् ॥ १७ ॥ … महेश्वरीं कामराजकूटजापपरायणः । वासन्ते शारदे काले नवरात्रसपर्यया ॥ १८ ॥ … तोषयामास देवेशीं जलजाक्षीमनूपमाम् । तस्याः प्रसादमासाद्य नत्वा स्तोत्रैरनुत्तमैः ॥ १९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/08.md#L280",
+      "people": [
+        "tamasa_manu",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Spring and autumn worship. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "4 · Tāmasa",
+      "yuga": "—"
+    },
+    {
+      "id": "MS045",
+      "work": "Devī Bhāgavata",
+      "ref": "10.8.21–23",
+      "name": "Devī · Kāma bīja",
+      "sa": "उत्पाद्य निजभार्यायां जगामाम्बरमुत्तमम् । पञ्चमो मनुराख्यातो रैवतस्तामसानुजः ॥ २१ ॥ … कालिन्दीकूलमाश्रित्य जजाप कामसञ्ज्ञकम् । बीजं परमवाग्दर्पदायकं साधकाश्रयम् ॥ २२ ॥ … एतदाराधनादाप स्वाराज्यर्द्धिमनुत्तमाम् । बलमप्रहतं लोके सर्वसिद्धिविधायकम् ॥ २३ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/08.md#L340",
+      "people": [
+        "raivata_manu",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "On the Kālindī. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "5 · Raivata",
+      "yuga": "—"
+    },
+    {
+      "id": "MS046",
+      "work": "Devī Bhāgavata",
+      "ref": "10.9.2, 9, 16, 18",
+      "name": "Devī · Vāgbhava",
+      "sa": "अङ्‌गस्य राज्ञः पुत्रोऽभूच्चाक्षुषो मनुरुत्तमः । षष्ठः सुपुलहं नाम ब्रह्मर्षिं शरणं गतः ॥ २ ॥ … मुनिरुवाच राजन्नाकर्ण्यतां देव्याः पूजनं परमव्ययम् । वाग्भवं बीजमव्यक्तं सञ्जप्यमनिशं तथा ॥ ९ ॥ … स च तेपे तपस्तीव्रं वाग्भवस्य जपे रतः । बीजस्य पृथिवीपालः शीर्णपर्णाशनो विभुः ॥ १६ ॥ … एवं द्वादश वर्षाणि त्यक्ताहारस्य भूभुजः । वाग्भवं जपतो नित्यं मतिरासीच्छुभान्विता ॥ १८ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/09.md#L30",
+      "people": [
+        "cakshusha_manu",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Instruction and practice. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "6 · Cākṣuṣa",
+      "yuga": "—"
+    },
+    {
+      "id": "MS047",
+      "work": "Devī Bhāgavata",
+      "ref": "10.10.1–2",
+      "name": "Parādevī",
+      "sa": "श्रीनारायण उवाच सप्तमो मनुराख्यातो मनुर्वैवस्वतः प्रभुः । श्राद्धदेवः परानन्दभोक्ता मान्यस्तु भूभुजाम् ॥ १ ॥ … स च वैवस्वतमनुः परदेव्याः प्रसादतः । तथा तत्तपसा चैव जातो मन्वन्तराधिपः ॥ २ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/10.md#L14",
+      "people": [
+        "manu",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Austerity and grace. No formula specified. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "7 · Vaivasvata",
+      "yuga": "—"
+    },
+    {
+      "id": "MS048",
+      "work": "Devī Bhāgavata",
+      "ref": "10.10.3–6",
+      "name": "Devī · Suratha",
+      "sa": "अष्टमो मनुराख्यातः सावर्णिः प्रथितः क्षितौ । स जन्मान्तर आराध्य देवीं तद्वरलाभतः ॥ ३ ॥ … जातो मन्वन्तरपतिः सर्वराजन्यपूजितः । महापराक्रमी धीरो देवीभक्तिपरायणः ॥ ४ ॥ … श्रीनारायण उवाच चैत्रवंशसमुद्‌भूतो राजा स्वारोचिषेऽन्तरे । सुरथो नाम विख्यातो महाबलपराक्रमः ॥ ६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/10.md#L45",
+      "people": [
+        "suratha",
+        "manu_savarni",
+        "manu_svarocisha",
+        "durga"
+      ],
+      "kind": "Manu and worship",
+      "note": "Earlier life under Svārociṣa. The ordinal belongs to the Manu. His worship may precede accession.",
+      "kalpa": "—",
+      "manu": "8 · Sāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS049",
+      "work": "Devī Bhāgavata",
+      "ref": "10.12.85–86, 89–91",
+      "name": "Mahādevī · Suratha",
+      "sa": "देवीं जगाम शरणं सर्वकामफलप्रदाम् । निराहारो यतात्मा च तन्मनाश्च समाहितः ॥ ८५ ॥ … देवीमूर्तिं मृण्मयीं च पूजयामास भक्तितः । पूजनान्ते बलिं तस्यै निजगात्रासृजं ददत् ॥ ८६ ॥ … देव्युवाच राजन्निष्कण्टकं राज्यं ज्ञानं वै मोहनाशनम् । भविष्यति मया दत्तमस्मिन्नेव भवे तव ॥ ८९ ॥ … अन्यच्च शृणु भूपाल जन्मान्तरविचेष्टितम् । भानोर्जन्म समासाद्य सावर्णिर्भविता भवान् ॥ ९० ॥ … तत्र मन्वन्तरस्यापि पतित्वं बहुविक्रमम् । सन्ततिं बहुलां चापि प्राप्स्यते मद्वराद्भवान् ॥ ९१ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/12.md#L1340",
+      "people": [
+        "suratha",
+        "durga",
+        "manu_savarni"
+      ],
+      "kind": "Prophecy",
+      "note": "Earthen image and future birth. The two lives are distinguished explicitly.",
+      "kalpa": "—",
+      "manu": "Sāvarṇi · future",
+      "yuga": "—"
+    },
+    {
+      "id": "MS050",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.2–4, 11–13, 22–25",
+      "name": "Bhrāmarī · the six princes",
+      "sa": "आसन्वैवस्वतमनोः पुत्राः षड् विमलोदयाः । करूषश्च पृषध्रश्च नाभागो दिष्ट एव च ॥ २ ॥ … शर्यातिश्च त्रिशङ्‌कुश्च सर्व एव महाबलाः । ततः षडेव ते गत्वा कालिन्द्यास्तीरमुत्तमम् ॥ ३ ॥ … निराहारा जितश्वासाः पूजां चक्रुस्ततः स्थिताः । देव्या महीमयीं मूर्तिं विनिर्माय पृथक्पृथक् ॥ ४ ॥ … तुष्टुवुर्भक्तिनम्रान्तःकरणा भावसंयुताः । राजपुत्रा ऊचुः महेश्वरि जयेशानि परमे करुणालये ॥ ११ ॥ … वाग्भवाराधनप्रीते वाग्भवप्रतिपादिते । क्लीङ्कारविग्रहे देवि क्लीङ्कारप्रीतिदायिनि ॥ १२ ॥ … कामराजमनोमोददायिनीश्वरतोषिणि । महामाये मोदपरे महासाम्राज्यदायिनि ॥ १३ ॥ … श्रीनारायण उवाच एवं तेभ्यो वरान्दत्त्वा भ्रामरी जगदम्बिका । अन्तर्धानं जगामाशु भक्त्या तैः संस्तुता सती ॥ २२ ॥ … ते राजपुत्राः सर्वेऽपि तस्मिञ्जन्मन्यनुत्तमम् । राज्यं महीगतान्भोगान्बुभुजुश्च महौजसः ॥ २३ ॥ … सन्ततिं चाखण्डितां ते समुत्पाद्य महीतले । वंशं संस्थाप्य सर्वेऽपि मनूनां पतयोऽभवन् ॥ २४ ॥ … भवान्तरे क्रमेणैव सावर्णिपदभागिनः । प्रथमो दक्षसावर्णिर्नवमो मनुरीरितः ॥ २५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L30",
+      "people": [
+        "bhramari",
+        "manu",
+        "karusha",
+        "prshadhra",
+        "nabhaga",
+        "dishta",
+        "sharyati",
+        "trishanku_prince"
+      ],
+      "kind": "Shared hymn",
+      "note": "The six sons of Vaivasvata praise one goddess. Vāgbhava and klīṃ are mentioned in their praise. No separate japa is specified for each.",
+      "kalpa": "—",
+      "manu": "Sons of Vaivasvata → later offices",
+      "yuga": "—"
+    },
+    {
+      "id": "MS051",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.25",
+      "name": "Dakṣasāvarṇi",
+      "sa": "भवान्तरे क्रमेणैव सावर्णिपदभागिनः । प्रथमो दक्षसावर्णिर्नवमो मनुरीरितः ॥ २५ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L390",
+      "people": [
+        "bhramari",
+        "manu_9"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "9 · Dakṣasāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS052",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.26",
+      "name": "Merusāvarṇi",
+      "sa": "अव्याहतबलो देव्याः प्रसादादभवद्विभुः । द्वितीयो मेरुसावर्णिर्दशमो मनुरेव च ॥ २६ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L405",
+      "people": [
+        "bhramari",
+        "manu_10"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "10 · Merusāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS053",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.27–28",
+      "name": "Sūryasāvarṇi",
+      "sa": "बभूव मन्वन्तरपो महादेवीप्रसादतः । तृतीयो मनुराख्यातः सूर्यसावर्णिनामकः ॥ २७ ॥ … एकादशो महोत्साहस्तपसा स्वेन भावितः । चतुर्थश्चन्द्रसावर्णिर्द्वादशो मनुराड् विभुः ॥ २८ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L420",
+      "people": [
+        "bhramari",
+        "manu_11"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "11 · Sūryasāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS054",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.28",
+      "name": "Candrasāvarṇi",
+      "sa": "एकादशो महोत्साहस्तपसा स्वेन भावितः । चतुर्थश्चन्द्रसावर्णिर्द्वादशो मनुराड् विभुः ॥ २८ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L435",
+      "people": [
+        "bhramari",
+        "manu_12"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "12 · Candrasāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS055",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.29",
+      "name": "Rudrasāvarṇi",
+      "sa": "देवीसमाराधनेन जातो मन्वन्तरेश्वरः । पञ्चमो रुद्रसावर्णिस्त्रयोदशमनुः स्मृतः ॥ २९ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L450",
+      "people": [
+        "bhramari",
+        "manu_13"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "13 · Rudrasāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS056",
+      "work": "Devī Bhāgavata",
+      "ref": "10.13.30",
+      "name": "Viṣṇusāvarṇi",
+      "sa": "महाबलो महासत्त्वो बभूव जगदीश्वरः । षष्ठश्च विष्णुसावर्णिश्चतुर्दशमनुः कृती ॥ ३० ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/shAktam/devI-bhAgavatam/10/13.md#L465",
+      "people": [
+        "bhramari",
+        "manu_14"
+      ],
+      "kind": "Future office",
+      "note": "MS050 supplies the collective praise. The name and office are specific to this text.",
+      "kalpa": "—",
+      "manu": "14 · Viṣṇusāvarṇi",
+      "yuga": "—"
+    },
+    {
+      "id": "MS057",
+      "work": "Bhāgavata",
+      "ref": "श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ५ · u59–66",
+      "name": "Keśava · Haṃsa and other names",
+      "sa": "कृतं त्रेता द्वापरं च कलिरित्येषु केशवः । नानावर्णाभिधाकारो नानैव विधिनेज्यते ॥ २० ॥ कृते शुक्लश्चतुर्बाहुः जटिलो वल्कलाम्बरः । कृष्णाजिनोपवीताक्षान् बिभ्रद् दण्डकमण्डलू ॥ २१ ॥ मनुष्यास्तु तदा शान्ता निर्वैराः सुहृदः समाः । यजन्ति तपसा देवं शमेन च दमेन च ॥ २२ ॥ हंसः सुपर्णो वैकुण्ठो धर्मो योगेश्वरोऽमलः । ईश्वरः पुरुषोऽव्यक्तः परमात्मेति गीयते ॥ २३ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=108112",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "11.5.20–23. Austerity, calm and restraint.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kṛta"
+    },
+    {
+      "id": "MS058",
+      "work": "Bhāgavata",
+      "ref": "श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ५ · u67–72",
+      "name": "Hari · Yajña and other names",
+      "sa": "त्रेतायां रक्तवर्णोऽसौ चतुर्बाहुस्त्रिमेखलः । हिरण्यकेशः त्रय्यात्मा स्रुक् स्रुवाद्युपलक्षणः ॥ २४ ॥ तं तदा मनुजा देवं सर्वदेवमयं हरिम् । यजन्ति विद्यया त्रय्या धर्मिष्ठा ब्रह्मवादिनः ॥ २५ ॥ विष्णुर्यज्ञः पृश्निगर्भः सर्वदेव उरुक्रमः । वृषाकपिर्जयन्तश्च उरुगाय इतीर्यते ॥ २६ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=108112",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "11.5.24–26. The threefold Vedic method.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Tretā"
+    },
+    {
+      "id": "MS059",
+      "work": "Bhāgavata",
+      "ref": "श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ५ · u73–81",
+      "name": "Vāsudeva · Saṅkarṣaṇa · Pradyumna · Aniruddha",
+      "sa": "द्वापरे भगवान् श्यामः पीतवासा निजायुधः । श्रीवत्सादिभिरङ्कैश्च लक्षणैरुपलक्षितः ॥ २७ ॥ तं तदा पुरुषं मर्त्या महाराजोपलक्षणम् । यजन्ति वेदतन्त्राभ्यां परं जिज्ञासवो नृप ॥ २८ ॥ नमस्ते वासुदेवाय नमः सङ्कर्षणाय च । प्रद्युम्नायानिरुद्धाय तुभ्यं भगवते नमः ॥ २९ ॥ नारायणाय ऋषये पुरुषाय महात्मने । विश्वेश्वराय विश्वाय सर्वभूतात्मने नमः ॥ ३० ॥ इति द्वापर उर्वीश स्तुवन्ति जगदीश्वरम् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=108112",
+      "people": [
+        "vishnu",
+        "sankarshana",
+        "pradyumna",
+        "aniruddha"
+      ],
+      "kind": "Yuga and practice",
+      "note": "11.5.27–31. The closing iti explicitly assigns the preceding praise to Dvāpara.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Dvāpara"
+    },
+    {
+      "id": "MS060",
+      "work": "Bhāgavata",
+      "ref": "श्रीमद्भागवतपुराणम्/स्कन्धः ११/अध्यायः ५ · u82–84",
+      "name": "Keśava · saṅkīrtana",
+      "sa": "नानातन्त्रविधानेन कलावपि तथा श्रृणु ॥ ३१ ॥ कृष्णवर्णं त्विषाकृष्णं साङ्गोपाङ्गास्त्र पार्षदम् । यज्ञैः सङ्कीर्तनप्रायैः यजन्ति हि सुमेधसः ॥ ३२ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=108112",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "11.5.31–32. No particular later chant is inserted.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kali"
+    },
+    {
+      "id": "MS061",
+      "work": "Varāha",
+      "ref": "वराहपुराणम्/अध्यायः ४९ · u63–66",
+      "name": "Hari · Nārāyaṇa",
+      "sa": "कृते संवत्सरे भक्तिं हरेः कृत्वा विचक्षणः । संवत्सरार्धं त्रेतायां सममेतन्न संशयः ।। ४९.२६ ।। त्रिमासे द्वापरे भक्त्या पूजयँल्लभते फलम् । नमो नारायणायेत्युक्त्वा कलौ तु लभते फलम् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=30791",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "49.26–27. Year, half-year, three months, then the utterance namo nārāyaṇāya.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Four Yugas"
+    },
+    {
+      "id": "MS062",
+      "work": "Garuḍa",
+      "ref": "गरुडपुराणम्/आचारकाण्डः/अध्यायः २२८ · u38–39",
+      "name": "Keśava",
+      "sa": "ध्यायन् कृते जपेन्मन्त्रैस्त्रेतायां द्वापरेर्ऽचयन् । यदाप्नोति तदाप्नोति तदाप्नोति कलौ संस्मृत्यकेशवम् ॥ १८ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=200181",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "Ācāra 228.18. Meditation, japa, worship and remembrance in sequence.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Four Yugas"
+    },
+    {
+      "id": "MS063",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः २ (भूमिखण्डः)/अध्यायः ०९९ · u49–52",
+      "name": "Hari · hymn",
+      "sa": "कृते युगे महाराज यदा स्तोष्यंति मानवाः । तदा मोक्षं प्रयास्यंति तत्क्षणान्नात्र संशयः २३। त्रेतायां मासमात्रेण षड्भिर्मासैस्तु द्वापरे । वर्षेणैकेन च कलौ ये जपंति च मानवाः २४।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=335601",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "Bhūmi 99.23–24. Immediate, one month, six months, one year. Scope is local to the hymn.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Four Yugas"
+    },
+    {
+      "id": "MS064",
+      "work": "Skanda",
+      "ref": "स्कन्दपुराणम्/खण्डः ६ (नागरखण्डः)/अध्यायः ०३६ · u116–119",
+      "name": "Mantra practice",
+      "sa": "एतत्कृतयुगे प्रोक्तं मंत्रसाधनमुत्त मम् ॥ सर्वेषां साधकानां च मया प्रोक्तं द्विजोत्तम ॥ ५४ ॥ एतत्त्रेतायुगे प्रोक्तं पादोनं मन्त्रसाधनम् ॥ युग्मार्धं द्वापरे कार्यं चतुर्थांशं कलौ युगे ॥ ५५ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=401316",
+      "people": [],
+      "kind": "Yuga and practice",
+      "note": "Nāgara 36.54–55 contrasts full, a quarter less, half and a quarter. This is a ritual rule.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Four Yugas"
+    },
+    {
+      "id": "MS065",
+      "work": "Gaṇeśa",
+      "ref": "गणेशपुराणम्/खण्डः २(क्रीडाखण्डम्)/अध्यायाः ०८१-०८५ · u477–480",
+      "name": "Vināyaka",
+      "sa": "ध्यायेत्सिंहगतं विनायकममुं दिग्बाहुमाद्ये युगे त्रेतायां तु मयूरवाहनममुं षड्बाहुकं सिद्धिदम् । द्वापारे तु गजाननं युगभुजं रक्तांकरागं विभुं तुर्येतु द्विभुजं सितांगरुचिरं सर्वार्थदं सर्वदा १८",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=313316",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Yuga and practice",
+      "note": "Krīḍā, grouped chapters 81–85, verse 18 before the kavaca. First and fourth are ordinals. Preserve the digital dvāpāre.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "First · Tretā · Dvāpara · fourth"
+    },
+    {
+      "id": "MS066",
+      "work": "Devī Bhāgavata",
+      "ref": "देवीभागवतपुराणम्/स्कन्धः १२/अध्यायः ०८ · u178–179",
+      "name": "Gāyatrī",
+      "sa": "एवं सत्ययुगे सर्वे गायत्रीजपतत्पराः । तारहृल्लेखयोश्चापि जपे निष्णातमानसाः ॥ ८७ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=140384",
+      "people": [
+        "gayatri"
+      ],
+      "kind": "Yuga and practice",
+      "note": "12.8.87 describes Gāyatrī japa.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Satya"
+    },
+    {
+      "id": "MS067",
+      "work": "Nārada",
+      "ref": "नारदपुराणम्- पूर्वार्धः/अध्यायः ८७ · u80–81",
+      "name": "Chinnamastā",
+      "sa": "मन्त्रस्यादौ तथैवांते भवेत्सिद्धिप्रदा तु सा ॥ उदिता छिन्नमस्तेयं कलौ शीघ्रमभीष्टदा ॥ ८७-४० ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=232135",
+      "people": [
+        "chinnamasta"
+      ],
+      "kind": "Yuga and practice",
+      "note": "Pūrva 87.40 describes efficacy in Kali.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kali"
+    },
+    {
+      "id": "MS068",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४/अध्यायः १९ · u7–8",
+      "name": "Vāsudeva",
+      "sa": "सूत्रग्रन्थमयीं मालां तिलकं जलनिर्मितम् । वासुदेवेति तन्मन्त्रे कलौ कृत्वा जनेजने । । ३",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=323480",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "Pratisarga 4.19.3 names the mantra in a Kali setting.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kali"
+    },
+    {
+      "id": "MS069",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४/अध्यायः २५ · u72–73",
+      "name": "Manurūpin · speech of Soma",
+      "sa": "ब्रह्माण्डनेत्रतो जातः सोमोऽहं तु मया ततम् । वैवस्वतान्तरं रम्यं नमस्ते मनुरूपिणे । । ३५",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=138006",
+      "people": [
+        "soma",
+        "manu"
+      ],
+      "kind": "Verse of praise",
+      "note": "Pratisarga 4.25.35. Vaivasvatāntara is an actual span in the praise.",
+      "kalpa": "—",
+      "manu": "Vaivasvata · named span",
+      "yuga": "—"
+    },
+    {
+      "id": "MS070",
+      "work": "Garuḍa",
+      "ref": "गरुडपुराणम्/आचारकाण्डः/अध्यायः २१५ · u64–68",
+      "name": "Yama · Vaivasvata",
+      "sa": "यमाय नमः । धर्मराजाय नमः । मृत्यवे नमः । अन्तकाय नमः । वैवस्वताय नमः ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=51667",
+      "people": [
+        "yama"
+      ],
+      "kind": "Name sequence",
+      "note": "Ācāra 215 addresses Yama, Dharmarāja, Mṛtyu, Antaka and Vaivasvata. No temporal ordinal.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS071",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः २९५ · u58–58",
+      "name": "Garuḍa",
+      "sa": "पक्षिराजाय विद्महे पक्षिऽदेवाय धीमहि तन्नो गरुडः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=328546",
+      "people": [
+        "garuda"
+      ],
+      "kind": "Gāyatrī",
+      "note": "Agni 295 after 23 gives a separate formulation. See Liṅga 2.48.15 for comparison.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS072",
+      "work": "Kūrma",
+      "ref": "कूर्मपुराणम्-पूर्वभागः/प्रथमोऽध्यायः · u147–148",
+      "name": "Puruṣa · Viśvarūpa",
+      "sa": "निर्गुणाय नमस्तुभ्यं निष्कलायामलात्मने । पुरुषाय नमस्तेस्तु विश्वरूपाय ते नमः ।। १.७१",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=46767",
+      "people": [
+        "purusha"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS073",
+      "work": "Mārkaṇḍeya",
+      "ref": "मार्कण्डेयपुराणम्/अध्यायः ७१-८० · u758–759",
+      "name": "Bhāskara · Sūrya",
+      "sa": "नमः सूर्यस्वरूपाय प्रकाशात्मस्वरूपिणे । भास्कराय नमस्तुभ्यं तथा दिनकृते नमः॥७८.७॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=343503",
+      "people": [
+        "surya"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS074",
+      "work": "Vāmana",
+      "ref": "वामनपुराणम्/तृतीयोऽध्यायः · u29–30",
+      "name": "Vāsudeva",
+      "sa": "नमस्ते देवतानाथ नमस्ते गरुडध्वज। शङ्खचक्रगदापाणे वासुदेव नमोऽस्तु ते।। ३-१४",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=48675",
+      "people": [
+        "vishnu",
+        "shiva"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS075",
+      "work": "Śiva",
+      "ref": "शिवपुराणम्/संहिता ७ (वायवीयसंहिता)/पूर्व भागः/अध्यायः २३ · u17–18",
+      "name": "Śiva",
+      "sa": "देवा ऊचुः नमः शिवाय शान्ताय यज्ञहन्त्रे त्रिशूलिने ॥ ७.१,२३. ८",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=74491",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS076",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ५१ · u406–407",
+      "name": "Śivātman",
+      "sa": "नित्यानित्यस्वरूपाय नित्यधामस्वरूपिणे। परतत्त्वस्वरूपाय नमस्तुभ्यं शिवात्मने।। ५१.१९५ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410112",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS077",
+      "work": "Viṣṇudharmottara",
+      "ref": "विष्णुधर्मोत्तरपुराणम्/ खण्डः १/अध्यायाः २२६-२३० · u105–106",
+      "name": "Jagannātha · Narasiṃha",
+      "sa": "नमस्तेस्तु जगन्नाथ नरसिंहवपुर्धरः ।। दैत्यनाथास्थिसंपूर्ण नखशुक्तिविराजित ।। ५२ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=307153",
+      "people": [
+        "narasimha"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS078",
+      "work": "Harivaṃśa",
+      "ref": "हरिवंशपुराणम्/पर्व २ (विष्णुपर्व)/अध्यायः ०५१ · u120–121",
+      "name": "Nārāyaṇa",
+      "sa": "देवदेव नमस्तुभ्यमनादिनिधनाय वै ।। ५६ ।। शाश्वतायादिदेवाय नारायण परायण ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=136293",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS079",
+      "work": "Basava",
+      "ref": "बसवपुराणम्/अध्यायः ०३ · u2–2",
+      "name": "Śiva",
+      "sa": "श्रीशिवाय नमः",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=408818",
+      "people": [
+        "shiva"
+      ],
+      "kind": "Opening salutation",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS080",
+      "work": "Malla",
+      "ref": "मल्लपुराणम् · u483–484",
+      "name": "Sudarśana",
+      "sa": "उद्दामदर्पदेत्येन्द्रवधूवेधव्यदायिने । सुदर्शन नमस्तुभ्यं जयदे (द) समरप्रियम् (य) ॥३४॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=415921",
+      "people": [
+        "sudarshana_disc"
+      ],
+      "kind": "Praise",
+      "note": "The selected lines do not date this address. Retain the local digital reading.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS081",
+      "work": "Kalki",
+      "ref": "कल्किपुराणम्/अध्यायः १ · u6–7",
+      "name": "Vighneśa",
+      "sa": "तं विघ्नेशम् अनन्तम् अच्युतम् अजम् सर्वज्ञ-सर्व+आश्रयम् वन्दे वैदिक-तान्त्रिक+आदि-विविधैः शास्त्रैः पुरो वन्दितम्))1",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=398685",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Opening salutation",
+      "note": "Opening praise. The digital punctuation is retained.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS082",
+      "work": "Brahma",
+      "ref": "57.13–14",
+      "name": "Nyagrodha · Vaṭa",
+      "sa": "ॐ नमो व्यक्तरूपाय महाप्रलयकारिणे । महद्रसोपविष्टाय न्यग्रोधाय नमो ऽस्तु ते ॥ १३ ॥ … अमरस् त्वं सदा कल्पे हरेश् चायतनं वट । न्यग्रोध हर मे पापं कल्पवृक्ष नमो ऽस्तु ते ॥ १४ ॥",
+      "url": "https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/brahma-purANam/mUlam/057.md#L309",
+      "people": [
+        "nyagrodha"
+      ],
+      "kind": "Praise",
+      "note": "O521. Address to the banyan. The following kalpe has no proper name.",
+      "kalpa": "Unnamed",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS083",
+      "work": "Mārkaṇḍeya",
+      "ref": "मार्कण्डेयपुराणम्/अध्यायाः ०९६-१०० · u145–149",
+      "name": "Agni · hymn of Śānti",
+      "sa": "प्रसीद वह्ने शुचिनामधेय प्रसीद वायो विमलातिदीक्ते । प्रसीद मे पावक वैद्युताभ प्रसीद हव्याशन पाहि मां त्वम् । 96.७० यत्ते वह्ने शिवं रूपं ये च ते सप्त हेतयः । तैः पाहि न स्तुतो देव पिता पुत्रमिवात्मजम् । । ७१ इति श्रीमार्कण्डेयपुराणे भौत्यमन्वन्तरेऽग्निस्तोत्रं नाम षण्णवतितमोऽध्यायः । ९६ ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=129790",
+      "people": [
+        "agni",
+        "shanti_rishi"
+      ],
+      "kind": "Hymn and colophon",
+      "note": "96.70–71. The colophon files the hymn under Bhautya. His birth follows in the next chapter.",
+      "kalpa": "—",
+      "manu": "Bhautya · chapter topic",
+      "yuga": "—"
+    },
+    {
+      "id": "MS084",
+      "work": "Mārkaṇḍeya",
+      "ref": "मार्कण्डेयपुराणम्/अध्यायाः ०९६-१०० · u210–211",
+      "name": "Bhautya · birth",
+      "sa": "भौत्यो नाम मनुस्तस्य पुत्रो भूतेरजायत । तस्य मन्वन्तरे देवानृषीन्भूपांश्च मे शृणु । । २७",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=129790",
+      "people": [
+        "manu_bhautya",
+        "bhuti_rishi"
+      ],
+      "kind": "Narrative",
+      "note": "97.27. The son of Bhūti is born after the praise.",
+      "kalpa": "—",
+      "manu": "Bhautya",
+      "yuga": "—"
+    },
+    {
+      "id": "MS085",
+      "work": "Mārkaṇḍeya",
+      "ref": "मार्कण्डेयपुराणम्/अध्यायाः ०९६-१०० · u222–223",
+      "name": "Bhautya · ordinal",
+      "sa": "तेजस्वी सुबलश्चैव भौत्यस्यैते मनोः सुताः । चतुर्दशं मयैतत्ते मन्वन्तरमुदाहृतम् । । ३३",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=129790",
+      "people": [
+        "manu_bhautya"
+      ],
+      "kind": "Narrative",
+      "note": "97.33 supplies fourteen. Keep the name independent of Devī Bhāgavata 10.13.30.",
+      "kalpa": "—",
+      "manu": "14 · Bhautya",
+      "yuga": "—"
+    },
+    {
+      "id": "MS086",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४/अध्यायः २५ · u62–65",
+      "name": "Manurūpin · earlier addresses",
+      "sa": "ब्रह्माण्डसद्गुणाज्जातश्चित्तोऽहं मनुकारकः । मया ततं च त्रैलोक्यं स्वायम्भुव नमोऽस्तु ते । । 3.4.25.३० ब्रह्माण्डरजसो जातो वायुर्मन्वन्तरं ततम् । मया स्वारोचिषं स्वामिन्नमस्ते मनुरूपिणे । । ३१",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=138006",
+      "people": [
+        "manu_svayambhuva",
+        "manu_svarocisha",
+        "vayu"
+      ],
+      "kind": "Verse of praise",
+      "note": "Pratisarga 4.25.30–31 names Svāyambhuva then Svārociṣa. These are addresses in a sequence.",
+      "kalpa": "—",
+      "manu": "Svāyambhuva · Svārociṣa",
+      "yuga": "—"
+    },
+    {
+      "id": "MS087",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४/अध्यायः २५ · u74–75",
+      "name": "Manurūpin · Sāvarṇika",
+      "sa": "ब्रह्माण्डरसनाज्जातो मोहोऽहं मनुकारकः । नमस्ते मनुरूपाय मया सावर्णिकं ततम् । । ३६",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=138006",
+      "people": [
+        "manu_savarni"
+      ],
+      "kind": "Verse of praise",
+      "note": "Pratisarga 4.25.36. The next span is mentioned after the Vaivasvata verse.",
+      "kalpa": "—",
+      "manu": "Sāvarṇika",
+      "yuga": "—"
+    },
+    {
+      "id": "MS088",
+      "work": "Devī Bhāgavata",
+      "ref": "देवीभागवतपुराणम्/स्कन्धः ०९/अध्यायः ०८ · u211–213",
+      "name": "Śakti · Brahmā’s recitation",
+      "sa": "शतमन्वन्तरं तप्तं शङ्करेण पुरा विभो ॥ १०५ ॥ शतमन्वन्तरं चेदं ब्रह्मा शक्तिं जजाप ह । शतमन्वन्तरं विष्णुस्तप्त्वा पाता बभूव ह ॥ १०६ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=75063",
+      "people": [
+        "brahma",
+        "vishnu",
+        "shiva"
+      ],
+      "kind": "Duration",
+      "note": "9.8.105–106. Śata-manvantara is a duration. It does not select a hundredth Manu.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS089",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ५६ · u44–44",
+      "name": "Vaivasvata · south gate",
+      "sa": "रक्ष त्वं दक्षिणद्वारं वैवस्वत नमोस्तु ते ।५६.०२१",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=400352",
+      "people": [
+        "yama"
+      ],
+      "kind": "Guard invocation",
+      "note": "Agni 56.21. The directional address does not give a Manu ordinal.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS090",
+      "work": "Garuḍa",
+      "ref": "गरुडपुराणम्/ब्रह्मकाण्डः (मोक्षकाण्डः)/अध्यायः १९ · u79–80",
+      "name": "Murāri",
+      "sa": "हरेस्तत्त्वे निर्णयो दुर्लभो हि हरेर्दासैः संगमो दुर्लभश्च ॥ ३,१९.३९ ॥ प्रदक्षिणं दुर्लभं वै मुरारेर्नमस्कारो दुर्लभो वै कलौ च ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=328205",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Yuga and practice",
+      "note": "3.19.39 and following. A difficulty of worship in Kali, with no episode date.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "Kali"
+    },
+    {
+      "id": "MS091",
+      "work": "Mārkaṇḍeya",
+      "ref": "मार्कण्डेयपुराणम्/अध्यायाः ०९६-१०० · u59–61",
+      "name": "Agni · prayer begins",
+      "sa": "शान्तिरुवाच ओं नमः सर्वभूतानां साधनाय महात्मने । एकद्विपञ्चधिष्ण्याय राजसूये षडात्मने । २७",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=129790",
+      "people": [
+        "agni",
+        "shanti_rishi"
+      ],
+      "kind": "Contrast",
+      "note": "96.27. Śānti begins with ओं. The closing verses MS083 lack that marker. Absence in a line cannot establish absence throughout the hymn.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS092",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व ३ (प्रतिसर्गपर्व)/खण्डः ४/अध्यायः २५ · u46–51",
+      "name": "Gaṇeśa · Mahendra · Guha",
+      "sa": "प्रधानवक्त्रोत्तरतोऽहमादौ जातो गणेशः किल कल्पकर्ता । मया ततं विश्वमिदं सदैव तस्मै नमः कारुणिकोत्तमाय । । २२ अजार्द्धवक्त्राज्जनितोऽहमादौ मरुन्महाकल्पकरो महेन्द्रः । मया ततं विश्वमिदं स्वकल्पे यदाज्ञया देव नमो नमस्ते । । २३ प्रथानभालाक्षिसमुद्भवोऽहं वह्नेर्महाकल्पकरो गुहाख्यः । विनिर्मितं विश्वमिदं मया तद्यदाज्ञया नाथ नमो नमस्ते । । २४",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=138006",
+      "people": [
+        "ganapati",
+        "indra",
+        "skanda"
+      ],
+      "kind": "Verse of praise",
+      "note": "Pratisarga 4.25.22–24. Compare the compounds with kalpakartā. No equation to this Rāma story follows.",
+      "kalpa": "Marun-mahākalpa · adjacent to svakalpe",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS093",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः १ · u6–6",
+      "name": "Kālikā · Ghore",
+      "sa": "कालिकायै विद्महे श्मशानवासिन्यै धीमहि तन्नो घोरे प्रचोदयात् ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410032",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS094",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ६३ · u357–358",
+      "name": "Nārāyaṇī · Devī",
+      "sa": "नारायण्यै च विद्महे वाग्मयायै च धीमहि। एवमुक्त्वा ततः पश्चात् तन्नो देवी प्रचोदयात्।। २.६३.१७९ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410131",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS095",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ६३ · u359–360",
+      "name": "Kubji",
+      "sa": "नाराण्यै विद्महे त्वां चण्डिकाय च धीमहि। शेषभागे प्रयुञ्जीत तन्नः कुब्जि प्रचोदयात्।। २.६३.१८० ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410131",
+      "people": [
+        "kubjika"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS096",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ६३ · u361–362",
+      "name": "Mahāmāyā · Caṇḍi",
+      "sa": "महामायायै विद्महे त्वां सम्मोहिन्यै च धीमहि। पश्चादेवं प्रयुञ्जीत तन्नाश्चण्डि प्रचोदयात्।। २.६३.१८१ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410131",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS097",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ६४ · u145–146",
+      "name": "Kāmeśvarī · Kāmākhyā · Kubji",
+      "sa": "कामेश्वरि विद्महे त्वां कामाख्यायै च धीमहि। तन्नः कुब्जि महामाये ततः पश्चात् प्रचोदयात्।। ६४.७३ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410132",
+      "people": [
+        "kubjika"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS098",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ६५ · u65–66",
+      "name": "Nārāyaṇī · Caṇḍikā",
+      "sa": "नारायण्यै विद्महे चण्डिकायै तु धीमहि।। ६५.३२ ।। शेषभागे तु गायत्र्यास्तन्नश्चण्डि प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410133",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS099",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ७४ · u203–204",
+      "name": "Kāmeśvarī · Klinne",
+      "sa": "मन्मथे त्रिपुरे देवीं विद्यहे पदमादितः।। ७४.१०० ।। कामेश्वरीं धीमहि त्वां तन्नः क्लिन्ने प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410144",
+      "people": [
+        "nityaklinna"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS100",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ७४ · u404–405",
+      "name": "Mahābhairava · Kālārudra",
+      "sa": "महाभैरवं विद्महे कालरुद्राय धीमहि।। ७४.२०२ ।। तन्नः कामो भैरवस्तु क्लेदिन् नित्यं प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410144",
+      "people": [
+        "bhairava",
+        "shiva"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS101",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ८० · u92–93",
+      "name": "Ekajaṭā · Tārā",
+      "sa": "हे भगवत्येकजटे विद्महे पदमन्ततः।। ८०.४६ ।। विकटदंष्ट्रे धीमहि तन्नस्तारे प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410152",
+      "people": [
+        "tara_devi"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS102",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ८० · u109–110",
+      "name": "Nārāyaṇī · Caṇḍikā",
+      "sa": "नारायण्यै विद्महे त्वां चण्डिकायै तु धीमहि।। ८०.५५ ।। तन्नो ललितकांन्तेति ततः पश्चात् प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410152",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS103",
+      "work": "Kālikā",
+      "ref": "कालिकापुराणम्/अध्यायः ८० · u155–156",
+      "name": "Brahman · Haṃsa mount",
+      "sa": "पद्मासनाय विद्यमहे हंसरूढाय धीमहि।। ८०.७८ ।। तन्नो ब्रह्मन्निति पदं ततः पश्चात् प्रचोदयात्।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=410152",
+      "people": [
+        "brahma"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS104",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३०७ · u27–27",
+      "name": "Viṣṇu · Smara",
+      "sa": "त्रैलोक्यमोहनाय विद्महे स्मराय धीमहि तन्नो विष्णुः प्रचोदयात्",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=302141",
+      "people": [
+        "vishnu",
+        "kama"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS105",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३०७ · u46–46",
+      "name": "Brahma · Bhūtagrāma",
+      "sa": "भूतग्रामाय विद्महे चतुर्विधाय धीमहि तन्नो ब्रह्म प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=302141",
+      "people": [
+        "brahma"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS106",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३०७ · u100–100",
+      "name": "Viṣṇu · Smara",
+      "sa": "त्रैलोक्यमोहनाय विद्महे स्मराय धीमहि तन्नो विष्णुः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=302141",
+      "people": [
+        "vishnu",
+        "kama"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Repeated material in this digital page. Retain location without assuming an independent mantra.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS107",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३०७ · u121–121",
+      "name": "Brahma · Bhūtagrāma",
+      "sa": "भूतग्रामाय विद्महे चतुर्व्विधाय धीमहि तन्नो ब्रह्म प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=302141",
+      "people": [
+        "brahma"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Repeated material in this digital page. Retain location without assuming an independent mantra.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS108",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३०९ · u16–17",
+      "name": "Tvaritā · Devī",
+      "sa": "ओं त्वरिताविद्यां विद्महे तूर्णविद्याञ्च धीमहि तन्नो देवी प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=47954",
+      "people": [
+        "tvarita"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS109",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ३३ · u18–19",
+      "name": "Nārāyaṇa · Vāsudeva · Viṣṇu",
+      "sa": "ओं नारायणाय विद्महे वासुदेवाय धीमहि ।। ८ ।। तन्नो विष्णुः प्रचोदयात् देवदेवानुरूपतः।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=321257",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS110",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः ७१ · u15–15",
+      "name": "Lambodara · Mahodara · Dantī",
+      "sa": "लम्बोदराय विद्महे महोदराय धीमहि तन्नो दन्ती प्रचोदयात् ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=402870",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS111",
+      "work": "Nārada",
+      "ref": "नारदपुराणम्- पूर्वार्धः/अध्यायः ७० · u355–356",
+      "name": "Viṣṇu · Smara",
+      "sa": "त्रैलोक्यमोहनायांते विद्महे पदमीरयेत् ।। स्मराय धीमहीत्युक्त्वा तन्नो विष्णुः प्रचोदयात् ।। ७0-१७६ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=326643",
+      "people": [
+        "vishnu",
+        "kama"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS112",
+      "work": "Nārada",
+      "ref": "नारदपुराणम्- पूर्वार्धः/अध्यायः ७१ · u451–452",
+      "name": "Nṛsiṃha · Vajranakha",
+      "sa": "वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि तन्नो नृसिंहः शब्दान्ते वदेच्चैव प्रचोदयात् २२७",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=206570",
+      "people": [
+        "narasimha"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS113",
+      "work": "Nārada",
+      "ref": "नारदपुराणम्- पूर्वार्धः/अध्यायः ८० · u387–388",
+      "name": "Anaṅga · Puṣpabāṇa",
+      "sa": "स्याद्गायत्री वामदेवपुष्पबाणौ तु ङेंतिमौ ।। विद्महेधीमहियुतौ तन्नोऽनंगः प्रचोदयात् ।। ८०-१९३ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=329350",
+      "people": [
+        "kama"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS114",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०८४ · u35–36",
+      "name": "Kāmadeva · Anaṅga",
+      "sa": "तत्पुरुषाय विद्महे कामदेवाय धीमहि । तन्नोऽनंगः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336513",
+      "people": [
+        "kama"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS115",
+      "work": "Devī Bhāgavata",
+      "ref": "देवीभागवतपुराणम्/स्कन्धः ०७/अध्यायः ३१ · u102–103",
+      "name": "Mahālakṣmī · Devī",
+      "sa": "महालक्ष्म्यै च विद्महे सर्वशक्त्यै च धीमहि । तन्नो देवी प्रचोदयात् ॥ ४८ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=76320",
+      "people": [
+        "lakshmi"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS116",
+      "work": "Devī Bhāgavata",
+      "ref": "देवीभागवतपुराणम्/स्कन्धः ०४/अध्यायः १९ · u30–31",
+      "name": "Devī · Mahālakṣyai reading",
+      "sa": "महालक्ष्यै च विद्महे सर्वशक्त्यै च धीमहि । तन्नो देवी प्रचोदयात् ॥ १३ ॥",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=76344",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Read the local महालक्ष्यै separately from the wording in MS115.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS117",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व १ (ब्राह्मपर्व)/अध्यायः ०२९ · u32–33",
+      "name": "Mahākarṇa · Vakratuṇḍa · Danti",
+      "sa": "ओं महाकर्णाय विद्महे वक्रतुण्डाय धीमहि । तन्नो दन्तिः प्रचोदयात् गायत्री जपः पूर्वतः । । १५",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=76898",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS118",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व १ (ब्राह्मपर्व)/अध्यायः ०३० · u46–47",
+      "name": "Mahāgaṇapati · Vakratuṇḍa · Danti",
+      "sa": "ॐ महागणपतये विद्महे वक्रतुण्डाय धीमहि । । तन्नो दन्तिः प्रचोदयात् । ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=76899",
+      "people": [
+        "ganapati"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS119",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व १ (ब्राह्मपर्व)/अध्यायः १४९ · u39–40",
+      "name": "Divākara · Sūrya",
+      "sa": "ॐ खषोल्काय विद्महे दिवाकराय धीमहि । तन्नः सूर्यः प्रचोदयात् । । १७",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=83037",
+      "people": [
+        "surya"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS120",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व १ (ब्राह्मपर्व)/अध्यायः २१५ · u15–16",
+      "name": "Āditya · Sūrya",
+      "sa": "ॐ आदित्याय विद्महे विश्वभागाय धीमहि ।। तन्नः सूर्यः प्रचोदयात् ।। ५ ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=84674",
+      "people": [
+        "surya"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS121",
+      "work": "Bhaviṣya",
+      "ref": "भविष्यपुराणम् /पर्व २ (मध्यमपर्व)/भागः २/अध्यायः ११ · u39–40",
+      "name": "Vāstvīśa · Viṣṇu",
+      "sa": "तावद्वीर्यं ततः कृत्वा प्रणवं ब्रह्मणेति च ।। १९ ।। वास्त्वीशाय विद्महेति तन्नो विष्णुः प्रचोदयात् ।।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=313473",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS122",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः १ (सृष्टिखण्डम्)/अध्यायः ७७ · u204–204",
+      "name": "Bhāskara · Sūrya",
+      "sa": "भास्कराय विद्महे सहस्ररश्मये धीमहि तन्नः सूर्यः प्रचोदयात्९६।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=334625",
+      "people": [
+        "surya"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS123",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०७१ · u257–258",
+      "name": "Vāsudeva · Viṣṇu",
+      "sa": "ॐवासुदेवाय विद्महे महाहंसाय धीमहि । तन्नो विष्णुः प्रचोदयात् अंगन्यासकरन्यासौ विधिपूर्वं यदा पठेत् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336467",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS124",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०७१ · u269–270",
+      "name": "Kṛṣṇa · Viṣṇu · Rāma",
+      "sa": "ॐह्रां ह्रीं ह्रूं ह्रैं ह्रौं ह्रः । क्लीं कृष्णाय विष्णवे ह्रीं रामाय धीमहि तन्नो देवः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336467",
+      "people": [
+        "krishna",
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Kṛṣṇa, Viṣṇu and Rāma occur together after a separate line of syllables. No specific Rāma or natal event follows.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS125",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०७१ · u271–271",
+      "name": "Nṛsiṃha · Śrīkaṇṭha · Viṣṇu",
+      "sa": "क्ष्रौं नृसिंहाय विद्महे श्रीं श्रीकंठाय धीमहि तन्नो विष्णुः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336467",
+      "people": [
+        "narasimha",
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS126",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०८३ · u37–38",
+      "name": "Mādhava · Deva",
+      "sa": "ॐ दोलारूढाय विद्महे माधवाय च धीमहि । तन्नो देवः प्रचोदयात् १८ इदं गायत्र्या पूजनम् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336512",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS127",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः ६ (उत्तरखण्डः)/अध्यायः ०८६ · u73–74",
+      "name": "Vāsudeva · Viṣṇudeva",
+      "sa": "ॐवासुदेवाय विद्महे विष्णुदेवाय धीमहि । तन्नो देवः प्रचोदयात् ।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=336515",
+      "people": [
+        "vishnu"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "The selected search unit lacks the sign. The previous unit contains an Oṃ marker. Preserve the boundary.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS128",
+      "work": "Agni",
+      "ref": "अग्निपुराणम्/अध्यायः १४४ · u9–10",
+      "name": "Mahākālī · Kaulī",
+      "sa": "कुलवागीशि विद्महे महाकालीति धीमहि । तन्नः कौली प्रचोदयात्",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=117234",
+      "people": [
+        "durga"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    },
+    {
+      "id": "MS129",
+      "work": "Padma",
+      "ref": "पद्मपुराणम्/खण्डः १ (सृष्टिखण्डम्)/अध्यायः ७८ · u24–25",
+      "name": "Āditya · Bhānu",
+      "sa": "आदित्याय विद्महे भास्कराय धीमहि। तन्नो भानुः प्रचोदयात्११।",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=334626",
+      "people": [
+        "surya"
+      ],
+      "kind": "Gāyatrī context",
+      "note": "Original wording with any adjoining instructions. No time marker assigned.",
+      "kalpa": "—",
+      "manu": "—",
+      "yuga": "—"
+    }
+  ],
+  "manus": [
+    [
+      "1",
+      "Svāyambhuva",
+      "Devī · Vāgbhava",
+      "Japa and praise",
+      "MS041"
+    ],
+    [
+      "2",
+      "Svārociṣa",
+      "Tāriṇī · Stavarāja",
+      "Earthen image and hymn",
+      "MS042"
+    ],
+    [
+      "3",
+      "Uttama",
+      "Devī · Vāgbhava",
+      "Japa on the Gaṅgā",
+      "MS043"
+    ],
+    [
+      "4",
+      "Tāmasa",
+      "Maheśvarī · Kāmarājakūṭa",
+      "Spring and autumn worship",
+      "MS044"
+    ],
+    [
+      "5",
+      "Raivata",
+      "Devī · Kāma bīja",
+      "On the Kālindī",
+      "MS045"
+    ],
+    [
+      "6",
+      "Cākṣuṣa",
+      "Devī · Vāgbhava",
+      "Instruction and practice",
+      "MS046"
+    ],
+    [
+      "7",
+      "Vaivasvata",
+      "Parādevī",
+      "Austerity and grace. No formula specified",
+      "MS047"
+    ],
+    [
+      "8",
+      "Sāvarṇi",
+      "Devī · Suratha",
+      "Earlier life under Svārociṣa",
+      "MS048"
+    ],
+    [
+      "9",
+      "Dakṣasāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS051"
+    ],
+    [
+      "10",
+      "Merusāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS052"
+    ],
+    [
+      "11",
+      "Sūryasāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS053"
+    ],
+    [
+      "12",
+      "Candrasāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS054"
+    ],
+    [
+      "13",
+      "Rudrasāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS055"
+    ],
+    [
+      "14",
+      "Viṣṇusāvarṇi",
+      "Bhrāmarī · shared hymn",
+      "Later office, individual formula unstated",
+      "MS056"
+    ]
+  ],
+  "yugas": [
+    [
+      "Bhāgavata 11.5",
+      "Austerity and restraint",
+      "Threefold Vedic worship",
+      "Praise of the four forms",
+      "Saṅkīrtana",
+      "MS057–060"
+    ],
+    [
+      "Garuḍa Ācāra 228.18",
+      "Meditation",
+      "Mantra recitation",
+      "Worship",
+      "Remember Keśava",
+      "MS062"
+    ],
+    [
+      "Varāha 49.26–27",
+      "One year",
+      "Half a year",
+      "Three months",
+      "Namo nārāyaṇāya",
+      "MS061"
+    ],
+    [
+      "Padma Bhūmi 99.23–24",
+      "Immediately",
+      "One month",
+      "Six months",
+      "One year",
+      "MS063"
+    ],
+    [
+      "Skanda Nāgara 36.54–55",
+      "Full reference",
+      "A quarter less",
+      "Half",
+      "One quarter",
+      "MS064"
+    ],
+    [
+      "Gaṇeśa Krīḍā, v.18",
+      "First · lion",
+      "Peacock",
+      "Gajānana",
+      "Fourth · two arms",
+      "MS065"
+    ]
+  ],
+  "natal": [
+    [
+      "Vālmīki",
+      "CE and received kept separate",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Adhyātma",
+      "Tretā opening",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Ānanda",
+      "Sāra, Manohara 9 and 12 kept distinct",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Daśaratha’s speech",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Adbhuta",
+      "Second battle",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Eleventh Rāma birth",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ],
+    [
+      "Vedānta",
+      "No new time marker",
+      "Unchanged",
+      "No birth coordinates in the new passages."
+    ]
+  ],
+  "notes": {
+    "396": "Svāyambhuva recites. See MS028–029. No ordinal date.",
+    "451": "A nearby ritual calendar does not date this act.",
+    "452": "Recital only · Śvetavārāha, Vaivasvata, 28th Kali, first quarter.",
+    "453": "Adjacent saṅkalpa belongs to the performance.",
+    "456": "Sāvarṇi opens the narrative. See MS031.",
+    "481": "Nearby future office of Suratha. See MS033.",
+    "499": "Opening dialogue addresses practice in Kali. See MS034.",
+    "506": "Corrupt internal token near a Kalpa passage.",
+    "521": "Generic kalpe in a prayer to the banyan. See MS082."
+  },
+  "screen": [
+    [
+      1,
+      "Kūrma",
+      "46891",
+      20,
+      "practice",
+      "same",
+      "ध्यानं परं कृतयुगे त्रेतायां ज्ञानमुच्यते।",
+      "Practice",
+      "Yuga comparison of religious disciplines. No birth interval."
+    ],
+    [
+      2,
+      "Matsya",
+      "45148",
+      24,
+      "salutation",
+      "same",
+      "पूर्वोत्तराषाढयुगे तथोरू नमः शिवायेत्यभिपूजनीयौ",
+      "Exclude",
+      "Yuga denotes a pair of asterisms in a body placement."
+    ],
+    [
+      3,
+      "Matsya",
+      "45150",
+      20,
+      "salutation",
+      "same",
+      "…ूर्वोत्तराषाढयुगे च नाभिं त्वष्ट्रे नमः सप्ततरंगमाय",
+      "Exclude",
+      "Yuga denotes a pair of asterisms in a body placement."
+    ],
+    [
+      4,
+      "Matsya",
+      "369411",
+      122,
+      "formula",
+      "same",
+      "मन्त्राः प्रादुर्भवन्त्यादौ पूर्वमन्वन्तरस्य ह।",
+      "Span",
+      "Earlier Manvantara tradition about the appearance of mantras. No numbered office."
+    ],
+    [
+      5,
+      "Matsya",
+      "45354",
+      105,
+      "formula",
+      "same",
+      "मन्त्रयोगो व्यतीतेषु कल्पेष्वथ सहस्रशः।",
+      "Span",
+      "Former Kalpas in the thousands. Recurrence, with no named present day."
+    ],
+    [
+      6,
+      "Kālikā",
+      "410117",
+      159,
+      "formula",
+      "same",
+      "कल्पेषु दृष्ट्वा वा मन्त्रं गृह्णीयाच्छद्मनाऽथ वा।",
+      "Exclude",
+      "Ritual kalpa or section heading. No cosmic ordinal follows."
+    ],
+    [
+      7,
+      "Kālikā",
+      "410118",
+      176,
+      "formula",
+      "same",
+      "इति श्रीकालिकापुराणे महामायामन्त्रकल्पे नाम ष़ट्पञ्चाशोऽध्यायः ।।",
+      "Exclude",
+      "Ritual kalpa or section heading. No cosmic ordinal follows."
+    ],
+    [
+      8,
+      "Kālikā",
+      "410119",
+      80,
+      "formula",
+      "same",
+      "कल्पेषु च यदज्ञातं मन्त्रोच्चारणकर्मणि।। ५७.३८ ।।",
+      "Exclude",
+      "Ritual kalpa or section heading. No cosmic ordinal follows."
+    ],
+    [
+      9,
+      "Kālikā",
+      "410119",
+      86,
+      "formula",
+      "same",
+      "मन्त्रे कल्पे च कुर्वन्ति विन्यस्ता मातृकाः स्वयम् ।। ५७.४१ ।।",
+      "Exclude",
+      "Ritual kalpa or section heading. No cosmic ordinal follows."
+    ],
+    [
+      10,
+      "Kālikā",
+      "410088",
+      15,
+      "protection",
+      "same",
+      "स्वायम्भुवं महात्मानं चुक्रोश त्राहि मामिति ।। ६ ।।",
+      "Person",
+      "A person is invoked or remembered. The name does not date every use of the formula."
+    ],
+    [
+      11,
+      "Liṅga",
+      "45721",
+      31,
+      "salutation",
+      "same",
+      "मन्वंतराणां प्रभवे योगस्य प्रभवे नमः।।",
+      "Span",
+      "Praise of the origin or ordering of time. No individual period selected."
+    ],
+    [
+      12,
+      "Liṅga",
+      "252737",
+      17,
+      "practice",
+      "same",
+      "ध्यानं परं कृतयुगे त्रेतायां यज्ञ उच्यते ।",
+      "Practice",
+      "Yuga comparison of religious disciplines. No birth interval."
+    ],
+    [
+      13,
+      "Liṅga",
+      "398074",
+      42,
+      "formula",
+      "same",
+      "वैवस्वताय विद्महे दंडहस्ताय धीमहि।।",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      14,
+      "Agni",
+      "400352",
+      44,
+      "salutation",
+      "same",
+      "रक्ष त्वं दक्षिणद्वारं वैवस्वत नमोस्तु ते ।५६.०२१",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      15,
+      "Agni",
+      "400352",
+      109,
+      "salutation",
+      "same",
+      "रक्ष त्वं दक्षिणद्वारं वैवस्वत नमोस्तु ते।",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      16,
+      "Nārada",
+      "48234",
+      97,
+      "protection",
+      "same",
+      "वैवस्वतपथध्वंसी परित्राहि सुदुःखिताम् ।।",
+      "Person",
+      "Vaivasvata appears in a compound or list of names. No Manvantara assigned."
+    ],
+    [
+      17,
+      "Nārada",
+      "232135",
+      81,
+      "salutation",
+      "same",
+      "उदिता छिन्नमस्तेयं कलौ शीघ्रमभीष्टदा ॥ ८७-४० ॥",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      18,
+      "Nārada",
+      "207546",
+      162,
+      "practice",
+      "same",
+      "पाददोस्तननासासु मूर्ध्नि बाहुयुगे न्यसेत् ।। ८१ ।।",
+      "Exclude",
+      "Yuga denotes a pair of limbs."
+    ],
+    [
+      19,
+      "Nārada",
+      "48186",
+      117,
+      "formula",
+      "same",
+      "बीजं वराहो बिंद्धाढ्यौ मन्विंद्वान्नौ कलौ ततः ।।",
+      "Open",
+      "Nārada 68.59 encodes a bīja. The role of कलौ is unresolved."
+    ],
+    [
+      20,
+      "Viṣṇu",
+      "351733",
+      148,
+      "salutation",
+      "same",
+      "रुद्र रूपाय कल्पान्ते नमस्तुभ्यं त्रिमूर्तये ६६ ।",
+      "Span",
+      "End of a Kalpa. No proper name attached."
+    ],
+    [
+      21,
+      "Viṣṇu",
+      "203234",
+      128,
+      "practice",
+      "same",
+      "एतज्जजाप भगवान् जप्यं स्वायंभुवो मनुः ।",
+      "Person",
+      "A person is invoked or remembered. The name does not date every use of the formula."
+    ],
+    [
+      22,
+      "Garuḍa",
+      "328544",
+      34,
+      "oblation",
+      "same",
+      "स्वाहा पादयुगे चैव युगहा न्यास ईरितः ।। 19.16 ।।",
+      "Exclude",
+      "Yuga denotes a pair of limbs."
+    ],
+    [
+      23,
+      "Brahma",
+      "46587",
+      105,
+      "formula",
+      "same",
+      "त्रेताग्निमन्त्रपूतेन समाविश्य द्विजो भवेत्।",
+      "Exclude",
+      "Tretā in the ritual fire compound does not establish Tretā Yuga."
+    ],
+    [
+      24,
+      "Skanda",
+      "399522",
+      71,
+      "formula",
+      "same",
+      "यत्र कृतयुगस्तार्थं बीजं पार्थावशिष्यते॥",
+      "Exclude",
+      "Skanda 5.39 refers to the seed of lineages. No quoted bīja mantra."
+    ],
+    [
+      25,
+      "Skanda",
+      "400310",
+      364,
+      "practice",
+      "same",
+      "ध्यानं परं कृतयुगे त्रेतायां यज्ञ उच्यते॥",
+      "Practice",
+      "Yuga comparison of religious disciplines. No birth interval."
+    ],
+    [
+      26,
+      "Vāyu",
+      "200396",
+      131,
+      "practice",
+      "same",
+      "ध्यानं परं कृतयुगे त्रेतायां ज्ञानमुच्यते।",
+      "Practice",
+      "Yuga comparison of religious disciplines. No birth interval."
+    ],
+    [
+      27,
+      "Vāyu",
+      "47262",
+      18,
+      "formula",
+      "same",
+      "कल्पान्ते नाम धेयानि मन्त्रोत्पत्तिश्च यस्य या ।। २२.८ ।।",
+      "Span",
+      "End of a Kalpa. No proper name attached."
+    ],
+    [
+      28,
+      "Vāyu",
+      "214686",
+      227,
+      "salutation",
+      "same",
+      "नमः पुराणप्रभवे युगस्य प्रभवे नमः।",
+      "Span",
+      "Praise of the origin or ordering of time. No individual period selected."
+    ],
+    [
+      29,
+      "Vāyu",
+      "400308",
+      97,
+      "formula",
+      "same",
+      "आसन् मन्त्रा व्यतीतेषु ये कल्पेषु सहस्रशः।",
+      "Span",
+      "Former Kalpas in the thousands. Recurrence, with no named present day."
+    ],
+    [
+      30,
+      "Vāyu",
+      "47341",
+      132,
+      "formula",
+      "same",
+      "मन्त्राः प्रादुर्बभूवुर्हि पूर्वमन्वन्तरेष्विह।",
+      "Span",
+      "Earlier Manvantara tradition about the appearance of mantras. No numbered office."
+    ],
+    [
+      31,
+      "Vāyu",
+      "314640",
+      13,
+      "formula",
+      "same",
+      "सर्वे मन्त्रशरीरास्ते स्मृता मन्वन्तरेष्विह ।। ५.५ ।।",
+      "Span",
+      "Mantra bodies in Manvantaras. No numbered reign in this unit."
+    ],
+    [
+      32,
+      "Brahmāṇḍa",
+      "170537",
+      101,
+      "formula",
+      "same",
+      "आसन्मन्त्रा व्यतीतेषु ये कल्पेषु सहस्रशः ।।",
+      "Span",
+      "Former Kalpas in the thousands. Recurrence, with no named present day."
+    ],
+    [
+      33,
+      "Brahmāṇḍa",
+      "364537",
+      134,
+      "formula",
+      "same",
+      "मंत्राः प्रादुर्बभूवुर्हि पूर्वमन्वंतरेष्विह ।।",
+      "Span",
+      "Earlier Manvantara tradition about the appearance of mantras. No numbered office."
+    ],
+    [
+      34,
+      "Varāha",
+      "30791",
+      66,
+      "salutation",
+      "same",
+      "नमो नारायणायेत्युक्त्वा कलौ तु लभते फलम् ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      35,
+      "Varāha",
+      "30817",
+      20,
+      "praise",
+      "same",
+      "अहं च तं सदा स्तौमि श्वेतद्वीपे कृते युगे ।। ७२.८ ।।",
+      "Practice",
+      "Praise at Śvetadvīpa in Kṛta. The place does not name a Kalpa."
+    ],
+    [
+      36,
+      "Brahmāṇḍa",
+      "363463",
+      12,
+      "formula",
+      "same",
+      "सर्वे मन्त्रशरीरस्ते समृता मन्वन्तरेष्विह ॥ २,३.५ ॥",
+      "Span",
+      "Mantra bodies in Manvantaras. No numbered reign in this unit."
+    ],
+    [
+      37,
+      "Brahmāṇḍa",
+      "48540",
+      3,
+      "formula",
+      "same",
+      "सर्वे मन्त्रशरीरास्ते स्मृता मन्वन्तरेष्विह ॥ २,४.१ ॥",
+      "Span",
+      "Mantra bodies in Manvantaras. No numbered reign in this unit."
+    ],
+    [
+      38,
+      "Brahmāṇḍa",
+      "402907",
+      189,
+      "salutation",
+      "same",
+      "यमाय वैवस्वतये स्वधानम इति ध्रुवम् ।",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      39,
+      "Garuḍa",
+      "200181",
+      38,
+      "formula",
+      "same",
+      "ध्यायन् कृते जपेन्मन्त्रैस्त्रेतायां द्वापरेर्ऽचयन् ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      40,
+      "Garuḍa",
+      "51667",
+      68,
+      "salutation",
+      "same",
+      "वैवस्वताय नमः ।",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      41,
+      "Garuḍa",
+      "328205",
+      80,
+      "salutation",
+      "same",
+      "प्रदक्षिणं दुर्लभं वै मुरारेर्नमस्कारो दुर्लभो वै कलौ च ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      42,
+      "Garuḍa",
+      "353682",
+      60,
+      "praise",
+      "same",
+      "तदनन्तरजः स्तोत्रं मनः स्वायंभुवोब्रवीत् ॥ ३,७.२६ ॥",
+      "Person",
+      "A person is invoked or remembered. The name does not date every use of the formula."
+    ],
+    [
+      43,
+      "Garuḍa",
+      "353682",
+      95,
+      "salutation",
+      "same",
+      "…रेम्णा वै प्रणमाम्यहं हितकृते तस्मै नमो विष्णवे ॥ ३,७.४१ ॥",
+      "Person",
+      "Vaivasvata appears in a compound or list of names. No Manvantara assigned."
+    ],
+    [
+      44,
+      "Skanda",
+      "69105",
+      14,
+      "oblation",
+      "same",
+      "…तिस्ततो मनुष्यादीनामुत्पत्ति- स्ततः स्वाहास्वधाकारैस्तृप्तैर्देवैरोषधीनां समुत्पादनम्, मरीच्यादिब्रा…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      45,
+      "Skanda",
+      "69105",
+      37,
+      "formula",
+      "same",
+      "… गमनायाधिकारित्वकथनम् , तीर्थस्नाने मंत्रकथनम्, तीर्थयात्राविधान-वर्णनम् ४६ १",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      46,
+      "Skanda",
+      "68075",
+      277,
+      "formula",
+      "same",
+      "सप्तकोटिमहामंत्रैः स्थापितो यः पुरा युगे ।।३७।।",
+      "Span",
+      "A past Yuga is invoked without an ordinal."
+    ],
+    [
+      47,
+      "Skanda",
+      "218888",
+      15,
+      "oblation",
+      "same",
+      "…तिस्ततो मनुष्यादीनामुत्पत्ति- स्ततः स्वाहास्वधाकारैस्तृप्तैर्देवैरोषधीनां समुत्पादनम्, मरीच्यादिब्रा…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      48,
+      "Skanda",
+      "218888",
+      32,
+      "formula",
+      "same",
+      "… गमनायाधिकारित्वकथनम् , तीर्थस्नाने मंत्रकथनम्, तीर्थयात्राविधान-वर्णनम् ४६ १",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      49,
+      "Padma",
+      "336287",
+      82,
+      "praise",
+      "same",
+      "…ृतिषु कलौ स्वर्गकामैर्जय स्तुत्यादि स्तोत्रैर्वचोभिः।।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      50,
+      "Bhāgavata",
+      "54810",
+      24,
+      "formula",
+      "same",
+      "…न निष्णातो योऽसाविन्द्रो यस्य सचिवो मन्त्राय वृत एकान्ततो बृहस्पतिस्तमतिहाय स्वयमुपेन्द्रेणात्मानमया…",
+      "Exclude",
+      "Counsel and the turning of a Manvantara occur in prose. No quoted worship formula."
+    ],
+    [
+      51,
+      "Skanda",
+      "401316",
+      116,
+      "formula",
+      "same",
+      "एतत्कृतयुगे प्रोक्तं मंत्रसाधनमुत्त मम् ॥",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      52,
+      "Skanda",
+      "401316",
+      118,
+      "formula",
+      "same",
+      "एतत्त्रेतायुगे प्रोक्तं पादोनं मन्त्रसाधनम् ॥",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      53,
+      "Skanda",
+      "66801",
+      122,
+      "formula",
+      "same",
+      "गायत्रं न्यासमासाद्य निर्विकल्पेन चेतसा ॥ ५५ ॥",
+      "Exclude",
+      "Substring inside another word, such as nirvikalpena, upakalpeta or vaidikalaukika."
+    ],
+    [
+      54,
+      "Skanda",
+      "66657",
+      35,
+      "praise",
+      "same",
+      "भक्त्या प्रसादयामास स्तोत्रैर्वैदिकलौकिकैः ॥ १८६.१५ ॥",
+      "Exclude",
+      "Substring inside another word, such as nirvikalpena, upakalpeta or vaidikalaukika."
+    ],
+    [
+      55,
+      "Bhaviṣya",
+      "138006",
+      49,
+      "salutation",
+      "same",
+      "…ततं विश्वमिदं स्वकल्पे यदाज्ञया देव नमो नमस्ते । । २३",
+      "Span",
+      "Read svakalpe with Mahendra and the preceding marunmahākalpakara compound. See MS092."
+    ],
+    [
+      56,
+      "Bhaviṣya",
+      "138006",
+      63,
+      "salutation",
+      "same",
+      "मया ततं च त्रैलोक्यं स्वायम्भुव नमोऽस्तु ते । । 3.4.25.३०",
+      "Span",
+      "Successive Manu addresses in Bhaviṣya 3.4.25. See MS069 and MS086–087."
+    ],
+    [
+      57,
+      "Bhaviṣya",
+      "138006",
+      65,
+      "salutation",
+      "same",
+      "मया स्वारोचिषं स्वामिन्नमस्ते मनुरूपिणे । । ३१",
+      "Span",
+      "Successive Manu addresses in Bhaviṣya 3.4.25. See MS069 and MS086–087."
+    ],
+    [
+      58,
+      "Bhaviṣya",
+      "138006",
+      73,
+      "salutation",
+      "same",
+      "वैवस्वतान्तरं रम्यं नमस्ते मनुरूपिणे । । ३५",
+      "Span",
+      "Successive Manu addresses in Bhaviṣya 3.4.25. See MS069 and MS086–087."
+    ],
+    [
+      59,
+      "Bhaviṣya",
+      "138006",
+      75,
+      "salutation",
+      "same",
+      "नमस्ते मनुरूपाय मया सावर्णिकं ततम् । । ३६",
+      "Span",
+      "Successive Manu addresses in Bhaviṣya 3.4.25. See MS069 and MS086–087."
+    ],
+    [
+      60,
+      "Skanda",
+      "204280",
+      38,
+      "practice",
+      "same",
+      "ध्यानं कृते मोक्षहेतुस्त्रेतायां तच्च वै तपः ।।",
+      "Practice",
+      "Yuga comparison of religious disciplines. No birth interval."
+    ],
+    [
+      61,
+      "Skanda",
+      "204280",
+      65,
+      "praise",
+      "same",
+      "वृथा दानानि तस्येह कलौ गंगां न यो भजेत् ।। ३२ ।।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      62,
+      "Skanda",
+      "109159",
+      130,
+      "salutation",
+      "same",
+      "मन्वंतरादिघटनाकलनाय नमोऽस्तु ते ।। ६३ ।।",
+      "Span",
+      "Praise of the origin or ordering of time. No individual period selected."
+    ],
+    [
+      63,
+      "Skanda",
+      "71132",
+      41,
+      "formula",
+      "same",
+      "यमधीत्य महामन्त्रं मनुः स्वायंभुवः पुरा ।। 2.2.28.२० ।।",
+      "Person",
+      "A person is invoked or remembered. The name does not date every use of the formula."
+    ],
+    [
+      64,
+      "Skanda",
+      "329308",
+      96,
+      "practice",
+      "same",
+      "न कलौ पावनं ध्यानं न कलौ जाह्नवीजलम् ।।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      65,
+      "Skanda",
+      "71564",
+      147,
+      "protection",
+      "same",
+      "वैवस्वतपदध्वंसिन्परित्राहि सुदुःखिताम् ।। ७२ ।।",
+      "Person",
+      "Vaivasvata appears in a compound or list of names. No Manvantara assigned."
+    ],
+    [
+      66,
+      "Bhaviṣya",
+      "74684",
+      130,
+      "praise",
+      "same",
+      "अतो मां रक्ष भगवन्देवैः सार्द्धं कलौ युगे ।।५९।।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      67,
+      "Devī-Bhāgavata",
+      "75063",
+      212,
+      "practice",
+      "same",
+      "शतमन्वन्तरं चेदं ब्रह्मा शक्तिं जजाप ह ।",
+      "Span",
+      "A duration in Manvantaras. No hundredth office."
+    ],
+    [
+      68,
+      "Bhaviṣya",
+      "323480",
+      8,
+      "formula",
+      "same",
+      "वासुदेवेति तन्मन्त्रे कलौ कृत्वा जनेजने । । ३",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      69,
+      "Padma",
+      "403979",
+      558,
+      "formula",
+      "same",
+      "त्रियुगेन सहस्रेण गायत्री हन्ति किल्बिषं।२७६।",
+      "Open",
+      "Triyugena sahasreṇa in a Gāyatrī passage. The counting expression needs collation."
+    ],
+    [
+      70,
+      "Bhaviṣya",
+      "84674",
+      35,
+      "formula",
+      "same",
+      "…मे पर्वणि सप्तमीकल्पे सौरधर्मे सूर्यमंत्रोद्धारवर्णनं नाम पञ्चदशाधिकद्विशततमोऽध्यायः ।। २१५ ।।",
+      "Exclude",
+      "Ritual kalpa or section heading. No cosmic ordinal follows."
+    ],
+    [
+      71,
+      "Devī-Bhāgavata",
+      "140384",
+      178,
+      "formula",
+      "same",
+      "एवं सत्ययुगे सर्वे गायत्रीजपतत्पराः ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      72,
+      "Devī-Bhāgavata",
+      "140384",
+      189,
+      "formula",
+      "same",
+      "तस्मादाद्ययुगे राजन् गायत्रीजपतत्पराः ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      73,
+      "Padma",
+      "332871",
+      19,
+      "salutation",
+      "same",
+      "…ूर्वोत्तराषाढयुगे च नाभिं त्वष्ट्रे नमः सप्ततुरंगमाय।",
+      "Exclude",
+      "Yuga denotes a pair of asterisms in a body placement."
+    ],
+    [
+      74,
+      "Bhaviṣya",
+      "88249",
+      25,
+      "salutation",
+      "same",
+      "पूर्वोत्तरायुगे बाहू नमः खट्वांगधारिणे ।। ११ ।।",
+      "Exclude",
+      "Yuga denotes a pair of asterisms in a body placement."
+    ],
+    [
+      75,
+      "Bhaviṣya",
+      "88252",
+      19,
+      "oblation",
+      "same",
+      "वैवस्वताय स्वाहा ।।",
+      "Exclude",
+      "Name in a petition or offering. Compare the Yama sequences MS016 and MS070."
+    ],
+    [
+      76,
+      "Padma",
+      "336204",
+      814,
+      "practice",
+      "same",
+      "सर्वं च शस्तं सर्वत्र ध्यानं न च कलौ युगे ३९६।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      77,
+      "Padma",
+      "335601",
+      52,
+      "practice",
+      "same",
+      "वर्षेणैकेन च कलौ ये जपंति च मानवाः २४।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      78,
+      "Padma",
+      "335601",
+      76,
+      "praise",
+      "same",
+      "कलौ युगे सुसंप्राप्ते स्तोत्रे दास्यं प्रयास्यति ।",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      79,
+      "Padma",
+      "336765",
+      309,
+      "salutation",
+      "same",
+      "युगेयुगे यः प्रभवेत्तस्मै तुभ्यं नमोऽस्तु मे १४७।",
+      "Span",
+      "Yuge yuge states recurrence. No ordinal."
+    ],
+    [
+      80,
+      "Padma",
+      "104203",
+      20,
+      "praise",
+      "same",
+      "…दकारणम्, ब्रह्महत्याभीतशंकरकृतब्रह्मस्तोत्रवर्णनम् ब्रह्माज्ञया शिवकृत विष्णुस्तोत्रम्, शिवं प्रति वि…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      81,
+      "Padma",
+      "104203",
+      91,
+      "formula",
+      "same",
+      "…िराहुकेतूनां पूजाविधिवर्णनम्, नवग्रहमंत्राः, कृतत्रेताद्वापर- कलियुगानुक्रमेण तपोज्ञानयज्ञदानानां प…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      82,
+      "Padma",
+      "104373",
+      7,
+      "praise",
+      "same",
+      "…गंगामाहात्म्यवर्णनम्, धर्मस्वेन गंगास्तोत्रकरणम्, गंगयाविर्भूय धर्मस्वाय वरप्रदानम्, धर्मस्वस्य मोक्ष…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      83,
+      "Viṣṇudharmottara",
+      "112149",
+      368,
+      "praise",
+      "same",
+      "…पतयः दिनगणमि ष्टग्रहभगणगुणभूदिनैर्विभजेत् ।",
+      "Exclude",
+      "Calculation of elapsed days. The string वन्दे or भजे within a larger word does not make this a prayer."
+    ],
+    [
+      84,
+      "Brahmavaivarta",
+      "410841",
+      143,
+      "praise",
+      "same",
+      "पूजाऽस्य नित्या स्तोत्रं च कल्पे कल्पेऽस्ति सन्ततम्।।",
+      "Span",
+      "Kalpe kalpe describes recurrence of praise or worship. See MS037."
+    ],
+    [
+      85,
+      "Brahmavaivarta",
+      "122351",
+      112,
+      "protection",
+      "same",
+      "पाद्येन पद्मकल्पे च कवचं परमाद्भुतम् ।।५४।।",
+      "Span",
+      "Padma Kalpa belongs to a transmission. See MS036."
+    ],
+    [
+      86,
+      "Varāha",
+      "139092",
+      75,
+      "formula",
+      "same",
+      "आसनं चोपकल्पेत मन्त्रेण विधिपूर्वकम् ॥३६॥",
+      "Exclude",
+      "Substring inside another word, such as nirvikalpena, upakalpeta or vaidikalaukika."
+    ],
+    [
+      87,
+      "Varāha",
+      "129488",
+      118,
+      "praise",
+      "same",
+      "११३ भगवत्स्तुतिः, कल्पान्ते रसातलगतया धरण्या कृता माधवस्तुतिः, श्रवणफलञ्च.",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      88,
+      "Mārkaṇḍeya",
+      "129790",
+      149,
+      "praise",
+      "same",
+      "…मार्कण्डेयपुराणे भौत्यमन्वन्तरेऽग्निस्तोत्रं नाम षण्णवतितमोऽध्यायः । ९६ ।",
+      "Span",
+      "Colophon naming Bhautya. The following chapter narrates the birth. See MS083–085."
+    ],
+    [
+      89,
+      "Mārkaṇḍeya",
+      "359259",
+      93,
+      "praise",
+      "same",
+      "…मन्वन्तरस्यारम्भः, शान्तिकृत - अग्निस्तोत्रम् ७१",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      90,
+      "Harivaṃśa",
+      "140991",
+      3,
+      "salutation",
+      "same",
+      "नमोऽस्तु देवदेवेश एकशृङ्ग वराह वृषार्चिष वृषसिन्धो वृषाकपे सुर…",
+      "Exclude",
+      "Tretāvarta in an epithet list cannot date the invocation."
+    ],
+    [
+      91,
+      "Garuḍa",
+      "403781",
+      109,
+      "praise",
+      "same",
+      "…कर्ता पुत्रो भविष्यतीति वरलाभः, पितृस्तोत्रपठनश्रवणफलकथनञ्च ।।",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      92,
+      "Matsya",
+      "232637",
+      43,
+      "oblation",
+      "same",
+      "निःस्वाध्यायवषट्कारं निर्धर्मं भूतलं वीक्ष्य कोपाद्दग्धुमेवोद्यतः पृथुर्भी…",
+      "Exclude",
+      "Index, prose summary or chapter list. Consult the underlying verse separately."
+    ],
+    [
+      93,
+      "Gaṇeśa",
+      "313316",
+      477,
+      "practice",
+      "same",
+      "ध्यायेत्सिंहगतं विनायकममुं दिग्बाहुमाद्ये युगे",
+      "Practice",
+      "A Yuga is relevant to practice, efficacy or imagery. Keep it with this passage."
+    ],
+    [
+      94,
+      "Basava",
+      "408828",
+      114,
+      "formula",
+      "same",
+      "कलशांभस्थापयत्तत्तन्मंत्रैर्वैदिकलौकिकैः ।।",
+      "Exclude",
+      "Substring inside another word, such as nirvikalpena, upakalpeta or vaidikalaukika."
+    ]
+  ]
+}

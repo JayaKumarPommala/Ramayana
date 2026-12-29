@@ -409,3 +409,42 @@ elem('pmClear').onclick();elem('pmFind').value='मनसादेव्यै';
 elem('pmRaw').value='मनसादेव्यै';elem('pmRaw').oninput();assert(elem('pmLeads').innerHTML.includes('/09/48.md'));
 call("astroFindings('79')");assert.equal(elem('astroSection').value,'79');
 console.log('§79 prayers, chronology, Sanskrit, aliases and search controls passed.');
+
+// §80. Every prior hit must map to one full block. A timing cue alone cannot date a mantra.
+const ms70=JSON.parse(D.audits['mantra_chronology.json']),o70=JSON.parse(D.audits['om_review.json']);
+const broad70=JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/data/mantra_search.json.gz')));
+assert.equal(o70.review.length,562);
+assert.equal(new Set(o70.review.map(r=>r[2])).size,559);
+o70.review.forEach(([c,label,s,b,a,f,r],i)=>{
+ assert(c in o70.classes && s.includes(pscan.candidates[i][3]),i+1);
+ if(r)assert.equal(s,o70.review[r-1][2]);
+});
+assert.equal(o70.review.filter(x=>x[0]==='C').length,41);
+assert.equal(o70.review.filter(x=>x[5]==='same').length,1);
+assert.equal(broad70.length,29987);assert.equal(o70.stats.length,27);
+for(const [work,,,marked,unmarked,same,near]of o70.stats){
+ const scoped=broad70.filter(x=>x[0]===work);
+ assert.equal(scoped.length,unmarked);assert.equal(scoped.filter(x=>x[4]==='same').length,same);
+ assert.equal(scoped.filter(x=>x[4]).length,near);
+}
+assert.deepStrictEqual(ms70.screen.map(r=>r.slice(1,7)),broad70.filter(x=>x[4]==='same'));
+assert.equal(ms70.screen.length,94);assert.equal(ms70.manus.length,14);
+assert.equal(ms70.records.length,129);
+for(const r of ms70.records){
+ const f=D.facts.find(f=>f.fact_id===r.id);
+ assert(f&&f.original_sanskrit_key===r.sa,r.id);assert(r.people.every(k=>D.aliases.some(a=>a.candidate_id===k)));
+}
+assert(ms70.records.slice(0,22).every(x=>!/[ॐ]|ओं/.test(x.sa)&&x.sa.includes('विद्महे')));
+assert.equal(ms70.records[15].manu,'—');
+assert(ms70.records[31].yuga.includes('28th'));assert.equal(ms70.records[35].kalpa,'Padma');
+call("research('mantra-survey')");
+assert(elem('msCount').textContent.startsWith('129 of 129'));
+elem('msGay').onclick();assert(elem('msCount').textContent.startsWith('22 of'));
+elem('msNext').onclick();assert(elem('msList').innerHTML.includes('यमः'));
+elem('msOpen').onclick();assert(elem('msCount').textContent.startsWith('2 of 94'));
+elem('msMode').value='om';elem('msMode').onchange();
+assert(elem('msCount').textContent.startsWith('562 of'));
+elem('msQ').value='O396';elem('msQ').oninput();assert(elem('msList').innerHTML.includes('स्वायम्भुवस्य'));
+elem('msRama').onclick();assert(elem('msList').innerHTML.includes('श्रीरामाय'));
+call("astroFindings('80')");assert.equal(elem('astroSection').value,'80');
+console.log('§80 562 original hits, 94 decisions, 27 search collections, registers and charts passed.');

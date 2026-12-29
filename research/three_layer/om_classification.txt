@@ -1,0 +1,395 @@
+1 R
+2 F Brahman;Viṣṇu;Narasiṃha
+3 F Varāha
+4 F Vanamālā;Mahānanta
+5-6 R
+7-8 T Bhūtas
+9 F Vāsudeva
+10-11 T
+12 H Puruṣa;Paramātman
+13 F Vāsudeva
+14 F Nārāyaṇa
+15-19 T
+20 H
+21-22 T
+23 R
+24 F Śrīdhara
+25 H Viṣṇu
+26 F Viṣṇu
+27 H Keśava;Nārāyaṇa
+28-29 T Ātman
+30 F Vāsudeva
+31 H Trivikrama
+32-33 F Narasiṃha
+34 F Varuṇa
+35 H Nandā;Jayā
+36 F Viṣṇu
+37 F Īśāna
+38 T
+39 F Bhāskara
+40 T Arka
+41 F Brahmā;Vāstvadhīpati
+42-43 T Śiva
+44 F Vahni
+45 F Agni;Soma;Agnīṣoma
+46 F Agni
+47 F Tatpuruṣa;Īśāna
+48 F Aghora;Tatpuruṣa;Īśāna
+49 F Sadyojāta;Vāmadeva
+50 F Rudras;Mātṛs;Gaṇas
+51 F Caṇḍeśāna;Dhūlicaṇḍeśvara
+52 T
+53-54 F Kapilā
+55 F Agni;Soma
+56 F Raudrikā;Girikā
+57 R
+58 H
+59 F Niyameśvara
+60 F Śiva
+61 T
+62 F Agni
+63 H Makheśvara;Śūlapāṇi
+64 T
+65-66 F Śiva
+67 T Ātman
+68-74 T
+75 F Triśūlapāṇi
+76 H Rudra;Śiva
+77-78 T
+79-80 T Ātman
+81-84 T
+85 H Agni
+86-88 T
+89-90 T Ātman
+91-94 T
+95 R Rudras
+96-98 T
+99 T Īśvara
+100-102 T
+103 T Ātman
+104 T
+105 T Sadāśiva
+106-107 T
+108 T Ātman
+109-112 T
+113 H Pūrṇā
+114 H Nandā
+115 H Bhadrā
+116-117 H Jayā
+118 H Riktā
+119 F Dvāḥsthaśakti
+120 F Kumuda
+121-124 T
+125 F Rudra
+126 F Śāṅkarī
+127 H Vyāpinī
+128 F Śiva
+129 T Vāmadeva;Aghora
+130 F Ādhāraśakti;Kūrma;Skanda;Nārāyaṇa
+131 T Hṛdayeśvara;Vyāpakeśvara
+132 F Sūrya
+133 H Bhānu
+134 T
+135 F Dhanada;Ilā
+136 F Bhairava
+137-138 T
+139 R Tārkṣya
+140 F Pakṣin
+141 F Māhendrī
+142 T
+143 F Indraputrī
+144 F Bhagavatī
+145 F Bahurūpa
+146 F Cāmuṇḍā
+147 F Mahāmārī
+148 F Vajraśṛṅkhalā
+149 T Bhairava
+150 F Kramagaṇapati
+151 F Kubjikā
+152 F Vaṭuka;Mahāḍamarādhipati
+153 F Rudra
+154 F Cāmuṇḍā;Brahmāṇī;Māheśvarī
+155 F Śikhābhairava
+156 F Guhyakubjikā
+157-158 T
+159 T Sūrya
+160 H Vāsudeva
+161 H Ādityapuruṣa
+162 R
+163 F Brahmā
+164 F Śrīdhara
+165 F Maholka;Vakratunda;Dantin
+166 F Durgā
+167-170 F Vāsudeva
+171 F Nārāyaṇa
+172 F Vāsudeva
+173 H
+174 H Ādityapuruṣa
+175 F Prajāpati
+176 F Nārāyaṇa
+177 F Vāsudeva;Viṣṇu
+178 T
+179 F Nīlakaṇṭha
+180 H Narasiṃha
+181 T
+182 F Subhadrā;Suprabhā
+183 F Bhasmāstra;Ekadaṃṣṭra
+184 F Kāma
+185 F Tryambaka
+186 F Unmattarudra
+187 F Puruṣottama
+188 F Sudarśana
+189 F Tārkṣya
+190 F Viṣṇu
+191 F Varāha
+192-193 F Durgā
+194 F Ādhāraśakti;Mahāsiṃha
+195-196 R
+197 R Vināyaka
+198 F Jvālāmāninī;Śrī
+199 F Gaurī
+200 F Nityaklinnā
+201 F Anaṅga;Smara
+202 F Nityaklinnā
+203 F Tvaritā
+204-205 T
+206 F Phetkāriṇī
+207 F Bhagamālinī;Nityaklinnā
+208 F Phetkāriṇī
+209 T
+210 H Kālī;Vaiṣṇavī;Vārāhī;Indrāṇī
+211-212 T
+213 F Mahāpāśupata
+214 T
+215 F Kālī;Mahākālī
+216 F Vāceśvara
+217 F Jvalallocana
+218 F Cāmuṇḍā
+219 F Mahāmṛtyuñjaya
+220 F Tatpuruṣa;Aghora
+221 F Vāmadeva;Sadyojāta
+222 F Śiva;Paramātman
+223 T
+224 F Rudra;Vṛṣabha
+225 F Gaurī
+226 F Caṇḍikā;Durgā
+227-228 H Brahman
+229 H Ādityapuruṣa
+230 H Brahman
+231 H Maheśvara
+232 H Śiva
+233-273 C
+274 F Śiva
+275-276 R
+277 H Sthāṇu
+278 T
+279 F Savitṛ
+280 F Sūrya
+281 T Brahmā;Viṣṇu;Rudra
+282 T Īśāna
+283 T Kālāgni
+284 T Brahmā;Śiva;Sadāśiva
+285 T Sadyojāta
+286 T
+287 F Savitṛ
+288 T Brahmā
+289 T Viṣṇu
+290 T Rudra;Maheśvara
+291 T Śiva
+292 T Tapana
+293 F Śiva
+294 F Bahurūpā
+295 F Hiraṇyā
+296 F Kanakā
+297 F Raktā
+298 F Kṛṣṇā
+299 F Suprabhā
+300 F Abhivyaktā
+301 F Vahni
+302 H Vāgīśvarī
+303-304 F Vāgīśvara
+305 F Agnīṣoma
+306-307 F Brahmā
+308-309 F Viṣṇu
+310-311 F Rudra
+312-313 F Īśvara
+314-315 F Prakṛti
+316-317 F Mudgala
+318 F Puruṣa
+319 F Paruṣa (reading uncertain)
+320-321 F Śiva
+322-323 F Śarva
+324 F Consort (reading uncertain)
+325-326 F Bhava
+327-328 F Bhava’s consort
+329 F Ugra’s consort
+330-331 F Paśupati’s consort
+332-333 F Śiva
+334 F Śarva
+335 F Prāṇa
+336-338 T
+339 F Vāsudeva
+340 F Savitṛ
+341 T
+342 H Devas;ascetics
+343 H Bhavānī
+344 H Mūlaprakṛti
+345 H Hari;Hṛṣīkeśa;Vāsudeva;Janārdana
+346 H
+347-351 H Vāsudeva
+352 H Devī
+353 F Saṅkarṣaṇa
+354 F Dharma
+355 F Narasiṃha
+356 F Hṛṣīkeśa;Kāma
+357 F Matsya
+358 F Akūpāra
+359 F Varāha
+360 F Rāma
+361 F Nara-Nārāyaṇa
+362-373 K Sarasvatī
+374 F Vasudhā
+375 F Svāhā
+376 F Svadhā
+377 H Svadhā
+378 F Dakṣiṇā
+379 F Ṣaṣṭhī
+380 F Maṅgalacaṇḍikā
+381-382 F Manasā
+383 F Surabhī
+384-386 R
+387-389 T
+390 T Savitṛ
+391 F Ajaya (segmentation open)
+392-393 T
+394 H Śiva
+395-396 F Vāsudeva
+397 F Śiva
+398 T
+399 F Vaiṣṇavī
+400-406 T
+407 F Devī
+408-409 T
+410 T Kauśikī
+411 H Mālā
+412 K
+413 K Mahāmāyā
+414 K Kauśikī
+415 K Śailaputrī
+416 K Caṇḍaghaṇṭā
+417 K Kāmeśvarī;Ugracaṇḍā
+418 K Nārasiṃhī;Kālarātri
+419 K Vaiṣṇavī;Brahmāṇī;Rudrāṇī
+420 K Kaumārī;Vārāhī;Nārasiṃhī
+421 H Mahāmāyā;Vaiṣṇavī
+422-424 T
+425 R Kāmākhyā
+426 F Prīti
+427 T Īśāna
+428-429 T
+430 R Tripurabhairavī
+431 F Ulkāmukha;Gaṇeśa
+432 R Viṣṇu
+433 H Śiva;Śarva;Rudra
+434 R Cāmuṇḍā;Caṇḍikā
+435 R
+436 E
+437 R Mahālakṣmī;Caṇḍikā
+438 H Jayantī;Maṅgalā;Kālī;Bhadrakālī;Durgā
+439 E
+440 R Mahāsarasvatī;Caṇḍikā
+441 H
+442 E
+443 H Rātrī
+444 H Devī
+445 R
+446-449 T
+450 H Mālā
+451 T
+452 S
+453 R Durgā
+454 R Mahākālī
+455 H Mahākālī
+456 F Caṇḍikā
+457 R Mahālakṣmī
+458 H Mahālakṣmī
+459 E
+460-461 H
+462 E
+463 R Mahāsarasvatī
+464 H Mahāsarasvatī
+465 E
+466 H
+467 E
+468 H
+469 E
+470 H
+471 E
+472 H
+473 E
+474 H
+475 E
+476 H
+477 E
+478 H
+479 E
+480 H
+481 E
+482 R
+483 F Cāmuṇḍā
+484-487 T
+488 H Mālā
+489 T
+490 H Devī
+491 H
+492 R
+493-494 H
+495 R
+496 E
+497-498 H Devī
+499 R Durgā
+500 H Mahāmāyā
+501 H Durgā
+502 F Cāmuṇḍā
+503 H Rudra
+504 H Viṣṇu
+505 F Vāsudeva;Saṅkarṣaṇa
+506-507 X
+508 K Govinda
+509 K Gopīśa;Kṛṣṇa
+510 K Kṛṣṇa
+511 K Gopeśa
+512 K Viṣṇu
+513 K Bhagavat
+514 K Padmanābha;Sarveśa
+515 K Mādhava
+516 K Rasikeśa
+517 K
+518 H Tripurasundarī
+519 H Vibhāvasu
+520 H Sūrya
+521 H Nyagrodha
+522 F Vāsudeva;Saṅkarṣaṇa;Pradyumna;Aniruddha;Nārāyaṇa
+523 H Padmanābha
+524 H Puṣkarākṣa
+525 H Varāha
+526 H Bālarūpa
+527 H Viṣṇu
+528 H Divyarūpa
+529 H Ṛksvarūpa
+530 H Yajurdhara
+531 H Śrīpati;Śrīdhara
+532-533 H Sāmarūpa
+534 H Vajraśīrṣa
+535 H Nārāyaṇa
+536 H Yajñasvarūpa
+537-538 F Nārāyaṇa
+539-540 T Viṣṇu
+541-542 T
+543-544 F Nārāyaṇa
+545 F Hṛṣīkeśa;Viṣṇu
+546-554 F Nārāyaṇa
+555 R
+556-559 F Nārāyaṇa
+560-561 A
+562 F Vāsudeva;Saṅkarṣaṇa;Pradyumna;Aniruddha

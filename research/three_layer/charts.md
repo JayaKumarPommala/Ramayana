@@ -1229,3 +1229,45 @@ Run `python research/three_layer/kalpa_counts.py` for the chronology and evidenc
 | Vedānta | No new time marker | No change | No recurrence multiplier. |
 
 PM001–102 · No new natal data. For d = 1, 50 × 360 + d − 1 = 18,000 completed daytimes. Each contains 14 × 71 = 994 Tretās in Manvantaras. Junctions add zero. The resulting 17,892,000 periods supply no count of incarnations.
+
+## §80 · Who worships, and when?
+
+| No. | Manu | Association | Scope | ID |
+| --- | --- | --- | --- | --- |
+| 1 | Svāyambhuva | Devī · Vāgbhava | Japa and praise | MS041 |
+| 2 | Svārociṣa | Tāriṇī · Stavarāja | Earthen image and hymn | MS042 |
+| 3 | Uttama | Devī · Vāgbhava | Japa on the Gaṅgā | MS043 |
+| 4 | Tāmasa | Maheśvarī · Kāmarājakūṭa | Spring and autumn worship | MS044 |
+| 5 | Raivata | Devī · Kāma bīja | On the Kālindī | MS045 |
+| 6 | Cākṣuṣa | Devī · Vāgbhava | Instruction and practice | MS046 |
+| 7 | Vaivasvata | Parādevī | Austerity and grace. No formula specified | MS047 |
+| 8 | Sāvarṇi | Devī · Suratha | Earlier life under Svārociṣa | MS048 |
+| 9 | Dakṣasāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS051 |
+| 10 | Merusāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS052 |
+| 11 | Sūryasāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS053 |
+| 12 | Candrasāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS054 |
+| 13 | Rudrasāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS055 |
+| 14 | Viṣṇusāvarṇi | Bhrāmarī · shared hymn | Later office, individual formula unstated | MS056 |
+
+MS050 is one collective hymn. The later offices do not date six separate recitations. MS083–085 record Bhautya as fourteenth only in Mārkaṇḍeya.
+
+| Text | Kṛta | Tretā | Dvāpara | Kali | ID |
+| --- | --- | --- | --- | --- | --- |
+| Bhāgavata 11.5 | Austerity and restraint | Threefold Vedic worship | Praise of the four forms | Saṅkīrtana | MS057–060 |
+| Garuḍa Ācāra 228.18 | Meditation | Mantra recitation | Worship | Remember Keśava | MS062 |
+| Varāha 49.26–27 | One year | Half a year | Three months | Namo nārāyaṇāya | MS061 |
+| Padma Bhūmi 99.23–24 | Immediately | One month | Six months | One year | MS063 |
+| Skanda Nāgara 36.54–55 | Full reference | A quarter less | Half | One quarter | MS064 |
+| Gaṇeśa Krīḍā, v.18 | First · lion | Peacock | Gajānana | Fourth · two arms | MS065 |
+
+| Tradition | Prior boundary | Δ | Reason |
+| --- | --- | --- | --- |
+| Vālmīki | CE and received kept separate | Unchanged | No birth coordinates in the new passages. |
+| Adhyātma | Tretā opening | Unchanged | No birth coordinates in the new passages. |
+| Ānanda | Sāra, Manohara 9 and 12 kept distinct | Unchanged | No birth coordinates in the new passages. |
+| Bhūśuṇḍi | Daśaratha’s speech | Unchanged | No birth coordinates in the new passages. |
+| Adbhuta | Second battle | Unchanged | No birth coordinates in the new passages. |
+| Yogavāsiṣṭha | Eleventh Rāma birth | Unchanged | No birth coordinates in the new passages. |
+| Vedānta | No new time marker | Unchanged | No birth coordinates in the new passages. |
+
+MS024–027 give no birth coordinates. MS032 concerns Devī. MS036 dates the Padma Kalpa transmission. No change to the 55 natal rows.
