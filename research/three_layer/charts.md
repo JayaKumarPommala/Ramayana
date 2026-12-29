@@ -1571,3 +1571,54 @@ If the Matsya month repeated identically from day 1, slot(N) = 1 + ((N − 1) mo
 | Bhaviṣya · external | Śvetavārāha · explicit birth | Vaivasvata · separate passage | First quarter of Tretā · 28 possible by continuity | No natal grahas |
 
 Bhaviṣya 3.4.25.50–55,215–218, conditional whole turns of eighteen, 18 × 2,000 = 36,000. After 1,000 turns the next three days are Kūrma → Matsya → Śvetavārāha. In this frame 18,002 are complete and 18,003 is in progress. No conversion to a birth year or change of astronomical inputs. See §85 and kalpa_names_log.jsonl.
+## §86 · When do the three counts overlap?
+
+**Verdict.** Nested counts are attested within Bhaviṣya. A month can coexist with a day name as a measure. No examined passage assigns all three coordinates to a single event. Use separate fields for the larger interval, the name of a day, its monthly position, the count from taking office and the subject of a book. An unassigned field stays open.
+
+| Passage | Object | Result | Limit | Records |
+| --- | --- | --- | --- | --- |
+| Bhaviṣya 3.4.25.46–49,98–149 | Mahākalpas | 10 elapsed → Bhaviṣya 11 inferred | Higher level. Only the first eleven ordered here. | KX01 KX02 KX03 KX04 KX05 KX06 KX07 KX08 KX09 |
+| Bhaviṣya 3.4.25.50–55,215–218 | Kalpas inside a Mahākalpa | 18 names • 2,000 turns • day 3 Śvetavārāha | A turn of all eighteen fits the half count. Scope of 26,000 in 80 remains open. | KN16 KN20 KN17 KN25 |
+| Bhaviṣya 3.4.6.22–31 | Eighteen days declared | Kūrma → Matsya → Śvetavārāha | Only 17 visible labels. Keep the two aspects of Brahmā distinct. | KX11 KN15 KX12 |
+| Matsya 290.1–16 | Month | Śveta 1 → Kaurma 15 → Vārāha 26 → Pitṛ 30 | Thirty positions. No universal reset of names stated. | KX20 KT32 KT35 KT38 KT39 KT40 KA01 KA02 |
+| Skanda Prabhāsa 105.44–55 | Day, night, month, year | Past list • present Vārāha as pratipad | A fresh first day need not carry the first label of the previous list. | KX19 KN11 KN12 KN13 KN14 |
+| Vāyu 21.11–26 | Vāyu addressing the sages | Padma seventh • current Vārāha • 14 Manus | A question about the interval precedes the Bhava account. | KT21 KX13 KX14 KX15 KT24 |
+| Vāyu 23.39–45,105–107 | Maheśvara addressing Brahmā | Viśvarūpa 33 from attainment of office | Vārāha and Vaivasvata in a prediction. Verse 43 reads 26 Manus here. | KX16 KX17 KT23 |
+| Liṅga 1.16.24–27, 1.24.8–10 | Parallel address | Viśvarūpa 33 • future Vaivasvata | No 26-Manu clause in this parallel. No reset to Bhava. | KX18 KT15 |
+| Bhaviṣya 3.4.25.153–154 | Alternative totals | 33, 18 and 11 Mahākalpas | No Bhava-to-Viśvarūpa roster here. | KN19 KX09 |
+| Matsya 53 and Bhaviṣya 3.4.25.219–222 | Texts and their subjects | 18 Purāṇas • multiple Kalpa contexts | A narrative association can cross names. | KX40 KX21 KX38 KX10 KX39 |
+
+**A simultaneous example.** Bhaviṣya 3.4.25.149 says ten Mahākalpas have elapsed and Bhaviṣya now runs. Verses 215–218 place the third day Śvetavārāha inside that Mahākalpa’s second half after 18,000 + 2 elapsed. Thus the higher index 11 is inferred, the lower day 3 is stated and 18,003 is the running ordinal on the stated scale. Bhaviṣya itself occurs at position 10 in the smaller list. Kūrma is tenth above and first below. Repeated names do not imply identical units.
+
+**Two-counter test.** Assume the eighteen and the thirty repeat once per daytime. Let N start at 1 in the Matsya month. Let r shift the eighteen-name sequence forward. Then b = 1 + ((N − 1 + r) mod 18) and m = 1 + ((N − 1) mod 30). Their joint pattern repeats after 90 days, five turns and three months. A pair can occur exactly when b − m ≡ r (mod 6), since gcd(18,30) = 6. The six residues cover all possible pair sets. Shifts differing by six move the example days but preserve the set of pairs. The audit enumerates 540 distinct pairs across these six cases.
+
+| Trial | Bhaviṣya b | Matsya m | Required r | Sources |
+| --- | --- | --- | --- | --- |
+| Kūrma / Kaurma | 1 | 15 | 4 | KN16 KT35 |
+| Śvetavārāha / Vārāha | 3 | 26 | 1 | KN16 KT38 |
+| Nṛsiṃha / Nārasiṃha | 4 | 16 | 0 | KN16 KT36 |
+| Agni / Āgneya | 13 | 18 | 1 | KN16 KT36 |
+| Viṣṇu / Vārāha | 17 | 26 | 3 | KN16 KX23 |
+| Vāyu / Śveta | 14 | 1 | 1 | KN16 KX24 |
+| Bhāgavata / Sārasvata | 8 | 12 | 2 | KN16 KX25 |
+| Varāha / Mānava | 3 | 20 | 1 | KN16 KX31 |
+| Kūrma / Lakṣmī | 1 | 23 | 2 | KN16 KX34 |
+
+The first four rows try related names. The last five try a book’s title against its subject, with the short Varāha form in the fourth title trial. These are chosen tests of two different proposed rules. No shift satisfies even the first three name pairs. This rules out compulsory alignment under those rules. It does not rule out calendars that give the same day different descriptions.
+
+At r = 0, 18,000 days complete 1,000 turns of eighteen and 600 months, exactly 200 joint spans. The first three month openings would have b = 1, 13, 7 (Kūrma, Agni, Rāma). Day 18,003 then has b = 3 and m = 3, Vāmadeva in the Matsya list. A local Śvetavārāha 3 paired with Skanda’s Vārāha pratipad would require r ≡ 2 if the names denote one day. Pairing it with Matsya 26 requires r ≡ 1. The two hypotheses cannot share that monthly origin.
+
+**Control.** With a common first day, ordinal 33 would have b = 15 (Padma) and m = 3 (Vāmadeva). Vāyu gives Viśvarūpa from a different stated origin. Forcing a restart at 34 yields lcm(18,30,33) = 990. Neither that restart nor a common beginning is supplied. The hypothetical 990 leaves 360 days after 36 full spans in 36,000. This arithmetic alone is no test of whether a period must close at the lifetime boundary.
+
+**Independent charts.** Matsya 53.71–73 concerns transmission through Nārada and Vālmīki. The old Kalpa expression there is attached to the Purāṇas. It does not date Rāma’s birth. Preserve Bhaviṣya as external. The seventh day label Rāma is insufficient to date an event. No natal field, year, astronomical input or physical coordinate was derived or changed.
+
+| Traditional text | Kalpa | Manu | Yuga or count | Natal data |
+| --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | Unchanged |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | Unchanged |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Unchanged |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | Unchanged |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
+| Vedānta | Open | Open | Open | Unchanged |
+| Bhaviṣya · external | Śvetavārāha · explicit birth | Vaivasvata · separate passage | First quarter of Tretā · 28 possible by continuity | No natal grahas |

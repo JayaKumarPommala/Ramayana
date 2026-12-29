@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.75 • 28 December 2026
+**Version:** 1.76 • 29 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -6921,3 +6921,358 @@ King Sudarśana receives a warning about destruction. Distinguish this king from
 वैशाखशुक्लपक्षे तु तृतीयागुरुवासरे ।। सुदर्शनो जनैः सार्द्धमयोध्यामगमत्पुनः ।। १ ।। मायादेवीप्रभावेण पुरं सर्वं मनोहरम् ।। महावृद्धियुतं प्राप्तं बह्वन्नं सर्वरत्नकम् ।। २ ।। दशवर्ष सहस्राणि राज्यं कृत्वा सुदर्शनः ।। प्राप्तवाञ्छाश्वतं लोकं दिलीपस्तत्सुतोऽभवत् ।। ३ ।। नन्दिनीवरदानेन तत्पुत्रो रघुरुत्तमः ।। दशवर्षसहस्राणि दिलीपो राज्यसत्कृतः ।। ४ ।।
 
 Sudarśana returns to Ayodhyā on Thursday, Vaiśākha Śukla Tṛtīyā. Dilīpa his son and Raghu follow. No transfer of this return date to a birth.
+## 86. Eighteen names, thirty days and a thirty-third Kalpa
+
+**1.76 · 29 December 2026 · Original Sanskrit only.** Extends §§81 and 84–85. The 18-name recurrence remains a local reading of 3.4.25.54. The 33rd is an ordinal in a reported conversation. The calendar calculations below are conditional tests.
+
+**Verdict.** Nested counts are attested within Bhaviṣya. A month can coexist with a day name as a measure. No examined passage assigns all three coordinates to a single event. Use separate fields for the larger interval, the name of a day, its monthly position, the count from taking office and the subject of a book. An unassigned field stays open.
+
+| Passage | Object | Result | Limit | Records |
+| --- | --- | --- | --- | --- |
+| Bhaviṣya 3.4.25.46–49,98–149 | Mahākalpas | 10 elapsed → Bhaviṣya 11 inferred | Higher level. Only the first eleven ordered here. | KX01 KX02 KX03 KX04 KX05 KX06 KX07 KX08 KX09 |
+| Bhaviṣya 3.4.25.50–55,215–218 | Kalpas inside a Mahākalpa | 18 names • 2,000 turns • day 3 Śvetavārāha | A turn of all eighteen fits the half count. Scope of 26,000 in 80 remains open. | KN16 KN20 KN17 KN25 |
+| Bhaviṣya 3.4.6.22–31 | Eighteen days declared | Kūrma → Matsya → Śvetavārāha | Only 17 visible labels. Keep the two aspects of Brahmā distinct. | KX11 KN15 KX12 |
+| Matsya 290.1–16 | Month | Śveta 1 → Kaurma 15 → Vārāha 26 → Pitṛ 30 | Thirty positions. No universal reset of names stated. | KX20 KT32 KT35 KT38 KT39 KT40 KA01 KA02 |
+| Skanda Prabhāsa 105.44–55 | Day, night, month, year | Past list • present Vārāha as pratipad | A fresh first day need not carry the first label of the previous list. | KX19 KN11 KN12 KN13 KN14 |
+| Vāyu 21.11–26 | Vāyu addressing the sages | Padma seventh • current Vārāha • 14 Manus | A question about the interval precedes the Bhava account. | KT21 KX13 KX14 KX15 KT24 |
+| Vāyu 23.39–45,105–107 | Maheśvara addressing Brahmā | Viśvarūpa 33 from attainment of office | Vārāha and Vaivasvata in a prediction. Verse 43 reads 26 Manus here. | KX16 KX17 KT23 |
+| Liṅga 1.16.24–27, 1.24.8–10 | Parallel address | Viśvarūpa 33 • future Vaivasvata | No 26-Manu clause in this parallel. No reset to Bhava. | KX18 KT15 |
+| Bhaviṣya 3.4.25.153–154 | Alternative totals | 33, 18 and 11 Mahākalpas | No Bhava-to-Viśvarūpa roster here. | KN19 KX09 |
+| Matsya 53 and Bhaviṣya 3.4.25.219–222 | Texts and their subjects | 18 Purāṇas • multiple Kalpa contexts | A narrative association can cross names. | KX40 KX21 KX38 KX10 KX39 |
+
+**A simultaneous example.** Bhaviṣya 3.4.25.149 says ten Mahākalpas have elapsed and Bhaviṣya now runs. Verses 215–218 place the third day Śvetavārāha inside that Mahākalpa’s second half after 18,000 + 2 elapsed. Thus the higher index 11 is inferred, the lower day 3 is stated and 18,003 is the running ordinal on the stated scale. Bhaviṣya itself occurs at position 10 in the smaller list. Kūrma is tenth above and first below. Repeated names do not imply identical units.
+
+### 86.1 Reading the two Bhaviṣya lists
+
+| Position | Mahākalpa • 3.4.25 | Day • 3.4.25 | Reverse index • 3.4.6 |
+| --- | --- | --- | --- |
+| 1 | Brahma · KX01 | Kūrma | Kūrma |
+| 2 | Viṣṇu · KX02 | Matsya | Matsya |
+| 3 | Śiva · KX02 | Śvetavārāha | Śvetavārāha |
+| 4 | Padma · KX02 | Nṛsiṃha | Nṛsiṃha |
+| 5 | Vāyu · KX03 | Vāmana | Vāmana |
+| 6 | Vahni · KX04 | Skanda | Mārkaṇḍeya |
+| 7 | Brahmāṇḍa · KX05 | Rāma | Bhāgavata |
+| 8 | Liṅga · KX06 | Bhāgavata | Garuḍa |
+| 9 | Matsya · KX07 | Mārkaṇḍa | Bhaviṣya |
+| 10 | Kūrma · KX08 | Bhaviṣya | Liṅga |
+| 11 | Bhaviṣya · KX09 | Liṅga | Brahmāṇḍa |
+| 12 | Open | Brahmāṇḍa | Vahni |
+| 13 | Open | Agni | Vāyu |
+| 14 | Open | Vāyu | Bandha |
+| 15 | Open | Padma | Viṣṇu |
+| 16 | Open | Śiva | Brahma |
+| 17 | Open | Viṣṇu | Śiva |
+| 18 | Open | Brahma | Unfilled |
+
+Read columns independently. The upper sequence is reconstructed only through the current Mahākalpa from KX01–09. The middle column follows KN16. Verse 46 counts Mahākalpas in Prakṛti, 47 counts thirty-three deities, 49 distinguishes the termini and 50 changes to Kalpas. Verse 54 speaks of two thousand turns of these. On a full-list reading 18 × 2,000 = 36,000. Verse 124 has a second reference to two thousand with a difficult antecedent. Retain 26,000 at 80 as an unresolved scale or reading. The reported 33, 18 and 11 at 153–154 count Mahākalpas. Nothing there identifies Vāyu’s 33rd day.
+
+The last column reverses the visible labels of 3.4.6.22–25 following vilomataḥ. Only the first three are explicitly numbered in 26–27, which also expands Varāha to Śvetavārāha. The text describes three eyes, five faces and ten arms, but the visible labels divide 3 + 5 + 9. Preserve Bandha and the divided garuḍa reading. Showing a final blank records a tally shortfall, without locating a lost word. The order after the first three cannot be restored by copying the other list. Verses 28–31 further distinguish Brahmā’s aspects. No conversion of their days is assumed.
+
+### 86.2 Two speakers and the meaning of thirty-three
+
+Vāyu 21.11–25 moves from the speaker’s current Vārāha to the question about its name and the interval between two Kalpas. In the dialogue of 23.39–45, Maheśvara uses tadāprabhṛti, “from then on”, referring to Brahmā’s acquisition of his station. In 23.105–107 Vaivasvata is still future in the Vārāha passage. Liṅga 1.16.24–27 and 1.24.8–10 parallel these features. Thus two uses of “current” have distinct speakers and reference points. No subtraction from 33 gives a reliable distance to Vārāha. Preserve the variant Manu count and the uncertainty at Vāyu 22.9 documented in §84.
+
+### 86.3 Book titles compared with their Kalpa subjects
+
+Matsya 53.9–11 describes dividing the corpus into eighteen and Dvāpara recurrence. Verses 68–70 connect the thematic classifications to the Purāṇas. Compare Matsya 290.12–16 and Bhaviṣya 3.4.25.221–222. The following table is in catalogue order. The third column is a lookup against Matsya 290 only. A question mark indicates a morphological or syntactic inference. Dashes mark no unique lookup.
+
+| Book in Matsya 53 | Subject or setting | Matsya 290 entry | Evidence |
+| --- | --- | --- | --- |
+| Brāhma | Brahmā to Marīci | — | KX21 |
+| Pādma | Golden lotus | — | KX22 |
+| Vaiṣṇava | Vārāha | 26 | KX23 KT38 |
+| Vāyavīya | Śveta | 1 | KX24 KT32 |
+| Bhāgavata | Sārasvata | 12 | KX25 KT34 |
+| Nāradīya | Bṛhat | 7 | KX26 KT33 |
+| Mārkaṇḍeya | Birds and dharma | — | KX27 |
+| Āgneya | Īśānaka | 10? · Īśāna | KX28 KT34 |
+| Bhaviṣya | Aghora | Unassigned · Ghora at 25 | KN05 KT38 |
+| Brahmavaivarta | Rathantara | 4? · Rāthantara | KX29 KT32 |
+| Laiṅga | Āgneya and kalpānte | 18? · syntax open | KX30 KT36 |
+| Vārāha | Mānava | 20 | KX31 KT37 |
+| Skānda | tatpuruṣaṃ vṛttam | 21? · segmentation open | KX32 KT37 |
+| Vāmana | Kūrma | 15? · Kaurma | KX33 KT35 |
+| Kūrma | Lakṣmī | 23 | KX34 KT37 |
+| Matsya | Seven Kalpas | — | KX35 |
+| Gāruḍa | Gāruḍa | 14 | KX36 KT35 |
+| Brahmāṇḍa | Future Kalpas | — | KX37 |
+
+### 86.4 Conditional calendar and falsification tests
+
+**Two-counter test.** Assume the eighteen and the thirty repeat once per daytime. Let N start at 1 in the Matsya month. Let r shift the eighteen-name sequence forward. Then b = 1 + ((N − 1 + r) mod 18) and m = 1 + ((N − 1) mod 30). Their joint pattern repeats after 90 days, five turns and three months. A pair can occur exactly when b − m ≡ r (mod 6), since gcd(18,30) = 6. The six residues cover all possible pair sets. Shifts differing by six move the example days but preserve the set of pairs. The audit enumerates 540 distinct pairs across these six cases.
+
+| Trial | Bhaviṣya b | Matsya m | Required r | Sources |
+| --- | --- | --- | --- | --- |
+| Kūrma / Kaurma | 1 | 15 | 4 | KN16 KT35 |
+| Śvetavārāha / Vārāha | 3 | 26 | 1 | KN16 KT38 |
+| Nṛsiṃha / Nārasiṃha | 4 | 16 | 0 | KN16 KT36 |
+| Agni / Āgneya | 13 | 18 | 1 | KN16 KT36 |
+| Viṣṇu / Vārāha | 17 | 26 | 3 | KN16 KX23 |
+| Vāyu / Śveta | 14 | 1 | 1 | KN16 KX24 |
+| Bhāgavata / Sārasvata | 8 | 12 | 2 | KN16 KX25 |
+| Varāha / Mānava | 3 | 20 | 1 | KN16 KX31 |
+| Kūrma / Lakṣmī | 1 | 23 | 2 | KN16 KX34 |
+
+The first four rows try related names. The last five try a book’s title against its subject, with the short Varāha form in the fourth title trial. These are chosen tests of two different proposed rules. No shift satisfies even the first three name pairs. This rules out compulsory alignment under those rules. It does not rule out calendars that give the same day different descriptions.
+
+At r = 0, 18,000 days complete 1,000 turns of eighteen and 600 months, exactly 200 joint spans. The first three month openings would have b = 1, 13, 7 (Kūrma, Agni, Rāma). Day 18,003 then has b = 3 and m = 3, Vāmadeva in the Matsya list. A local Śvetavārāha 3 paired with Skanda’s Vārāha pratipad would require r ≡ 2 if the names denote one day. Pairing it with Matsya 26 requires r ≡ 1. The two hypotheses cannot share that monthly origin.
+
+**Control.** With a common first day, ordinal 33 would have b = 15 (Padma) and m = 3 (Vāmadeva). Vāyu gives Viśvarūpa from a different stated origin. Forcing a restart at 34 yields lcm(18,30,33) = 990. Neither that restart nor a common beginning is supplied. The hypothetical 990 leaves 360 days after 36 full spans in 36,000. This arithmetic alone is no test of whether a period must close at the lifetime boundary.
+
+**Independent charts.** Matsya 53.71–73 concerns transmission through Nārada and Vālmīki. The old Kalpa expression there is attached to the Purāṇas. It does not date Rāma’s birth. Preserve Bhaviṣya as external. The seventh day label Rāma is insufficient to date an event. No natal field, year, astronomical input or physical coordinate was derived or changed.
+
+| Traditional text | Kalpa | Manu | Yuga or count | Natal data |
+| --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | Unchanged |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | Unchanged |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Unchanged |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | Unchanged |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
+| Vedānta | Open | Open | Open | Unchanged |
+| Bhaviṣya · external | Śvetavārāha · explicit birth | Vaivasvata · separate passage | First quarter of Tretā · 28 possible by continuity | No natal grahas |
+
+### 86.5 Scope, checks and Sanskrit additions
+
+Focused rereading of the passages linked above, including the Sanskrit context of all eighteen Matsya notices, the numbered Bhaviṣya Mahākalpas through its stated present and Vāyu–Liṅga parallels. Digital texts, no manuscript collation. Parallels are recorded without claiming independence of transmission. The prior coverage limits in §85 still apply. No commentary or Siddhānta constants used. Patterns P388–399. In the repository run python -B research/three_layer/kalpa_scopes.py for the published log. The --invalid fixture deliberately removes one day and exits 1. The atlas displays all six phase classes and the linked records. Sanskrit whitespace normalized.
+
+**KX01 · [Bhaviṣya Pratisarga 3.4.25.45–49](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+केयं भवान्ब्रूहि लोकानां कल्पे कल्पे तमुद्भवम् । तथा मन्वन्तरे चैव श्रोतुमिच्छामहे वयम् । ।४५ कल्क्युवाच अष्टादश महाकल्पाः प्रकृतेश्च तनौ स्थिताः । आद्यो ब्रह्ममहाकल्पस्तत्र ब्रह्मा परः पुमान् । ।४६ तत्पूर्वार्द्धात्समुद्भूतास्त्रयस्त्रिंशच्च देवताः । परार्द्धाद्भगवान्ब्रह्मा योगिध्येयो निरञ्जनः । ।४७ तस्मिन्कल्पे तु या लीला ब्रह्मपौराणिकैः स्मृता । शतकोटिप्रविस्तारो ब्रह्मपौराणिकस्य वै । ।४८ पुराणपुरुषस्यान्ते महाकल्पः स्मृतो बुधैः । ब्रह्माण्डप्रलये कल्पो युगदैवसहस्रकः । ।४ ९
+
+The question concerns manifestations. Eighteen Mahākalpas in Prakṛti, first Brāhma. The 33 in 47 counts deities. Verse 49 distinguishes the end of the Purāṇapuruṣa from a thousand divine Yugas.
+
+**KX02 · [Bhaviṣya Pratisarga 3.4.25.97–102](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+जन्म प्रभृति पापानि तस्य नश्यंति नान्यथा ।। इति वः कथितं देवा महाकल्पचरित्रकम् ।। ९७।। द्वितीयो यो महाकल्पो विष्णुकल्पः स वै स्मृतः ।। तत्कथा पठिता देवा विष्णुपौराणिकैर्नरैः ।। ९८ ।। शतकोटिप्रविस्तारो विष्णुपौराणिकस्य वै ।। तत्रैव च महाकल्पो विष्णोर्नाभिसमुद्भवः ।। ।। ९९ ।। पूर्वार्द्धाद्भगवान्ब्रह्मा .सर्वदेवसमन्वितः ।। परार्द्धाद्भगवान्विष्णुः पुराणपुरुषः स वै ।। 3.4.25.१०० ।। तृतीयो यो महाकल्पः शिवकल्पः स वै स्मृतः ।। शिवपूर्वार्द्धतो जातो विष्णुस्तस्माद्विधिः स्वयम् ।। १०१ ।। शतकोटिप्रविस्तारः शिवपौराणिकैः स्मृतः ।। चतुर्थो यो महाकल्पः पद्म कल्पः स वै स्मृतः ।। १०२ ।।
+
+Mahākalpas two to four are Viṣṇu, Śiva and Padma.
+
+**KX03 · [Bhaviṣya Pratisarga 3.4.25.103–105](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+गणेशस्तत्र भगवान्पुराणपुरुषासने ।। गणेशादभवद्रुद्रो रुद्राद्विष्णुः सुरोत्तमः ।। १०३ ।। विष्णोर्नाभिसमुद्भूतः परमेष्ठी पितामहः ।। कल्पेकल्पे क्रमादादौ देवाश्चासन्समंततः ।।१०४।। पंचमो यो महाकल्पो वायुकल्पः स वै स्मृतः ।। महेंद्रस्तत्र भगवान्पुराण पुरुषासने ।। १०५ ।।
+
+The fifth Mahākalpa takes the Vāyu name. The occupant of the seat is Mahendra. Distinguish name and actor.
+
+**KX04 · [Bhaviṣya Pratisarga 3.4.25.113](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+षष्ठो यस्तु महाकल्पो वह्निकल्पः स वै स्मृतः । स्कन्दस्तत्रैव भगवान्पुराणपुरुषासने । । ११३
+
+Sixth is Vahni. Skanda occupies the seat.
+
+**KX05 · [Bhaviṣya Pratisarga 3.4.25.119](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+सप्तमो यो महाकल्पः स वै ब्रह्माण्डकल्पकः । पावकस्तत्र भगवान्पुराणपुरुषासने । । ११९
+
+Seventh is Brahmāṇḍa, with Pāvaka.
+
+**KX06 · [Bhaviṣya Pratisarga 3.4.25.123–125](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+त्रिनेत्रं पञ्चवक्त्रं च दशबाहुर्भवस्य च । अष्टादशानां कल्पानां वायुर्वै वैदिकैः स्मृतः । । १२३ महाकल्पेऽभवन्सर्वे द्विसहस्राः क्षयं गताः । अष्टमो यो महाकल्पो लिङ्गकल्पः स वै स्मृतः । । १२४ तत्रैव भगवान्धर्मः पुराणपुरुषासने । अचिन्त्याव्यक्तरूपश्च जातो धर्मः सनातनः । । १२५
+
+Eighteen Kalpas and two thousand occur together again, with difficult syntax. The eighth Mahākalpa is Liṅga.
+
+**KX07 · [Bhaviṣya Pratisarga 3.4.25.130–131](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+गीता चैव विधेरग्रे तस्य सारोऽयमुत्तमः । नवमो यो महाकल्पो मत्स्यकल्पः स वै स्मृतः । । 3.4.25.१३० कुबेरस्तत्र भगवान्पुराणपुरुषासने । अव्ययाच्च समुद्भूतो धूलिवृन्दो महांस्तथा । । १३१
+
+Ninth Mahākalpa is Matsya. Kubera occupies the seat.
+
+**KX08 · [Bhaviṣya Pratisarga 3.4.25.139–140](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+दशमो यो महाकल्पः कूर्मकल्पः स वै स्मृतः । अचेतास्तत्र भगवान्पुराणपुरुषासने । । १३९ प्रकृतेश्च परो यो वै तुरीयोऽव्यय एव च । शून्यभूतात्ततो जातः प्रचेता भगवान्स्वयम् । । 3.4.25.१४०
+
+Tenth Mahākalpa is Kūrma. Compare the first position of Kūrma in the day list.
+
+**KX09 · [Bhaviṣya Pratisarga 3.4.25.149–152](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+दशैव च महाकल्पा व्यतीता इह भोः सुराः । साम्प्रतं वर्तते यो वै महाकल्पो भविष्यकः ।। १४९ तदुत्पत्तिं शृणुध्वं भो देवाः सर्पिगणा मम । अचिन्त्यमक्षरं यत्तु तुरीयं च सदा स्थितम् ।। 3.4.25.१५० यद्गत्वा न निवर्तन्ते नरास्तत्रैव तत्पदम् । अनेकसृष्टिरचनाः सन्ति तस्यैव लीलया ।। १५१ तस्यान्तं न विदुर्देवाः कथं जानन्ति वै नराः । भूतो भूतो महाकल्पो दृष्टो वैदेस्तदीरितः ।। १५२
+
+Ten Mahākalpas have passed, Bhaviṣya now runs. Eleven is inferred by counting. Read with 153–154 and 215–218.
+
+**KX10 · [Bhaviṣya Pratisarga 3.4.25.219–222](https://sa.wikisource.org/w/index.php?oldid=138006)**
+
+कथिता ब्रह्मणश्चाग्रे शतकोटिप्रविस्तरैः । दशलक्षणसंयुक्तं शतकोटिप्रविस्तरम् । । २१९ महापुराण कथितं पुराणं पञ्चलक्षणम् । पद्यत्रिंशत्सहस्रं च कल्पे कल्पे प्रकीर्तितम् । । 3.4.25.२२० कल्पनाम्ना पुराणं च महादेवेन निर्मितम् । अष्टादशपुराणानि निर्मितानि शिवात्मना । । २२१ द्वापरान्ते च भगवान्व्यासः सत्यवतीसुतः । तान्येव जनयामास लोकमङ्गलहेतवे । । २२२
+
+The Kalpa name is associated with a Purāṇa, then eighteen Purāṇas and their production by Vyāsa at Dvāpara’s end. No month number follows.
+
+**KX11 · [Bhaviṣya Pratisarga 3.4.6.22–24](https://sa.wikisource.org/w/index.php?oldid=74684)**
+
+कालात्मा भगवानीशो महाकल्पस्वरूपकः ।। शिवकल्पो ब्रह्मकल्पो विष्णुकल्पस्तृतीयकः ।। ईशनेत्राणि तान्येव बन्धकल्पश्चतुर्थकः ।। २२ ।। वायुकल्पो वह्निकल्पो ब्रह्मांडो लिंगकल्पकः ।। ईशवक्त्राणि पञ्चैव तत्त्वज्ञैः कथितानि वै ।। २३ ।। भविष्यकल्पश्च तथा तथा गरुडक ल्पकः ।। कल्पो भागवतश्चैव मार्कण्डेयश्च कल्पकः ।।२४।।
+
+Eyes and faces belong to the form of Īśa. Retain Bandha and the spacing in garuḍa. Joined to 25–27 the list visibly supplies seventeen labels. Only its last three are expressly numbered in reverse.
+
+**KX12 · [Bhaviṣya Pratisarga 3.4.6.28–31](https://sa.wikisource.org/w/index.php?oldid=74684)**
+
+द्विधा च भगवान्ब्रह्मा सूक्ष्मः स्थूलोऽगुणो गुणी ।। सगुणः स विराण्नाम्ना विष्णु नाभिसमुद्भवः ।। २८ ।। निर्गुणोव्ययरूपश्चाव्यक्तजन्मा स्वभूः स्वयम् ।। ब्रह्मणः सगुणस्यैव शतायुः कालनिर्मितम् ।। २९ ।। ऊनविंशसहस्राणि लक्षैको मानुषाब्दकैः ।। एभिर्वर्षैर्दिनं ज्ञेयं विराजो ब्रह्मणः स्वयम् ।। 3.4.6.३० ।। निर्गुणोऽव्यक्तजन्मा च कालात्सर्वेश्वरः परः ।। अव्यक्तं प्रकृतिर्ज्ञेया द्वादशांगानि वै ततः ।। ३१ ।।
+
+Brahmā is divided into two aspects. The Virāj day of 30 follows the contrast with the unmanifest-born Brahmā. Do not silently identify the two measures.
+
+**KX13 · [Vāyu Pūrva 21.12–14](https://sa.wikisource.org/w/index.php?oldid=312642)**
+
+कियता चैव कालेन कल्पः सम्भवते कथम्। किं च प्रमाणं कल्पस्य तत्र प्रब्रूहि पृच्छताम् ।। २१.१२ ।। '''।।वायुरुवाच।। मन्वन्तराणां सप्तानां कालसंख्या यथाक्रमम्। प्रवक्ष्यामि समासेन ब्रुवतो मे निबोधत ।। २१.१३ ।। कोटीनां द्वे सहस्रे वै अष्टौ कोटिशतानि च । द्विषष्टिश्च तथा कोट्यो नियुतानि च सप्ततिः। कल्पार्द्धस्य तु संख्यायामेतत् सर्वमुदाहृतम् ।। २१.१४ ।।
+
+A question about Kalpa measure, then seven Manvantaras and the half-Kalpa.
+
+**KX14 · [Vāyu Pūrva 21.16–17](https://sa.wikisource.org/w/index.php?oldid=312642)**
+
+मानुषेण प्रमाणेन यावद्वैवस्वतान्तरम्। एष कल्पस्तु विज्ञेयः कल्पार्द्धद्विगुणीकृतः ।। २१.१६ ।। अनागतानां सप्तानामेतदेव यथाक्रमम्। प्रमाणं कालसंख्याया विज्ञेयं मतमैश्वरम् ।। २१.१७ ।।
+
+The half is doubled, seven are still to come. Compare the fourteen of 21.21.
+
+**KX15 · [Vāyu Pūrva 21.22–25](https://sa.wikisource.org/w/index.php?oldid=312642)**
+
+कस्माद्वाराहकल्पोयं नामतः परिकीर्तितः। कस्माच्च कारणाद्देवो वराह इति कीर्त्त्यते ।। २१.२२ ।। को वा वराहो भगवान् कस्य योनिः किमात्मकः। वराहः कथमुत्पन्न एतदिच्छाम वेदितुम् ।। २१.२३ ।। '''।।वायुरुवाच।। वराहस्तु यथोत्पन्नो यस्मिन्नर्थे च कल्पितः। वाराहश्च यथा कल्पः कल्पत्वं कल्पना च या ।। २१.२४ ।। कल्पयोरन्तरं यच्च तस्य चास्य च कल्पितम्। तत्सर्वं सम्प्रवक्ष्यामि यथादृष्टं यथाश्रुतम् ।। २१.२५ ।।
+
+The sages ask why this Kalpa is called Vārāha. Vāyu introduces the distinction between two Kalpas before the list starting with Bhava.
+
+**KX16 · [Vāyu Pūrva 23.39–45](https://sa.wikisource.org/w/index.php?oldid=369931)**
+
+यदिदं विश्वरूपन्ते विश्वगं विश्वमीश्वरम्। एतद्वेदितुमिच्छामि कश्चायं परमेश्वरः ।। २३.३९ ।। कैषा भगवती देवी चतुष्पादा चतुर्मुखी। चतुःश्रृङ्गी चतुर्वक्रा चतुर्द्दन्ता चतुःस्तनी ।। २३.४० ।। चतुर्हस्ता चतुर्नेत्रा विश्वरुपा कथं स्मृता। किन्नामधेया कोऽस्यात्मा किंवीर्या वापि कर्मतः ।। २३.४१ ।। '''।।महेश्वर उवाच ।। रहस्यं सर्वमन्त्राणां पावनं पुष्ठिवर्द्धनम्। श्रृणुष्वैतत्परं गुह्यमादिसर्गे यथा तथम् ।। २३.४२ ।। अयं यो वर्त्तते कल्पो विश्वरूपस्त्वसौ स्मृतः। यस्मिन् भवादयो देवाः षड्विंशन्मनवः स्मृताः ।। २३.४३ ।। ब्रह्मस्थानमिदं चापि यदा प्राप्तं त्वया विभो। तदाप्रभृति कल्पश्च त्रयस्त्रिंशत्तमो ह्ययम् ।। २३.४४ ।। शतं शतसहस्राणामतीता ये स्वयम्भुवः । पुरस्तात्तव देवेश तान् श्रृणुष्व महामुने ।। २३.४५ ।।
+
+A change of speaker. Maheśvara addresses Brahmā and calls this Viśvarūpa the 33rd from attaining his station. Keep the local reading of 26 Manus in 43.
+
+**KX17 · [Vāyu Prakriyāpāda parallel · 01.md lines 198–202](https://github.com/vishvAsa/purANam/blob/694a77b2e44f965231be37ef503c31fcd6460980/mahApurANa-TIkAH-khaNDAshcha/vayu_prakriyapada/01.md#L198-L202)**
+
+अयं यो वर्त्तते कल्पो विश्वरूपस्त्वसौ स्मृतः यस्मिन् भवादद्यो देवाः षड्डि गत्मनवः स्मृताः ब्रह्मस्थानमिदञ्चापि यदा प्राप्तं त्वया विभो तदाप्रभृति कल्पश्च त्रयस्त्रिंशत्तमो ह्ययं
+
+The ordinal is clear in this parallel. The corrupted expression before it cannot independently establish a Manu count.
+
+**KX18 · [Liṅga 1.16.24–27](https://sa.wikisource.org/w/index.php?oldid=207531)**
+
+श्रृणुष्वैतत्परं गुह्यमादिसर्गे यथा तथा।। एवं यो वर्तते कल्पो विश्वरूपस्त्वसौ मतः।। १६.२४ ।। ब्रह्मस्थानमिदं चापि यत्र प्राप्तं त्वया प्रभो।। त्वत्तः परतरं देव विष्णुना तत्पदं शुभम्।। १६.२५ ।। वैकुंठेन विशुद्धेन मम वामांगजेन वा।। तदाप्रभृति कल्पश्च त्रयस्त्रिंशत्तमो ह्ययम्।। १६.२६ ।। शतं शतसहस्राणामतीता ये स्वयंभुवः।। पुरस्तात्तव देवेश तच्छृणुष्व महामते।। १६.२७ ।।
+
+Parallel formula for the 33rd. The intervening wording differs and lacks the 26 Manus clause.
+
+**KX19 · [Skanda Prabhāsa 7.1.105.44](https://sa.wikisource.org/w/index.php?oldid=69079)**
+
+एते सर्वे विनश्यंति ब्रह्मणो दिवसे प्रिये ॥ रात्रिस्तु तावती ज्ञेया कल्पमानमिदं स्मृतम् ॥ ४४ ॥
+
+Brahmā’s day and an equal night precede the list. Count the daytime once.
+
+**KX20 · [Matsya 290.1–2](https://sa.wikisource.org/w/index.php?oldid=45654)**
+
+मनुरुवाच। कल्पमानं त्वया प्रोक्तं मन्वन्तरयुगेषु च। इदानीं कल्पनामानि समासात् कथयाच्युत! ।। २९०.१ मत्स्य उवाच। कल्पानां कीर्तनं वक्ष्ये महापातकनाशनम्। यस्यानुकीर्तनादेव वेदपुण्येन युज्यते ।। २९०.२
+
+Manu distinguishes the prior measurement in Manvantaras and Yugas from his request for names.
+
+**KX21 · [Matsya 53.11–13](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+तदर्थोऽत्र चतुर्लक्षं संक्षेपेण निवशितः पुराणानि दशाष्टौ च साम्प्रतं तदिहोच्यते ११ नामतस्तानि वक्ष्यामि शृणुध्वं मुनिसत्तमाः ब्रह्मणाभिहितं पूर्वं यावन्मात्रं मरीचये १२ ब्राह्मं त्रिदशसाहस्रं पुराणं परिकीर्त्यते लिखित्वा तच्च यो दद्याज्जलधेनुसमन्वितम् वैशाखपूर्णिमायां च ब्रह्मलोके महीयते १३
+
+Eighteen Purāṇas. First notice about Brahmā and Marīci.
+
+**KX22 · [Matsya 53.14](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+एतदेव यदा पद्ममभूद्धैरण्मयं जगत् तद्वृत्तान्ताश्रयं तद्वत्पाद्ममित्युच्यते बुधैः पाद्मं तत्पञ्चपञ्चाशत्सहस्राणीह कथ्यते १४
+
+The golden lotus supplies the subject and name Pādma.
+
+**KX23 · [Matsya 53.16](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+वाराहकल्पवृत्तान्तमधिकृत्य पराशरः यत्प्राह धर्मानखिलांस्तद्युक्तं वैष्णवं विदुः १६
+
+Parāśara’s Vaiṣṇava concerns Vārāha Kalpa.
+
+**KX24 · [Matsya 53.18](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+श्वेतकल्पप्रसङ्गेन धर्मान्वायुरिहाब्रवीत् यत्र तद्वायवीयं स्याद्रुद्र माहात्म्यसंयुतम् चतुर्विंशसहस्राणि पुराणं तदिहोच्यते १८
+
+Śveta is the setting of Vāyu’s account.
+
+**KX25 · [Matsya 53.20–21](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्राधिकृत्य गायत्रीं वर्ण्यते धर्मविस्तरः वृत्रासुरवधोपेतं तद्भागवतमुच्यते २० सारस्वतस्य कल्पस्य मध्ये ये स्युर्नरोत्तमाः तद्वृत्तान्तोद्भवं लोके तद्भागवतमुच्यते २१
+
+Bhāgavata includes Vṛtra’s death and a Sārasvata setting.
+
+**KX26 · [Matsya 53.23](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्राह नारदो धर्मान्बृहत्कल्पाश्रयाणि च पञ्चविंशत्सहस्राणि नारदीयं तदुच्यते २३
+
+Nārada’s teachings concern Bṛhat.
+
+**KX27 · [Matsya 53.25–26](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्राधिकृत्य शकुनीन्धर्माधर्मविचारणा व्याख्याता वै मुनिप्रश्ने मुनिभिर्धर्मचारिभिः ५३.२५ मार्कण्डेयेन कथितं तत्सर्वं विस्तरेण तु पुराणं नवसाहस्रं मार्कण्डेयमिहोच्यते २६
+
+The question about birds introduces Mārkaṇḍeya. No unique Kalpa name here.
+
+**KX28 · [Matsya 53.28](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्तदीशानकं कल्पं वृत्तान्तमधिकृत्य च वसिष्ठायाग्निना प्रोक्तमाग्नेयं तत्प्रचक्षते २८
+
+Agni speaks to Vasiṣṭha about Īśānaka.
+
+**KX29 · [Matsya 53.34–35](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+रथंतरस्य कल्पस्य वृत्तान्तमधिकृत्य च सावर्णिना नारदाय कृष्णमाहात्म्यमुत्तमम् ३४ यत्र ब्रह्मवराहस्य चोदन्तं वर्णितं मुहुः तदष्टादशसाहस्रं ब्रह्मवैवर्तमुच्यते ३५
+
+Brahmavaivarta takes up Rathantara. Compare Rāthantara in 290.
+
+**KX30 · [Matsya 53.37–38](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्राग्निलिङ्गमध्यस्थः प्राह देवो महेश्वरः धर्मार्थकाममोक्षार्थमाग्नेयमधिकृत्य च ३७ कल्पान्ते लैङ्गमित्युक्तं पुराणं ब्रह्मणा स्वयम् तदेकादशसाहस्रं फाल्गुन्यां यः प्रयच्छति तिलधेनुसमायुक्तं स याति शिवसाम्यताम् ३८
+
+Āgneya is an object of adhikṛtya. Kalpānte follows separately, so the identification with slot 18 remains tentative.
+
+**KX31 · [Matsya 53.39–40](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+महावराहस्य पुनर्माहात्म्यमधिकृत्य च विष्णुनाभिहितं क्षोण्यै तद्वाराहमिहोच्यते ३९ मानवस्य प्रसङ्गेन कल्पस्य मुनिसत्तमाः चतुर्विंशत्सहस्राणि तत्पुराणमिहोच्यते ४०
+
+Vārāha text, Mānava Kalpa. The subject and Kalpa names differ.
+
+**KX32 · [Matsya 53.42–43](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्र माहेश्वरान्धर्मानधिकृत्य च षण्मुखः कल्पे तत्पुरुषं वृत्तं चरितैरुपबृंहितम् ४२ स्कान्दं नाम पुराणं च ह्येकाशीतिर्निगद्यते सहस्राणि शतं चैकमिति मर्त्येषु गद्यते ४३
+
+Ṣaṇmukha and the Skānda account. Preserve kalpe tatpuruṣaṃ vṛttam without silently replacing Matsya 290.8.
+
+**KX33 · [Matsya 53.45–46](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+त्रिविक्रमस्य माहात्म्यमधिकृत्य चतुर्मुखः त्रिवर्गमभ्यधात्तच्च वामनं परिकीर्तितम् ४५ पुराणं दशसाहस्रं कूर्मकल्पानुगं शिवम् यः शरद्विषुवे दद्याद्वैष्णवं यात्यसौ पदम् ४६
+
+Vāmana follows Kūrma Kalpa in the sense of subject affiliation. No chronological successor is stated.
+
+**KX34 · [Matsya 53.47–49](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यत्र धर्मार्थकामानां मोक्षस्य च रसातले माहात्म्यं कथयामास कूर्मरूपी जनार्दनः ४७ इन्द्र द्युम्नप्रसङ्गेन ऋषिभ्यः शक्रसंनिधौ अष्टादश सहस्राणि लक्ष्मीकल्पानुषङ्गिकम् ४८ यो दद्यादयने कूर्मं हेमकूर्मसमन्वितम् गोसहस्रप्रदानस्य फलं सम्प्राप्नुयान्नरः ४९
+
+The Kūrma presentation is connected with Lakṣmī Kalpa.
+
+**KX35 · [Matsya 53.50–51](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+श्रुतीनां यत्र कल्पादौ प्रवृत्त्यर्थं जनार्दनः मत्स्यरूपेण मनवे नरसिंहोपवर्णनम् ५३.५० अधिकृत्याब्रवीत्सप्तकल्पवृत्तं मुनीश्वराः तन्मात्स्यमिति जानीध्वं सहस्राणि चतुर्दश ५१
+
+Matsya covers the account of seven Kalpas. No unique monthly label.
+
+**KX36 · [Matsya 53.53](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+यदा च गारुडे कल्पे विश्वाण्डाद्गरुडोद्भवम् अधिकृत्याब्रवीत्कृष्णो गारुडं तदिहोच्यते ५३
+
+Gāruḍa is both a title and a Kalpa in this passage.
+
+**KX37 · [Matsya 53.55–56](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+ब्रह्मा ब्रह्माण्डमाहात्म्यमधिकृत्याब्रवीत्पुनः तच्च द्वादशसाहस्रं ब्रह्माण्डं द्विशताधिकम् ५५ भविष्याणां च कल्पानां श्रूयते यत्र विस्तरः तद्ब्रह्माण्डपुराणं च ब्रह्मणा समुदाहृतम् ५६
+
+Brahmāṇḍa discusses future Kalpas in the plural.
+
+**KX38 · [Matsya 53.68–70](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+सात्त्विकेषु पुराणेषु माहात्म्यमधिकं हरेः राजसेषु च माहात्म्यमधिकं ब्रह्मणो विदुः ६८ तद्वदग्नेश्च माहात्म्यं तामसेषु शिवस्य च संकीर्णेषु सरस्वत्याः पितॄणां च निगद्यते ६९ अष्टादश पुराणानि कृत्वा सत्यवतीसुतः भारताख्यानमखिलं चक्रे तदुपबृंहितम् लक्षेणैकेन यत्प्रोक्तं वेदार्थपरिबृंहितम् ७०
+
+Thematic groupings and eighteen Purāṇas. Compare 290.14–16.
+
+**KX39 · [Matsya 53.71–73](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+वाल्मीकिना तु यत्प्रोक्तं रामोपाख्यानमुत्तमम् ब्रह्मणाभिहितं यच्च शतकोटिप्रविस्तरम् ७१ आहृत्य नारदायैवं तेन वाल्मीकये पुनः वाल्मीकिना च लोकेषु धर्मकामार्थसाधनम् एवं सपादाः पञ्चैते लक्षा मर्त्ये प्रकीर्तिताः ७२ पुरातनस्य कल्पस्य पुराणानि विदुर्बुधाः धन्यं यशस्यमायुष्यं पुराणानामनुक्रमम् यः पठेच्छृणुयाद्वापि स याति परमां गतिम् ७३
+
+Rāmopākhyāna attribution and transmission. The expression purātanasya kalpasya qualifies the Purāṇas and supplies no named date for Rāma.
+
+**KX40 · [Matsya 53.9–10](https://sa.wikisource.org/w/index.php?oldid=65557)**
+
+व्यासरूपमहं कृत्वा संहरामि युगे युगे चतुर्लक्षप्रमाणेन द्वापरे द्वापरे सदा ९ तथाष्टादशधा कृत्वा भूर्लोकेऽस्मिन्प्रकाश्यते अद्यापि देवलोकेऽस्मिञ् छतकोटिप्रविस्तरम् १०
+
+Repeated Dvāpara and division into eighteen. The repetition here governs presentation of the corpus.

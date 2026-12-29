@@ -6713,5 +6713,216 @@
       "85"
     ],
     "formula": ""
+  },
+  {
+    "id": "P388",
+    "category": "observed",
+    "title": "Two levels of eighteen",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Bhaviṣya 3.4.25 distinguishes eighteen Mahākalpas and eighteen Kalpas.",
+    "limit": "The word for the unit matters. Verse 47 counts deities.",
+    "refs": [
+      "KX01",
+      "KN16"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P389",
+    "category": "derived",
+    "title": "A simultaneous pair",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Bhaviṣya Mahākalpa is eleventh by counting. The third day in its second half is Śvetavārāha.",
+    "limit": "The eleventh is inferred. The third is explicit.",
+    "refs": [
+      "KX09",
+      "KN20",
+      "KN25"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": "10 + 1 = 11"
+  },
+  {
+    "id": "P390",
+    "category": "variants",
+    "title": "Reversing the body list",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Bhaviṣya 3.4.6 names the first three in reverse and declares eighteen. Seventeen labels are visible.",
+    "limit": "Do not supply an eighteenth from another passage.",
+    "refs": [
+      "KX11",
+      "KN15",
+      "KX12"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P391",
+    "category": "observed",
+    "title": "A thirty-day measure",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Matsya asks for names after the measure. Skanda distinguishes day, night and month.",
+    "limit": "No supplied synchronization with Bhaviṣya’s first day.",
+    "refs": [
+      "KX20",
+      "KT35",
+      "KT40",
+      "KX19",
+      "KN13",
+      "KN14"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P392",
+    "category": "observed",
+    "title": "A 33rd from a stated beginning",
+    "topic": "Kalpa counts and reference points",
+    "claim": "The two Śaiva speeches count from attainment of Brahmā’s station.",
+    "limit": "No rule restarting the series on day 34.",
+    "refs": [
+      "KX16",
+      "KX18",
+      "KT15",
+      "KT23"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P393",
+    "category": "variants",
+    "title": "Whose present?",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Vāyu’s Vārāha with fourteen Manus and Maheśvara’s Viśvarūpa with a reading of twenty-six have different narrative settings.",
+    "limit": "The parallel does not confirm twenty-six.",
+    "refs": [
+      "KT21",
+      "KX16",
+      "KX17",
+      "KX18"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P394",
+    "category": "excluded",
+    "title": "A number shared by two units",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Bhaviṣya reports 33 Mahākalpas. Vāyu counts a 33rd Kalpa.",
+    "limit": "The numeral cannot equate the series.",
+    "refs": [
+      "KN19",
+      "KX16",
+      "KX01"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P395",
+    "category": "observed",
+    "title": "Book and subject",
+    "topic": "Kalpa counts and reference points",
+    "claim": "The Vaiṣṇava account describes Vārāha and the Vārāha account concerns Mānava.",
+    "limit": "Text title and date of an event require separate evidence.",
+    "refs": [
+      "KX23",
+      "KX31",
+      "KX35",
+      "KX10"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P396",
+    "category": "conditional",
+    "title": "Two repeating counters",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Eighteen and thirty yield six relative phases and a 90-day joint period.",
+    "limit": "The repeated name schedules are assumptions.",
+    "refs": [
+      "KN16",
+      "KT40",
+      "KA01"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": "lcm(18,30) = 90"
+  },
+  {
+    "id": "P397",
+    "category": "derived",
+    "title": "Incompatible shifts",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Three proposed name pairs alone require shifts 4, 1 and 0.",
+    "limit": "This rejects compulsory matching under one shift, while unrelated labels may coexist.",
+    "refs": [
+      "KN16",
+      "KT35",
+      "KT38",
+      "KT36"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": "r ≡ b − m (mod 6)"
+  },
+  {
+    "id": "P398",
+    "category": "unresolved",
+    "title": "A hypothetical third cycle",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Repeating a 33-position sequence would give 990 with the other two.",
+    "limit": "Neither a restart nor a shared epoch is established.",
+    "refs": [
+      "KX16",
+      "KX18",
+      "KN16",
+      "KN14"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": "lcm(18,30,33) = 990"
+  },
+  {
+    "id": "P399",
+    "category": "excluded",
+    "title": "Transmission and event",
+    "topic": "Kalpa counts and reference points",
+    "claim": "Matsya names Vālmīki in its transmission account.",
+    "limit": "No event date follows from the neighbouring Purāṇa list.",
+    "refs": [
+      "KX38",
+      "KX39",
+      "KN22"
+    ],
+    "sections": [
+      "86"
+    ],
+    "formula": ""
   }
 ]

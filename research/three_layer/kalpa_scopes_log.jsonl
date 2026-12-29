@@ -1,0 +1,10 @@
+{"stage": "source", "level": "INFO", "event": "units", "detail": {"added": 40, "visible": 17, "declared": 18, "upper": 11, "day": 3}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 0, "labels": [["Nṛsiṃha / Nārasiṃha", 76]], "subjects": []}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 1, "labels": [["Śvetavārāha / Vārāha", 56], ["Agni / Āgneya", 48]], "subjects": [["Vāyu / Śveta", 31], ["Varāha / Mānava", 20]]}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 2, "labels": [], "subjects": [["Bhāgavata / Sārasvata", 42], ["Kūrma / Lakṣmī", 53]]}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 3, "labels": [], "subjects": [["Viṣṇu / Vārāha", 86]]}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 4, "labels": [["Kūrma / Kaurma", 15]], "subjects": []}}
+{"stage": "month", "level": "INFO", "event": "phase", "detail": {"r": 5, "labels": [], "subjects": []}}
+{"stage": "month", "level": "INFO", "event": "expected_rejection", "detail": "No phase aligns all four related labels or all five title associations."}
+{"stage": "controls", "level": "INFO", "event": "conditional", "detail": {"periods": [90, 990], "day33": [15, 3], "day18003": [3, 3], "unproven_reset": true}}
+{"stage": "charts", "level": "INFO", "event": "complete", "detail": {"independent": 7, "external": 1, "changes": 0}}

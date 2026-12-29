@@ -539,3 +539,33 @@ for(const {detail:t} of offsets75){
 elem('knQuery').value='रामो जातः परात्परः';elem('knQuery').oninput();assert(elem('knCount').textContent.startsWith('1 of '));
 call("astroFindings('85')");assert.equal(elem('astroSection').value,'85');
 console.log('§85 passed 20 comparisons, 30 rotations and Sanskrit search.');
+// §86. The third count has no restart. Test each relative phase and proof link.
+call("research('kalpa-scopes')");
+const kx76=JSON.parse(D.audits['kalpa_scopes.json']);
+assert.equal(kx76.sources.length,40);
+assert.deepEqual(kx76.charts,kn75.charts);
+assert(elem('kxProof').innerHTML.includes('तदाप्रभृति'));
+for(const [i,n] of [10,18,4,5].entries()){
+ assert.equal(kx76.groups[i].length,n);
+ for(let j=0;j<n;j++){
+  elem('kxPick').value=i+'-'+j;elem('kxPick').onchange();
+  const body=elem('kxProof').innerHTML;
+  assert(!body.includes('undefined')&&kx76.groups[i][j].at(-1).split(' ').every(s=>body.includes(s)))
+ }
+}
+const phases76=D.audits['three_layer/kalpa_scopes_log.jsonl'].trim().split('\n').map(s=>JSON.parse(s)).filter(x=>x.event==='phase');
+assert.equal(phases76.length,6);
+for(const {detail:t} of phases76){
+ elem('kxShift').value=String(t.r);elem('kxShift').onchange();
+ assert(elem('kxHits').textContent.startsWith(t.labels.length+' of 4'));
+ assert.equal((elem('kxMonth').innerHTML.match(/<span /g)||[]).length,90);
+ for(const n of [1,33,34,90,18000,18001,18003]){
+  elem('kxDay').value=String(n);elem('kxDay').onchange();
+  const result=elem('kxResult').textContent;
+  assert(result.includes('Bhaviṣya '+(1+(n-1+t.r)%18)+' ')&&result.includes('Matsya '+(1+(n-1)%30)+' '));
+  assert.equal(result.includes('outside displayed'),n>33)
+ }
+}
+elem('kxQuery').value='KX39';elem('kxQuery').oninput();assert(elem('kxAll').innerHTML.includes('वाल्मीकिना'));
+call("astroFindings('86')");assert.equal(elem('astroSection').value,'86');
+console.log('§86 passed 37 comparisons, six shifts, day boundaries and source checks.');
