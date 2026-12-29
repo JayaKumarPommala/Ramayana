@@ -6217,5 +6217,217 @@
       "82"
     ],
     "formula": ""
+  },
+  {
+    "id": "P360",
+    "category": "observed",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Aditi’s second Rāma promise",
+    "claim": "After Jamadagni’s son in yuga 12 comes a promised Rāma in Tretā 27, then Vāsudeva at the end of Dvāpara 28.",
+    "limit": "No human father named for the second Rāma.",
+    "refs": [
+      "PA01",
+      "PA02",
+      "PA03",
+      "PA04"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P361",
+    "category": "unresolved",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "The missing Manu",
+    "claim": "Suvrata receives the office of Indra as Vasudatta. The account calls this the present office.",
+    "limit": "No verse here assigns the second Rāma to Cākṣuṣa or dates him by this office.",
+    "refs": [
+      "PA05",
+      "PA06",
+      "PA07",
+      "PA08",
+      "PA15"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P362",
+    "category": "excluded",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Chapter 27",
+    "claim": "Cākṣuṣa and chapter 27 share a page.",
+    "limit": "The chapter label and verse number cannot supply a yuga.",
+    "refs": [
+      "PA11",
+      "PA12"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P363",
+    "category": "derived",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Year of installation",
+    "claim": "The marriage and cohabitation interval explain the proposed installation in the 27th year.",
+    "limit": "This is a local year count in Pātāla.",
+    "refs": [
+      "PA09",
+      "PA14"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": "15 + 12 = 27"
+  },
+  {
+    "id": "P364",
+    "category": "variants",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Vārāha and the Dvāpara number",
+    "claim": "The threefold manifestation has a 27th Dvāpara reading in Padma and 28th in Matsya.",
+    "limit": "The three figures are not the Rāma of Bhūmi 5.",
+    "refs": [
+      "PA10",
+      "MA11"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P365",
+    "category": "observed",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Two ordinals in one birth clause",
+    "claim": "Daśaratha’s son is seventh in the appearance list and born in yuga 24.",
+    "limit": "No name of a Kalpa in the birth clause.",
+    "refs": [
+      "MA07",
+      "VA07",
+      "BR07",
+      "MA12"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P366",
+    "category": "observed",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Which event is dated?",
+    "claim": "The death of Rāvaṇa is placed in Tretā 24. Laghu explicitly names the 24th caturyuga in the family account.",
+    "limit": "The Bhāgavata supplies a phase for the reign.",
+    "refs": [
+      "VA11",
+      "BR11",
+      "LB01",
+      "BH73"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P367",
+    "category": "variants",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Dattātreya and the ninth entry",
+    "claim": "First versus tenth Tretā for Dattātreya. Buddha versus a Vṛṣṇi birth at entry nine.",
+    "limit": "Do not use a single merged order.",
+    "refs": [
+      "MA04",
+      "VA04",
+      "BR04",
+      "MA09",
+      "VA09",
+      "BR09"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P368",
+    "category": "observed",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Bhuśuṇḍa’s four objects",
+    "claim": "Rāmāyaṇa and Bhārata are made for a twelfth and seventh time. Eleven and sixteen count births.",
+    "limit": "These numbers supply no Manu or Kalpa.",
+    "refs": [
+      "YV73A",
+      "YV73B",
+      "YV73C",
+      "YV73D"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P369",
+    "category": "variants",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Reversed verse order",
+    "claim": "The Narasiṃha and Vasudeva-household statements change places in the parallel.",
+    "limit": "Both texts retain the same birth number.",
+    "refs": [
+      "MU73D",
+      "MU73E",
+      "YV73D",
+      "YV73E"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P370",
+    "category": "conditional",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "Which Tretā would come first?",
+    "claim": "The proposed placements give 382 or 453 for Tretā 27 depending on the Manu. Compare 450 for Vaivasvata 24.",
+    "limit": "These are scenario ordinals within one Kalpa, excluding junctions.",
+    "refs": [
+      "PA03",
+      "PA11",
+      "PA13",
+      "VA11"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": "71 × (m − 1) + t"
+  },
+  {
+    "id": "P371",
+    "category": "excluded",
+    "topic": "Rāma and the numbered Tretās",
+    "title": "The opening Cākṣuṣa clause",
+    "claim": "The opening statement attaches Cākṣuṣa to Nārāyaṇa or his portion.",
+    "limit": "No 27th Tretā here.",
+    "refs": [
+      "MA01",
+      "VA01",
+      "BR01"
+    ],
+    "sections": [
+      "83"
+    ],
+    "formula": ""
   }
 ]

@@ -1470,3 +1470,49 @@ Separate Dvāpara and Kali columns. The Kūrma name at 27 is from the parallel 5
 | Vedānta | Allegorical use | Unchanged | No birth observation added. |
 
 T = 71 × (m − 1) + t. The seventh Manu and Tretā 24 give 450 conditionally. No dates or angles are added.
+
+## §83 · What the ordinals count
+
+| Number and context | Subject | What the ordinal counts | Limit | Evidence |
+| --- | --- | --- | --- | --- |
+| 24 · Birth | Daśaratha’s son | 24th yuga, seventh appearance | Vaivasvata by list context. Kalpa unstated. | MA07 VA07 BR07 MA12 MA01 VA01 BR01 |
+| 24 · Battle | Rāvaṇa meets Daśarathi | 24th Tretā | Two closely parallel accounts of his destruction. The birth is a separate event. | VA11 BR11 |
+| 24 · Caturyuga | Rāma and his brothers | Tretā in caturyuga 24 | The later Sanskrit work is explicit. The Bhāgavata describes the reign. | LB01 LB02 BH73 |
+| 27 · Aditi’s son | Rāma in a promise | 27th Tretā | Human parents, Manu and Kalpa are open. Different from the earlier Jamadagni clause. | PA03 PA01 PA02 PA04 PA05 |
+| 27 · Indra check | Suvrata and Vasudatta | Present office | The promise is future. A present office cannot date all promised descents. | PA06 PA07 PA15 PA08 PA13 |
+| 27 · Chapter | Cākṣuṣa passes | Chapter 27, verses 26–27 | A transition to Vaivasvata. The title counts the chapter. | PA11 PA12 PA16 PA17 |
+| 27 · Age | Planned installation | Year 27 | The word is varṣe. Year 15 plus twelve years leads to 27. | PA09 PA14 |
+| 27 or 28 · Dvāpara | Dvaipāyana, Rauhiṇeya and Keśava | Padma 27, Matsya 28 | Both name Vārāha and Vaivasvata. Neither dates the Rāma promise. | PA10 MA11 PA04 |
+| 25 · Kalki check | Later expressions | Differences in the word kalpa | Keep the twenty-five language separate from the Rāma clauses. | VA12 BR12 MA13 |
+
+| Subject | Matsya 47 | Vāyu Uttara 36 | Brahmāṇḍa 2.73 | Reading | Evidence in column order |
+| --- | --- | --- | --- | --- | --- |
+| Opening frame | Cākṣuṣa → Vaivasvata | Cākṣuṣa → Vaivasvata | Cākṣuṣa → Vaivasvata | Nārāyaṇa or his portion belongs to Cākṣuṣa. The sacrifice follows in Vaivasvata. The agency differs. No numbered cycle. | MA01 VA01 BR01 |
+| Narasiṃha | 4 · yugākhyā | 4 · yugākhyā | 4 · yugākhyā | The fourth yuga designation and second appearance are distinct ordinals. No phase supplied here. | MA02 VA02 BR02 |
+| Vāmana | 7 · Tretā | 7 · Tretā | Bali episode only | Brahmāṇḍa narrates Bali and the strides without the corresponding seventh-yuga clause at this point. | MA03 VA03 BR03 |
+| Dattātreya | First Tretā | 10th Tretā | 10th Tretā | Preserve prathame against daśame. The transition counts three divine and seven human appearances. | MA04 VA04 BR04 |
+| Māndhātṛ | 15 · Tretā | 15 · Tretā, reign | 15 · Tretā | Vāyu reads māndhātuś cakravarttitve, a reign context. The other two use the nominative. | MA05 VA05 BR05 |
+| Jāmadagnya | 19 · Tretā | 19 · Tretā | 19 · Tretā | Sixth in the list, 19th Tretā. Keep Padma 2.5.61 separate. | MA06 VA06 BR06 |
+| Daśaratha’s son | 24 · yuga | 24 · yuga | 24 · yuga | Seventh manifestation. The adjective 24th modifies yuga. The birth clause does not specify the phase. | MA07 VA07 BR07 |
+| Vedavyāsa | 28 · Dvāpara | 28 · Dvāpara | 28 · Dvāpara | Parāśara’s son in the 28th Dvāpara. The eighth ordinal belongs to the series. | MA08 VA08 BR08 |
+| Ninth entry | Buddha · no index here | Vṛṣṇi · end of Dvāpara 28 | Vṛṣṇi · end of Dvāpara 28 | Matsya names Buddha. The other lists refer to Devakī and Vasudeva, then the Vṛṣṇi birth. | MA09 VA09 BR09 |
+| Kalki | That yuga, junction | This yuga, junction | This yuga, junction | The tenth appearance is prospective. The demonstrative adds no fresh Mahāyuga number. | MA10 VA10 BR10 |
+
+| Subject | Number | Unit | Reading | Evidence |
+| --- | --- | --- | --- | --- |
+| Rāmāyaṇa | 12 | Composition | The named agent may be the same person or another. | YV73A MU73A |
+| Bhārata | 7 | Composition | A telling by one called Vyāsa. | YV73B MU73B |
+| Viṣṇu named Rāma | 11 | Birth | Future tense. Ten prior occurrences if counted continuously. | YV73C MU73C |
+| Viṣṇu in Vasudeva’s house | 16 | Birth | Future tense. The number qualifies birth. The householder is Vasudeva. | YV73D MU73D |
+
+| Rāmāyaṇa | Kalpa | Manvantara | Cycle or count | Birth fields |
+| --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | Unchanged |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | Unchanged |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Unchanged |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | Unchanged |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
+| Vedānta | Open | Open | Open | Unchanged |
+
+T = 71 × (m − 1) + t. Only as alternative hypotheses within one Kalpa, (6,27) gives 382 and (7,27) gives 453. Compare (7,24) = 450. No junction is counted as a Tretā. No birth data or astronomical parameters change. See §83 for Sanskrit evidence and uncertainties.

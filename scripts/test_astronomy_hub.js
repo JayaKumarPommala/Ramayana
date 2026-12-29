@@ -489,3 +489,22 @@ elem('coPerson').value='Śūlī';elem('coPerson').onchange();assert(elem('coList
 elem('coPerson').value='';elem('coQ').value='OR07';elem('coQ').oninput();assert(elem('coCount').textContent==='1 of 181 records');
 call("astroFindings('82')");assert.equal(elem('astroSection').value,'82');
 console.log('§82 passed 49 register selections, source integrity, variants and name search.');
+// §83. Separate a local Tretā number from an assumed Manu.
+call("research('treta-evidence')");
+const tr73=JSON.parse(D.audits['treta_evidence.json']);
+assert.equal(tr73.sources.length,67);
+assert(tr73.sources.every(s=>D.facts.some(x=>x.fact_id===s.id&&x.original_sanskrit_key===s.sa)));
+assert(elem('trProof').innerHTML.includes('सप्तविंशतिके'));
+assert.equal(elem('trManu').value,'');assert(elem('trResult').textContent.includes('open'));
+for(const [i,arr] of [tr73.cases,tr73.series,tr73.counts].entries()){
+ arr.forEach((r,j)=>{elem('trEvent').value=i+'-'+j;elem('trEvent').onchange();
+ assert(r[r.length-1].split(' ').every(k=>elem('trProof').innerHTML.includes(k+' · Sanskrit')));
+ assert(!elem('trProof').innerHTML.includes('undefined'))})
+}
+for(const [m,s] of [['6','68 positions earlier'],['7','3 positions later'],['','order remains open']]){
+ elem('trManu').value=m;elem('trManu').onchange();assert(elem('trResult').textContent.includes(s));
+ assert.equal((elem('trChart').innerHTML.match(/class="trial"/g)||[]).length,m?1:0)
+}
+elem('trQ').value='सप्तविंशतिके';elem('trQ').oninput();assert.equal(elem('trN').textContent,'1 of 67 records');
+call("astroFindings('83')");assert.equal(elem('astroSection').value,'83');
+console.log('§83 passed 23 comparisons, Sanskrit search and conditional ordering.');

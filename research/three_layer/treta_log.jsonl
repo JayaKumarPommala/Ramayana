@@ -1,0 +1,6 @@
+{"stage": "search", "level": "info", "detail": {"counts": [82, 125, 62, 27, 117, 256, 26], "27 chapters": [[1, 23, "407492"], [1, 27, "332873"], [2, 5, "333739"], [2, 27, "333798"], [3, 27, "334132"], [5, 27, "335924"], [5, 36, "335933"], [6, 27, "336295"], [6, 127, "333886"], [6, 227, "336645"]]}}
+{"stage": "sources", "level": "info", "detail": {"records": 67, "rows": 10, "works": 7}}
+{"stage": "expected rejection", "level": "info", "detail": [7, 72]}
+{"stage": "expected rejection", "level": "info", "detail": [6, 0]}
+{"stage": "expected rejection", "level": "info", "detail": [15, 1]}
+{"stage": "complete", "level": "info", "detail": {"conditional": [450, 382, 453], "births": 55, "changes": 0, "assignedManuForPA03": null}}

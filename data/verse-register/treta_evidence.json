@@ -1,0 +1,847 @@
+{
+  "sources": [
+    {
+      "id": "PA01",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.55–60",
+      "sa": "वरं वरय भद्रं ते देवमातर्यशस्विनि ५५। मनसा चेप्सितं सर्वं तत्ते दद्मि सुनिश्चितम् । अदितिरुवाच- पूर्वं पुत्रवती भूता प्रसादात्तव माधव ५६। अमरा निर्जराः सर्वे अक्षयाः पुण्यवत्सलाः । अमी पुत्रा मया लब्धाः श्रूयतां मधुसूदन ५७। सुतरां त्वं च गोविंद सर्वकामसमृद्धिदः । मम गर्भे वसंश्चैव भवांश्च मम नंदनः ५८। त्वया पुत्रेण नित्यं च यथा नंदामि केशव । एवं महोदयं नाथ पूरयस्व मनोरथम् ५९। वासुदेव उवाच- भवत्या देवकार्यार्थं गंतव्यं मानुषीं तनुम् । तदाहं तव गर्भे वै वासं यास्यामि निश्चितम् ६०।",
+      "who": "aditi;vishnu",
+      "detail": "Aditi asks for a son. Vāsudeva answers that she must take a human body.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA02",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.61–62",
+      "sa": "युगे द्वादशके प्राप्ते भूभारहरणाय वै । जमदग्निसुतो देवि रामो नाम द्विजोत्तमः ६१। प्रतापतेजसायुक्तः सर्वक्षत्रवधाय च । तव पुत्रो भविष्यामि सर्वशस्त्रभृतां वरः ६२।",
+      "who": "aditi;parasurama;o82_jamadagni",
+      "detail": "Yuga 12. This son is explicitly Jamadagni’s son. No phase in the two verses.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA03",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.63",
+      "sa": "सप्तविंशतिके प्राप्ते त्रेताख्ये तु तथा युगे । रामो नाम भविष्यामि तव पुत्रः पतिव्रते ६३।",
+      "who": "aditi;rama;vishnu",
+      "detail": "A second promise names Rāma in the 27th Tretā. The verse omits the human father, the Manu and the Kalpa.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA04",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.64–65",
+      "sa": "पुनः पुत्रो भविष्यामि तवैव शृणु पुण्यधेः । अष्टाविंशतिके प्राप्ते द्वापरांते युगे तदा ६४। सर्वदैत्यविनाशार्थे भूभारहरणाय च । वासुदेवाख्यस्ते पुत्रो भविष्यामि न संशयः ६५।",
+      "who": "aditi;vasudeva_name",
+      "detail": "Vāsudeva at the end of Dvāpara in the 28th. A separate promise.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA05",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.66–67",
+      "sa": "इदानीं कुरु कल्याणि मद्वाक्यं धर्मसंयुतम् । सर्वलक्षणसंपन्नं सत्यधर्मसमन्वितम् ६६। सर्वज्ञं सर्वदे देवि पुत्रमुत्पाद्य सुंदरम् । इंद्रत्वं तस्य दास्यामि इंद्रः सोपि भविष्यति ६७।",
+      "who": "aditi;indra;vishnu",
+      "detail": "Idānīm returns to the immediate request for a son who will be Indra.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA06",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.47–48a",
+      "sa": "भविष्यति स धर्मात्मा भवतां त्राणकारणात् । अदित्यास्तनयश्चैव सुव्रताख्यो महामनाः ४७। महाबलो महावीर्यः स व इंद्रो भविष्यति ।",
+      "who": "aditi;indra;suvrata_padma",
+      "detail": "Suvrata as the future Indra.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA07",
+      "work": "Padma",
+      "ref": "Bhūmi 2.5.100–102",
+      "sa": "चक्रिरे नामकर्माणि तस्यैव हि महात्मनः । वसुदत्तेति विख्यातो वसुदेति पुनस्तव १००। आखंडलेति तन्नाम मरुत्वान्नाम ते पुनः । मघवांश्च बिडौजास्त्वं पाकशासन इत्यपि १०१। शक्रश्चैव हि विख्यात इंद्रश्चैवेति ते सुतः । इत्येतानि च नामानि तस्यैव च महात्मनः १०२।",
+      "who": "vasudatta_padma;indra",
+      "detail": "Vasudatta, Śakra and Indra occur in the naming sequence.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००५"
+    },
+    {
+      "id": "PA08",
+      "work": "Padma",
+      "ref": "Bhūmi 2.22.32–35",
+      "sa": "सुव्रतेन समं तौ द्वौ सुमना सोमशर्मकौ । यावत्कल्पद्वयं प्राप्तं तावत्स सुव्रतो द्विजः ३२। बुभुजे बुभुजे दिव्याँल्लोकांश्चैव महामते । देवकार्यार्थमत्रैव काश्यपस्य गृहं पुनः ३३। अवतीर्णो महाप्राज्ञो वचनात्तस्य चक्रिणः । ऐंद्रं पदं हि यो भुंक्ते विष्णोश्चैव प्रसादतः ३४। वसुदत्तेति विख्यातः सर्वदेवैर्नमस्कृतः । ऐंद्रं पदं हि यो भुंक्ते सांप्रतं वासवो दिवि ३५।",
+      "who": "suvrata_padma;vasudatta_padma;indra;kasyapa",
+      "detail": "Two Kalpas of enjoyment, return to Kaśyapa’s house, then the present Indra. The clause sāṃpratam concerns that office.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_०२२"
+    },
+    {
+      "id": "PA09",
+      "work": "Padma",
+      "ref": "Pātāla 5.36.15–17",
+      "sa": "ईश्वरस्य धनुर्भग्नं जनकस्य गृहे स्थितम् ।। रामः पंचदशे वर्षे षड्वर्षामथ मैथिलीम् ॥१५। उपयेमे विवाहेन रम्यां सीतामयोनिजाम् ।। कृतकृत्यस्तदा जातः सीतां संप्राप्य राघवः ॥१६। ततो द्वादश वर्षाणि रेमे रामस्तया सह ।। सप्तविंशतिमे वर्षे यौवराज्यमकल्पयत् ॥१७।",
+      "who": "rama_dasharathi;sita",
+      "detail": "Marriage in year 15, twelve years together, intended installation in year 27. Local arithmetic only.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०३६"
+    },
+    {
+      "id": "PA10",
+      "work": "Padma",
+      "ref": "Sṛṣṭi 1.23.6–9",
+      "sa": "अस्माद्रथंतरात्कल्पाद्भूयो विञ्शतिमो यदा वाराहो भविता कल्पस्तदा मन्वन्तरे शुभे।६। वैवस्वताख्ये सम्प्राप्ते सप्तमे सप्तलोकधृक् द्वापराख्यंयुगं तस्मिन्सप्तविंशतिमं यदा।७। तस्यां ते तु महातेजा वासुदेवो जनार्दनः भारावतरणार्थाय त्रिधा विष्णुर्भविष्यति।८। द्वैपायन ऋषिस्तत्र रौहिणेयोथ केशवः कंसारिः केशिमथनः केशवः क्लेशनाशनः९",
+      "who": "vyasa;balarama;krishna;manu_vaivasvata",
+      "detail": "Vārāha, seventh Manu Vaivasvata and Dvāpara 27 concern Dvaipāyana, Rauhiṇeya and Keśava. Preserve विञ्शतिमो as printed.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_२३"
+    },
+    {
+      "id": "PA11",
+      "work": "Padma",
+      "ref": "Bhūmi 2.27.26b–27",
+      "sa": "चाक्षुषे नाम्नि संपुण्ये अतीते च महौजसि २६। मन्वंतरे महाभाग देवपुण्यहितैषिणि । ततो वैवस्वतायैव मनवे राज्यमादिशत् २७।",
+      "who": "cakshusha_manu;manu_vaivasvata",
+      "detail": "Cākṣuṣa has passed and rule is assigned to Vaivasvata.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_०२७"
+    },
+    {
+      "id": "PA12",
+      "work": "Padma",
+      "ref": "Bhūmi 2.27 colophon",
+      "sa": "राज्याभिषेकोनाम सप्तविंशोऽध्यायः २७।",
+      "who": "manu",
+      "detail": "The ordinal counts the chapter.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_०२७"
+    },
+    {
+      "id": "PA13",
+      "work": "Padma",
+      "ref": "Sṛṣṭi 1.7.104b–106",
+      "sa": "अन्तरं चाक्षुषं चैव मया ते परिकीर्तितं१०४। सप्तमं च प्रवक्ष्यामि यद्वैवस्वतमुच्यते। अत्रिश्चैव वसिष्ठश्च कश्यपो गौतमस्तथा१०५। भारद्वाजस्तथा योगी विश्वामित्रः प्रतापवान्। जमदग्निश्च सप्तैते सांप्रतं ते महर्षयः१०६।",
+      "who": "cakshusha_manu;manu_vaivasvata;atri;vasistha;kasyapa;gautama;bharadvaja;visvamitra;o82_jamadagni",
+      "detail": "Vaivasvata is seventh. The seven sages are called present.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_०७"
+    },
+    {
+      "id": "PA14",
+      "work": "Padma",
+      "ref": "Pātāla 5.36.8",
+      "sa": "पुरा त्रेतायुगे प्राप्ते पूर्णांशो रघुनन्दनः ।। सूर्यवंशे समुत्पन्नो रामो राजीवलोचनः ॥८।",
+      "who": "rama_dasharathi",
+      "detail": "Raghunandana in the solar lineage in Tretā without an ordinal.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_५_(पातालखण्डः)/अध्यायः_०३६"
+    },
+    {
+      "id": "PA15",
+      "work": "Padma",
+      "ref": "Bhūmi 2.6.10–11",
+      "sa": "कश्यपाद्विश्रुतो जातस्त्रैलोक्यपालकः सुतः । इंद्रत्वं तस्य वै दत्तं तव पुत्राद्विहृत्य च १०। मनोरथैस्तु संपूर्णा अदितिः सुखवर्द्धिनी । कनीयान्वसुदत्तश्च तस्याः पुत्रश्च संप्रति ११।",
+      "who": "aditi;indra;vasudatta_padma;kasyapa",
+      "detail": "The next chapter continues the Indra narrative.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_००६"
+    },
+    {
+      "id": "PA16",
+      "work": "Padma",
+      "ref": "Bhūmi 2.36.46",
+      "sa": "चाक्षुषस्यांतरे प्राप्ते वैवस्वतसमागते । प्रजापालं विना लोके प्रजाः सीदंति सर्वदा ४६।",
+      "who": "cakshusha_manu;manu_vaivasvata;o82_vena",
+      "detail": "Cākṣuṣa and Vaivasvata in the Vena account, away from the promise.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_२_(भूमिखण्डः)/अध्यायः_०३६"
+    },
+    {
+      "id": "PA17",
+      "work": "Padma",
+      "ref": "Uttara 6.111.4–5a",
+      "sa": "तथापि तत्समुत्पत्तिं कीर्तयिष्यामि तच्छृणु । चाक्षुषस्यांतरे पूर्वं मनोर्देवः पितामहः ४। सह्याद्रिशिखरे रम्ये यजनायोद्यतोऽभवत् ।",
+      "who": "cakshusha_manu;brahma",
+      "detail": "The Cākṣuṣa setting concerns Pitāmaha’s sacrifice on Sahya.",
+      "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)/अध्यायः_१११"
+    },
+    {
+      "id": "MA01",
+      "work": "Matsya",
+      "ref": "47.236",
+      "sa": "dharmānnārāyaṇasyāṃśaḥ sambhūtaś cākṣuṣe 'ntare yajñaṃ vai vartayāmāsur devā vaivasvate 'ntare //",
+      "who": "vishnu;o82_narayana;cakshusha_manu;manu_vaivasvata",
+      "detail": "Nārāyaṇa or his portion belongs to Cākṣuṣa. The sacrifice follows in Vaivasvata. The agency differs. No numbered cycle.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA01",
+      "work": "Vāyu",
+      "ref": "Uttara 36.71",
+      "sa": "धर्म्मान्नारायणस्तस्मान् सम्भूतश्चाक्षुषेऽन्तरे। यज्ञं प्रवर्तयामास चैत्ये वैवस्वतेऽन्तरे ।। ३६.७१ ।।",
+      "who": "vishnu;o82_narayana;cakshusha_manu;manu_vaivasvata",
+      "detail": "Nārāyaṇa or his portion belongs to Cākṣuṣa. The sacrifice follows in Vaivasvata. The agency differs. No numbered cycle.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR01",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.72",
+      "sa": "dharmānnārāyaṇastasmātsaṃbhūtaścākṣuṣe 'ntare / yajñaṃ pravarttayāmāsa vainyo vaivasvate 'ntare //",
+      "who": "vishnu;o82_narayana;cakshusha_manu;manu_vaivasvata",
+      "detail": "Nārāyaṇa or his portion belongs to Cākṣuṣa. The sacrifice follows in Vaivasvata. The agency differs. No numbered cycle.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA02",
+      "work": "Matsya",
+      "ref": "47.237–238",
+      "sa": "prādurbhāve tatastasya brahmā hy āsītpurohitaḥ yugākhyāyāṃ caturthyāṃ tu āpanneṣu sureṣu vai // sambhūtastu samudrānte hiraṇyakaśiporvadhe dvitīye narasiṃhākhye rudro hy āsītpurohitaḥ //",
+      "who": "narasimha",
+      "detail": "The fourth yuga designation and second appearance are distinct ordinals. No phase supplied here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA02",
+      "work": "Vāyu",
+      "ref": "Uttara 36.72–73",
+      "sa": "प्रादुर्भावे तदान्यस्य ब्रह्मैवासीत् पुरोहितः। चतुर्थ्यान्तु युगाख्यायामापन्नेष्वसुरेष्वथ ।। ३६.७२ ।। सम्भूतः स समुद्रान्तर्हिरण्यकशिपोर्वधे। द्वितीयो नरसिंङोऽभूद्रुद्रः सुरपुरस्सरः ।। ३६.७३ ।।",
+      "who": "narasimha",
+      "detail": "The fourth yuga designation and second appearance are distinct ordinals. No phase supplied here.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR02",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.73–74",
+      "sa": "prādurbhāve tu vainyasya brahmaivāsītpurohitaḥ / caturthyāṃ tu yugākhyāyāmāpanneṣu sureṣvatha // saṃbhutaḥ sa samudrāntarhiraṇyakaśiporvadhe / dvitīyo narasiṃho 'bhūdraudraḥ sutapurassaraḥ //",
+      "who": "narasimha",
+      "detail": "The fourth yuga designation and second appearance are distinct ordinals. No phase supplied here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA03",
+      "work": "Matsya",
+      "ref": "47.239",
+      "sa": "balisaṃstheṣu lokeṣu tretāyāṃ saptamaṃ prati tṛtīye vāmanasyārthe dharmeṇa tu purodhasā //",
+      "who": "vamana;o82_bali",
+      "detail": "Brahmāṇḍa narrates Bali and the strides without the corresponding seventh-yuga clause at this point.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA03",
+      "work": "Vāyu",
+      "ref": "Uttara 36.74",
+      "sa": "बलिसंस्थेषु लोकेषु त्रेतायां सप्तमे युगे। दैत्यैस्त्रैलोक्य आक्रान्ते तृतीयो वामनोऽभवत् ।। ३६.७४ ।।",
+      "who": "vamana;o82_bali",
+      "detail": "Brahmāṇḍa narrates Bali and the strides without the corresponding seventh-yuga clause at this point.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR03",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.75–77",
+      "sa": "yajamānaṃ tu daityendramadityāḥ kulanandanaḥ / dvijo bhūtvā śubhe kāle baliṃ vairocanaṃ jagau // trailokyasya bhavānrājā tvayi sarvaṃ pratiṣṭhitam / dātumarhasi me rājanvikramāṃstrīniti prabhuḥ // dadāmītyeva taṃ rājā balirvairocano 'bravīt / vāmanaṃ taṃ ca vijñāya tato 'dānmuditaḥ svayam //",
+      "who": "vamana;o82_bali",
+      "detail": "Brahmāṇḍa narrates Bali and the strides without the corresponding seventh-yuga clause at this point.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA04",
+      "work": "Matsya",
+      "ref": "47.240–241",
+      "sa": "etās tisraḥ smṛtāstasya divyāḥ sambhūtayo dvijāḥ mānuṣāḥ sapta yānyāstu śāpajāstā nibodhata // tretāyuge tu prathame dattātreyo babhūva ha naṣṭe dharme caturthāṃśe mārkaṇḍeyapuraḥsaraḥ //",
+      "who": "dattatreya_pur",
+      "detail": "Preserve prathame against daśame. The transition counts three divine and seven human appearances.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA04",
+      "work": "Vāyu",
+      "ref": "Uttara 36.87–88",
+      "sa": "एतास्तिस्रः स्मृतास्तस्य दिव्याः सम्भूतयः शुभाः। मानुष्याः सप्त यास्तस्य शापजांस्तान्निबोधत ।। ३६.८७ ।। त्रेतायुगे तु दशमे दत्तात्रेयो बभूव ह। नष्टे धर्मे चतुर्थश्च मार्कण्डेयपुरःसरः ।। ३६.८८ ।।",
+      "who": "dattatreya_pur",
+      "detail": "Preserve prathame against daśame. The transition counts three divine and seven human appearances.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR04",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.87–89",
+      "sa": "mānuṣeṣu mahābāhuḥ prādurāsa janārddanaḥ / etāstisraḥ samṛtāstasya divyāḥ saṃbhūtayaḥ śubhāḥ // mānuṣyaḥ sapta yāstasya sāgragāstā nibodhata / tretāyuge tu daśame dattātreyo babhūva ha // naṣṭe dharme caturthaśca mārkaṇḍeyapuḥ saraḥ / pañcamaḥ pañcadaśyāṃ tu tretāyāṃ saṃbabhūva ha //",
+      "who": "dattatreya_pur",
+      "detail": "Preserve prathame against daśame. The transition counts three divine and seven human appearances.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA05",
+      "work": "Matsya",
+      "ref": "47.242",
+      "sa": "pañcamaḥ pañcadaśyāṃ ca tretāyāṃ saṃbabhūva ha māndhātā cakravartī tu tadottaṅkapuraḥsare //",
+      "who": "mandhatr",
+      "detail": "Vāyu reads māndhātuś cakravarttitve, a reign context. The other two use the nominative.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA05",
+      "work": "Vāyu",
+      "ref": "Uttara 36.89",
+      "sa": "पञ्चमः पञ्चदश्यां तु त्रेतायां सम्बभूव ह। मान्धातुश्चक्रवर्त्तित्वे तस्थौ तथ्यपुरःसरः ।। ३६.८९ ।।",
+      "who": "mandhatr",
+      "detail": "Vāyu reads māndhātuś cakravarttitve, a reign context. The other two use the nominative.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR05",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.89–90",
+      "sa": "naṣṭe dharme caturthaśca mārkaṇḍeyapuḥ saraḥ / pañcamaḥ pañcadaśyāṃ tu tretāyāṃ saṃbabhūva ha // māndhātā cakravarttitve tasyotathyaḥ purassaraḥ / ekonaviṃśayāṃ tretāyāṃ sarvakṣatrāntakṛdvibhuḥ //",
+      "who": "mandhatr",
+      "detail": "Vāyu reads māndhātuś cakravarttitve, a reign context. The other two use the nominative.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA06",
+      "work": "Matsya",
+      "ref": "47.243",
+      "sa": "ekonaviṃśyāṃ tretāyāṃ sarvakṣatrāntakṛdvibhuḥ jāmadagnyastathā ṣaṣṭho viśvāmitrapuraḥsaraḥ //",
+      "who": "parasurama;visvamitra",
+      "detail": "Sixth in the list, 19th Tretā. Keep Padma 2.5.61 separate.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA06",
+      "work": "Vāyu",
+      "ref": "Uttara 36.90",
+      "sa": "एको नविंशे त्रेतायां सर्व्वक्षत्रान्तकोऽभवत्। जामदग्न्यस्तथा षष्ठो विश्वामित्रपुरःसरः ।। ३६.९० ।।",
+      "who": "parasurama;visvamitra",
+      "detail": "Sixth in the list, 19th Tretā. Keep Padma 2.5.61 separate.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR06",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.90–91",
+      "sa": "māndhātā cakravarttitve tasyotathyaḥ purassaraḥ / ekonaviṃśayāṃ tretāyāṃ sarvakṣatrāntakṛdvibhuḥ // jāmadagnyastadā ṣaṣṭhe viśpāmitrapurassaraḥ / caturviṃśe yuge rāmo vasiṣṭhena purodhasā //",
+      "who": "parasurama;visvamitra",
+      "detail": "Sixth in the list, 19th Tretā. Keep Padma 2.5.61 separate.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA07",
+      "work": "Matsya",
+      "ref": "47.244",
+      "sa": "caturviṃśe yuge rāmo vasiṣṭhena purodhasā saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ //",
+      "who": "rama_dasharathi;dasharatha;ravana;vasistha",
+      "detail": "Seventh manifestation. The adjective 24th modifies yuga. The birth clause does not specify the phase.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA07",
+      "work": "Vāyu",
+      "ref": "Uttara 36.91",
+      "sa": "चतुर्विंशे युगे रामो वसिष्ठेन पुरोधसा। सप्तमो राव णस्यार्थे जज्ञे दशरथात्मजः ।। ३६.९१ ।।",
+      "who": "rama_dasharathi;dasharatha;ravana;vasistha",
+      "detail": "Seventh manifestation. The adjective 24th modifies yuga. The birth clause does not specify the phase.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR07",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.91–92",
+      "sa": "jāmadagnyastadā ṣaṣṭhe viśpāmitrapurassaraḥ / caturviṃśe yuge rāmo vasiṣṭhena purodhasā // saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ / aṣṭamo dvāpare viṣṇuraṣṭāviṃśe parāśarāt //",
+      "who": "rama_dasharathi;dasharatha;ravana;vasistha",
+      "detail": "Seventh manifestation. The adjective 24th modifies yuga. The birth clause does not specify the phase.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA08",
+      "work": "Matsya",
+      "ref": "47.245",
+      "sa": "aṣṭame dvāpare viṣṇur aṣṭāviṃśe parāśarāt vedavyāsastathā jajñe jātūkarṇyapuraḥsaraḥ //",
+      "who": "vyasa;parasara",
+      "detail": "Parāśara’s son in the 28th Dvāpara. The eighth ordinal belongs to the series.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA08",
+      "work": "Vāyu",
+      "ref": "Uttara 36.92",
+      "sa": "अष्टमो द्वापरे विष्णुरष्टाविंशे पराशरात् । वेदव्यासस्ततो जज्ञे जातूकर्णपुरःसरः ।। ३६.९२ ।।",
+      "who": "vyasa;parasara",
+      "detail": "Parāśara’s son in the 28th Dvāpara. The eighth ordinal belongs to the series.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR08",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.92–93",
+      "sa": "saptamo rāvaṇasyārthe jajñe daśarathātmajaḥ / aṣṭamo dvāpare viṣṇuraṣṭāviṃśe parāśarāt // vedavyāsastato jajñe jātūkarṇyapurassaraḥ / tathaiva navame viṣṇuradityāḥ kaśyapātmajaḥ //",
+      "who": "vyasa;parasara",
+      "detail": "Parāśara’s son in the 28th Dvāpara. The eighth ordinal belongs to the series.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA09",
+      "work": "Matsya",
+      "ref": "47.246",
+      "sa": "kartuṃ dharmavyavasthānam asurāṇāṃ praṇāśanam buddho navamako jajñe tapasā puṣkarekṣaṇaḥ devasundararūpeṇa dvaipāyanapuraḥsaraḥ //",
+      "who": "buddha_pur;vyasa",
+      "detail": "Matsya names Buddha. The other lists refer to Devakī and Vasudeva, then the Vṛṣṇi birth.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA09",
+      "work": "Vāyu",
+      "ref": "Uttara 36.93–96",
+      "sa": "तथैव नवमो विष्णुरदित्याः कश्यपात्मजः। देवक्यां वसुदेवात्तु ब्रह्नगार्ग्यपुरःसरः ।। ३६.९३ ।। अप्रमेयो नियोज्यश्च यत्र कामचरो वशी। क्रीजते भगवाँ ल्लोके बालः क्रीजनकैरिव ।। ३६.९४ ।। न प्रमातुं महाबाहुः शक्योऽसौ मधुसूदनः। परं परममेतस्माद्विश्वरूपान्न विद्यते ।। ३६.९५ ।। अष्टाविंश तिमे तद्वद्द्वापरस्यांशसङ्क्षये। नष्टे धर्मे तदा जज्ञे विष्णुर्वृष्णिकुले प्रभुः ।। ३६.९६ ।।",
+      "who": "krishna;o82_devaki;o82_vasudeva",
+      "detail": "Matsya names Buddha. The other lists refer to Devakī and Vasudeva, then the Vṛṣṇi birth.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR09",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.93–97",
+      "sa": "vedavyāsastato jajñe jātūkarṇyapurassaraḥ / tathaiva navame viṣṇuradityāḥ kaśyapātmajaḥ // devakyāṃ vasudevāttu jāto gārgyapurassaraḥ / aprameyo niyogaśca yatakāmavaro vaśī // krīḍate bhagavāṃlloke bālaḥ krīḍanakeriva / na pramātuṃ mahābāhuṃ śakyo 'sau madhusūdanaḥ // paraṃ hyavarametasmādviśvarūpānna vidyate / aṣṭāviṃśatike tadvaddvāparasyātha saṃkṣaye // naṣṭe dharme tadā jajñe viṣṇurvṛṣṇikule prabhuḥ / kartuṃ dharmavyavasthānamasurāṇāṃ praṇāśanam / māhayansarvabhūtāni yogātmā yogamāyayā //",
+      "who": "krishna;o82_devaki;o82_vasudeva",
+      "detail": "Matsya names Buddha. The other lists refer to Devakī and Vasudeva, then the Vṛṣṇi birth.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA10",
+      "work": "Matsya",
+      "ref": "47.247–248",
+      "sa": "tasminneva yuge kṣīṇe saṃdhyāśiṣṭe bhaviṣyati kalkī tu viṣṇuyaśasaḥ pārāśaryapuraḥsaraḥ // daśamo bhāvyasambhūto yājñavalkyapuraḥsaraḥ sarvāṃśca bhūtāṃs timitān pāṣaṇḍāṃścaiva sarvaśaḥ //",
+      "who": "kalki_pur",
+      "detail": "The tenth appearance is prospective. The demonstrative adds no fresh Mahāyuga number.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "VA10",
+      "work": "Vāyu",
+      "ref": "Uttara 36.103–104",
+      "sa": "एते लोकहितार्थाय प्रादुर्भावा महात्मनः। अस्मिन्नेव युगे क्षीणे सन्ध्या श्लिष्टे भविष्यति ।। ३६.१०३ ।। कल्किर्विष्णुयशा नाम पाराशर्यः प्रतापवान्। दशमो भाव्यसम्भूतो याज्ञवल्क्यपुरःसरः ।। ३६.१०४ ।।",
+      "who": "kalki_pur",
+      "detail": "The tenth appearance is prospective. The demonstrative adds no fresh Mahāyuga number.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR10",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.103–105",
+      "sa": "kuruvīrāśca nihatāḥ pārthivā ye rasātale / ete lokahitārthāya prādurbhāvā mahātmanaḥ // asminneva yuge kṣīṇe saṃdhyāśiṣṭe bhaviṣyati / kalkirviṣṇuyaśā nāma pārāśaryaḥ pratāpavān // daśamo bhāvyasaṃbhūto yājñavalkyapurassaraḥ / anukarṣansa vai senāṃ hastyaśvarathasaṃkulām //",
+      "who": "kalki_pur",
+      "detail": "The tenth appearance is prospective. The demonstrative adds no fresh Mahāyuga number.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "VA11",
+      "work": "Vāyu",
+      "ref": "Uttara 9.47–48",
+      "sa": "षष्टिशतसहस्राणि वर्षाणान्तु स रावणः । देवतानां ऋषीणाञ्च घोरं कृत्वा प्रजागरम् ।। ९.४७ ।। त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात्। रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान् ।। ९.४८ ।।",
+      "who": "rama_dasharathi;ravana",
+      "detail": "Explicit 24th Tretā for the destruction of Rāvaṇa and his group.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_९"
+    },
+    {
+      "id": "BR11",
+      "work": "Brahmāṇḍa",
+      "ref": "2.8.54",
+      "sa": "tretāyuge caturviṃśe rāvaṇastapasaḥ kṣayāt / rāmaṃ dāśarathiṃ prāpya sagaṇaḥ kṣayamīyivān",
+      "who": "rama_dasharathi;ravana",
+      "detail": "The same two pādas on Rāvaṇa and Daśarathi in the 24th Tretā.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA11",
+      "work": "Matsya",
+      "ref": "69.5–8",
+      "sa": "asmādrathaṃtarātkalpāt trayoviṃśāt punaryadā vārāho bhavitā kalpas tasya manvantare śubhe // vaivasvatākhye saṃjāte saptame saptalokakṛt dvāparākhyaṃ yugaṃ tadvad aṣṭāviṃśatimaṃ jaguḥ // tasyānte sa mahādevo vāsudevo janārdanaḥ bhārāvataraṇārthāya tridhā viṣṇurbhaviṣyati // dvaipāyana ṛṣistadvad rauhiṇeyo 'tha keśavaḥ kaṃsādidarpamathanaḥ keśavaḥ kleśanāśanaḥ //",
+      "who": "vyasa;balarama;krishna;manu_vaivasvata",
+      "detail": "Parallel Vārāha prophecy with 28th Dvāpara and trayoviṃśāt. Retain both differences from Padma.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "MA12",
+      "work": "Matsya",
+      "ref": "47.242–245 · Sanskrit Wikisource revision 368480",
+      "sa": "पञ्चमः पञ्चदश्यां च त्रेतायां संबभूव ह । मान्धाता चक्रवर्ती तु तदोत्तङ्कपुरःसरे 242 । एकोनविंश्यां त्रेतायां सर्वक्षत्रान्तकृद्विभुः । जामदग्न्यस्तथा षष्ठो विश्वामित्रपुरःसरः 243 । चतुर्विंशे युगे रामो वसिष्ठेन पुरोधसा । सप्तमो रावणस्यार्थे जज्ञे दशरथात्मजः 244 । अष्टमे द्वापरे विष्णुरष्टाविंशे पराशरात् । वेदव्यासस्तथा जज्ञे जातूकर्ण्यपुरःसरः 245 ।",
+      "who": "mandhatr;parasurama;rama_dasharathi;vyasa",
+      "detail": "Correction to IC15. This revision prints 244 for Rāma and 242 for Māndhātṛ.",
+      "url": "https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_४७"
+    },
+    {
+      "id": "VA12",
+      "work": "Vāyu",
+      "ref": "Uttara 36.113",
+      "sa": "पञ्चविंशोत्थिते कल्पे पञ्चविंशति वै समाः। विनिघ्नन् सर्व्वभूतानि मानुषानेव सर्व्वशः ।। ३६.११३ ।।",
+      "who": "kalki_pur",
+      "detail": "Later 25 and kalpa language is separate from the Rāma birth clause.",
+      "url": "https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_३६"
+    },
+    {
+      "id": "BR12",
+      "work": "Brahmāṇḍa",
+      "ref": "2.73.113",
+      "sa": "aṃśena triṣu lokeṣu tāstā yonīḥ prapatsyate / pañcaviṃśe sthitaḥ kalpe pañcaviṃśatsa vai samāḥ //",
+      "who": "kalki_pur",
+      "detail": "Pañcaviṃśe ... kalpe and 25 years occur later. No assignment to Rāma.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmANDapurANa.htm"
+    },
+    {
+      "id": "MA13",
+      "work": "Matsya",
+      "ref": "47.251",
+      "sa": "pañcaviṃśe sthitaḥ kalkiś caritārthaḥ sasainikaḥ śūdrān saṃśodhayitvā tu samudrāntaṃ ca vai svayam //",
+      "who": "kalki_pur",
+      "detail": "Pañcaviṃśe without a secure common unit here. Do not backfill a cycle.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_matsyapurANa1-176.htm"
+    },
+    {
+      "id": "LB01",
+      "work": "Laghu-bhāgavatāmṛta",
+      "ref": "1.3.78",
+      "sa": "kauśalyāyāṃ daśarathān navadūrvādala-dyutiḥ | tretāyām āvirabhavat caturviṃśe caturyuge | bharatena sumitrāyā nandanābhyāṃ ca saṃyutaḥ",
+      "who": "rama_dasharathi;dasharatha;kausalya;bharata;laksmana;satrughna",
+      "detail": "Tretā in caturyuga 24, with Bharata and Sumitrā’s two sons. No Manu or Kalpa.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rUpagosvAmin-laghubhAgavatAmRta.htm"
+    },
+    {
+      "id": "LB02",
+      "work": "Laghu-bhāgavatāmṛta",
+      "ref": "1.3.80",
+      "sa": "pādme bharata-śatrughnau śaṅkha-cakratayoditau | śrī-lakṣmaṇas tu tatraiva śeṣa ity abhiśabditaḥ",
+      "who": "bharata;laksmana;satrughna",
+      "detail": "Pādme governs the brothers’ identities here. It does not label verse 78 as a Padma quotation.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rUpagosvAmin-laghubhAgavatAmRta.htm"
+    },
+    {
+      "id": "BH73",
+      "work": "Bhāgavata",
+      "ref": "9.10.52 GRETIL · 9.10.51 parallel",
+      "sa": "tretāyāṃ vartamānāyāṃ kālaḥ kṛtasamo 'bhavat / rāme rājani dharmajñe sarvabhūtasukhāvahe",
+      "who": "rama_dasharathi",
+      "detail": "Tretā under Rāma resembles Kṛta. This concerns the reign. No ordinal.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAgavatapurANa.htm"
+    },
+    {
+      "id": "YV73A",
+      "work": "Yogavāsiṣṭha",
+      "ref": "Nirvāṇa Pūrva 6.1.22.22–25",
+      "sa": "इतिहासं महाश्चर्यमन्यं रामायणामिधम् … वाल्मीकिनाम्ना जीवेन तेनैवान्येन वा कृतम् । एतच्च द्वादशं वारं क्रियते विस्मृतिं गतम् ।। २५",
+      "who": "bhusunda;valmiki",
+      "detail": "The named agent may be the same person or another.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "MU73A",
+      "work": "Mokṣopāya",
+      "ref": "6.23.25",
+      "sa": "vālmīkināmnā jīvena tenaivānyena cākṣatam / etat tad dvādaśaṃ vāraṃ kriyate vismṛtiṃ gatam //",
+      "who": "bhusunda;valmiki",
+      "detail": "The named agent may be the same person or another.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "YV73B",
+      "work": "Yogavāsiṣṭha",
+      "ref": "Nirvāṇa Pūrva 6.1.22.26–27",
+      "sa": "द्वितीयमेतस्य समं भारतं नाम नामतः । स्मरामि प्राक्तनव्यासकृतं जगति विस्मृतम् ।। २६ व्यासाभिधेन जीवेन तेनैवान्येन वा कृतम् । एतत्तु सप्तमं वारं क्रियते विस्मृतिं गतम् ।। २७",
+      "who": "bhusunda;vyasa",
+      "detail": "A telling by one called Vyāsa.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "MU73B",
+      "work": "Mokṣopāya",
+      "ref": "6.23.27",
+      "sa": "vyāsābhidhena jīvena tathaivānyena cākṣatam / etat tu saptamaṃ vāraṃ kriyate vismṛtiṃ gatam //",
+      "who": "bhusunda;vyasa",
+      "detail": "A telling by one called Vyāsa.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "YV73C",
+      "work": "Yogavāsiṣṭha",
+      "ref": "Nirvāṇa Pūrva 6.1.22.30",
+      "sa": "राक्षसक्षतये विष्णोर्महीमवतरिष्यतः । अधुनैकादशं जन्म रामनाम्नो भविष्यति ।। 6.1.22.३०",
+      "who": "bhusunda;rama;vishnu",
+      "detail": "Future tense. Ten prior occurrences if counted continuously.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "MU73C",
+      "work": "Mokṣopāya",
+      "ref": "6.23.30",
+      "sa": "rākṣasakṣataye viṣṇor mahīm avatariṣyataḥ / adhunaikādaśaṃ janma rāmanāmno bhaviṣyati //",
+      "who": "bhusunda;rama;vishnu",
+      "detail": "Future tense. Ten prior occurrences if counted continuously.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "YV73D",
+      "work": "Yogavāsiṣṭha",
+      "ref": "Nirvāṇa Pūrva 6.1.22.32",
+      "sa": "वसुदेवगृहे विष्णोर्भुवो भारनिवृत्तये । अधुना षोडशं जन्म भविष्यति मुनीश्वर ।। ३२",
+      "who": "bhusunda;vishnu;o82_vasudeva",
+      "detail": "Future tense. The number qualifies birth. The householder is Vasudeva.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    },
+    {
+      "id": "MU73D",
+      "work": "Mokṣopāya",
+      "ref": "6.23.31",
+      "sa": "vasudevagṛhe viṣṇor bhuvo bhāranivṛttaye / adhunā ṣoḍaśaṃ janma bhaviṣyati munīśvara //",
+      "who": "bhusunda;vishnu;o82_vasudeva",
+      "detail": "Future tense. The number qualifies birth. The householder is Vasudeva.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "MU73E",
+      "work": "Mokṣopāya",
+      "ref": "6.23.32",
+      "sa": "nārasiṃhena vapuṣā hiraṇyakaśipuṃ hariḥ / jaghāna vāratritayaṃ mṛgendra iva vāraṇam //",
+      "who": "bhusunda;narasimha",
+      "detail": "Narasiṃha follows the sixteenth birth here.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm"
+    },
+    {
+      "id": "YV73E",
+      "work": "Yogavāsiṣṭha",
+      "ref": "6.1.22.31",
+      "sa": "नारसिंहेन वपुषा हिरण्यकशिपुं हरिः । जघान वारत्रितयं मृगेन्द्र इव वारणम् ।। ३१",
+      "who": "bhusunda;narasimha",
+      "detail": "Three slayings precede the sixteenth birth here.",
+      "url": "https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२"
+    }
+  ],
+  "series": [
+    [
+      "Opening frame",
+      "Cākṣuṣa → Vaivasvata",
+      "Cākṣuṣa → Vaivasvata",
+      "Cākṣuṣa → Vaivasvata",
+      "Nārāyaṇa or his portion belongs to Cākṣuṣa. The sacrifice follows in Vaivasvata. The agency differs. No numbered cycle.",
+      "MA01 VA01 BR01"
+    ],
+    [
+      "Narasiṃha",
+      "4 · yugākhyā",
+      "4 · yugākhyā",
+      "4 · yugākhyā",
+      "The fourth yuga designation and second appearance are distinct ordinals. No phase supplied here.",
+      "MA02 VA02 BR02"
+    ],
+    [
+      "Vāmana",
+      "7 · Tretā",
+      "7 · Tretā",
+      "Bali episode only",
+      "Brahmāṇḍa narrates Bali and the strides without the corresponding seventh-yuga clause at this point.",
+      "MA03 VA03 BR03"
+    ],
+    [
+      "Dattātreya",
+      "First Tretā",
+      "10th Tretā",
+      "10th Tretā",
+      "Preserve prathame against daśame. The transition counts three divine and seven human appearances.",
+      "MA04 VA04 BR04"
+    ],
+    [
+      "Māndhātṛ",
+      "15 · Tretā",
+      "15 · Tretā, reign",
+      "15 · Tretā",
+      "Vāyu reads māndhātuś cakravarttitve, a reign context. The other two use the nominative.",
+      "MA05 VA05 BR05"
+    ],
+    [
+      "Jāmadagnya",
+      "19 · Tretā",
+      "19 · Tretā",
+      "19 · Tretā",
+      "Sixth in the list, 19th Tretā. Keep Padma 2.5.61 separate.",
+      "MA06 VA06 BR06"
+    ],
+    [
+      "Daśaratha’s son",
+      "24 · yuga",
+      "24 · yuga",
+      "24 · yuga",
+      "Seventh manifestation. The adjective 24th modifies yuga. The birth clause does not specify the phase.",
+      "MA07 VA07 BR07"
+    ],
+    [
+      "Vedavyāsa",
+      "28 · Dvāpara",
+      "28 · Dvāpara",
+      "28 · Dvāpara",
+      "Parāśara’s son in the 28th Dvāpara. The eighth ordinal belongs to the series.",
+      "MA08 VA08 BR08"
+    ],
+    [
+      "Ninth entry",
+      "Buddha · no index here",
+      "Vṛṣṇi · end of Dvāpara 28",
+      "Vṛṣṇi · end of Dvāpara 28",
+      "Matsya names Buddha. The other lists refer to Devakī and Vasudeva, then the Vṛṣṇi birth.",
+      "MA09 VA09 BR09"
+    ],
+    [
+      "Kalki",
+      "That yuga, junction",
+      "This yuga, junction",
+      "This yuga, junction",
+      "The tenth appearance is prospective. The demonstrative adds no fresh Mahāyuga number.",
+      "MA10 VA10 BR10"
+    ]
+  ],
+  "cases": [
+    [
+      "24 · Birth",
+      "Daśaratha’s son",
+      "24th yuga, seventh appearance",
+      "Vaivasvata by list context. Kalpa unstated.",
+      "MA07 VA07 BR07 MA12 MA01 VA01 BR01"
+    ],
+    [
+      "24 · Battle",
+      "Rāvaṇa meets Daśarathi",
+      "24th Tretā",
+      "Two closely parallel accounts of his destruction. The birth is a separate event.",
+      "VA11 BR11"
+    ],
+    [
+      "24 · Caturyuga",
+      "Rāma and his brothers",
+      "Tretā in caturyuga 24",
+      "The later Sanskrit work is explicit. The Bhāgavata describes the reign.",
+      "LB01 LB02 BH73"
+    ],
+    [
+      "27 · Aditi’s son",
+      "Rāma in a promise",
+      "27th Tretā",
+      "Human parents, Manu and Kalpa are open. Different from the earlier Jamadagni clause.",
+      "PA03 PA01 PA02 PA04 PA05"
+    ],
+    [
+      "27 · Indra check",
+      "Suvrata and Vasudatta",
+      "Present office",
+      "The promise is future. A present office cannot date all promised descents.",
+      "PA06 PA07 PA15 PA08 PA13"
+    ],
+    [
+      "27 · Chapter",
+      "Cākṣuṣa passes",
+      "Chapter 27, verses 26–27",
+      "A transition to Vaivasvata. The title counts the chapter.",
+      "PA11 PA12 PA16 PA17"
+    ],
+    [
+      "27 · Age",
+      "Planned installation",
+      "Year 27",
+      "The word is varṣe. Year 15 plus twelve years leads to 27.",
+      "PA09 PA14"
+    ],
+    [
+      "27 or 28 · Dvāpara",
+      "Dvaipāyana, Rauhiṇeya and Keśava",
+      "Padma 27, Matsya 28",
+      "Both name Vārāha and Vaivasvata. Neither dates the Rāma promise.",
+      "PA10 MA11 PA04"
+    ],
+    [
+      "25 · Kalki check",
+      "Later expressions",
+      "Differences in the word kalpa",
+      "Keep the twenty-five language separate from the Rāma clauses.",
+      "VA12 BR12 MA13"
+    ]
+  ],
+  "counts": [
+    [
+      "Rāmāyaṇa",
+      "12",
+      "Composition",
+      "The named agent may be the same person or another.",
+      "YV73A MU73A"
+    ],
+    [
+      "Bhārata",
+      "7",
+      "Composition",
+      "A telling by one called Vyāsa.",
+      "YV73B MU73B"
+    ],
+    [
+      "Viṣṇu named Rāma",
+      "11",
+      "Birth",
+      "Future tense. Ten prior occurrences if counted continuously.",
+      "YV73C MU73C"
+    ],
+    [
+      "Viṣṇu in Vasudeva’s house",
+      "16",
+      "Birth",
+      "Future tense. The number qualifies birth. The householder is Vasudeva.",
+      "YV73D MU73D"
+    ]
+  ],
+  "charts": [
+    [
+      "Vālmīki",
+      "Unnamed internally",
+      "7 · strong correspondence",
+      "Tretā · 24 external only",
+      "Unchanged"
+    ],
+    [
+      "Adhyātma",
+      "Open",
+      "Open",
+      "Tretā · paryāya 28",
+      "Unchanged"
+    ],
+    [
+      "Ānanda",
+      "Multiple Kalpas",
+      "Open",
+      "Tretā · ordinal open",
+      "Unchanged"
+    ],
+    [
+      "Bhūśuṇḍi",
+      "Sārasvata for the promises",
+      "Open",
+      "22 / 26 / 30 locally",
+      "Unchanged"
+    ],
+    [
+      "Adbhuta",
+      "Open",
+      "7 for Kṛṣṇa only",
+      "28 for Kṛṣṇa only",
+      "Unchanged"
+    ],
+    [
+      "Yogavāsiṣṭha",
+      "Open",
+      "Open",
+      "Tretā · 11th Rāma birth",
+      "Unchanged"
+    ],
+    [
+      "Vedānta",
+      "Open",
+      "Open",
+      "Open",
+      "Unchanged"
+    ]
+  ],
+  "review": {
+    "334132": "Svarga 27 · chapter closing",
+    "333886": "Uttara 127 · days and chapter closing",
+    "336645": "Uttara 227 · chapter closing",
+    "407492": "Sṛṣṭi 23 · Dvāpara prophecy",
+    "332873": "Sṛṣṭi 27 · chapter closing",
+    "333739": "Bhūmi 5 · Tretā promise",
+    "333798": "Bhūmi 27 · chapter closing and a separate Manu transition",
+    "336295": "Uttara 27 · chapter closing",
+    "335924": "Pātāla 27 · chapter closing",
+    "335933": "Pātāla 36 · year of proposed installation"
+  }
+}
