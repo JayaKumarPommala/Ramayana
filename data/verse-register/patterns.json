@@ -6998,5 +6998,26 @@
       "90"
     ],
     "formula": "C(7,5)=21; C(6,4)=15"
+  },
+  {
+    "id": "P404",
+    "category": "conditional",
+    "title": "Navamī and Punarvasu solar windows",
+    "topic": "Independent Rāma birth charts",
+    "claim": "Under the common-zero equal-sector test, bright Navamī and Punarvasu imply Sun between 332° and 357°20′.",
+    "limit": "The historical stellar zero and equal-sector convention are not established; explicit Meṣa is in tension under this test.",
+    "refs": [
+      "D02",
+      "G35",
+      "G36",
+      "M01",
+      "M02",
+      "BH04",
+      "BH05"
+    ],
+    "sections": [
+      "91"
+    ],
+    "formula": "S = (M − D) mod 360; M ∈ [80°,93°20′), D ∈ [96°,108°)"
   }
 ]

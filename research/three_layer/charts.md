@@ -1,6 +1,6 @@
 # Independent birth charts — three-layer constraint engine
 
-**Update §90.** The old aggregate Ānanda display below is historical. Use the independent witness rows in §90 and the interactive exaltation chart.
+**Update §§90–91.** The old aggregate Ānanda display below is historical. Use the independent witness rows in §90 and the interactive exaltation chart.
 
 No birth year or angular calibration. Blank signs are unknown, not empty sky.
 Sign boxes are a named layout only; they do not establish degree boundaries.
@@ -1691,3 +1691,23 @@ The conditional five-graha chart for each eligible account independently is Sūr
 The received Vālmīki *vākpatau indunā saha* states rising together. Reading both planets in Cancer is a textual interpretation alongside the Cancer lagna, not an independently measured longitude. The Manohara compound gurugaurāṃśvoḥ remains unresolved. Manohara 12 is an observance context and its scanned edition locator needs checking. The earlier aggregate Ānanda chart is historical and must not be used to transfer fields among passages. No fields were copied from Rāma to other people.
 
 For nodes, retain the user-supplied alternate axes Vṛṣabha/Vṛścika and Mithuna/Dhanu as separate hypotheses. These are not planetary coordinates, no nodes are inserted into the classical five, and no nodal textual attribution is authenticated in this run. The unrelated Balarāma hypothesis was not assessed. See the audit script and logs.
+
+## 91. Source-local birth-chart propagation from ucca and nakṣatra
+
+This section updates the selectable [independent exaltation charts](https://jayakumarpommala.github.io/Ramayana/#astronomy/exaltation-charts). The user-supplied traditional five chart remains visible as a hypothesis. A natal planet degree is not supplied by its paramocca degree. The conditional Cancer interpretation of the Moon and Jupiter in Vālmīki is displayed separately from the rising-together wording. No graha is inferred from a neighbouring person's chart.
+
+Using the existing diagnostic convention, measure Sun S and Moon M in degrees from the same zero. Punarvasu M ∈ [80°,93°20′). A conventional bright Navamī has (M − S) mod 360 ∈ [96°,108°); dark Navamī has [276°,288°). Subtracting the intervals yields open bounds. These are formal constraints under equal 27 sectors, shared zodiac/stellar zero and simultaneous geocentric longitudes. None of those assumptions has been authenticated as this text's historical frame. The original text supplies no stellar zero. No new constants, physical ephemeris or year were used.
+
+| Birth passage | Stated tithi/star and phase | Diagnostic Sun S | Traditional five including Sun Meṣa |
+| --- | --- | --- | --- |
+| Vālmīki received | Navamī, Punarvasu; phase unstated | Bright (332°, 357°20′); dark (152°, 177°20′) | Both branches conflict under the test |
+| Adhyātma | Bright Navamī, Punarvasu; Sun Meṣa stated | (332°, 357°20′) | Textual Sun itself conflicts under the test |
+| Ānanda Manohara 9 | Navamī, Punarvasu; prākpakṣa interpreted bright conditionally; Sun Meṣa stated | (332°, 357°20′) if bright | Textual Sun conflicts under the test |
+| Ānanda Manohara 12 | Bright Navamī, Punarvasu | (332°, 357°20′) | Conflicts under the test; observance context |
+| Bhūśuṇḍi Pūrva 10.2 | Bright Navamī, Punarvasu | (332°, 357°20′) | No natal five-count is stated |
+| Ānanda Sāra 2.4 | Navamī; Punarvasu not stated | Undetermined | No five-count in passage |
+| Vālmīki CE register, Adbhuta, Yogavāsiṣṭha, Vedānta | Insufficient registered natal clues | Undetermined | No assignment |
+
+If the Moon's Cancer position is additionally accepted, Punarvasu intersects Cancer in its fourth equal pāda, M ∈ [90°,93°20′), and bright S ∈ (342°,357°20′) or dark S ∈ (162°,177°20′). This is a hypothesis about placement and geometry, not a stated degree, obliquity or proof of rising conjunction. Jupiter Cancer, Moon Cancer and their dual rising should be distinguished from the explicit rising relationship.
+
+The source-local conclusion is a conditional contradiction, not a historical impossibility. The sign zero and stellar boundaries may differ, or the interpretative assumptions, transmission, event semantics or model could differ. No assumption is silently changed to make the five fit. Mercury's sign, Rāhu and Ketu, inclination and actual positions are undetermined. The user-supplied two node exaltation axes do not set either node at birth. The input examples and boundary checks are reproduced by rama_birth_constraints_v191.py and its structured log. No definite new natal longitude or unique remaining chart was found.

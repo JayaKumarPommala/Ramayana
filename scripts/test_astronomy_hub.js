@@ -586,3 +586,23 @@ for(const [k,out] of [['A','Rāhu Vṛṣabha, Ketu Vṛścika'],['B','Rāhu Mit
 }
 call("astroFindings('90')");assert.equal(elem('astroSection').value,'90');
 console.log('§90 passed ten independent charts and two separate nodal hypotheses.');
+// §91. Check source-local propagation and preserve unavailable data.
+call("research('exaltation-charts')");
+const p91=JSON.parse(D.audits['rama_birth_constraints_v191.json']);
+assert.equal(elem('e90mode').value,'traditional');
+assert.equal(p91.rows.length,10);
+for(const c of p91.rows){
+ elem('e90case').value=c.id;elem('e90case').onchange();
+ assert.equal(elem('e91result').textContent,c.status);
+ if(c.windows.length)assert(elem('e91windows').textContent.includes(c.windows[0][0]));
+ else assert(elem('e91windows').textContent.includes('not determined'));
+}
+assert.deepEqual(p91.rows.find(x=>x.id==='val_received').windows,[['332°00′','357°20′'],['152°00′','177°20′']]);
+call("astroFindings('91')");assert.equal(elem('astroSection').value,'91');
+console.log('§91 passed ten source-local propagation cases.');
+call("research('exaltation-charts')");
+assert.equal((elem('e91wheel').innerHTML.match(/<div style=/g)||[]).length,12);
+assert(elem('e91wheel').innerHTML.includes('Candra ?')&&elem('e91wheel').innerHTML.includes('Bṛhaspati ?'));
+elem('e90case').value='adh';elem('e90case').onchange();assert(elem('e91wheel').innerHTML.includes('Sūrya · stated'));
+elem('e90case').value='an_sara';elem('e90case').onchange();assert(!elem('e91wheel').innerHTML.includes('Maṅgala ?'));
+console.log('§91 twelve-sign chart displays only local or conditional placements.');
