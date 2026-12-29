@@ -1539,3 +1539,35 @@ If the Matsya month repeated identically from day 1, slot(N) = 1 + ((N − 1) mo
 | Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
 | Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
 | Vedānta | Open | Open | Open | Unchanged |
+## §85 · Kalpa names and the test of a repeated month
+
+**Result.** One account can use two designations for a Kalpa. Thirty Kalpas form a month in Matsya and Skanda. No passage reviewed requires the same thirty names in the same order every month. The strongest positive evidence for a returning sequence in this survey belongs to Bhaviṣya’s eighteen. Keep the separate sequences even where a name matches.
+
+| Sanskrit witness | Count from | Order | Scope | Evidence |
+| --- | --- | --- | --- | --- |
+| Matsya 290.9–13 | One month | Ghora 25 → Vārāha 26 → Vairāja 27 | 26 by counting between ordinals | KT38 KT39 KT40 KA01 |
+| Mārkaṇḍeya 46.42–44 · Viṣṇu 1.3.26–28 · Padma Sṛṣṭi 1.3.22–25a | Half-life boundary | Pādma last → Vārāha first | First in second half | KN06 TK05 KA10 |
+| Bhāgavata 3.11.34–36 · Saura 22.9b–10 | Two halves | Pādma past → Vārāha now | No explicit first here | TK09 KN27 |
+| Kūrma Pūrva 5.22–23 | Edited ordinal pair | Pādma 7 → Vārāha 8 | Origin disputed. Keep variants. | TK03 |
+| Skanda Revā 13.41–47 | Narmadā’s survival | Pādma 19 → Vaṭa 20 → Vārāha 21 | 14 + 7. The parallel supplements share this order. | KN07 KN08 KN31 KN32 |
+| Skanda Prabhāsa 7.1.105.45–55 | Past list and present | Śveta … Pitṛ (past) • Vārāha (pratipad) | Next-day adjacency unstated | KN11 KN12 KN13 KN14 |
+| Skanda 2.2.23.55–57 | First morning | Śvetavārāha • Svāyambhuva | Compare the later Manu in 2.1.36 | PM095 PM098 |
+| Bhaviṣya 3.4.6 and 3.4.25 | Bhaviṣya Mahākalpa | Kūrma 1 → Matsya 2 → Śvetavārāha 3 | Two days elapsed after 18,000 | KN15 KN16 KN20 KN25 |
+| Viṣṇudharmottara 3.351.33–34 | Remainder and successor | Varāha / Vārāha → Mātsya | Compare Matsya’s Vairāja and Bhaviṣya’s reversed order | KT42 |
+
+**Test of a single schedule.** Let N be a daytime counted from 1 and r a shift from 0 through 29. Slot(N,r) = 1 + ((N − 1 + r) mod 30). With 50 × 12 × 30 = 18,000 completed days, r = 0 gives Pitṛ → Śveta. Only r = 25 puts Vārāha at 18,001, giving Ghora → Vārāha → Vairāja. No rotation can change the neighbours. Pādma is absent from the Matsya thirty. Zero of thirty rotations reproduces Pādma → Vārāha by name. The test rejects a universal fixed order under exact names. An additional system of aliases would require independent textual evidence.
+
+**Chart delta.** Bhaviṣya Pratisarga 3.4.15.60–63 contrasts other Kalpas with an explicit birth in Śvetavārāha. Its 3.4.25.92,94 separately place Dāśarathi during Vaivasvata and in Tretā’s first quarter. The quarter belongs to a Yuga. Dhanus in 91 is predicated of Purāṇapuruṣa. Neither a nakṣatra quarter nor a natal solar sign follows.
+
+| Tradition | Kalpa | Manvantara | Yuga or local count | Birth data |
+| --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | Unchanged |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | Unchanged |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Unchanged |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | Unchanged |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
+| Vedānta | Open | Open | Open | Unchanged |
+| Bhaviṣya · external | Śvetavārāha · explicit birth | Vaivasvata · separate passage | First quarter of Tretā · 28 possible by continuity | No natal grahas |
+
+Bhaviṣya 3.4.25.50–55,215–218, conditional whole turns of eighteen, 18 × 2,000 = 36,000. After 1,000 turns the next three days are Kūrma → Matsya → Śvetavārāha. In this frame 18,002 are complete and 18,003 is in progress. No conversion to a birth year or change of astronomical inputs. See §85 and kalpa_names_log.jsonl.

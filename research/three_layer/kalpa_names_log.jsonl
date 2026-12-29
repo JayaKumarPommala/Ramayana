@@ -1,0 +1,34 @@
+{"stage": "index", "level": "INFO", "event": "coverage", "detail": {"groups": 85, "records": 34, "counts": [10448, 1805307, 14612, 2423, 960, 5455, 93, 262, 306]}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 0, "boundary": ["Pitṛ", "Śveta", "Nīlalohita"], "position": 26}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 1, "boundary": ["Śveta", "Nīlalohita", "Vāmadeva"], "position": 25}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 2, "boundary": ["Nīlalohita", "Vāmadeva", "Rāthantara"], "position": 24}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 3, "boundary": ["Vāmadeva", "Rāthantara", "Raurava"], "position": 23}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 4, "boundary": ["Rāthantara", "Raurava", "Deva"], "position": 22}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 5, "boundary": ["Raurava", "Deva", "Bṛhat"], "position": 21}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 6, "boundary": ["Deva", "Bṛhat", "Kandarpa"], "position": 20}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 7, "boundary": ["Bṛhat", "Kandarpa", "Sadya"], "position": 19}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 8, "boundary": ["Kandarpa", "Sadya", "Īśāna"], "position": 18}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 9, "boundary": ["Sadya", "Īśāna", "Tamas"], "position": 17}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 10, "boundary": ["Īśāna", "Tamas", "Sārasvata"], "position": 16}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 11, "boundary": ["Tamas", "Sārasvata", "Udāna"], "position": 15}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 12, "boundary": ["Sārasvata", "Udāna", "Gāruḍa"], "position": 14}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 13, "boundary": ["Udāna", "Gāruḍa", "Kaurma"], "position": 13}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 14, "boundary": ["Gāruḍa", "Kaurma", "Nārasiṃha"], "position": 12}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 15, "boundary": ["Kaurma", "Nārasiṃha", "Samāna"], "position": 11}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 16, "boundary": ["Nārasiṃha", "Samāna", "Āgneya"], "position": 10}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 17, "boundary": ["Samāna", "Āgneya", "Soma"], "position": 9}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 18, "boundary": ["Āgneya", "Soma", "Mānava"], "position": 8}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 19, "boundary": ["Soma", "Mānava", "Pumān"], "position": 7}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 20, "boundary": ["Mānava", "Pumān", "Vaikuṇṭha"], "position": 6}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 21, "boundary": ["Pumān", "Vaikuṇṭha", "Lakṣmī"], "position": 5}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 22, "boundary": ["Vaikuṇṭha", "Lakṣmī", "Sāvitrī"], "position": 4}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 23, "boundary": ["Lakṣmī", "Sāvitrī", "Ghora"], "position": 3}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 24, "boundary": ["Sāvitrī", "Ghora", "Vārāha"], "position": 2}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 25, "boundary": ["Ghora", "Vārāha", "Vairāja"], "position": 1}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 26, "boundary": ["Vārāha", "Vairāja", "Gauri"], "position": 30}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 27, "boundary": ["Vairāja", "Gauri", "Māheśvara"], "position": 29}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 28, "boundary": ["Gauri", "Māheśvara", "Pitṛ"], "position": 28}}
+{"stage": "month", "level": "INFO", "event": "rotation", "detail": {"offset": 29, "boundary": ["Māheśvara", "Pitṛ", "Śveta"], "position": 27}}
+{"stage": "month", "level": "INFO", "event": "expected_rejection", "detail": "0 of 30 match Pādma → Vārāha by exact labels"}
+{"stage": "turn", "level": "INFO", "event": "conditional", "detail": {"triplet": ["Kūrma", "Matsya", "Śvetavārāha"], "turns_elapsed": 1000, "elapsed": 18002, "current": 18003}}
+{"stage": "charts", "level": "INFO", "event": "complete", "detail": {"independent": 7, "external": 1, "natal_changes": 0}}

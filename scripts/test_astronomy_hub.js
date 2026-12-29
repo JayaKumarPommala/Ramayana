@@ -519,3 +519,23 @@ for(const [n,k] of [[18000,'Pitṛ'],[18001,'Śveta'],[18026,'Vārāha'],[18008,
 }
 call("astroFindings('84')");assert.equal(elem('astroSection').value,'84');
 console.log('§84 checked calendar comparisons, four scenarios and evidence.');
+// §85. Verify every comparison, the search and all offsets against the Python log.
+call("research('kalpa-names')");
+const kn75=JSON.parse(D.audits['kalpa_names.json']);
+assert.equal(kn75.sources.length,34);assert.equal(kn75.charts.length,8);
+assert(kn75.sources.every(s=>D.facts.some(f=>f.fact_id===s.id&&f.original_sanskrit_key===s.sa)));
+assert(elem('knProof').innerHTML.includes('प्रतिपद्ब्रह्मणो'));
+for(const [i,n] of [9,7,4].entries())for(let j=0;j<n;j++){
+ elem('knPick').value=i+'-'+j;elem('knPick').onchange();
+ assert(elem('knProof').innerHTML.includes('lang="sa"')&&!elem('knProof').innerHTML.includes('undefined'));
+}
+const offsets75=D.audits['three_layer/kalpa_names_log.jsonl'].trim().split('\n').map(s=>JSON.parse(s)).filter(x=>x.event==='rotation');
+assert.equal(offsets75.length,30);
+for(const {detail:t} of offsets75){
+ elem('knShift').value=String(t.offset);elem('knShift').onchange();
+ assert(elem('knResult').textContent.includes(t.boundary.slice(0,2).join(' → ')+'. Vārāha falls on day '+t.position+'.'));
+ assert.equal((elem('knMonth').innerHTML.match(/<span /g)||[]).length,30)
+}
+elem('knQuery').value='रामो जातः परात्परः';elem('knQuery').oninput();assert(elem('knCount').textContent.startsWith('1 of '));
+call("astroFindings('85')");assert.equal(elem('astroSection').value,'85');
+console.log('§85 passed 20 comparisons, 30 rotations and Sanskrit search.');

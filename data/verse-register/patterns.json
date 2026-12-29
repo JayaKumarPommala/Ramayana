@@ -6533,5 +6533,185 @@
       "84"
     ],
     "formula": ""
+  },
+  {
+    "id": "P378",
+    "category": "observed",
+    "title": "A second designation",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Bhāva and Darśa occur within the same numbered account.",
+    "limit": "Darśa also denotes a rite.",
+    "refs": [
+      "KT28",
+      "KN01",
+      "KT29"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P379",
+    "category": "variants",
+    "title": "Short and expanded names",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Varāha and Vārāha refer to one interval locally. Bhaviṣya links Varāha to Śvetavārāha.",
+    "limit": "Vāyu distinguishes Śveta and Vārāha by tense.",
+    "refs": [
+      "KT42",
+      "KN15",
+      "KN18",
+      "KN02"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P380",
+    "category": "observed",
+    "title": "Pratipad in Prabhāsa",
+    "topic": "Kalpa names and recurrence",
+    "claim": "The named series is past and current Vārāha is pratipad.",
+    "limit": "The text does not require a return to Śveta.",
+    "refs": [
+      "KN11",
+      "KN12",
+      "KN13",
+      "KN14"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P381",
+    "category": "derived",
+    "title": "Moving the first day",
+    "topic": "Kalpa names and recurrence",
+    "claim": "All thirty rotations preserve Ghora before Vārāha.",
+    "limit": "Only ordered names are tested.",
+    "refs": [
+      "KT38",
+      "KT39",
+      "KN06"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": "slot(N,r) = 1 + ((N − 1 + r) mod 30)"
+  },
+  {
+    "id": "P382",
+    "category": "variants",
+    "title": "The Narmadā sequence",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Vaṭa intervenes between Pādma and Vārāha.",
+    "limit": "Parallel recensions have one sequence.",
+    "refs": [
+      "KN07",
+      "KN08",
+      "KN31",
+      "KN32"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": "14 + 7 = 21"
+  },
+  {
+    "id": "P383",
+    "category": "conditional",
+    "title": "Two thousand turns",
+    "topic": "Kalpa names and recurrence",
+    "claim": "The eighteen-name list fits the half count and the following three days.",
+    "limit": "A turn must traverse all eighteen. Other scales occur.",
+    "refs": [
+      "KN16",
+      "KN17",
+      "KN19",
+      "KN20"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": "18 × 2000 = 36000"
+  },
+  {
+    "id": "P384",
+    "category": "excluded",
+    "title": "What recurs",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Beings, the creator’s names, recreation and monthly worship are separate subjects.",
+    "limit": "None establishes a fixed monthly name cycle.",
+    "refs": [
+      "KN03",
+      "KN04",
+      "KN09",
+      "KN10"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P385",
+    "category": "unresolved",
+    "title": "Predecessor labels",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Pādma, Ghora, Aghora and Vaṭa remain separate entries.",
+    "limit": "An explicit equation or aligned double list would change this.",
+    "refs": [
+      "KN05",
+      "KN06",
+      "KN08",
+      "KT38",
+      "TK03"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P386",
+    "category": "observed",
+    "title": "A named Rāma birth",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Bhaviṣya contrasts other Kalpas with Rāma born in Śvetavārāha.",
+    "limit": "No transfer into a Rāmāyaṇa.",
+    "refs": [
+      "KN21",
+      "KN22",
+      "KN23",
+      "KN24"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P387",
+    "category": "conditional",
+    "title": "Dynasty across chapters",
+    "topic": "Kalpa names and recurrence",
+    "claim": "Sudarśana links the Satya question to the next Tretā genealogy, making 28 a local candidate.",
+    "limit": "The Rāma verses give no ordinal. The return date belongs to Sudarśana.",
+    "refs": [
+      "KN25",
+      "KN33",
+      "KN34",
+      "KN26",
+      "KN24"
+    ],
+    "sections": [
+      "85"
+    ],
+    "formula": ""
   }
 ]
