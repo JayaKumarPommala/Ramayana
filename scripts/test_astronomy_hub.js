@@ -623,3 +623,17 @@ assert.notEqual(rev92.examples[0].mercury,rev92.examples[1].mercury);
 assert.notEqual(rev92.examples[0].rahu,rev92.examples[1].rahu);
 call("astroFindings('92')");assert.equal(elem('astroSection').value,'92');
 console.log('§92 passed ten source-local reverse constraints and underdetermination examples.');
+// §93. Later omens do not become natal coordinates.
+call("research('exaltation-charts')");
+const rev93=JSON.parse(D.audits['budha_nodes_reverse_v193.json']);
+assert.equal(rev93.rows.length,10);assert.equal(rev93.candidate_signs.length,7);
+for(const row of rev93.rows){
+ elem('e90case').value=row.id;elem('e90case').onchange();
+ assert(elem('e93domains').innerHTML.includes(row.mercury));
+ assert(elem('e93domains').innerHTML.includes(row.rahu));
+ assert(elem('e93domains').innerHTML.includes(row.ketu));
+}
+assert(rev93.rows.find(r=>r.id==='val_received').mercury.includes('[0°,114°)'));
+assert(rev93.rows.find(r=>r.id==='bhusundi').mercury.includes('Unknown'));
+call("astroFindings('93')");assert.equal(elem('astroSection').value,'93');
+console.log('§93 passed ten source-local Budha/node domains.');

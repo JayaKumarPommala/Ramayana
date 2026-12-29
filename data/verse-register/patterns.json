@@ -7039,5 +7039,29 @@
       "92"
     ],
     "formula": "M = S + D; S ∈ [0°,30°), D ∈ [96°,108°), M ∈ [96°,138°)"
+  },
+  {
+    "id": "P406",
+    "category": "conditional",
+    "title": "Budha and the inner-orbit bound",
+    "topic": "Independent Rāma birth charts",
+    "claim": "Under the supplied Meṣa Sun and an additional Mercury-interior geometry, Budha lies within 90° of the Sun. With the conditional Cancer Moon branch, seven sign portions remain.",
+    "limit": "The 90° bound is necessary and does not establish a physical orbit. Later Rohiṇī and Rāhu episodes cannot be back-propagated without displacement or a motion model.",
+    "refs": [
+      "R03",
+      "G06",
+      "G07",
+      "G22",
+      "G48",
+      "G49",
+      "D02",
+      "M01",
+      "M02",
+      "NR07"
+    ],
+    "sections": [
+      "93"
+    ],
+    "formula": "B_birth = B_event − ΔB (mod 360); ΔB unknown"
   }
 ]

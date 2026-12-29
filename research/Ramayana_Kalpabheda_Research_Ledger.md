@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.82 • 29 December 2026
+**Version:** 1.83 • 29 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -7384,3 +7384,38 @@ If *exactly* five out of the seven grahas are exalted and those five are the use
 | Ānanda Sāra, Vālmīki CE register, Adbhuta, Yogavāsiṣṭha, Vedānta | Insufficient registered natal constraints for this calculation. | Unresolved. |
 
 Two distinct logical longitude assignments were tested to demonstrate that even accepting these hypotheses does not determine Mercury or the nodes. They are algebraic witnesses only. They do not validate simultaneous physical planetary motions or visibility. The executable reverse_birth_v192.py logs both and checks the open and closed bounds and an intentional error fixture.
+
+## 93. Budha, Rāhu and Ketu reverse constraints
+
+**[Open the independent birth charts](https://jayakumarpommala.github.io/Ramayana/#astronomy/exaltation-charts).** Select the desired source. The §93 panel shows the conditional Budha domain and node status with source-local event clues. The user-supplied five-graha mapping and both node exaltation axes remain separate hypotheses. No natal chart of one Rāmāyaṇa is used to fill another.
+
+### 93.1 Later observations and their times
+
+Vālmīki critical edition 2.36.10 (G07) in the departure episode reads त्रिशङ्कुर्लोहिताङ्गश्च बृहस्पतिबुधावपि / दारुणाः सोममभ्येत्य ग्रहाः सर्वे व्यवस्थिताः. The received parallel is 2.41.11. The verb records an approach or association with Soma, not a measured natal conjunction, displacement or period.
+
+The critical edition's battle episode 6.90.27 (G22) gives प्राजापत्यं च नक्षत्रं रोहिणीं शशिनः प्रियाम् / समाक्रम्य बुधस्तस्थौ प्रजानामशुभावहः. The received parallel 6.103.29–30 is G48–49. Rohiṇī is beloved of the Moon in the verse, not a separate natal Moon observation. Rāma–Rāvaṇa as Moon–Rāhu is a simile. The two textual versions do not establish independent celestial observations or a natal longitude.
+
+In received 2.4.18 (G06), astrologers say Sun, Mars and Rāhu afflict Daśaratha's unnamed star. This refers to a later reported omen and does not locate the node at Rāma's birth. CE 7.35.31,35 (CF13–14) describes Hanumān's later leap and Rāhu seeking the Sun at parvan. The timing is not established as Rāma's birth and it supplies no natal node degree. Ānanda Sāra 4.4.5 (NR07) names Rāhu and Ketu in an invocation, without a natal position. Manohara 9's separate Aṣṭamī ritual *punarvasubudhopetām* is not the Navamī birth assertion.
+
+### 93.2 Conditional Mercury domain
+
+Under the user-supplied Sun-in-Meṣa hypothesis, S ∈ [0°,30°). If one adds the physical hypothesis that Mercury's heliocentric distance is strictly less than Earth's, vector geometry gives a geocentric Sun–Mercury angular separation below 90°. For ecliptic latitude in the ordinary range this requires |Δ longitude| < 90°. Consequently Budha's natal longitude belongs to (270°,360°) ∪ [0°,120°), spanning Makara through Karkaṭa. This is a **necessary** bound, not an actual 90° maximum elongation and not evidence that all those locations can occur with the five other planets. The geometry introduces no numerical orbital rate or adjustable constant. It is an explicitly added physical model and is not supplied by the Rāmāyaṇa verses.
+
+If Vālmīki's Moon is also read in Karkaṭa and the Meṣa-Sun/bright-Navamī branch of §92 is accepted, S ∈ [0°,24°). The necessary Budha domain narrows to (270°,360°) ∪ [0°,114°). The possible portions are Makara (0° excluded), Kumbha, Mīna, Meṣa, Vṛṣabha, Mithuna and Karkaṭa below 24°. This retains seven rāśis. Without the interior-orbit hypothesis, only the conditional exactly-five exclusion of Kanyā remains. The ordinary nodal opposition ΩK = ΩR + 180° is a relation, not a longitude or a selection of either user-provided exaltation axis.
+
+### 93.3 Back-propagating the Rohiṇī event
+
+A sector interpretation is an additional model of *samākramya*. If Rohiṇī is the equal sector [40°,53°20′) in the stellar frame, and the §92 Cancer-Moon offset d remains fixed through the later event, d ∈ (2°40′,40°) gives later Budha longitude (42°40′,93°20′) in the sign frame. This is a conditional **later-event** window. It does not become a natal window. The text supplies no duration or signed change of longitude linking the two events. In symbols, B_birth = B_event − ΔB (mod 360), with ΔB unknown. A formal modulo displacement can be chosen for each candidate, although that arithmetic is not a demonstration that a physical orbit reaches it at the right time. No speed, birth year, retrograde phase or motion constant is assumed.
+
+### 93.4 Per-source result
+
+| Account | Budha at birth | Rāhu and Ketu at birth |
+| --- | --- | --- |
+| Vālmīki received | Seven conditional sign domains under the assumptions above; otherwise unresolved except conditional non-Kanyā. | Unresolved. Later omens are event-local. |
+| Vālmīki CE register | Unresolved; natal five-count not established in this register. | Unresolved. |
+| Adhyātma | Seven conditional sign domains from explicit Meṣa Sun and interior-orbit geometry. | Unresolved. |
+| Ānanda Manohara 9 | Seven conditional sign domains from explicit Meṣa Sun and interior-orbit geometry. Aṣṭamī ritual is separate. | Unresolved. |
+| Ānanda Manohara 12 | Seven conditional sign domains only under supplied Meṣa hypothesis and interior-orbit geometry. | Unresolved. |
+| Ānanda Sāra, Bhūśuṇḍi, Adbhuta, Yogavāsiṣṭha, Vedānta | Unknown from reviewed birth clues; no transferred solar placement. | Unresolved. |
+
+The executable budha_nodes_reverse_v193.py checks seven algebraic Mercury sign witnesses, two opposite node-axis examples and the shifted Rohiṇī bounds. All are diagnostic points, not physical orbits. Its structured log distinguishes normal cases from an intentional error fixture. Additional measured positions, a trustworthy elapsed time and a specified motion model would be needed to reduce the natal domains. No unique position was established and no chart value or background constant was silently forced.
