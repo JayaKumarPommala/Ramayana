@@ -6942,5 +6942,22 @@
       "87"
     ],
     "formula": "18 × 2000 = 36000, conditional"
+  },
+  {
+    "id": "P401",
+    "category": "unresolved",
+    "title": "Āvarta and manuscript witnesses",
+    "topic": "Bhaviṣya time scales",
+    "claim": "Two digital Sanskrit presentations agree on 26,000 and 2,000 turns.",
+    "limit": "Their manuscript ancestry and the extent of one turn remain unverified.",
+    "refs": [
+      "KN16",
+      "KN17",
+      "KN20"
+    ],
+    "sections": [
+      "88"
+    ],
+    "formula": "18 × 2000 = 36000 only if each turn spans all 18"
   }
 ]

@@ -1633,3 +1633,13 @@ At r = 0, 18,000 days complete 1,000 turns of eighteen and 600 months, exactly 2
 | 3.4.6.28–31 | Virāj and unmanifest-born Brahmā | Link to the two totals unproven |
 
 Natal charts unchanged.
+
+## §88 · Witness and unit audit
+
+| Reading | Sanskrit presentations | Assessment |
+| --- | --- | --- |
+| 26,000 | Wikisource and Khandelwal 2022 presentation | Same reading, manuscript independence unverified |
+| 2,000 āvartas | Wikisource and Khandelwal 2022 presentation | Same reading, scope of a turn unresolved |
+| 36,000 | Conditional multiplication or equal halves | Not an explicit total in these passages |
+
+Seven Rāmāyaṇa charts and the external Bhaviṣya record remain unchanged.
