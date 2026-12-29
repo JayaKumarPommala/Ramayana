@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.78 • 29 December 2026
+**Version:** 1.79 • 29 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -7294,3 +7294,17 @@ The Wikisource Sanskrit of Bhaviṣya Pratisarga 3.4.25.54 reads द्विस
 Verse 54 has mitāvartaiḥ, instrumental plural, in a compound preceded by dvisahasra, two thousand. Eṣām is genitive plural, naturally referring to the eighteen names just listed. A turn or recurrence is a plausible reading, but the verse does not specify whether one turn means one member or a full traversal of all eighteen. Accordingly 18 × 2,000 = 36,000 remains an interpretation. Verse 80's ṣaḍviṃśat-kalpa-sāhasraiḥ directly gives 26,000 kalpas. Verses 78–79 label endings of a yuga, a manvantara and the Purāṇapuruṣa's day with related kalpa terms, the last mukhyakalpa. They supply different contexts but do not identify which meaning applies at 80.
 
 Verse 216 explicitly gives 18,000 elapsed in the first half. A 36,000 lifetime follows only if both halves have equal counts. Difference 10,000 and ratio 18:13 are arithmetic, not a witnessed conversion. A resolution requires the verse in identified manuscript images, shelfmarks, folios and independent transcriptions, plus evidence for the units. No manuscript variant is claimed and no natal coordinate changes.
+
+## 89. Rāma across Kalpas and Tretās
+
+Bhaviṣya Pratisarga 3.4.15.60–63 contrasts अन्यकल्पेषु with कल्पाख्ये श्वेतवाराहे रामो जातः परात्परः. In other Kalpas the text associates Lakṣmaṇa with Śeṣa, Sītā with Lakṣmī and Bharata with Sudarśana. In Śvetavārāha it associates Bharata with Pradyumna and Śatruhā with Aniruddha. The passage gives no fixed interval or count of births per Kalpa. [Sanskrit](https://sa.wikisource.org/w/index.php?oldid=304589).
+
+Vāyu Uttara 9.48 states त्रेतायुगे चतुर्विंशे रावणस्तपसः क्षयात् / रामं दाशरथिं प्राप्य सगणः क्षयमीयिवान्. It assigns the Rāvaṇa encounter to Tretā 24, not a repeating rule. Parallel BR11 is correlated textual evidence. [Sanskrit](https://sa.wikisource.org/wiki/वायुपुराणम्/उत्तरार्धम्/अध्यायः_९).
+
+Bhūśuṇḍi Rāmāyaṇa Pūrva BH01 connects Sārasvata, 22nd Tretā and Rāma's future presence in Ayodhyā. Paścima BH02 mentions his avatāra at the 30th Tretā. Dakṣiṇa SP01 promises that brahmins will attain him in the 26th Tretā, without independently stating a birth there. Their ordinal origins and shared Manvantara are not specified in these excerpts. Differences of 4 or 8 cannot establish a periodic rule from three occurrences.
+
+Rāmatāpanī Upaniṣad, pūrva, 1 identifies Rāma through Raghu's lineage and exposition of the mantra. A narrative section also mentions Sītā and Rāvaṇa. No numbered Kalpa, Manu or fixed interval was located in the passages checked. This is a limited check, not an exhaustive proof about all Upaniṣads. [Sanskrit text](https://www.tititudorancea.org/z/ramatapani_upanishad_sanskrit_devanagari_with_transliteration.htm).
+
+Yoga Vāsiṣṭha Nirvāṇa I 6.22.22–25 is separate from Purāṇas and Upaniṣads. It refers to a Rāmāyaṇa and its twelfth composition. This counts compositions and does not state twelve Rāma births, twelve Kalpas or a fixed interval. [Sanskrit](https://yogavasishtha.com/book/6/chapter/22/).
+
+Conclusion: repeated manifestations in other Kalpas are explicitly mentioned, but no source reviewed here states one Rāma birth in every Tretā or a uniform periodic interval. Existing independent charts remain unchanged.

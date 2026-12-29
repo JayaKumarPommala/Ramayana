@@ -1643,3 +1643,16 @@ Natal charts unchanged.
 | 36,000 | Conditional multiplication or equal halves | Not an explicit total in these passages |
 
 Seven Rāmāyaṇa charts and the external Bhaviṣya record remain unchanged.
+
+## §89 · Rāma recurrence evidence
+
+| Text | Kalpa | Yuga or event | Conclusion |
+| --- | --- | --- | --- |
+| Bhaviṣya 3.4.15.60–63 | Other Kalpas and Śvetavārāha | Rāma born in Śvetavārāha | Recurrence described, no interval |
+| Vāyu 9.48 | Not named in verse | Rāvaṇa and Dāśarathi, 24th Tretā | Event, no fixed periodicity |
+| Bhūśuṇḍi Pūrva | Sārasvata | 22nd Tretā, future Rāma | Manu unstated |
+| Bhūśuṇḍi Dakṣiṇa | Sārasvata | 26th Tretā, attainment | Not explicitly a new birth |
+| Bhūśuṇḍi Paścima | Sārasvata | 30th Tretā, Rāmāvatāra | Identity and count origin open |
+| Rāmatāpanī passages checked | Unstated | Rāma identified and narrated | No periodicity located |
+
+Natal charts unchanged.
