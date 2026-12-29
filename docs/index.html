@@ -283,6 +283,7 @@ function chronologicalRegister(){
  views.forEach(t=>$('co'+t).onclick=()=>view(t));view('Manus');
 }
 function kalpaTimeline(){
+ const ka=JSON.parse(D.audits['kalpa_review.json']);
  const d=JSON.parse(D.audits['kalpa_timeline.json']),m=JSON.parse(D.audits['three_layer/kalpa_timeline_results.json']);
  const keys=Object.keys(d.series),byId=Object.fromEntries(d.sources.map(s=>[s.id,s]));
  const passage=s=>`<article class="card"><b>${esc(s.id+' · '+s.work+' '+s.ref)}</b>
@@ -301,9 +302,24 @@ function kalpaTimeline(){
  #ktRoot .card{margin:.65rem 0;min-width:0}#ktRoot pre{white-space:pre-wrap;overflow-wrap:anywhere}
  #ktRoot input,#ktRoot select{max-width:100%}
  @media(max-width:1200px){#ktRoot .ktTrack{grid-template-columns:repeat(11,minmax(0,1fr));gap:3px}}
- </style><div class="kicker">Astronomical research · §81</div><h1>Named Kalpas</h1>
+ </style><div class="kicker">Astronomical research · §§81, 84</div><h1>Named Kalpas</h1>
  <p>Liṅga places Śvetalohita at 29. Matsya puts Sārasvata at 12 in a month of Brahmā. Each number belongs to its own list. Choose a position to compare the readings.</p>
  <div class="riTabs">${route('astronomy/chronological-register','Chronological register')}${route('astronomy/findings/81','Ledger §81')}${route('astronomy/kalpa-counts','Kalpa counts')}${route('patterns/overview','Patterns')}${route('astronomy/births','Birth charts')}</div>
+ <section id="kaScope">
+ <h2>Which count applies? · §84</h2>
+ <p>Fifty Brahmā years give 18,000 completed daytimes. Padma and Viṣṇu call the next one Vārāha. In Matsya’s month Vārāha comes at 26.</p>
+ <div class="ktFormula"><label for="kaDay"><b>Test a repeating month</b></label>
+ <select id="kaDay"><option value="18001">18,001 · start of year 51</option><option value="18000">18,000 · end of year 50</option><option value="18026">18,026 · position 26</option><option value="18008">18,008 · conditional eighth</option></select>
+ <div id="kaAnswer" aria-live="polite"></div><div id="kaBar" aria-hidden="true" style="display:grid;grid-template-columns:repeat(30,1fr);gap:2px;margin:.6rem 0"></div>
+ <small>Slot = 1 + ((day − 1) mod 30). The selected slot is green. The text supplies the names. Repeating them from day one is a hypothesis.</small></div>
+ <details><summary>Seven witnesses and their starting points</summary>${table(['Text','Count','Scope','IDs'],ka.tests)}
+ <p>Vāyu 23.44 calls Viśvarūpa 33rd. Its description of a dark Kalpa sits between Pītavāsas and Viśvarūpa. No additional transition establishes a 34th.</p></details>
+ <details><summary>All 30 Matsya and 33 Vāyu positions</summary>${table(['Text','Slot','Reading','Ordinal','Note','Records'],ka.rows)}
+ <p>Guṇa classes appear collectively. Individual assignments remain open. For slot 21 keep the reading तत् पुमानिति. The 25th is Ghora.</p></details>
+ <details><summary>Twelve additional Sanskrit records</summary>${ka.sources.map(passage).join('')}</details>
+ <details><summary>Test and log</summary><pre>${esc(D.audits['three_layer/kalpa_review_log.jsonl'])}</pre><pre>${esc(D.audits['three_layer/kalpa_review.py'])}</pre></details>
+ <a href="#astronomy/findings/84">Read the assessment in §84</a>
+ </section>
  <h2>Order within each text</h2>
  <p>Dark green marks a written ordinal. Pale green marks a counted or interpreted position. Peach flags a disputed reading. Brown marks the selection. Rows compare positions only.</p>
  <div id="ktTracks">${tracks}</div>
@@ -324,6 +340,13 @@ function kalpaTimeline(){
  <h2>Sanskrit evidence</h2><p>Search 44 new records and 19 earlier ones by ID, word or source. Pinned digital readings retain spelling variants.</p>
  <label>Search <input id="ktQ" type="search" placeholder="KT42, वाराहे, Liṅga"></label> <span id="ktCount"></span><div id="ktList"></div>
  <details><summary>Calculation files and validation log</summary>${audit}</details></div>`;
+ const day=$('kaDay');day.value='18001';
+ day.onchange=()=>{
+  const n=Number(day.value),pos=1+(n-1)%30,name=d.series.Matsya[pos-1].name;
+  const note={18000:'Padma and Viṣṇu end the first half with Pādma.',18001:'Padma and Viṣṇu start the second half with Vārāha.',18008:'Eighth applies only under the disputed Kūrma reckoning.',18026:'Ghora precedes Vārāha here. No shared origin is established.'};
+  $('kaAnswer').textContent='Position '+pos+' of 30 · '+name+'. '+note[n];
+  $('kaBar').innerHTML=d.series.Matsya.map(x=>'<span title="'+esc(x.n+' · '+x.name)+'" style="height:20px;background:'+(pos===x.n?'#21543d':'#c6cfc3')+'"></span>').join('')
+ };day.onchange();
  const buttons=$('ktTracks').querySelectorAll('button');
  function select(n){
   $('ktN').value=String(n);

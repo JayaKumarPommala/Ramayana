@@ -1,0 +1,5 @@
+{"stage": "positions", "level": "info", "detail": ["Matsya", 30]}
+{"stage": "positions", "level": "info", "detail": ["Vāyu", 33]}
+{"stage": "fixed month hypothesis", "level": "info", "detail": [[18000, 30, "Pitṛ"], [18001, 1, "Śveta"]]}
+{"stage": "expected rejection", "level": "info", "detail": 0}
+{"stage": "complete", "level": "info", "detail": {"sharedOrigin": false, "months": 600, "ordinal": 18001, "birthChanges": 0}}

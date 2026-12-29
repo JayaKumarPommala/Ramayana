@@ -6429,5 +6429,109 @@
       "83"
     ],
     "formula": ""
+  },
+  {
+    "id": "P372",
+    "category": "observed",
+    "title": "The month and the half-life",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "Matsya closes a month with Pitṛ and states thirty. Padma and Viṣṇu place Vārāha first in the second half.",
+    "limit": "The ordinal origins differ.",
+    "refs": [
+      "KT40",
+      "KA01",
+      "KA10",
+      "TK05"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P373",
+    "category": "conditional",
+    "title": "Repeating the same labels",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "A fixed sequence from day one puts day 18,000 at Pitṛ and day 18,001 at Śveta.",
+    "limit": "No verse checked equates these positions with Pādma and Vārāha.",
+    "refs": [
+      "KT32",
+      "KT38",
+      "KT40",
+      "KA10",
+      "TK02"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": "slot(N) = 1 + ((N − 1) mod 30)"
+  },
+  {
+    "id": "P374",
+    "category": "derived",
+    "title": "Counting transitions in Vāyu",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "One interval fits between Pītavāsas 31 and Viśvarūpa 33. Kṛṣṇa names a dark Kalpa in the retrospective.",
+    "limit": "The Sita and Asita readings remain distinct.",
+    "refs": [
+      "KT31",
+      "KA04",
+      "KA06",
+      "KT10"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": "33 − 31 − 1 = 1"
+  },
+  {
+    "id": "P375",
+    "category": "variants",
+    "title": "An apparent second 19",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "Vāyu 21.37 assigns 19 to Vairājaka. Its 22.9 prints 19 after the first 28.",
+    "limit": "Liṅga 1.11.2 supports the proposed 29 without repairing Vāyu.",
+    "refs": [
+      "KA12",
+      "KT30",
+      "KT07"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P376",
+    "category": "unresolved",
+    "title": "Guṇa categories",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "Matsya discusses classes by subject of praise.",
+    "limit": "Individual labels for all thirty require separate evidence.",
+    "refs": [
+      "KA01",
+      "KA02"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": ""
+  },
+  {
+    "id": "P377",
+    "category": "excluded",
+    "title": "Vaivasvata as an ordinal",
+    "topic": "Kalpa lists and the midpoint",
+    "claim": "Matsya 290 ends by identifying Vaivasvata’s continuing Manvantara.",
+    "limit": "The chapter supplies no monthly position for this present.",
+    "refs": [
+      "KA03",
+      "PM098"
+    ],
+    "sections": [
+      "84"
+    ],
+    "formula": ""
   }
 ]

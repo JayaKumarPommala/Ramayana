@@ -508,3 +508,14 @@ for(const [m,s] of [['6','68 positions earlier'],['7','3 positions later'],['','
 elem('trQ').value='सप्तविंशतिके';elem('trQ').oninput();assert.equal(elem('trN').textContent,'1 of 67 records');
 call("astroFindings('83')");assert.equal(elem('astroSection').value,'83');
 console.log('§83 passed 23 comparisons, Sanskrit search and conditional ordering.');
+// §84 · No common origin assumed across the Kalpa series.
+call("research('kalpa-timeline')");
+const ka74=JSON.parse(D.audits['kalpa_review.json']);
+assert.equal(ka74.rows.length,63);assert.equal(ka74.sources.length,12);
+assert(ka74.sources.every(s=>D.facts.some(f=>f.fact_id===s.id&&f.original_sanskrit_key===s.sa)));
+for(const [n,k] of [[18000,'Pitṛ'],[18001,'Śveta'],[18026,'Vārāha'],[18008,'Kandarpa']]){
+ elem('kaDay').value=String(n);elem('kaDay').onchange();assert(elem('kaAnswer').textContent.includes('· '+k+'.'));
+ assert.equal((elem('kaBar').innerHTML.match(/<span /g)||[]).length,30);
+}
+call("astroFindings('84')");assert.equal(elem('astroSection').value,'84');
+console.log('§84 checked calendar comparisons, four scenarios and evidence.');

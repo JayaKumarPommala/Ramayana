@@ -1,6 +1,6 @@
 # Rāmāyaṇa across Kalpas — textual chronology and research ledger
 
-**Version:** 1.73 • 28 December 2026
+**Version:** 1.74 • 28 December 2026
 **Project:** Ramayana • **Prepared for:** Jaya Kumar Pommala  
 **Frozen rule (v1.12):** Independent work-level birth charts for Vālmīki, Adhyātma and Ānanda; no cross-work field transfer. Ānanda-only internal reconciliation is documented in §20; retain individual passage/recension provenance. After every new finding, present and update all three independent birth charts, with explicit delta/source/confidence and unknown fields (§21.1). Three-layer source-local constraint propagation (§22) retains categorical and numeric evidence separately; no assumed celestial coordinate calibration.  
 **Frozen publishing rule (v1.25):** Every astronomical research run updates the permanent **Astronomical research** menu at [the research atlas](https://jayakumarpommala.github.io/Ramayana/#astronomy/overview), including chart deltas, original Sanskrit evidence and source locators, reproducible calculations, failures, unresolved findings, and all new ledger sections. The GitHub build regenerates the hub from canonical registers; existing URLs remain compatible. See §35 and repository AGENTS.md.  
@@ -6513,3 +6513,112 @@ Reproduce with `python -B research/three_layer/treta_check.py`. The optional `--
 | [MU73D · Mokṣopāya 6.23.31](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | vasudevagṛhe viṣṇor bhuvo bhāranivṛttaye / adhunā ṣoḍaśaṃ janma bhaviṣyati munīśvara // | Future tense. The number qualifies birth. The householder is Vasudeva. |
 | [MU73E · Mokṣopāya 6.23.32](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mokSopAya.htm) | nārasiṃhena vapuṣā hiraṇyakaśipuṃ hariḥ / jaghāna vāratritayaṃ mṛgendra iva vāraṇam // | Narasiṃha follows the sixteenth birth here. |
 | [YV73E · Yogavāsiṣṭha 6.1.22.31](https://sa.wikisource.org/wiki/योगवासिष्ठः/प्रकरणम्_६_(निर्वाणप्रकरणस्य_पूर्वार्धम्)/सर्गः_०२२) | नारसिंहेन वपुषा हिरण्यकशिपुं हरिः । जघान वारत्रितयं मृगेन्द्र इव वारणम् ।। ३१ | Three slayings precede the sixteenth birth here. |
+
+## 84. A month of thirty, a sequence of thirty-three and fifty elapsed years
+
+**Assessment.** Fifty years mark the first parārdha boundary in the hundred-year reckoning. With 360 Kalpa daytimes per year, 50 × 360 = 18,000 completed daytimes and 100 × 360 = 36,000 over the lifespan. Equal nights are accounted for separately. Padma and Viṣṇu explicitly place Pādma at the close of the first half and Vārāha first in the second, making it the daytime in progress numbered 18,001. Year 51 day 1 is the resulting calendar expression. It is conditional on this reading. See §§76–78 for the Kūrma variants. Its edited eighth gives 18,007 completed only if counted from that boundary. Skanda supplies the longer name in a separate passage. No lunar day of a human month is being calculated.
+
+| Witness | Count | Reading | Records |
+| --- | --- | --- | --- |
+| Matsya 290.3–13 | 30 Kalpas in a month | Śveta 1 · Kaurma 15 · Vārāha 26 · Pitṛ 30 | KT32 KT35 KT38 KT39 KT40 KA01 |
+| Vāyu 23.43–44 | 33rd since Brahmā attained his station | Viśvarūpa. Different reference point. | KT31 KA07 |
+| Padma 1.3.22–25a | End of first half → first of second | Pādma → Vārāha | KA10 |
+| Viṣṇu 1.3.26–28 | End of first half → first of second | Pādma → Vārāha | TK05 |
+| Bhāgavata 3.11.32–36 | Pādma at end · Vārāha in second half | No explicit prathama in 3.11.36. | TK09 |
+| Kūrma Pūrva 5.15–16, 22–23 | 360 days per year · seventh → eighth in edited text | Pādma → Vārāha. The starting point and variants matter. | TK02 TK03 |
+| Skanda 2.1.36.34–36 | Śvetavarāha · seventh Manu Vaivasvata | Independent name and Manu. No numbered monthly day. | PM098 |
+
+### 84.1 What would a fixed monthly repetition predict?
+
+For one-based daytime N, impose slot(N) = 1 + ((N − 1) mod 30) as a test. With 360 = 12 × 30, the midpoint finishes 600 such months. Day 18,000 would be Pitṛ and 18,001 would be Śveta. Vārāha is 26 in Matsya. Even a rotated list would put Ghora immediately before Vārāha, whereas Padma and Viṣṇu specify Pādma. The claimed repetition and literal equality of names cannot both be inferred. A dual naming scheme is possible but needs independent evidence. The closing reference to Vaivasvata in Matsya 290.24–25 supplies a Manu, without a monthly day.
+
+### 84.2 Corrected sequences
+
+These are local positions. The first proposed Matsya transcription differs substantively at eleven positions, including Vaikuṇṭha at 22. The revised names resolve the sequence. Retain तत् पुमानिति at 21 without forcing a compound, and घोरो at 25. Matsya 290.13–16 describes classes and relative prominence of deities. It does not give a guṇa for each of the thirty positions. The labels saṅkīrṇa, tāmasa, rājasa and sāttvika occur together with the expression rajas-tamo-maya. Attaching a class from a name alone would introduce a new assumption.
+
+Vāyu 23.43–44 gives Viśvarūpa as ordinal 33 relative to attainment of Brahmā’s station. The explicit 31 in 23.1 leaves just 33 − 31 − 1 = 1 interval. The transmitted सितकल्पो in 23.20 is followed by the dark appearance and the transition from a dark Kalpa to Viśvarūpa. Kṛṣṇa is indeed a name in 23.68. The passage explains colour names and does not start another numbered interval. Liṅga 1.14.1 has Asita. No silent change of Sita to Asita is made. The Śveta explanation looks back in 23.57–58. Vāyu 24.8 and 25.90 refer to a past seventh, without appending day 34. The ordinal in Vāyu 22.9 remains unresolved. Thirty-three is a stated endpoint, not a claim that all thirty-three readings are secure or unique.
+
+| Text | Slot | Reading | Ordinal | Comparison | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| Matsya | 1 | Śveta | Explicit |  | KT32 |
+| Matsya | 2 | Nīlalohita | Explicit |  | KT32 |
+| Matsya | 3 | Vāmadeva | Explicit |  | KT32 |
+| Matsya | 4 | Rāthantara | Counted | Rāthantara. No Gāthantara here. | KT32 |
+| Matsya | 5 | Raurava | Explicit |  | KT33 |
+| Matsya | 6 | Deva | Explicit | Deva replaces Prāṇa. | KT33 |
+| Matsya | 7 | Bṛhat | Explicit |  | KT33 |
+| Matsya | 8 | Kandarpa | Explicit |  | KT33 |
+| Matsya | 9 | Sadya | Explicit | Sadyaḥ + atha in sadyo ’tha. Sadyojāta is an expansion. | KT34 |
+| Matsya | 10 | Īśāna | Explicit |  | KT34 |
+| Matsya | 11 | Tamas | Explicit | Tamas, nominative tamaḥ. No Dhyāna. | KT34 |
+| Matsya | 12 | Sārasvata | Counted |  | KT34 |
+| Matsya | 13 | Udāna | Explicit |  | KT35 |
+| Matsya | 14 | Gāruḍa | Explicit |  | KT35 |
+| Matsya | 15 | Kaurma | Explicit | Full moon explicitly attached. | KT35 |
+| Matsya | 16 | Nārasiṃha | Explicit |  | KT36 |
+| Matsya | 17 | Samāna | Counted | Samāna replaces Samādhi. | KT36 |
+| Matsya | 18 | Āgneya | Explicit |  | KT36 |
+| Matsya | 19 | Soma | Counted | Soma, two places earlier than in the first list. | KT36 |
+| Matsya | 20 | Mānava | Explicit | Mānava replaces Saura. | KT37 |
+| Matsya | 21 | Pumān | Counted | Keep तत् पुमानिति. Pumān is the search label. Tatpumān is a possible segmentation. | KT37 |
+| Matsya | 22 | Vaikuṇṭha | Counted | Vaikuṇṭha precedes Lakṣmī. | KT37 |
+| Matsya | 23 | Lakṣmī | Counted | Lakṣmī replaces Supuma. | KT37 |
+| Matsya | 24 | Sāvitrī | Explicit | Sāvitrī follows Lakṣmī. | KT38 |
+| Matsya | 25 | Ghora | Explicit | Ghora. No initial a in घोरो. | KT38 |
+| Matsya | 26 | Vārāha | Counted | Vārāha, after Ghora and before Vairāja. | KT38 |
+| Matsya | 27 | Vairāja | Explicit |  | KT39 |
+| Matsya | 28 | Gauri | Counted | गौरि in the transcription. Gaurī is a normalized spelling. | KT39 |
+| Matsya | 29 | Māheśvara | Counted |  | KT39 |
+| Matsya | 30 | Pitṛ | Counted | Pitṛkalpa at kuhū, the new moon. | KT40 |
+| Vāyu | 1 | Bhava | Explicit | The same name recurs at 4. | KT24 |
+| Vāyu | 2 | Bhuvas | Explicit | Bhuvaḥ, repeated at 11. | KT24 |
+| Vāyu | 3 | Tapas | Explicit |  | KT24 |
+| Vāyu | 4 | Bhava | Explicit | Bhava as at 1. No saṃ- prefix. | KT24 |
+| Vāyu | 5 | Rambha | Explicit |  | KT24 |
+| Vāyu | 6 | Ṛtu | Explicit |  | KT24 |
+| Vāyu | 7 | Kratu | Explicit |  | KT24 |
+| Vāyu | 8 | Vahni | Explicit |  | KT24 |
+| Vāyu | 9 | Havyavahana | Explicit | हव्यवहनः with short a in vahana. | KT24 |
+| Vāyu | 10 | Sāvitra | Explicit |  | KT24 |
+| Vāyu | 11 | Bhuvas | Explicit | Bhuvaḥ, not the Bhava at 4. | KT24 |
+| Vāyu | 12 | Uśika | Explicit | उशिक, Uśika with ś. | KT25 |
+| Vāyu | 13 | Kuśika | Explicit |  | KT25 |
+| Vāyu | 14 | Gandharva | Explicit | Gandharva with a short first a. | KT25 |
+| Vāyu | 15 | Ṛṣabha | Explicit |  | KT25 |
+| Vāyu | 16 | Ṣaḍja | Explicit |  | KT25 |
+| Vāyu | 17 | Mārjālīya | Explicit |  | KT25 |
+| Vāyu | 18 | Madhyama | Explicit |  | KT25 |
+| Vāyu | 19 | Vairājaka | Explicit | Explicit 19. Compare the difficulty at 22.9. | KT26 |
+| Vāyu | 20 | Niṣāda | Explicit |  | KT26 |
+| Vāyu | 21 | Pañcama | Explicit |  | KT27 |
+| Vāyu | 22 | Meghavāhana | Explicit | Meghavāhana follows Pañcama. | KT27 |
+| Vāyu | 23 | Cintaka | Explicit |  | KT28 |
+| Vāyu | 24 | Ākūti | Explicit |  | KT28 |
+| Vāyu | 25 | Vijñāti | Explicit | Vijñāti is named twice. | KT28 |
+| Vāyu | 26 | Manas | Explicit | Manas is the stem behind mana in context. | KT28 |
+| Vāyu | 27 | Bhāva | Explicit |  | KT28 |
+| Vāyu | 28 | Bṛhat | Explicit |  | KT29 |
+| Vāyu | 29 | Disputed · 19 in 22.9 | Conflict | A gap by sequence. Vāyu prints 19 here. Liṅga 1.11.2 has Śvetalohita at 29. | KT30 KT07 KA12 |
+| Vāyu | 30 | Rakta | Explicit |  | KT30 |
+| Vāyu | 31 | Pītavāsas | Explicit |  | KT31 |
+| Vāyu | 32 | Sita | Successor · spelling open | Sita in 23.20, dark in 23.22–23 and 33, Kṛṣṇa in 68. One interval inferred. | KT31 KA04 KA06 KT10 |
+| Vāyu | 33 | Viśvarūpa | Explicit | Explicitly 33 from attaining Brahmā’s station. No 34th Viśvarūpa. | KT31 KA07 KT11 |
+
+### 84.3 Additional Sanskrit records and checks
+
+| Passage | Sanskrit | Assessment |
+| --- | --- | --- |
+| [KA01 · Matsya 290.12–13](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२९०) | आदावेव हि माहात्म्यं यस्मिन्यस्य विधीयते। तस्य कल्पस्य तन्नाम विहितं ब्रह्मणा पुरा ।। २९०.१२ सङ्कीर्णास्तामसाश्चैव राजसाः सात्विकास्तथा। रजस्तमो मयास्तद्वदेते त्रिंशदुदाहृताः ।। २९०.१३ | Names, classes and an explicit total of thirty. |
+| [KA02 · Matsya 290.14–16](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२९०) | सङ्कीर्णेषु सरस्वत्याः पितृणां व्युष्टिरुच्यते। अग्नेः शिवस्य माहात्म्यं तामसेषु दिवाकरे ।। २९०.१४ राजसेषु च माहात्म्यमधिकं ब्रह्मणः स्मृतम्। यस्मिन् कल्पे तु यत् प्रोक्तं पुराणं ब्रह्मणा पुरा ।। २९०.१५ तस्य तस्य तु माहात्म्यं तत्स्वरूपेण वर्ण्यते। सात्विकेष्वधिकं तद्वद्विष्णोर्माहात्म्यमुत्तमम् ।। २९०.१६ | The text associates broad categories with subjects of praise. No assignment for each numbered day. |
+| [KA03 · Matsya 290.24–25](https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२९०) | पश्यतां सर्वभूतानां तत्रैवान्तरधीयत। वैवस्वतो हि भगवान् विसृज्य विविधाः प्रजाः ।। २९०.२४ स्वान्तरं पालयामास मार्तण्डकुलवर्द्धनः। यस्य मन्वन्तरञ्चैतदधुना चानुवर्तते ।। २९०.२५ | Vaivasvata’s period continues. The closing verses give no day of a month. |
+| [KA04 · Vāyu Pūrva 23.20–23](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२३) | ततस्तस्मिन् गते कल्पे पीतवर्णे स्वयम्भुवः। पुनरन्यः प्रवृत्तस्तु सितकल्पो हि नामतः ।। २३.२० ।। एकार्णवे तदावृत्ते दिव्ये वर्षसहस्रके । स्रष्टुकामः प्रजा ब्रह्मा चिन्तयामास दुःखितः ।। २३.२१ ।। तस्य चिन्तयमानस्य पुत्रकामस्य वै प्रभोः । कृष्णः समभवद्वर्णो ध्यायतः परमेष्ठिनः ।। २३.२२ ।। अथापश्यन्महातेजाः प्रादुर्भूतं कुमारकम्। कृष्णवर्णं महावीर्यं दीप्यमानं स्वतेजसा ।। २३.२३ ।। | Sita in the title. The dark appearance follows directly in the same episode. |
+| [KA05 · Vāyu Pūrva 23.57–58](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२३) | श्वेतकल्पो यदा ह्यासीदहं श्वेतस्ततोऽभवम्। श्वेतोष्णीषः श्वेतमाल्यः श्वेताम्बरधरः शिवः ।। २३.५७ ।। श्वेतास्थिमांसरोमा च श्वेतत्वक् श्वेतलोहितः। तेन नाम्ना च विख्यातः श्वेतकल्पस्तदा ह्यसौ ।। २३.५८ ।। | The explanation looks back at Śveta. It supplies no ordinal 34. |
+| [KA06 · Vāyu Pūrva 23.68](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२३) | यदा तु पुनरेवायं कृष्णवर्णो भयानकः। मत्कृतेन च वर्णेन मत्कल्पः कृष्ण उच्यते ।। २३.६८ ।। | Kṛṣṇa is a Kalpa name here. No new transition or ordinal accompanies it. |
+| [KA07 · Vāyu Pūrva 23.72](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२३) | तस्माच्च विश्वरूपो वै कल्पोऽयं समुदाहृतः। विश्वरूपा तथा चेयं सावित्री समुदाहृता ।। २३.७२ ।। | The name Viśvarūpa is explained again. |
+| [KA08 · Vāyu Pūrva 24.8](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२४) | योऽतीतः सप्तमः कल्पो मया वः परिकीर्तितः। समुद्रैः सप्तभिर्गाढमेकीभूतैर्महार्णवैः । आसीदेकार्णवं घोरमविभागं तमोमयम् ।। २४.८ | A past seventh Kalpa, outside the count up to Viśvarūpa. |
+| [KA09 · Vāyu Pūrva 25.90](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२५) | अथास्य सप्तमेऽतीते कल्पे वै सम्बभूवतुः। ऋभुः सनत्कुमारश्च तपो लोकनिवासिनौ। ततौ महर्षीनन्यान् स मानसानसृजत् प्रभुः ।। २५.९० ।। | After the seventh, Ṛbhu and Sanatkumāra. No ordinal 34 here. |
+| [KA10 · Padma Sṛṣṭi 1.3.22–25a](https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_१_(सृष्टिखण्डम्)/अध्यायः_०३) | तत्प्रमाणां हि तां रात्रिं तदंते सृजते पुनः। एवं तु ब्रह्मणो वर्षमेवं वर्षशतं च तत् २२। शतं हि तस्य वर्षाणां परमायुर्महात्मनः। एकमस्य व्यतीतं तु परार्धं ब्रह्मणोनघ २३। तस्यान्तेभून्महाकल्पः पाद्म इत्यभिविश्रुतः। द्वितीयस्य परार्धस्य वर्तमानस्य वै नृप २४। वाराह इति कल्पोयं प्रथमः परिकल्पितः। | An equal night, a hundred years, the completed half, Pādma at its end and Vārāha first in the next half. |
+| [KA11 · Vāyu Pūrva 21.52–54](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२१) | पञ्चविंशतिमः कल्पो विज्ञातिः परिकीर्त्तितः। विज्ञातिश्च तथा देवी मिथुनं सम्प्रसूयते ।। २१.५२ ।। ध्यायतः पुत्रकामस्य मनस्यध्यात्मसंज्ञितम्। विज्ञातं वै समासेन विज्ञातिस्तु ततः स्मृतः ।। २१.५३ ।। षड्‌विंशस्तु ततः कल्पो मन इत्यभिधीयते। देवी च शाङ्करी नाम मिथुनं सम्प्रसूयते ।। २१.५४ ।। | Vijñāti at 25 and the form mana at 26. |
+| [KA12 · Vāyu Pūrva 21.37](https://sa.wikisource.org/wiki/वायुपुराणम्/पूर्वार्धम्/अध्यायः_२१) | ततस्त्वेकोनविंशस्तु कल्पो वैराजकः स्मृतः। वैराजो यत्र भगवान् मुनुर्वै ब्रह्मणः सुतः ।। २१.३७ ।। | Vairājaka is explicitly numbered 19, which is relevant to 22.9. |
+
+Use `python -B research/three_layer/kalpa_review.py` to check positions, linked evidence and hypothetical monthly arithmetic. The `--invalid` test rejects day zero. Patterns P372–P377 and the Named Kalpas view preserve the distinction. This assessment uses digital Sanskrit texts. No manuscript emendation, birth year or new astronomical parameter is proposed. All 55 birth records for the seven traditions remain unchanged.

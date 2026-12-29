@@ -1516,3 +1516,26 @@ T = 71 × (m − 1) + t. The seventh Manu and Tretā 24 give 450 conditionally. 
 | Vedānta | Open | Open | Open | Unchanged |
 
 T = 71 × (m − 1) + t. Only as alternative hypotheses within one Kalpa, (6,27) gives 382 and (7,27) gives 453. Compare (7,24) = 450. No junction is counted as a Tretā. No birth data or astronomical parameters change. See §83 for Sanskrit evidence and uncertainties.
+## §84 · Separate origins for Kalpa numbering
+
+| Witness | Count | Reading | Records |
+| --- | --- | --- | --- |
+| Matsya 290.3–13 | 30 Kalpas in a month | Śveta 1 · Kaurma 15 · Vārāha 26 · Pitṛ 30 | KT32 KT35 KT38 KT39 KT40 KA01 |
+| Vāyu 23.43–44 | 33rd since Brahmā attained his station | Viśvarūpa. Different reference point. | KT31 KA07 |
+| Padma 1.3.22–25a | End of first half → first of second | Pādma → Vārāha | KA10 |
+| Viṣṇu 1.3.26–28 | End of first half → first of second | Pādma → Vārāha | TK05 |
+| Bhāgavata 3.11.32–36 | Pādma at end · Vārāha in second half | No explicit prathama in 3.11.36. | TK09 |
+| Kūrma Pūrva 5.15–16, 22–23 | 360 days per year · seventh → eighth in edited text | Pādma → Vārāha. The starting point and variants matter. | TK02 TK03 |
+| Skanda 2.1.36.34–36 | Śvetavarāha · seventh Manu Vaivasvata | Independent name and Manu. No numbered monthly day. | PM098 |
+
+If the Matsya month repeated identically from day 1, slot(N) = 1 + ((N − 1) mod 30). The sequence across 18,000 → 18,001 would give Pitṛ → Śveta. The Padma and Viṣṇu boundary reads Pādma → Vārāha. The former is a hypothetical calculation. The latter has its own textual basis. No cross-assignment.
+
+| Tradition | Kalpa | Manu | Local count | Birth data |
+| --- | --- | --- | --- | --- |
+| Vālmīki | Unnamed internally | 7 · strong correspondence | Tretā · 24 external only | Unchanged |
+| Adhyātma | Open | Open | Tretā · paryāya 28 | Unchanged |
+| Ānanda | Multiple Kalpas | Open | Tretā · ordinal open | Unchanged |
+| Bhūśuṇḍi | Sārasvata for the promises | Open | 22 / 26 / 30 locally | Unchanged |
+| Adbhuta | Open | 7 for Kṛṣṇa only | 28 for Kṛṣṇa only | Unchanged |
+| Yogavāsiṣṭha | Open | Open | Tretā · 11th Rāma birth | Unchanged |
+| Vedānta | Open | Open | Open | Unchanged |
